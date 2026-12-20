@@ -8,6 +8,7 @@ import lgsJson from './lgs.json';
 import storiesJson from './stories.json';
 import microJson from './microlessons.json';
 import notebookJson from './notebook.json';
+import fixesJson from './fixes.json';
 import type { Skill, WhyCard, Lesson, Item, FirstStepItem, DetectiveItem, Story, MicroLesson, ErrorType, Unit, UnitPack, Notebook, NotebookEntry, SubjectId, Pair } from './types';
 export { subjects, subjectById } from './subjects';
 
@@ -89,3 +90,6 @@ export const dimLabel = {
   transfer: 'Bilgi transferi',
   kontrol: 'Sonucu kontrol',
 } as const;
+
+/** Gece güncellemelerinde düzeltilen sorular (cihazda 'hata bildirildi' diye gizlenenler yeniden açılır) ve sürüm notları */
+export const fixes = fixesJson as { version: string; fixedItems: string[]; changelog: { version: string; date: string; notes: string }[] };

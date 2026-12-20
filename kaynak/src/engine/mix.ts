@@ -11,7 +11,9 @@ const lastSeenMap = (state: State) => { const m = new Map<string, number>(); sta
  */
 export function pickMix(state: State, n = 8, only?: SubjectId): Item[] {
   const seen = lastSeenMap(state);
-  const all = allItems().filter((i) => i.type !== 'firststep' && (!only || subjectOf(i.skill) === only));
+  const hidden = new Set(state.adapt?.hidden ?? []);
+  const bore = state.adapt?.typeBore ?? {};
+  const all = allItems().filter((i) => i.type !== 'firststep' && !hidden.has(i.id) && (!only || subjectOf(i.skill) === only));
   const out: Item[] = []; const used = new Set<string>();
   const push = (it?: Item) => { if (it && !used.has(it.id)) { out.push(it); used.add(it.id); } };
   dueReviews(state).filter((s) => !only || subjectOf(s) === only).slice(0, 3).forEach((s) => push(pickReviewItems(state, s, 1)[0]));
@@ -24,10 +26,10 @@ export function pickMix(state: State, n = 8, only?: SubjectId): Item[] {
     const pool: Item[] = [];
     for (const sk of cand) {
       const m = mastery(state.attempts, sk.id);
-      const want = m === 'baslanmadi' ? 1 : m === 'basladi' ? 2 : 3;
+      const want = Math.max(1, Math.min(3, (m === 'baslanmadi' ? 1 : m === 'basladi' ? 2 : 3) + (state.adapt?.skill?.[sk.id] ?? 0)));
       pool.push(...all.filter((i) => i.skill === sk.id && !used.has(i.id) && Math.abs(i.difficulty - want) <= 1));
     }
-    pool.sort((a, b) => (seen.get(a.id) ?? 0) - (seen.get(b.id) ?? 0) || Math.random() - 0.5);
+    pool.sort((a, b) => ((bore[a.type] ?? 0) - (bore[b.type] ?? 0)) * 1e13 + ((seen.get(a.id) ?? 0) - (seen.get(b.id) ?? 0)) || Math.random() - 0.5);
     bySubj.set(sid, pool);
   }
   let k = 0, guard = 0;

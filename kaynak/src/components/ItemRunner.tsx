@@ -1,4 +1,11 @@
 import { AiTutor } from '../screens/Cloud';
+import { QuickRate } from '../feedback/FeedbackUI';
+import { setCtx, clearItemCtx } from '../feedback/feedback';
+import { Listen, MicButton } from '../voice/VoiceUI';
+import { speak } from '../voice/speech';
+import { useApp } from '../app';
+import { subjectOf } from '../content';
+import { useEffect } from 'react';
 import { useMemo, useState } from 'react';
 import type { Item, Option, ErrorType, FirstStepItem, DetectiveItem, InputItem, BetweenItem, OrderItem } from '../content/types';
 import type { Attempt, Ctx } from '../engine/store';
@@ -51,6 +58,15 @@ export function ItemRunner({ item, ctx, onDone, askConfidence = true, allowNotLe
   const [detFound, setDetFound] = useState(false);
   const [detType, setDetType] = useState<ErrorType | null>(null);
 
+  const { state: appState } = useApp();
+  const subj = (() => { try { return subjectOf(item.skill); } catch { return undefined; } })();
+  const lang: 'tr' | 'en' = subj === 'ingilizce' ? 'en' : 'tr';
+  useEffect(() => {
+    setCtx({ itemId: item.id, skill: item.skill, itemType: item.type, subject: subj, prompt: item.prompt.replace(/<[^>]+>/g, ' ').slice(0, 300) });
+    if (appState.settings.autoRead) speak(item.prompt, { lang, rate: appState.settings.ttsRate });
+    return () => clearItemCtx();
+  }, [item.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  const hidden = appState.adapt?.hidden?.includes(item.id);
   const hints = item.hints.filter(Boolean);
   const maxHint = hints.length + 1; // + tam çözüm
 
@@ -193,7 +209,9 @@ export function ItemRunner({ item, ctx, onDone, askConfidence = true, allowNotLe
       <div className="item-head">
         <span className="badge">{typeLabel(item)}</span>
         {item.difficulty > 1 && <span className="badge soft">{'●'.repeat(item.difficulty)}<span className="sr"> zorluk {item.difficulty}</span></span>}
+        <Listen className="small-listen" lang={lang} text={() => [item.prompt, ...('options' in item && item.type === 'mc' ? item.options.map((o, i) => `${'ABCDE'[i]}: ${o.text}`) : [])].join('. ')} />
       </div>
+      {hidden && <p className="feedback warn small">Bu soruda hata olduğunu bildirdin; kontrol ediliyor. İstersen yine de çözebilir ya da geçebilirsin.</p>}
       <Tex as="div" className="prompt">{item.prompt}</Tex>
       {item.figure && <Figure spec={item.figure} />}
 
@@ -278,6 +296,7 @@ export function ItemRunner({ item, ctx, onDone, askConfidence = true, allowNotLe
           <label className="small">Nasıl düşündün? (isteğe bağlı — yazmak kendi hatanı bulmana yardım eder)
             <textarea value={thinking} onChange={(e) => setThinking(e.target.value)} rows={2} />
           </label>
+          <MicButton lang="tr" onAppend={(t) => setThinking((x) => (x ? x + ' ' : '') + t)} />
           <div className="chips small">
             <span className="muted">Sence hata hangi türden?</span>
             {(['kavramsal', 'kuralYanlis', 'islem', 'okuma', 'eksik'] as ErrorType[]).map((t) => <button key={t} className={`chip ${selfErr === t ? 'on' : ''}`} onClick={() => setSelfErr(t)}>{errorTypeLabel[t]}</button>)}
@@ -304,7 +323,7 @@ export function ItemRunner({ item, ctx, onDone, askConfidence = true, allowNotLe
       {hint > 0 && (
         <div className="hints">
           {hints.slice(0, Math.min(hint, hints.length)).map((h, i) => <div key={i} className="hint"><span className="hint-lvl">{i + 1}. {HINT_LABELS[i]}</span><Tex>{h}</Tex></div>)}
-          {showSolution && <div className="hint solution"><span className="hint-lvl">{HINT_LABELS[4]}</span><Tex>{item.solution}</Tex></div>}
+          {showSolution && <div className="hint solution"><span className="hint-lvl">{HINT_LABELS[4]}</span><Tex>{item.solution}</Tex> <Listen lang={lang} text={item.solution} /></div>}
         </div>
       )}
 
@@ -320,6 +339,7 @@ export function ItemRunner({ item, ctx, onDone, askConfidence = true, allowNotLe
         {(finished && !reasonNeeded) && <button className="btn primary" onClick={() => finish(false)}>{doneLabel} →</button>}
         {!finished && tries >= 2 && hint < maxHint && <button className="btn link" onClick={() => setHint(maxHint)}>Çözümü görüp devam et</button>}
       </div>
+      {finished && <QuickRate itemId={item.id} />}
       <p className="small muted footnote">İpucu kullanmak puan kaybettirmez. Sadece hangi kısmı kendi başına, hangi kısmı destekle yaptığını görmemize yardım eder.</p>
     </div>
   );

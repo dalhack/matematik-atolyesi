@@ -7,6 +7,8 @@ import { resultToEntry, skillListForAi, compressImage, safeAi } from '../cloud/a
 import { skillById, errorTypeLabel, notebook } from '../content';
 import { weakPoints } from '../engine/adaptive';
 import { weeklyReport, ParentReport } from './Progress';
+import { MicButton, Listen } from '../voice/VoiceUI';
+import { ParentFeedback } from '../feedback/FeedbackUI';
 
 // ---------------- Giriş ----------------
 export function LoginScreen() {
@@ -140,6 +142,7 @@ export function AskScreen() {
           {preview && <img src={preview} alt="Seçilen soru" className="photo-preview" />}
           <label className="field">Nereden? (isteğe bağlı)<input value={source} onChange={(e) => setSource(e.target.value)} placeholder="ör. Deneme 3 · Soru 14" /></label>
           <label className="field">Nerede takıldın? (isteğe bağlı — yazarsan açıklama sana daha çok uyar)<textarea rows={2} value={note} onChange={(e) => setNote(e.target.value)} placeholder="ör. Nereden başlayacağımı bulamadım" /></label>
+          <MicButton onAppend={(t) => setNote((x) => (x ? x + ' ' : '') + t)} />
           <p className="small muted">İpucu: Soruyu düz, gölgesiz ve tamamı görünecek şekilde çek. Kâğıttaki karalamaların da görünürse, nerede takıldığını daha iyi anlarım. Fotoğrafa yüzün ya da adın girmesin.</p>
           <div className="actions"><button className="btn primary" disabled={!file} onClick={send}>Gönder</button></div>
         </div>
@@ -189,9 +192,10 @@ export function AiTutor({ prompt, solution, studentAnswer, thinking }: { prompt:
     <div className="card ai-box">
       <span className="badge">Yapay zekâ öğretmen</span>
       <p className="small muted">Cevabı söylemez; nerede takıldığını bulmana yardım eder. Matematik dışı sorulara cevap vermez.</p>
-      {replies.map((r, i) => <Tex key={i} as="div" className="ai-reply">{r}</Tex>)}
+      {replies.map((r, i) => <div key={i}><Tex as="div" className="ai-reply">{r}</Tex><Listen text={r} /></div>)}
       {replies.length < 3 && <>
         <label className="field">Ne sormak istersin? (boş bırakabilirsin)<input value={q} onChange={(e) => setQ(e.target.value)} placeholder="ör. Neden bu yöntem çalışmıyor?" /></label>
+        <MicButton onAppend={(t) => setQ((x) => (x ? x + ' ' : '') + t)} />
         <div className="actions"><button className="btn" disabled={busy} onClick={ask}>{busy ? 'Düşünüyor…' : replies.length ? 'Bir şey daha sor' : 'Sor'}</button></div>
       </>}
     </div>
@@ -215,8 +219,9 @@ export function AiExplain({ title, rule, tried }: { title: string; rule: string;
     <div className="card ai-box">
       <span className="badge">✦ Yapay zekâdan başka bir anlatım</span>
       <label className="field">Hangi kısmı anlamadın? (isteğe bağlı)<input value={q} onChange={(e) => setQ(e.target.value)} /></label>
+      <MicButton onAppend={(t) => setQ((x) => (x ? x + ' ' : '') + t)} />
       <div className="actions"><button className="btn" disabled={busy} onClick={ask}>{busy ? 'Hazırlanıyor…' : reply ? 'Bir kez daha, başka şekilde' : 'Anlat'}</button></div>
-      {reply && <Tex as="div" className="ai-reply">{reply}</Tex>}
+      {reply && <><Tex as="div" className="ai-reply">{reply}</Tex><Listen text={reply} /></>}
       <p className="small muted">Yapay zekâ yanılabilir. Bir açıklama kitaptaki kurala uymuyorsa, uygulamadaki "Neden?" kartı esastır.</p>
     </div>
   );
@@ -278,6 +283,7 @@ export function ParentHome() {
         </div>
       ))}
 
+      <ParentFeedback />
       <ParentReport />
 
       <div className="card">
@@ -309,7 +315,7 @@ export function AiStory({ title, rule }: { title: string; rule: string }) {
       <span className="badge">✦ Bu konuyu bir hikâyeyle anlat</span>
       <p className="small muted">Tema: {theme} (Manga ve hikâye modundan değiştirebilirsin)</p>
       <div className="actions"><button className="btn" disabled={busy} onClick={ask}>{busy ? 'Yazılıyor…' : reply ? 'Başka bir hikâye' : 'Hikâyeyi yaz'}</button></div>
-      {reply && <Tex as="div" className="ai-reply">{reply}</Tex>}
+      {reply && <><Tex as="div" className="ai-reply">{reply}</Tex><Listen label="Hikâyeyi dinle" text={reply} /></>}
     </div>
   );
 }

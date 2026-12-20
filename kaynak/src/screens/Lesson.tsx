@@ -1,6 +1,8 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { useApp } from '../app';
 import { AiExplain } from './Cloud';
+import { Listen } from '../voice/VoiceUI';
+import { setCtx } from '../feedback/feedback';
 import { Page } from '../components/Layout';
 import { ItemRunner } from '../components/ItemRunner';
 import { Tex } from '../components/Tex';
@@ -63,7 +65,8 @@ export function LessonPlayer({ id }: { id: string }) {
   const [indHist, setIndHist] = useState<{ id: string; correct: boolean; hint: number }[]>([]);
   const [altOpen, setAltOpen] = useState(false);
   const [breakNote, setBreakNote] = useState(false);
-  const [hard, setHard] = useState(() => state.diagnosticResult?.[lesson.skill] === 'guclu');
+  const [hard, setHard] = useState(() => state.diagnosticResult?.[lesson.skill] === 'guclu' || (state.adapt?.skill?.[lesson.skill] ?? 0) > 0);
+  useEffect(() => { setCtx({ lessonId: lesson.id, skill: lesson.skill }); }, [lesson.id]); // eslint-disable-line react-hooks/exhaustive-deps
   const indPool = [...lesson.independent, ...lgsItems.filter((i) => i.skill === lesson.skill && i.difficulty === 3)];
 
   const setStep = (n: number) => {
@@ -196,7 +199,7 @@ export function WhyCardView({ card, compact }: { card: WhyCard; compact?: boolea
   ];
   return (
     <div className="card why">
-      <span className="badge">Neden kartı</span>
+      <div className="row between"><span className="badge">Neden kartı</span><Listen label="Kartı dinle" lang={card.subject === 'ingilizce' ? 'tr' : 'tr'} text={() => [card.title, card.rule, ...L.map((q, i) => `${q} ${[card.need, card.logic, card.visual, card.check, card.when, card.whenNot, card.recognize, card.misconceptions.join('. ')][i]}`)].join('. ')} /></div>
       <h3>{card.title}</h3>
       <div className="rule"><Tex>{card.rule}</Tex></div>
       {qs.map(([q, a], i) => (
@@ -214,7 +217,7 @@ function Worked({ lesson, onNext }: { lesson: Lesson; onNext: () => void }) {
   const w = lesson.worked;
   return (
     <div className="card">
-      <span className="badge">Çözülmüş örnek</span>
+      <div className="row between"><span className="badge">Çözülmüş örnek</span><Listen label="Dinle" text={() => [w.problem, ...w.steps.slice(0, shown).map((s, i) => `${i + 1}. adım: ${s.do}. Neden? ${s.why}`)].join('. ')} /></div>
       <Tex as="p" className="prompt">{w.problem}</Tex>
       <ol className="worked">
         {w.steps.slice(0, shown).map((s, i) => (

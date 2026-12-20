@@ -7,6 +7,7 @@ import { Figure } from '../components/Figure';
 import { notebook, skillById, errorTypeLabel, whyById, unitOf } from '../content';
 import { weakPoints } from '../engine/adaptive';
 import { WhyCardView } from './Lesson';
+import { Listen } from '../voice/VoiceUI';
 import type { NotebookEntry, PersonalCard, ErrorType } from '../content/types';
 
 /** Hata defteri: sınav/denemelerde çözülemeyen sorulardan üretilen kişisel çözümler, ikiz sorular ve özel anlatımlar */
@@ -101,6 +102,7 @@ function EntryView({ e, onBack }: { e: NotebookEntry; onBack: () => void }) {
         ) : (
           <>
             <div className="feedback info"><b>Nerede takılmış olabilirsin?</b> <Tex>{e.whatHappened}</Tex></div>
+            <Listen label="Çözümü dinle" text={() => [e.summary, e.whatHappened, ...e.steps.map((s, i) => `${i + 1}. adım: ${s.do}. ${s.why}`), `Cevap: ${e.answer}`, `Akılda kalacak fikir: ${e.keyIdea}`].join('. ')} />
             {e.origin === 'ai' && e.confidence === 'low' && <p className="small feedback warn">Bu çözümde yapay zekâ emin olmadığını söyledi. Öğretmenine ya da babana da göstermen iyi olur.</p>}
             <ol className="worked">
               {e.steps.slice(0, shown + 1).map((s, i) => <li key={i}><Tex as="div">{s.do}</Tex><details><summary>Neden bu adım?</summary><Tex>{s.why}</Tex></details></li>)}

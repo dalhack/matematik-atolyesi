@@ -141,7 +141,8 @@ export function dueReviews(state: State, now = Date.now()) {
 }
 /** Tekrar için soru seç: o beceriden, en uzun süredir görülmemiş, mümkünse bağımsız/transfer türü */
 export function pickReviewItems(state: State, skill: string, n = 3): Item[] {
-  const pool = allItems().filter((i) => i.skill === skill && i.type !== 'firststep');
+  const hidden = new Set(state.adapt?.hidden ?? []);
+  const pool = allItems().filter((i) => i.skill === skill && i.type !== 'firststep' && !hidden.has(i.id));
   const lastSeen = (id: string) => Math.max(0, ...state.attempts.filter((a) => a.itemId === id).map((a) => a.t));
   // Hata defterinden gelen ikiz sorular, henüz çözülmediyse öncelikli
   const twin = new Set(notebook.entries.flatMap((e) => e.twins.map((t) => t.id)));

@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 import { load, save, type State, type Attempt } from './engine/store';
-import { notebook, registerNotebookEntries } from './content';
+import { notebook, registerNotebookEntries, fixes } from './content';
 import type { SubjectId } from './content/types';
 import { useCloud, type Cloud } from './cloud/useCloud';
 
@@ -9,7 +9,7 @@ export type Screen =
   | { name: 'today' } | { name: 'map'; subject?: SubjectId } | { name: 'skill'; id: string }
   | { name: 'lessons'; subject?: SubjectId } | { name: 'lesson'; id: string }
   | { name: 'subject'; id: SubjectId } | { name: 'subjDiag'; id: SubjectId } | { name: 'mix'; subject?: SubjectId } | { name: 'deneme' }
-  | { name: 'match'; subject?: SubjectId } | { name: 'collection'; subject?: SubjectId }
+  | { name: 'match'; subject?: SubjectId } | { name: 'collection'; subject?: SubjectId } | { name: 'feedback' }
   | { name: 'firststep' } | { name: 'detective' } | { name: 'explain'; skill?: string }
   | { name: 'stories' } | { name: 'review' } | { name: 'lgs'; subject?: SubjectId } | { name: 'progress' }
   | { name: 'notes' } | { name: 'parent' } | { name: 'settings' } | { name: 'practice'; skill: string } | { name: 'notebook' } | { name: 'ask' } | { name: 'account' };
@@ -50,6 +50,11 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (first.current) { first.current = false; return; } if (cloud.me?.role === 'parent') return; setSaved(save(state)); }, [state]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { registerNotebookEntries(state.aiNotebook); }, [state.aiNotebook]);
+  // Düzeltilen soruları yeniden aç
+  useEffect(() => {
+    const fixed = (state.adapt?.hidden ?? []).filter((id) => fixes.fixedItems.includes(id));
+    if (fixed.length) setState((prev) => ({ ...prev, adapt: { ...prev.adapt, hidden: prev.adapt.hidden.filter((id) => !fixes.fixedItems.includes(id)) }, updatedAt: Date.now() }));
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const update = useCallback((fn: (s: State) => void) => setState((prev) => { const next: State = structuredClone(prev); fn(next); next.updatedAt = Date.now(); return next; }), []);
   const addAttempt = useCallback((a: Omit<Attempt, 't'>) => update((s) => { s.attempts.push({ ...a, t: Date.now() }); }), [update]);
   const go = (s: Screen) => { setStack((st) => (s.name === 'home' ? [s] : [...st, s])); try { window.scrollTo({ top: 0 }); } catch { /* */ } };

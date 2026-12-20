@@ -18,6 +18,12 @@ export interface Attempt {
   simplestMissing?: boolean;
 }
 
+export type FeedbackKind = 'zor' | 'kolay' | 'sikici' | 'anlamadim' | 'hata' | 'fikir' | 'begendim' | 'diger';
+export interface FeedbackCtx { screen?: string; itemId?: string; skill?: string; lessonId?: string; itemType?: string; subject?: string; prompt?: string }
+export interface FeedbackLocal { id: string; t: number; kind: FeedbackKind; text: string; context: FeedbackCtx; shareParents: boolean; synced: boolean; status?: string; response?: string }
+/** Geri bildirimle anında değişen kişisel ayarlar: beceri bazında zorluk kaydırması (-2…+2), sıkıcı bulunan soru türleri, hata bildirilen sorular */
+export interface Adapt { skill: Record<string, number>; typeBore: Record<string, number>; hidden: string[] }
+
 export interface Note { id: string; t: number; text: string; skill?: string; shared: boolean }
 export interface Reflection { t: number; lessonId: string; understood: string; confusing: string; firstMove: string; check: string; selfRating: number /* 1-5 */; shared: boolean }
 
@@ -28,6 +34,8 @@ export interface Settings {
   fontScale: number;
   storyTheme: Theme;
   shareReflections: boolean; // öz değerlendirme metinleri ebeveynle paylaşılsın mı (varsayılan: hayır)
+  ttsRate: number;           // sesli okuma hızı
+  autoRead: boolean;         // sorular açılınca otomatik sesli oku
 }
 
 export interface State {
@@ -47,6 +55,8 @@ export interface State {
   aiNotebook: NotebookEntry[];       // uygulamadan gönderilen fotoğraflardan yapay zekâ ile üretilen hata defteri kayıtları
   updatedAt: number;                // senkronizasyon için son değişiklik zamanı
   subjectDiag: string[];            // keşif turu yapılan dersler
+  feedback: FeedbackLocal[];        // Ela'nın geri bildirimleri (cihazda + gönderildiyse sunucuda)
+  adapt: Adapt;                     // geri bildirimlere göre kişisel ayarlar
   matchWins: number;                // eşleştirme oyununda tamamlanan turlar (yalnızca kendine; karşılaştırma yok)
   settings: Settings;
 }
@@ -55,8 +65,8 @@ const KEY = 'ela-matematik-atolyesi-v1';
 
 export const defaultState = (): State => ({
   version: 1, createdAt: Date.now(), selfRating0: 5, diagnosticDone: false,
-  attempts: [], lessonProgress: {}, review: {}, notes: [], reflections: [], selfBySkill: {}, notebookSeen: [], aiNotebook: [], updatedAt: 0, subjectDiag: [], matchWins: 0,
-  settings: { appName: "Ela'nın Matematik Atölyesi", theme: 'auto', reduceMotion: false, fontScale: 1, storyTheme: 'notr', shareReflections: false },
+  attempts: [], lessonProgress: {}, review: {}, notes: [], reflections: [], selfBySkill: {}, notebookSeen: [], aiNotebook: [], updatedAt: 0, subjectDiag: [], matchWins: 0, feedback: [], adapt: { skill: {}, typeBore: {}, hidden: [] },
+  settings: { appName: "Ela'nın Matematik Atölyesi", theme: 'auto', reduceMotion: false, fontScale: 1, storyTheme: 'notr', shareReflections: false, ttsRate: 1, autoRead: false },
 });
 
 /** Tarayıcı depolaması: bazı bağlamlarda erişilemeyebilir; her zaman try/catch. */
@@ -77,7 +87,7 @@ export function storageAvailable(): boolean {
 /** Sunucudan gelen ya da yedekten yüklenen durumu eksik alanlarla tamamlar */
 export function normalize(s: any): State {
   const d = defaultState();
-  return { ...d, ...s, settings: { ...d.settings, ...(s?.settings ?? {}) }, aiNotebook: s?.aiNotebook ?? [], notebookSeen: s?.notebookSeen ?? [], updatedAt: s?.updatedAt ?? 0, subjectDiag: s?.subjectDiag ?? (s?.diagnosticDone ? ['mat'] : []), matchWins: s?.matchWins ?? 0 };
+  return { ...d, ...s, settings: { ...d.settings, ...(s?.settings ?? {}) }, aiNotebook: s?.aiNotebook ?? [], notebookSeen: s?.notebookSeen ?? [], updatedAt: s?.updatedAt ?? 0, subjectDiag: s?.subjectDiag ?? (s?.diagnosticDone ? ['mat'] : []), matchWins: s?.matchWins ?? 0, feedback: s?.feedback ?? [], adapt: { skill: {}, typeBore: {}, hidden: [], ...(s?.adapt ?? {}) } };
 }
 
 const uniq = <T,>(xs: T[], key: (x: T) => string) => { const m = new Map<string, T>(); xs.forEach((x) => { if (!m.has(key(x))) m.set(key(x), x); }); return [...m.values()]; };
@@ -95,6 +105,8 @@ export function mergeStates(localIn: State, remoteIn: State): State {
   out.notebookSeen = [...new Set([...base.notebookSeen, ...other.notebookSeen])];
   out.subjectDiag = [...new Set([...base.subjectDiag, ...other.subjectDiag])];
   out.matchWins = Math.max(base.matchWins, other.matchWins);
+  out.feedback = uniq([...base.feedback, ...other.feedback], (f) => f.id).sort((a, b) => a.t - b.t);
+  out.adapt = { skill: { ...other.adapt.skill, ...base.adapt.skill }, typeBore: { ...other.adapt.typeBore, ...base.adapt.typeBore }, hidden: [...new Set([...base.adapt.hidden, ...other.adapt.hidden])] };
   out.diagnosticResult = { ...(other.diagnosticResult ?? {}), ...(base.diagnosticResult ?? {}) };
   for (const [k, r] of Object.entries(other.review)) { const b = out.review[k]; if (!b || r.history.length > b.history.length) out.review[k] = r; }
   for (const [k, p] of Object.entries(other.lessonProgress)) { const b = out.lessonProgress[k]; if (!b || (p.done && !b.done) || (!b.done && p.step > b.step)) out.lessonProgress[k] = p; }

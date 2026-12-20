@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { useApp } from '../app';
 import { AccountCard } from './Cloud';
 import { Page, Bar } from '../components/Layout';
-import { skills, skillById, dimLabel, errorTypeLabel, whyCards, lessons, units, unitOf, notebook, subjects, subjectById } from '../content';
+import { skills, skillById, dimLabel, errorTypeLabel, whyCards, lessons, units, unitOf, notebook, subjects, subjectById, fixes } from '../content';
 import type { SubjectId } from '../content/types';
 import { indicators, mastery, masteryLabel, route, calibration, firstStepSupport, errorCounts, confidenceCalibration, DAY, weakPoints, type Mastery } from '../engine/adaptive';
 import type { State } from '../engine/store';
@@ -275,6 +275,13 @@ export function SettingsScreen() {
         <label className="check"><input type="checkbox" checked={st.reduceMotion} onChange={() => update((s) => { s.settings.reduceMotion = !s.settings.reduceMotion; })} /> Hareketi azalt</label>
       </div>
       <div className="card">
+        <h3>Ses</h3>
+        <label className="field">Sesli okuma hızı <b>{(st.ttsRate ?? 1).toFixed(1)}×</b><input type="range" min={0.7} max={1.3} step={0.1} value={st.ttsRate ?? 1} onChange={(e) => update((s) => { s.settings.ttsRate = +e.target.value; })} /></label>
+        <label className="check"><input type="checkbox" checked={!!st.autoRead} onChange={() => update((s) => { s.settings.autoRead = !s.settings.autoRead; })} /> Sorular açılınca otomatik sesli oku</label>
+        <p className="small muted">Sesli okuma ve konuşarak yazma cihazının kendi özellikleridir; ses kaydı hiçbir yere gönderilmez. Konuşarak yazma çalışmazsa klavyedeki 🎤 tuşunu kullanabilirsin.</p>
+        <button className="btn ghost" onClick={() => go({ name: 'feedback' })}>Geri bildirimlerim ({state.feedback.length})</button>
+      </div>
+      <div className="card">
         <h3>Gizlilik</h3>
         <label className="check"><input type="checkbox" checked={st.shareReflections} onChange={() => update((s) => { s.settings.shareReflections = !s.settings.shareReflections; })} /> Ders sonu değerlendirmelerimi ebeveyn ekranında paylaş</label>
         {cloud.status === 'ready' && cloud.me
@@ -296,7 +303,7 @@ export function SettingsScreen() {
         {paste.trim() && <button className="btn small" onClick={() => importText(paste)}>Yapıştırılan yedeği yükle</button>}
         {msg && <p className="small">{msg}</p>}
       </div>
-      <div className="card soft small"><p>Sürüm 0.3 · 12 konu · {lessons.length} mikro ders. İçerik MEB 8. sınıf Matematik Dersi Öğretim Programı kazanımlarına göre hazırlanmıştır.</p></div>
+      <div className="card soft small"><p>Sürüm {fixes.version} · {fixes.changelog[fixes.changelog.length - 1]?.notes} · 6 ders · {lessons.length} mikro ders. İçerik MEB 8. sınıf öğretim programlarına göre hazırlanmıştır.</p></div>
     </Page>
   );
 }

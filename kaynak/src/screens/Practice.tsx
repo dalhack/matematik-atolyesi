@@ -17,7 +17,8 @@ function useQueue(pool: Item[]) {
   const { state } = useApp();
   return useMemo(() => {
     const last = (id: string) => Math.max(0, ...state.attempts.filter((a) => a.itemId === id).map((a) => a.t));
-    return [...pool].sort((a, b) => last(a.id) - last(b.id) || a.difficulty - b.difficulty);
+    const hidden = new Set(state.adapt?.hidden ?? []);
+    return pool.filter((i) => !hidden.has(i.id)).sort((a, b) => last(a.id) - last(b.id) || a.difficulty - b.difficulty);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pool]);
 }

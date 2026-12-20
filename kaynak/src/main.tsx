@@ -9,6 +9,7 @@ import { FirstStepWorkshop, DetectiveScreen, LGSScreen, ReviewScreen, StoriesScr
 import { MapScreen, ProgressScreen, ParentScreen, NotesScreen, SettingsScreen } from './screens/Progress';
 import { NotebookScreen } from './screens/Notebook';
 import { LoginScreen, AskScreen, ParentHome } from './screens/Cloud';
+import { FeedbackScreen, FeedbackSync } from './feedback/FeedbackUI';
 import { SubjectScreen, MixScreen, DenemeScreen, SubjectDiag, MatchScreen, CollectionScreen } from './screens/Subjects';
 
 function Router() {
@@ -19,6 +20,7 @@ function Router() {
   switch (screen.name) {
     case 'home': return viewer ? <ParentHome /> : <Home />;
     case 'ask': return <AskScreen />;
+    case 'feedback': return <FeedbackScreen />;
     case 'welcome': return <Welcome />;
     case 'today': return <Today />;
     case 'diagnostic': return <Diagnostic />;
@@ -47,7 +49,7 @@ function Router() {
   }
 }
 
-createRoot(document.getElementById('root')!).render(<AppProvider><Router /></AppProvider>);
+createRoot(document.getElementById('root')!).render(<AppProvider><FeedbackSync /><Router /></AppProvider>);
 
 // Kendi adresinde yayınlandığında: çevrimdışı çalışma + her açılışta en yeni sürüm (Claude önizlemesinde devre dışı)
 try {

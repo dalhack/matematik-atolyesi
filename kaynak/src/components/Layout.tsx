@@ -1,7 +1,13 @@
+import { useState, useEffect } from 'react';
 import { useApp } from '../app';
+import { FeedbackSheet } from '../feedback/FeedbackUI';
+import { setCtx } from '../feedback/feedback';
+import { stopSpeaking } from '../voice/speech';
 
 export function Page({ title, children, sub, actions }: { title: string; sub?: string; children: React.ReactNode; actions?: React.ReactNode }) {
   const { back, screen, go, saved, viewer } = useApp();
+  const [fb, setFb] = useState(false);
+  useEffect(() => { setCtx({ screen: title }); return () => stopSpeaking(); }, [title]);
   return (
     <div className="page">
       <header className="topbar">
@@ -12,6 +18,7 @@ export function Page({ title, children, sub, actions }: { title: string; sub?: s
         </div>
         <div className="topbar-actions">
           {actions}
+          {!viewer && <button className="btn icon fb-btn" onClick={() => setFb(true)} aria-label="Geri bildirim ver" title="Geri bildirim ver">💬</button>}
           {screen.name !== 'home' && <button className="btn icon" onClick={() => go({ name: 'home' })} aria-label="Ana sayfa">⌂</button>}
           {screen.name !== 'settings' && <button className="btn icon" onClick={() => go({ name: 'settings' })} aria-label="Ayarlar">⚙</button>}
         </div>
@@ -19,6 +26,7 @@ export function Page({ title, children, sub, actions }: { title: string; sub?: s
       {!saved && <div className="banner warn small">Bu tarayıcı ilerlemeyi kaydetmeye izin vermiyor (gizli sekme olabilir). Çalışmaya devam edebilirsin; ama sayfa kapanınca ilerleme kaybolur. Ayarlar → Dışa aktar ile yedek alabilirsin.</div>}
       {viewer && screen.name !== 'home' && <div className="banner small">Ebeveyn görünümü: Ela'nın ekranlarına bakıyorsunuz. Burada yaptıklarınız Ela'nın ilerlemesine yazılmaz.</div>}
       <main>{children}</main>
+      {fb && <FeedbackSheet onClose={() => setFb(false)} />}
     </div>
   );
 }

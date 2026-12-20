@@ -258,3 +258,22 @@ table.mini { border-collapse: collapse; margin: .5rem 0; font-size: .95rem; } ta
 .subject-tile { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
 .subject-tile .unit-bar { width: 100%; margin-top: auto; }
 .subject-tile .tile-title { font-size: 1.05em; }
+
+/* ---- v0.5: ses ve geri bildirim ---- */
+.btn.listen { padding: 4px 10px; font-size: .85em; border-radius: 999px; background: var(--accent-soft, #eef); border: 1px solid transparent; color: inherit; }
+.btn.listen.on { background: var(--accent, #6a5acd); color: #fff; }
+.item-head .small-listen { margin-left: auto; }
+.item-head { display: flex; align-items: center; gap: 6px; }
+.btn.mic { padding: 6px 12px; border-radius: 999px; font-size: .9em; }
+.btn.mic.on { background: #d94848; color: #fff; border-color: #d94848; animation: pulse 1.2s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: .7; } }
+[data-motion="reduce"] .btn.mic.on { animation: none; }
+.mic-wrap { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 4px 0; }
+.mic-hint { flex-basis: 100%; }
+.quick-rate { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; }
+.quick-rate .chip { font-size: 1.05em; }
+.sheet-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.35); display: flex; align-items: flex-end; justify-content: center; z-index: 50; padding: 10px; }
+.sheet { width: 100%; max-width: 560px; max-height: 88vh; overflow: auto; border-radius: 18px 18px 12px 12px; animation: up .18s ease-out; }
+@keyframes up { from { transform: translateY(30px); opacity: 0; } }
+[data-motion="reduce"] .sheet { animation: none; }
+.fb-kinds .chip { font-size: .95em; }

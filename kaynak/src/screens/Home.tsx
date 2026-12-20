@@ -17,6 +17,7 @@ const TILES: { key: string; title: string; desc: string; screen: any; icon: stri
   { key: 'explain', title: 'Bana farklı şekilde anlat', desc: 'Başka bir yoldan bak', screen: { name: 'explain' }, icon: '⟳' },
   { key: 'stories', title: 'Manga ve hikâye modu', desc: 'Kısa, özgün hikâyeler', screen: { name: 'stories' }, icon: '▦' },
   { key: 'progress', title: 'Gelişimim', desc: 'Neyi nasıl yapabildiğin', screen: { name: 'progress' }, icon: '↗' },
+  { key: 'feedback', title: 'Geri bildirim', desc: 'Şurası zor, burası sıkıcı… Söyle, atölye değişsin', screen: { name: 'feedback' }, icon: '💬' },
   { key: 'notes', title: 'Aklıma takılanlar', desc: 'Sorularını ve notlarını yaz', screen: { name: 'notes' }, icon: '?' },
 ];
 

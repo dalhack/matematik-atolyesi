@@ -1,0 +1,7 @@
+{
+  "version": "0.5.0",
+  "fixedItems": [],
+  "changelog": [
+    { "version": "0.5.0", "date": "2026-12-20", "notes": "Geri bildirim, sesli dinleme ve konuşarak yazma eklendi." }
+  ]
+}
