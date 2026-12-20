@@ -9,6 +9,7 @@ import { weakPoints } from '../engine/adaptive';
 import { weeklyReport, ParentReport } from './Progress';
 import { MicButton, Listen } from '../voice/VoiceUI';
 import { ParentFeedback } from '../feedback/FeedbackUI';
+import { DevRequests } from '../feedback/DevRequests';
 
 // ---------------- Giriş ----------------
 export function LoginScreen() {
@@ -284,6 +285,7 @@ export function ParentHome() {
       ))}
 
       <ParentFeedback />
+      <DevRequests />
       <ParentReport />
 
       <div className="card">

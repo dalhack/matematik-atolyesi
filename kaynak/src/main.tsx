@@ -53,7 +53,7 @@ createRoot(document.getElementById('root')!).render(<AppProvider><FeedbackSync /
 
 // Kendi adresinde yayınlandığında: çevrimdışı çalışma + her açılışta en yeni sürüm (Claude önizlemesinde devre dışı)
 try {
-  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost') && !/claude\.(ai|site|com)|claudeusercontent/.test(location.hostname)) {
+  if (!location.pathname.includes('/onizleme') && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost') && !/claude\.(ai|site|com)|claudeusercontent/.test(location.hostname)) {
     navigator.serviceWorker.register('./sw.js').then((reg) => {
       document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => undefined); });
     }).catch(() => undefined);

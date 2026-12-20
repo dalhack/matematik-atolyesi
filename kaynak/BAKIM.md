@@ -27,3 +27,18 @@ Bu dosya, her akşam çalışan zamanlanmış görevin (Claude) izlediği kurall
 3. `cd kaynak && npm ci && npm test && npx tsc --noEmit && npm run build`.
 4. Yayın: `public/sw.js` içindeki önbellek adını bir artır (`atolye-vN`), yeniden derle, `dist/index.html` ve `dist/sw.js` dosyalarını depo köküne kopyala, `src/content/fixes.json` içinde `version` (yama numarasını artır) ve `changelog` satırını güncelle, commit + push (`main`). GitHub Pages birkaç dakikada yayınlar; Ela'nın uygulaması bir sonraki açılışta güncellenir.
 5. İşlenen her satır için: `status` (`applied` / `wontfix` / `seen`), `response` (Ela'ya hitaben, Türkçe, sıcak ama abartısız, 1–2 cümle; ör. "Haklıydın, 3. seçenekteki yazım hatasını düzelttik. Teşekkürler!"), `applied_version`, `updated_at = now()`.
+
+## Ebeveyn geliştirme istekleri (`dev_requests` tablosu)
+Korhan ve Ela'nın annesi ebeveyn panelinden yeni özellik ya da yapısal değişiklik isteyebilir. Ebeveynler uygulamanın sahibidir; pedagojik tercihleri (ekranlar, akış, içerik türleri, oyunlaştırma biçimi, ders sırası, raporlar vb.) değiştirebilirler. Yine de şu sınırlar **her istekte** geçerlidir ve istek bunlara aykırıysa uygulanmaz, nedeni `response` alanında açıklanır:
+- Güvenlik: giriş, RLS, sunucu fonksiyonu yetkileri, API anahtarı, 20 $ aylık sınır ve ebeveyn onayı değiştirilemez; gizli anahtar istemciye konmaz.
+- Çocuk güvenliği ve gizlilik: reklam, üçüncü taraf izleme, açık sohbet/sosyal ağ eklenmez; Ela'nın paylaşmadığı notları ebeveyne açan değişiklik yapılmaz; yapay zekâ güvenlik istemleri gevşetilmez; teşhis koyan ya da Ela'yı başkalarıyla kıyaslayan özellik eklenmez.
+- Kalite: testler ve tip denetimi geçmeli; mevcut testler gevşetilmez.
+
+Akış:
+1. `status = 'new'` istekleri oku. Her isteği değerlendir ve `scope` belirle: **kucuk** (tek ekran/içerik/metin/stil düzeyi, veri modeli ve sunucu değişmiyor) ya da **yapisal** (yeni ekran ailesi, veri modeli, sunucu tablosu/fonksiyonu, gezinme yapısı, birden çok modülü etkileyen değişiklik).
+2. **kucuk** → doğrudan uygula, test et, yayınla; `status = 'applied'`, `response` ile ne yapıldığını yaz.
+3. **yapisal** → önce `plan` alanına anlaşılır bir Türkçe plan yaz (ne değişecek, Ela için ne fark eder, riskler, geri alma yolu) ve `status = 'planned'` yap. Uygulama aynı gece yapılmaz.
+4. `status = 'approved'` olan **planlı** istekleri uygula, test et ve **önizleme** olarak yayınla: derlenen `dist/index.html` dosyasını depoda `onizleme/index.html` olarak koy (kökteki canlı sürüme dokunma); `preview_url = 'https://matematik.korhanturgut.com/onizleme/'`, `status = 'preview'`. Önizleme Ela'nın verisine yazmaz.
+5. `status = 'approved'` olan **önizlemedeki** istekleri (önceki durumu `preview` olan; `preview_url` dolu) yayına al: `onizleme/index.html` ile aynı kaynaktan derlenen sürümü köke kopyala, sw.js sürümünü artır, `status = 'applied'`, `applied_version` yaz. Önizleme klasörünü boşalt.
+6. Sunucu tarafı gerektiren yapısal değişikliklerde (yeni tablo vb.) yalnızca eklemeli (additive) migration yapılır; mevcut tablo ve politikalar silinmez/gevşetilmez. Bu tür değişiklikler `plan` içinde açıkça belirtilir.
+7. `status = 'rejected'` olanlara dokunma.

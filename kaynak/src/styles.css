@@ -277,3 +277,5 @@ table.mini { border-collapse: collapse; margin: .5rem 0; font-size: .95rem; } ta
 @keyframes up { from { transform: translateY(30px); opacity: 0; } }
 [data-motion="reduce"] .sheet { animation: none; }
 .fb-kinds .chip { font-size: .95em; }
+.pre-wrap { white-space: pre-wrap; }
+.dev-req p { margin: 6px 0; }

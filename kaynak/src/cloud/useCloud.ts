@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { Session } from '@supabase/supabase-js';
-import { sb, cloudEnabled } from './client';
+import { sb, cloudEnabled, isPreview } from './client';
 import { mergeStates, normalize, shareableCopy, type State } from '../engine/store';
 
 export interface Member { user_id: string; family_id: string; role: 'parent' | 'student'; display_name: string }
@@ -62,7 +62,7 @@ export function useCloud(state: State, replaceState: (s: State) => void): Cloud 
 
   const push = useCallback(async () => {
     const s = stateRef.current;
-    if (!sb || !me || me.role !== 'student' || !pulled.current || s.updatedAt === lastPushed.current) return;
+    if (!sb || !me || me.role !== 'student' || isPreview || !pulled.current || s.updatedAt === lastPushed.current) return;
     setSync('saving');
     const { error } = await sb.from('snapshots').upsert({ student_id: me.user_id, family_id: me.family_id, state: shareableCopy(s), client_updated_at: new Date(s.updatedAt || Date.now()).toISOString() });
     if (error) { setSync(navigator.onLine === false ? 'offline' : 'error'); return; }

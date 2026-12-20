@@ -3,6 +3,7 @@ import { useApp } from '../app';
 import { FeedbackSheet } from '../feedback/FeedbackUI';
 import { setCtx } from '../feedback/feedback';
 import { stopSpeaking } from '../voice/speech';
+import { isPreview } from '../cloud/client';
 
 export function Page({ title, children, sub, actions }: { title: string; sub?: string; children: React.ReactNode; actions?: React.ReactNode }) {
   const { back, screen, go, saved, viewer } = useApp();
@@ -24,6 +25,7 @@ export function Page({ title, children, sub, actions }: { title: string; sub?: s
         </div>
       </header>
       {!saved && <div className="banner warn small">Bu tarayıcı ilerlemeyi kaydetmeye izin vermiyor (gizli sekme olabilir). Çalışmaya devam edebilirsin; ama sayfa kapanınca ilerleme kaybolur. Ayarlar → Dışa aktar ile yedek alabilirsin.</div>}
+      {isPreview && <div className="banner warn small">ÖNİZLEME: Onay bekleyen yeni sürüm. Burada yapılanlar kaydedilmez ve Ela'nın uygulamasını etkilemez.</div>}
       {viewer && screen.name !== 'home' && <div className="banner small">Ebeveyn görünümü: Ela'nın ekranlarına bakıyorsunuz. Burada yaptıklarınız Ela'nın ilerlemesine yazılmaz.</div>}
       <main>{children}</main>
       {fb && <FeedbackSheet onClose={() => setFb(false)} />}

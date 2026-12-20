@@ -33,3 +33,6 @@ export async function callAi<T = any>(action: string, body: Record<string, unkno
   if (j?.blocked) return { blocked: true, cap: j.cap, spend: j.spend, error: j.message };
   return { error: j?.error ?? j?.message ?? 'Yapay zekâya şu an ulaşılamadı. Biraz sonra tekrar dene.' };
 }
+
+/** /onizleme/ altında açılan önizleme sürümü: Ela'nın verisine yazmaz, yalnızca bakmak içindir. */
+export const isPreview = typeof location !== 'undefined' && location.pathname.includes('/onizleme');
