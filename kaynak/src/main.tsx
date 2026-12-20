@@ -10,6 +10,7 @@ import { MapScreen, ProgressScreen, ParentScreen, NotesScreen, SettingsScreen } 
 import { NotebookScreen } from './screens/Notebook';
 import { LoginScreen, AskScreen, ParentHome } from './screens/Cloud';
 import { FeedbackScreen, FeedbackSync } from './feedback/FeedbackUI';
+import { ActivityTracker } from './cloud/activity';
 import { SubjectScreen, MixScreen, DenemeScreen, SubjectDiag, MatchScreen, CollectionScreen } from './screens/Subjects';
 
 function Router() {
@@ -49,7 +50,7 @@ function Router() {
   }
 }
 
-createRoot(document.getElementById('root')!).render(<AppProvider><FeedbackSync /><Router /></AppProvider>);
+createRoot(document.getElementById('root')!).render(<AppProvider><FeedbackSync /><ActivityTracker /><Router /></AppProvider>);
 
 // Kendi adresinde yayınlandığında: çevrimdışı çalışma + her açılışta en yeni sürüm (Claude önizlemesinde devre dışı)
 try {

@@ -1,7 +1,14 @@
 {
-  "version": "0.5.1",
+  "version": "0.5.2",
   "fixedItems": [],
   "changelog": [
+    {
+      "version": "0.5.2",
+      "date": "2026-12-20",
+      "items": [
+        "Çalışma süresi kaydı: uygulamanın hangi gün ve saatlerde, ne kadar süre açık kaldığı ebeveyn özetine ekleniyor (yazılanlar ve notlar kaydedilmez)."
+      ]
+    },
     {
       "version": "0.5.1",
       "date": "2026-12-20",

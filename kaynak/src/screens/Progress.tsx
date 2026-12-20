@@ -121,7 +121,7 @@ export function ProgressScreen() {
       </div>
       <div className="card soft small">
         <h4>Ebeveyn ekranında ne görünür?</h4>
-        <p>Konu ve beceri gelişimi, hata türleri, ipucu kullanımı, tekrar sonuçları. <b>Notların ve "Aklıma takılanlar" görünmez</b>; yalnızca "paylaş" olarak işaretlediklerin görünür. Ders sonu değerlendirmelerin: {state.settings.shareReflections ? 'paylaşılıyor' : 'paylaşılmıyor'} (Ayarlar).</p>
+        <p>Konu ve beceri gelişimi, hata türleri, ipucu kullanımı, tekrar sonuçları; uygulamayı hangi gün ve saatlerde, ne kadar süre açtığın ve hangi bölümlerde çalıştığın. <b>Notların ve "Aklıma takılanlar" görünmez</b>; yalnızca "paylaş" olarak işaretlediklerin görünür. Ders sonu değerlendirmelerin: {state.settings.shareReflections ? 'paylaşılıyor' : 'paylaşılmıyor'} (Ayarlar).</p>
         <button className="btn small ghost" onClick={() => go({ name: 'parent' })}>Ebeveyn ekranını önizle</button>
       </div>
     </Page>
@@ -178,7 +178,7 @@ export function ParentReport() {
   return (
     <>
       <div className="card soft small">
-        <p>Bu ekran Ela'nın <b>nasıl</b> öğrendiğini gösterir. Akranlarla karşılaştırma, puan sıralaması ya da süre takibi yoktur. Ela'nın kişisel notları yalnızca kendisi "paylaş" dediyse görünür; Ela bu ekranda nelerin göründüğünü kendi "Gelişimim" sayfasında görebilir.</p>
+        <p>Bu ekran Ela'nın <b>nasıl</b> öğrendiğini gösterir. Akranlarla karşılaştırma ya da puan sıralaması yoktur. Çalışma süreleri yalnızca bilgi içindir; uygulama Ela'ya süre hedefi ya da geri sayım göstermez. Ela'nın kişisel notları yalnızca kendisi "paylaş" dediyse görünür; Ela bu ekranda nelerin göründüğünü kendi "Gelişimim" sayfasında görebilir.</p>
         <p>Önerilen kullanım: rakamlar yerine Ela'ya "Bu hafta hangi kuralın nedenini keşfettin?" gibi sorular sormak.</p>
       </div>
       <div className="card">
