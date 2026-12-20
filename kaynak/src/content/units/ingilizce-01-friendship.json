@@ -1,0 +1,729 @@
+{
+ "unit": {
+  "id": "friendship",
+  "title": "Friendship & Teen Life",
+  "short": "Friendship, Teen Life",
+  "code": "E.8.1–2",
+  "order": 1,
+  "subject": "ingilizce"
+ },
+ "skills": [
+  {
+   "id": "E11",
+   "unit": "friendship",
+   "title": "Accepting and refusing invitations",
+   "short": "Invitations",
+   "kazanim": "E8.1.SP1",
+   "kazanimText": "Davetleri kabul eder ve kibarca reddeder; özür dileyip gerekçe sunar.",
+   "requires": [],
+   "whyCards": [
+    "e-invite"
+   ]
+  },
+  {
+   "id": "E12",
+   "unit": "friendship",
+   "title": "Describing friends",
+   "short": "Describing friends",
+   "kazanim": "E8.1.R1",
+   "kazanimText": "Arkadaşlarını kişilik özellikleriyle betimler; arkadaşlıkla ilgili metinleri anlar.",
+   "requires": []
+  },
+  {
+   "id": "E13",
+   "unit": "friendship",
+   "title": "Likes, dislikes and preferences",
+   "short": "Preferences",
+   "kazanim": "E8.2.SP1",
+   "kazanimText": "Hoşlandığı, hoşlanmadığı şeyleri ve tercihlerini ifade eder (I prefer… / I'd rather…).",
+   "requires": [],
+   "whyCards": [
+    "e-prefer"
+   ]
+  },
+  {
+   "id": "E14",
+   "unit": "friendship",
+   "title": "Teen life: routines and opinions",
+   "short": "Teen life",
+   "kazanim": "E8.2.R1",
+   "kazanimText": "Gençlerin günlük hayatına ilişkin metinleri anlar; görüş bildirir.",
+   "requires": [
+    "E13"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "e-invite",
+   "rule": "Davet: 'Would you like to come to…?' Kabul: 'Sure, I'd love to.' / 'That sounds great!' Ret: 'Sorry, I can't. I have to…' / 'I'd love to, but…' — Reddederken özür + gerekçe kullanılır.",
+   "title": "Kibar ret: özür + gerekçe",
+   "need": "Arkadaşlarla plan yaparken ve LGS'deki diyalog sorularında doğru yanıtı seçebilmek için.",
+   "logic": "İngilizcede doğrudan 'No' demek kaba algılanabilir. Bu yüzden ret cümleleri üç parçadan oluşur: teşekkür ya da üzüntü ('Thanks, but…', 'Sorry…'), ret ('I can't'), gerekçe ('I have to study for my exam'). 'Have to' bir zorunluluğu anlatır ve gerekçe vermek için sık kullanılır.",
+   "visual": "Bir kapıyı nazikçe kapatmak gibi: kapıyı çarpmadan, 'iyi akşamlar' diyerek kapatırsın. Kibar ret de 'sorry' ve gerekçeyle yumuşatılır.",
+   "check": "A: Would you like to come to my birthday party on Saturday? B: I'd love to, but I can't. I have to visit my grandparents.",
+   "when": "Davet, teklif ve plan konuşmalarında.",
+   "whenNot": "'I'd love to' tek başına kabul anlamına gelir; arkasından 'but' gelirse ret başlar. Cevabı seçerken cümlenin tamamını oku.",
+   "recognize": "'Would you like to…?', 'How about…?', 'Why don't we…?', 'Sorry, I can't', 'I have to…' ifadeleri.",
+   "misconceptions": [
+    "'I'd love to, but…' cümlesini kabul sanmak.",
+    "Reddederken gerekçe vermemek.",
+    "'Have to' ile 'want to'yu karıştırmak."
+   ]
+  },
+  {
+   "id": "e-prefer",
+   "rule": "'I prefer A to B.' (A'yı B'ye tercih ederim) / 'I'd rather do A than B.' (B yerine A'yı yapmayı tercih ederim). 'Prefer' isim ya da -ing ile, 'would rather' fiilin yalın hâliyle kullanılır.",
+   "title": "Prefer to, rather than",
+   "need": "Tercihlerini doğru cümle yapısıyla anlatmak ve LGS'de tercih bildiren cümleleri tanımak için.",
+   "logic": "'Prefer' ardından iki şeyi 'to' ile karşılaştırır: I prefer tea to coffee / I prefer reading to watching TV. 'Would rather' ise 'than' ile karşılaştırır ve fiili yalın kullanır: I'd rather read than watch TV.",
+   "visual": "Terazi düşün: 'prefer A to B' dediğinde terazinin A tarafı ağır basar; 'to' terazinin ortasındaki ok gibidir.",
+   "check": "I prefer swimming to running. = I'd rather swim than run.",
+   "when": "Tercih bildiren cümlelerde.",
+   "whenNot": "'Prefer' ile 'than' kullanılmaz (I prefer tea than coffee ✗). 'Would rather' ile -ing kullanılmaz (I'd rather swimming ✗).",
+   "recognize": "'prefer', 'rather', 'than', 'to', 'favourite', 'can't stand', 'fond of' ifadeleri.",
+   "misconceptions": [
+    "'Prefer' ile 'than' kullanmak.",
+    "'Would rather' sonrası fiile -ing eklemek.",
+    "Karşılaştırmanın yönünü ters anlamak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LE1",
+   "skill": "E11",
+   "title": "Kibar ret: Sorry, I can't…",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Arkadaşın seni hafta sonu sinemaya çağırıyor ama o gün sınavın var. İngilizce olarak hem kibar hem net nasıl reddedersin?",
+    "paten": "Your friend invites you to an ice-skating show on Sunday, but you have a training session. How do you say no politely?",
+    "arkadaslar": "Your best friend asks: 'Would you like to come to my house tonight?' You can't go. What do you say?"
+   },
+   "recall": [
+    {
+     "id": "LE1-r1",
+     "skill": "E12",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "'She always tells the truth.' Which word describes her?",
+     "hints": [
+      "Telling the truth"
+     ],
+     "solution": "honest = dürüst",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "honest",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "lazy",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "rude",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "selfish",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "e-invite",
+    "summary": "Invite: 'Would you like to…?' Accept: 'Sure!', 'I'd love to.', 'That sounds great.' Refuse: 'Sorry, I can't. I have to…', 'I'd love to, but…' + reason."
+   },
+   "worked": {
+    "problem": "A: 'Would you like to play basketball after school?' — Refuse politely and give a reason.",
+    "steps": [
+     {
+      "do": "Start softly: 'Sorry,' / 'Thanks, but…'",
+      "why": "Yumuşak başlangıç kibarlık göstergesidir."
+     },
+     {
+      "do": "Refuse: 'I can't.'",
+      "why": "Ret açık olmalı."
+     },
+     {
+      "do": "Give a reason: 'I have to help my mother.'",
+      "why": "'Have to' zorunluluk bildirir; gerekçe sunar."
+     },
+     {
+      "do": "Full answer: 'Sorry, I can't. I have to help my mother.'",
+      "why": "Özür + ret + gerekçe."
+     }
+    ],
+    "check": "Check: 'I'd love to!' alone = accept. 'I'd love to, but I can't…' = refuse."
+   },
+   "firstStep": [
+    {
+     "id": "LE1-f1",
+     "skill": "E11",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "In a dialogue question, B's answer is missing and the next line says 'Maybe another time then.' <b>First step?</b>",
+     "hints": [
+      "Context clue"
+     ],
+     "solution": "Next line → refusal → choose a polite refusal.",
+     "type": "firststep",
+     "given": [
+      "Dialogue",
+      "Next line: 'Maybe another time then.'"
+     ],
+     "asked": "B's missing answer",
+     "concept": "Use the line after the gap as a clue",
+     "options": [
+      {
+       "id": "a",
+       "text": "Use the next line as a clue: 'another time' means B refused.",
+       "correct": true,
+       "feedback": "Yes; the next line shows the answer was a refusal."
+      },
+      {
+       "id": "b",
+       "text": "Choose the longest option.",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "Translate every word first.",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "Pick any positive answer.",
+       "errorType": "kavramsal",
+       "feedback": "The next line shows a refusal."
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LE1-i1",
+     "skill": "E11",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Which sentence <b>accepts</b> an invitation?",
+     "hints": [
+      "Positive answer"
+     ],
+     "solution": "'That sounds great! I'd love to.' = kabul.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "That sounds great! I'd love to.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Sorry, I can't.",
+       "errorType": "kavramsal",
+       "feedback": "This refuses."
+      },
+      {
+       "id": "c",
+       "text": "I have to study.",
+       "errorType": "kavramsal",
+       "feedback": "This is a reason to refuse."
+      },
+      {
+       "id": "d",
+       "text": "I'm afraid I'm busy.",
+       "errorType": "kavramsal",
+       "feedback": "This refuses."
+      }
+     ]
+    },
+    {
+     "id": "LE1-i2",
+     "skill": "E11",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "A: Would you like to come to the cinema?<br>B: ________ I have to finish my project.",
+     "hints": [
+      "The reason shows B can't go."
+     ],
+     "solution": "'I have to finish my project' → B reddediyor.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Sorry, I can't.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Yes, of course.",
+       "errorType": "kavramsal",
+       "feedback": "Then why the reason to say no?"
+      },
+      {
+       "id": "c",
+       "text": "Sure, why not?",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "That's a great idea!",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LE1-i3",
+     "skill": "E13",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Choose the correct sentence.",
+     "hints": [
+      "prefer A to B"
+     ],
+     "solution": "prefer + -ing … to + -ing",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "I prefer reading books to watching TV.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "I prefer reading books than watching TV.",
+       "errorType": "kuralYanlis",
+       "feedback": "prefer … to (not than)"
+      },
+      {
+       "id": "c",
+       "text": "I'd rather reading books than watch TV.",
+       "errorType": "kuralYanlis",
+       "feedback": "would rather + yalın fiil"
+      },
+      {
+       "id": "d",
+       "text": "I prefer read books to watch TV.",
+       "errorType": "kuralYanlis",
+       "feedback": "prefer + -ing"
+      }
+     ]
+    },
+    {
+     "id": "LE1-i4",
+     "skill": "E11",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "Complete: 'I'd love to come, ____ I can't. I have a dentist appointment.' (one word)",
+     "hints": [
+      "İki zıt fikri bağlayan kelime"
+     ],
+     "solution": "'I'd love to, but I can't.' → 'but' (ama).",
+     "type": "input",
+     "answer": "but",
+     "answerKind": "text",
+     "traps": [
+      {
+       "answer": "and",
+       "errorType": "kuralYanlis",
+       "feedback": "'and' zıtlık bildirmez."
+      }
+     ]
+    },
+    {
+     "id": "LE1-i5",
+     "skill": "E12",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Read: 'Ali is my best friend. He never forgets my birthday and he always helps me with my homework. But sometimes he is a bit bossy.' Which is <b>true</b> according to the text?",
+     "hints": [
+      "bossy = başkalarına emir vermeyi seven"
+     ],
+     "solution": "He helps (helpful) and is sometimes bossy (tells others what to do).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Ali is helpful but sometimes tells others what to do.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Ali never helps his friends.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Ali always forgets birthdays.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Ali is lazy and selfish.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LE1-i6",
+     "skill": "E14",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Read the survey: 'Most teenagers in our class prefer chatting online to talking on the phone. Only a few of them like reading newspapers.' Which conclusion is <b>correct</b>?",
+     "hints": [
+      "prefer A to B → A is more popular"
+     ],
+     "solution": "'Most prefer chatting online to talking on the phone' → online chat daha popüler.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Chatting online is more popular than talking on the phone in this class.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "All teenagers read newspapers every day.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Nobody chats online.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Talking on the phone is the most popular activity.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LE1-d1",
+    "skill": "E13",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "A student's sentence corrections. Which line has the mistake?",
+    "hints": [
+     "prefer … to / would rather … than"
+    ],
+    "solution": "Line 3.",
+    "type": "detective",
+    "steps": [
+     "I prefer tea to coffee.",
+     "I'd rather walk than take the bus.",
+     "I prefer swimming than running."
+    ],
+    "wrongStep": 2,
+    "errorType": "kuralYanlis",
+    "explanation": "'Prefer' is used with 'to', not 'than'.",
+    "fixed": "I prefer swimming to running."
+   },
+   "transfer": [
+    {
+     "id": "LE1-x1",
+     "skill": "E11",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Your friend says: 'Why don't we go to the park on Saturday?' You agree. What do you say?",
+     "hints": [
+      "Agreeing"
+     ],
+     "solution": "Accepting a suggestion: 'Good idea! Let's…'",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Good idea! Let's meet at 10.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Sorry, I have to visit my aunt.",
+       "errorType": "kavramsal",
+       "feedback": "This refuses."
+      },
+      {
+       "id": "c",
+       "text": "No, I don't think so.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "I'm afraid I can't.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Traffic lights",
+     "body": "Green: 'Sure! / I'd love to! / That sounds great!' Yellow: 'I'd love to, but…' (careful: this turns into a refusal). Red: 'Sorry, I can't. I have to…'"
+    },
+    {
+     "mode": "analoji",
+     "title": "Hediye paketi",
+     "body": "Kibar ret, bir hediyeyi güzel bir paketle vermek gibidir: içinde 'hayır' vardır ama 'sorry' ve gerekçe paketi onu yumuşatır."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Three-step refusal",
+     "body": "1) Sorry / Thanks, but… 2) I can't. 3) I have to… (reason)."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "'I'd love to' always yes?",
+     "body": "'I'd love to!' = yes. But 'I'd love to, but I'm busy' = no. Don't decide after the first three words; read the whole answer."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "E1-1",
+   "skill": "E12",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Which word means 'good at listening and understanding others' feelings'?",
+   "hints": [
+    "anlayışlı"
+   ],
+   "solution": "understanding = anlayışlı",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "understanding",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "jealous",
+     "errorType": "kavramsal",
+     "feedback": "kıskanç"
+    },
+    {
+     "id": "c",
+     "text": "stubborn",
+     "errorType": "kavramsal",
+     "feedback": "inatçı"
+    },
+    {
+     "id": "d",
+     "text": "mean",
+     "errorType": "kavramsal",
+     "feedback": "kaba, cimri"
+    }
+   ]
+  },
+  {
+   "id": "E1-2",
+   "skill": "E11",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "A: How about having a picnic this weekend?<br>B: ________ The weather will be sunny.",
+   "hints": [
+    "B gives a positive reason."
+   ],
+   "solution": "'The weather will be sunny' → B agrees.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "That's a great idea!",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Sorry, I can't stand picnics.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "I have to stay at home.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "No, thanks.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "E1-3",
+   "skill": "E13",
+   "dims": [
+    "islem"
+   ],
+   "difficulty": 2,
+   "prompt": "Complete with one word: 'I'd ______ stay at home than go out in the rain.'",
+   "hints": [
+    "would ___ … than"
+   ],
+   "solution": "I'd rather stay at home than go out.",
+   "type": "input",
+   "answer": "rather",
+   "answerKind": "text",
+   "traps": [
+    {
+     "answer": "prefer",
+     "errorType": "kuralYanlis",
+     "feedback": "'prefer' ile 'than' ve yalın fiil kullanılmaz."
+    }
+   ]
+  },
+  {
+   "id": "E1-4",
+   "skill": "E14",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Which sentence is about a <b>teen's opinion</b>?",
+   "hints": [
+    "opinion = görüş"
+   ],
+   "solution": "'I think…' bir görüş bildirir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "I think social media takes too much of our time.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "I wake up at 7 every morning.",
+     "errorType": "kavramsal",
+     "feedback": "routine"
+    },
+    {
+     "id": "c",
+     "text": "My school starts at 8:30.",
+     "errorType": "kavramsal",
+     "feedback": "fact"
+    },
+    {
+     "id": "d",
+     "text": "I have two brothers.",
+     "errorType": "kavramsal",
+     "feedback": "fact"
+    }
+   ]
+  },
+  {
+   "id": "E1-5",
+   "skill": "E12",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Read: 'A true friend is someone who supports you in bad times, not only in good times.' What does the writer believe?",
+   "hints": [
+    "supports you in bad times"
+   ],
+   "solution": "True friends support you in hard times too.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Real friends stay with you even when things go wrong.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Friends are only for fun times.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "You don't need friends.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Good times are more important than friends.",
+     "errorType": "kavramsal"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "honest",
+   "b": "dürüst"
+  },
+  {
+   "a": "reliable",
+   "b": "güvenilir"
+  },
+  {
+   "a": "supportive",
+   "b": "destekleyici"
+  },
+  {
+   "a": "jealous",
+   "b": "kıskanç"
+  },
+  {
+   "a": "Would you like to…?",
+   "b": "…ister misin?"
+  },
+  {
+   "a": "I'd love to.",
+   "b": "Çok isterim."
+  },
+  {
+   "a": "Sorry, I can't.",
+   "b": "Üzgünüm, yapamam."
+  },
+  {
+   "a": "I have to…",
+   "b": "…zorundayım"
+  },
+  {
+   "a": "prefer A to B",
+   "b": "A'yı B'ye tercih etmek"
+  },
+  {
+   "a": "can't stand",
+   "b": "hiç dayanamamak"
+  }
+ ]
+}

@@ -1,0 +1,796 @@
+{
+ "unit": {
+  "id": "cumle",
+  "title": "Cümle Türleri ve Anlatım Bozuklukları",
+  "short": "Cümle türleri",
+  "code": "T.8.4",
+  "order": 5,
+  "subject": "turkce"
+ },
+ "skills": [
+  {
+   "id": "T51",
+   "unit": "cumle",
+   "title": "Yüklemin türüne ve yerine göre cümleler",
+   "short": "İsim/fiil, kurallı/devrik",
+   "kazanim": "T.8.4.4",
+   "kazanimText": "Cümleleri yüklemin türüne (isim, fiil) ve yerine (kurallı, devrik) göre sınıflandırır.",
+   "requires": []
+  },
+  {
+   "id": "T52",
+   "unit": "cumle",
+   "title": "Yapısına göre cümleler",
+   "short": "Basit, birleşik, sıralı, bağlı",
+   "kazanim": "T.8.4.4",
+   "kazanimText": "Cümleleri yapısına göre basit, birleşik, sıralı ve bağlı olarak sınıflandırır.",
+   "requires": [
+    "T51"
+   ],
+   "whyCards": [
+    "t-yapi"
+   ]
+  },
+  {
+   "id": "T53",
+   "unit": "cumle",
+   "title": "Anlamına göre cümleler",
+   "short": "Olumlu/olumsuz, soru",
+   "kazanim": "T.8.4.4",
+   "kazanimText": "Cümleleri anlamına göre (olumlu, olumsuz, soru, ünlem) sınıflandırır.",
+   "requires": [
+    "T51"
+   ]
+  },
+  {
+   "id": "T54",
+   "unit": "cumle",
+   "title": "Anlatım bozuklukları",
+   "short": "Anlatım bozukluğu",
+   "kazanim": "T.8.4.5",
+   "kazanimText": "Anlatım bozukluklarını (gereksiz sözcük, anlamca çelişen sözcükler, yanlış anlamda sözcük kullanımı, öge eksikliği) fark eder ve düzeltir.",
+   "requires": [
+    "T52"
+   ],
+   "whyCards": [
+    "t-bozukluk"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "t-yapi",
+   "rule": "Tek yüklem ve fiilimsi yoksa basit; fiilimsi ya da iç içe ikinci bir yargı varsa birleşik; virgül/noktalı virgülle bağlanmış birden çok yargı varsa sıralı; 've, ama, fakat, çünkü' gibi bağlaçlarla bağlanmışsa bağlı cümle.",
+   "title": "Cümlenin iskeleti: kaç yargı, nasıl bağlanmış?",
+   "need": "Karmaşık cümleleri çözümlemek ve LGS'de cümle yapısı sorularını doğru cevaplamak için.",
+   "logic": "Her çekimli fiil bir yargıdır. Fiilimsi ise tam bir yargı değildir ama cümleye ikinci bir eylem anlamı katar; bu yüzden fiilimsili cümleler birleşik sayılır. İki ya da daha fazla bağımsız yargı virgülle sıralanırsa sıralı, bağlaçla bağlanırsa bağlı cümle olur.",
+   "visual": "Basit cümle tek odalı bir ev, birleşik cümle içinde gizli bir oda olan ev, sıralı ve bağlı cümleler yan yana evler; bağlı cümlede evleri bir köprü (bağlaç) birleştirir.",
+   "check": "'Kitap okudum.' → basit. 'Okuduğum kitap çok güzeldi.' → birleşik (fiilimsi: okuduğum). 'Eve geldim, yemeğimi yedim.' → sıralı. 'Eve geldim ama kimse yoktu.' → bağlı.",
+   "when": "Yüklemi fiil ya da isim olan bütün cümlelerde.",
+   "whenNot": "'Ki' ile kurulan ya da içinde alıntı (tırnak içinde söz) bulunan cümleler de birleşiktir. Bir cümlede hem bağlaç hem virgül olabilir; o zaman yargıların nasıl bağlandığına bakılır.",
+   "recognize": "'Yapıca diğerlerinden farklı olan', 'birleşik cümle', 'sıralı cümle' ifadeleri.",
+   "misconceptions": [
+    "Uzun cümleyi otomatik olarak birleşik sanmak.",
+    "Fiilimsileri gözden kaçırıp birleşik cümleyi basit saymak.",
+    "Virgül gören her cümleyi sıralı sanmak (virgül bir ögeyi de ayırabilir)."
+   ]
+  },
+  {
+   "id": "t-bozukluk",
+   "rule": "Anlatım bozukluğu, bir cümlenin anlamca ya da dil bilgisi açısından kusurlu olmasıdır: gereksiz sözcük, anlamca çelişen sözcükler, yanlış anlamda kullanılan sözcük, öge eksikliği gibi.",
+   "title": "Anlatım bozukluğu: cümlenin pürüzü",
+   "need": "Kendi yazılarımızı açık ve doğru yazmak, okurun yanlış anlamasını önlemek için.",
+   "logic": "İyi bir cümle 'en az sözcükle en açık anlamı' verir. Aynı anlamı taşıyan iki sözcük (geri dönmek, kesin olarak kesinleşti) gereksizdir. 'Kesinlikle' ile 'galiba' birbiriyle çelişir. Bir öge iki yükleme ortak yapılıyorsa ve uymuyorsa öge eksikliği olur: 'Kardeşimi çok seviyorum ve özlüyorum.' (doğru) / 'Kardeşimi seviyorum ve ona güveniyorum' (ortaklık uymadığı için 'ona' eklendi).",
+   "visual": "Cümleyi bir saat mekanizması gibi düşün: fazla bir dişli (gereksiz sözcük) ya da eksik bir dişli (öge eksikliği) saatin düzgün çalışmasını bozar.",
+   "check": "'Geri iade etti' → 'iade' zaten geri vermek; 'geri' gereksiz. 'Kesinlikle buraya gelebilir' → kesinlik ile olasılık çelişiyor.",
+   "when": "Yazılı ve sözlü her türlü anlatımda.",
+   "whenNot": "Bir sözcüğün tekrarı her zaman bozukluk değildir; vurgu için bilerek tekrarlanabilir. Devrik cümleler de anlatım bozukluğu değildir.",
+   "recognize": "'Hangisinde anlatım bozukluğu vardır?', 'gereksiz sözcük kullanımı', 'çelişen sözcükler' ifadeleri.",
+   "misconceptions": [
+    "Devrik cümleyi bozuk sanmak.",
+    "Uzun cümleyi bozuk saymak.",
+    "Anlamca benzer ama farklı iki sözcüğü (öğretmen–eğitimci) gereksiz saymak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LT5",
+   "skill": "T54",
+   "title": "Cümledeki pürüzü bul",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "'Yarın sabah erken saatte buluşalım.' cümlesinde gereksiz bir sözcük var mı? 'Sabah' zaten erken değil mi?",
+    "arkadaslar": "Arkadaşın 'Kesinlikle gelirim galiba' diye mesaj attı. Bu cümleyi okuyunca ne düşünürsün: Gelecek mi, gelmeyecek mi?"
+   },
+   "recall": [
+    {
+     "id": "LT5-r1",
+     "skill": "T52",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdaki cümlelerden hangisi <b>birleşik</b> cümledir?",
+     "hints": [
+      "Fiilimsi var mı?"
+     ],
+     "solution": "'Okuduğum' fiilimsi → birleşik cümle.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Okuduğum kitabı arkadaşıma verdim.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Kitabı arkadaşıma verdim.",
+       "errorType": "kavramsal",
+       "feedback": "Basit."
+      },
+      {
+       "id": "c",
+       "text": "Kitabı okudum ve arkadaşıma verdim.",
+       "errorType": "kavramsal",
+       "feedback": "Bağlı."
+      },
+      {
+       "id": "d",
+       "text": "Kitabı okudum, arkadaşıma verdim.",
+       "errorType": "kavramsal",
+       "feedback": "Sıralı."
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "t-bozukluk",
+    "summary": "Anlatım bozukluğu türleri: gereksiz sözcük (geri iade), anlamca çelişen sözcükler (kesinlikle… galiba), yanlış anlamda sözcük (ilgi yerine ilgisizlik), öge eksikliği (ortak öge uymaz). Ölçüt: cümle en az sözcükle en açık anlamı veriyor mu?"
+   },
+   "worked": {
+    "problem": "'Okulumuzun bahçesinde yeni ağaçlar dikildi ve çok sevindik.' cümlesi doğru mu?",
+    "steps": [
+     {
+      "do": "İki yargı: 'yeni ağaçlar dikildi' ve 'çok sevindik'.",
+      "why": "Bağlı cümle."
+     },
+     {
+      "do": "İkinci yargıda neye sevindiğimiz söylenmemiş.",
+      "why": "Öge (dolaylı tümleç) eksik görünüyor."
+     },
+     {
+      "do": "Anlam yine de anlaşılıyor mu? Kısmen; ama daha açık söylenebilir.",
+      "why": "Açıklık ölçütü."
+     },
+     {
+      "do": "Düzeltme: '…yeni ağaçlar dikildi, buna çok sevindik.'",
+      "why": "Eksik öge eklendi."
+     }
+    ],
+    "check": "Kontrol: Düzeltilmiş cümlede her yüklemin ögeleri tam ve uyumlu mu? Evet."
+   },
+   "firstStep": [
+    {
+     "id": "LT5-f1",
+     "skill": "T54",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "'Hangisinde anlatım bozukluğu yoktur?' sorusunda <b>ilk adım?</b>",
+     "hints": [
+      "Olumsuz kök + eleme"
+     ],
+     "solution": "Kökü işaretle, bozuk olanları ele.",
+     "type": "firststep",
+     "given": [
+      "Dört cümle",
+      "Olumsuz soru kökü"
+     ],
+     "asked": "Bozukluğu olmayan cümle",
+     "concept": "Soru kökünü işaretlemek ve elemeyle ilerlemek",
+     "options": [
+      {
+       "id": "a",
+       "text": "Soru kökündeki 'yoktur'u işaretleyip bozukluğu olan cümleleri tek tek elemek",
+       "correct": true,
+       "feedback": "Evet; bozuk olanları elersen doğru cevap kalır."
+      },
+      {
+       "id": "b",
+       "text": "En kısa cümleyi seçmek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "Devrik cümleyi bozuk sayıp elemek",
+       "errorType": "kavramsal",
+       "feedback": "Devrik cümle bozuk değildir."
+      },
+      {
+       "id": "d",
+       "text": "İlk cümleyi işaretlemek",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LT5-i1",
+     "skill": "T54",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdaki cümlelerin hangisinde <b>gereksiz sözcük</b> kullanılmıştır?",
+     "hints": [
+      "'İade' ne demek?"
+     ],
+     "solution": "'İade' zaten 'geri verme' demektir; 'geri' gereksiz.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Aldığı kitabı geri iade etti.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Aldığı kitabı iade etti.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Aldığı kitabı geri verdi.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Aldığı kitabı kütüphaneye götürdü.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LT5-i2",
+     "skill": "T54",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdaki cümlelerin hangisinde <b>anlamca çelişen</b> sözcükler vardır?",
+     "hints": [
+      "Kesinlik ile olasılık"
+     ],
+     "solution": "'Kesinlikle' kesinlik, '-ebilir' olasılık bildirir; çelişir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Toplantıya kesinlikle gelebilir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Toplantıya kesinlikle gelecek.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Toplantıya belki gelebilir.",
+       "errorType": "kavramsal",
+       "feedback": "Belki ile -ebil- uyumlu."
+      },
+      {
+       "id": "d",
+       "text": "Toplantıya gelmeyi düşünüyor.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LT5-i3",
+     "skill": "T51",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdaki cümlelerden hangisi <b>devrik</b> cümledir?",
+     "hints": [
+      "Yüklem sonda mı?"
+     ],
+     "solution": "Yüklem ('özledim') sonda değil → devrik.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Çok özledim seni.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Seni çok özledim.",
+       "errorType": "kavramsal",
+       "feedback": "Kurallı."
+      },
+      {
+       "id": "c",
+       "text": "Seni özledim.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Özlemek güzel bir duygudur.",
+       "errorType": "kavramsal",
+       "feedback": "Kurallı isim cümlesi."
+      }
+     ]
+    },
+    {
+     "id": "LT5-i4",
+     "skill": "T52",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "'Kar yağıyordu, sokaklar bembeyazdı, çocuklar kartopu oynuyordu.' cümlesi yapısına göre hangi türdendir?",
+     "hints": [
+      "Kaç yargı, nasıl bağlanmış?"
+     ],
+     "solution": "Üç bağımsız yargı virgülle sıralanmış → sıralı cümle.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Sıralı cümle",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Basit cümle",
+       "errorType": "kavramsal",
+       "feedback": "Üç yargı var."
+      },
+      {
+       "id": "c",
+       "text": "Birleşik cümle",
+       "errorType": "kavramsal",
+       "feedback": "Fiilimsi ya da iç içe yargı yok."
+      },
+      {
+       "id": "d",
+       "text": "Bağlı cümle",
+       "errorType": "kavramsal",
+       "feedback": "Bağlaç yok; virgülle sıralanmış."
+      }
+     ]
+    },
+    {
+     "id": "LT5-i5",
+     "skill": "T54",
+     "dims": [
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Aşağıdaki cümlelerin hangisinde <b>yanlış anlamda kullanılmış</b> bir sözcük vardır?",
+     "hints": [
+      "Cümlenin genel anlamıyla sözcük uyuşuyor mu?"
+     ],
+     "solution": "Başarı dilenirken 'kötü' sözcüğü anlamla çelişiyor; 'iyi' olmalı.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Sınavı kazanması için herkes ona kötü dileklerde bulundu.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Sınavı kazanması için herkes ona iyi dileklerde bulundu.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Sınavı kazanınca herkes onu tebrik etti.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Sınavı kazanması herkesi çok sevindirdi.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LT5-i6",
+     "skill": "T54",
+     "dims": [
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "'Arkadaşlarına çok güvenir ve onları severdi.' cümlesinden 'onları' sözcüğü çıkarılırsa ne olur?",
+     "hints": [
+      "Her yükleme 'kime?' ve 'kimi?' diye sor.",
+      "Ortak öge iki yükleme de uyuyor mu?"
+     ],
+     "solution": "'Arkadaşlarına' yalnızca 'güvenir'e uyar; 'severdi' için 'onları' (belirtili nesne) gerekir. Çıkarılırsa öge eksikliği olur.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Nesne eksikliğinden kaynaklanan bir anlatım bozukluğu oluşur; çünkü 'güvenir' -e hâli, 'severdi' -i hâli ister.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Cümle daha akıcı ve doğru olur.",
+       "errorType": "kavramsal",
+       "feedback": "'Arkadaşlarına severdi' denemez."
+      },
+      {
+       "id": "c",
+       "text": "Cümle devrik olur.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Cümlede gereksiz sözcük kalmaz, cümle doğru olur.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LT5-d1",
+    "skill": "T54",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin 'Yaklaşık olarak yüz kişi kadar katıldı.' cümlesini düzeltmesi. Hata nerede?",
+    "hints": [
+     "Düzeltme gerçekten yapılmış mı?"
+    ],
+    "solution": "3. satır.",
+    "type": "detective",
+    "steps": [
+     "'Yaklaşık' ve 'kadar' aynı anlamı veriyor.",
+     "Bu yüzden ikisinden birini çıkarmalıyız.",
+     "Düzeltilmiş cümle: 'Yaklaşık olarak yüz kişi kadar katıldı.'"
+    ],
+    "wrongStep": 2,
+    "errorType": "eksik",
+    "explanation": "Öğrenci gereksizliği fark etmiş ama düzeltmeyi yapmamış; cümle aynen tekrarlanmış.",
+    "fixed": "Doğrusu: 'Yaklaşık yüz kişi katıldı.' ya da 'Yüz kişi kadar katıldı.'"
+   },
+   "transfer": [
+    {
+     "id": "LT5-x1",
+     "skill": "T54",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir okul gazetesinde şu başlık yer alıyor: 'Okulumuzun futbol takımı ilk kez finale kalarak tarihî bir başarı elde etti ve ilk kez finale kaldı.' Bu başlığı düzeltmek için ne yapılmalıdır?",
+     "hints": [
+      "Aynı bilgi iki kez söylenmiş mi?"
+     ],
+     "solution": "Aynı yargı tekrar edildiği için gereksizdir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tekrarlanan 'ilk kez finale kaldı' bölümü çıkarılmalıdır.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Cümle devrik yapılmalıdır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "'Tarihî' sözcüğü çıkarılmalıdır.",
+       "errorType": "kavramsal",
+       "feedback": "Bu sözcük anlam katıyor."
+      },
+      {
+       "id": "d",
+       "text": "Başlık soru cümlesine çevrilmelidir.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Fazlalık avı",
+     "body": "Cümleyi yaz ve her sözcüğün üstüne 'çıkarsam anlam değişir mi?' diye sor. Anlam değişmiyorsa sözcüğün üstünü çiz: o sözcük gereksizdir."
+    },
+    {
+     "mode": "analoji",
+     "title": "Gereksiz eşya",
+     "body": "Bir valize aynı tişörtten iki tane koymak gibi: valiz ağırlaşır ama işe yaramaz. 'Geri dönmek'teki 'geri' de ikinci tişörttür."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Dört kontrol",
+     "body": "1) Aynı anlamı veren iki sözcük var mı? 2) Birbiriyle çelişen sözcük var mı? 3) Bir sözcük yanlış anlamda mı? 4) Ortak öge her yükleme uyuyor mu?"
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Devrik bozuk değildir",
+     "body": "'Gel buraya!' devrik bir cümledir ama bozuk değildir; konuşma dilinde ve şiirde vurgu için kullanılır. Bozukluk, anlamın ya da dilin kusurlu olmasıdır."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "T5-1",
+   "skill": "T51",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Aşağıdaki cümlelerden hangisi <b>isim cümlesidir</b>?",
+   "hints": [
+    "Yüklem isim mi, çekimli fiil mi?"
+   ],
+   "solution": "Yüklem 'değerli' → isim cümlesi.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bu kitap çok değerli.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Bu kitabı çok sevdim.",
+     "errorType": "kavramsal",
+     "feedback": "Fiil cümlesi."
+    },
+    {
+     "id": "c",
+     "text": "Bu kitabı yarın okuyacağım.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Bu kitap herkesi etkiledi.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T5-2",
+   "skill": "T52",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki cümlelerden hangisi <b>bağlı</b> cümledir?",
+   "hints": [
+    "Bağlaç var mı?"
+   ],
+   "solution": "'Ama' bağlacı iki yargıyı bağlamış → bağlı.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Çok çalıştı ama sınavı kazanamadı.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Çok çalıştı, sınavı kazandı.",
+     "errorType": "kavramsal",
+     "feedback": "Sıralı."
+    },
+    {
+     "id": "c",
+     "text": "Çok çalışarak sınavı kazandı.",
+     "errorType": "kavramsal",
+     "feedback": "Birleşik."
+    },
+    {
+     "id": "d",
+     "text": "Sınavı kazandı.",
+     "errorType": "kavramsal",
+     "feedback": "Basit."
+    }
+   ]
+  },
+  {
+   "id": "T5-3",
+   "skill": "T53",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki cümlelerden hangisi biçimce olumsuz, anlamca <b>olumludur</b>?",
+   "hints": [
+    "'İzlemeyen yok' → herkes izlemiş."
+   ],
+   "solution": "Biçimce olumsuz (yok), anlamca olumlu (herkes izlemiş).",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bu filmi izlemeyen yok gibi.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Bu filmi izlemedim.",
+     "errorType": "kavramsal",
+     "feedback": "Biçimce ve anlamca olumsuz."
+    },
+    {
+     "id": "c",
+     "text": "Bu filmi herkes izledi.",
+     "errorType": "kavramsal",
+     "feedback": "Biçimce de olumlu."
+    },
+    {
+     "id": "d",
+     "text": "Bu filmi izlemek istemiyorum.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T5-4",
+   "skill": "T54",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki cümlelerin hangisinde <b>anlatım bozukluğu yoktur</b>?",
+   "hints": [
+    "Bozuk olanları ele."
+   ],
+   "solution": "İlk seçenekte gereksiz, çelişen ya da eksik öge yok.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kardeşim her gün düzenli olarak kitap okur.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kardeşim her gün hergün kitap okur.",
+     "errorType": "kavramsal",
+     "feedback": "Tekrar/gereksiz."
+    },
+    {
+     "id": "c",
+     "text": "Kardeşim kesinlikle belki kitap okur.",
+     "errorType": "kavramsal",
+     "feedback": "Çelişki."
+    },
+    {
+     "id": "d",
+     "text": "Kardeşim kitap okumayı ve dinlemeyi sever müziği.",
+     "errorType": "kavramsal",
+     "feedback": "Söz dizimi bozuk."
+    }
+   ]
+  },
+  {
+   "id": "T5-5",
+   "skill": "T52",
+   "dims": [
+    "gerekce"
+   ],
+   "difficulty": 3,
+   "prompt": "Aşağıdaki cümlelerden hangisi yapıca diğerlerinden <b>farklıdır</b>?",
+   "hints": [
+    "Fiilimsi var mı?"
+   ],
+   "solution": "Diğerlerinde fiilimsi var (birleşik); ilk seçenek basit cümle.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kitaplarımı rafa dizdim.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Okuduğum kitapları rafa dizdim.",
+     "errorType": "kavramsal",
+     "feedback": "Birleşik."
+    },
+    {
+     "id": "c",
+     "text": "Annemin aldığı kitapları rafa dizdim.",
+     "errorType": "kavramsal",
+     "feedback": "Birleşik."
+    },
+    {
+     "id": "d",
+     "text": "Rafa dizmek için kitaplarımı topladım.",
+     "errorType": "kavramsal",
+     "feedback": "Birleşik."
+    }
+   ]
+  },
+  {
+   "id": "T5-6",
+   "skill": "T54",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 3,
+   "prompt": "Aşağıdaki cümlelerin hangisinde <b>anlamca çelişen</b> sözcükler bulunmaktadır?",
+   "hints": [
+    "'Hiç kimse' ile 'herkes' aynı anda doğru olabilir mi?"
+   ],
+   "solution": "İki yargı birbirini çürütüyor → çelişki.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hiç kimse gelmedi ama herkes buradaydı.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Hiç kimse gelmedi.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Herkes buradaydı.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Bazıları gelmedi ama çoğu buradaydı.",
+     "errorType": "kavramsal",
+     "feedback": "Anlam tutarlı."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Basit cümle",
+   "b": "Tek yargı, fiilimsi yok"
+  },
+  {
+   "a": "Birleşik cümle",
+   "b": "Fiilimsi ya da iç içe yargı var"
+  },
+  {
+   "a": "Sıralı cümle",
+   "b": "Yargılar virgülle sıralı"
+  },
+  {
+   "a": "Bağlı cümle",
+   "b": "Yargılar bağlaçla bağlı"
+  },
+  {
+   "a": "Devrik cümle",
+   "b": "Yüklem sonda değil"
+  },
+  {
+   "a": "İsim cümlesi",
+   "b": "Yüklemi isim"
+  },
+  {
+   "a": "Gereksiz sözcük",
+   "b": "geri iade, yaklaşık … kadar"
+  },
+  {
+   "a": "Çelişen sözcük",
+   "b": "kesinlikle … galiba"
+  }
+ ]
+}

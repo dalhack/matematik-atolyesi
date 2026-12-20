@@ -1,0 +1,878 @@
+{
+ "unit": {
+  "id": "enerji",
+  "title": "Enerji Dönüşümleri ve Çevre Bilimi",
+  "short": "Enerji ve çevre",
+  "code": "F.8.6",
+  "order": 6,
+  "subject": "fen"
+ },
+ "skills": [
+  {
+   "id": "F61",
+   "unit": "enerji",
+   "title": "Besin zinciri ve enerji akışı",
+   "short": "Besin zinciri",
+   "kazanim": "F.8.6.1.1",
+   "kazanimText": "Besin zincirindeki üretici, tüketici ve ayrıştırıcıları belirler; enerjinin akışını açıklar.",
+   "requires": [],
+   "whyCards": [
+    "f-zincir"
+   ]
+  },
+  {
+   "id": "F62",
+   "unit": "enerji",
+   "title": "Fotosentez",
+   "short": "Fotosentez",
+   "kazanim": "F.8.6.2.1",
+   "kazanimText": "Fotosentezin girdi ve ürünlerini, fotosentez hızını etkileyen değişkenleri açıklar.",
+   "requires": [
+    "F61"
+   ],
+   "whyCards": [
+    "f-fotosentez"
+   ]
+  },
+  {
+   "id": "F63",
+   "unit": "enerji",
+   "title": "Solunum",
+   "short": "Solunum",
+   "kazanim": "F.8.6.2.2",
+   "kazanimText": "Oksijenli ve oksijensiz solunumu karşılaştırır; enerji elde edilmesindeki rolünü açıklar.",
+   "requires": [
+    "F62"
+   ]
+  },
+  {
+   "id": "F64",
+   "unit": "enerji",
+   "title": "Madde döngüleri",
+   "short": "Madde döngüleri",
+   "kazanim": "F.8.6.3.1",
+   "kazanimText": "Su, karbon, oksijen ve azot döngülerini açıklar.",
+   "requires": [
+    "F62"
+   ]
+  },
+  {
+   "id": "F65",
+   "unit": "enerji",
+   "title": "Sürdürülebilir kalkınma ve geri dönüşüm",
+   "short": "Sürdürülebilirlik",
+   "kazanim": "F.8.6.4.1",
+   "kazanimText": "Kaynakların tasarruflu kullanımını ve geri dönüşümün önemini tartışır.",
+   "requires": [
+    "F64"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "f-zincir",
+   "rule": "Enerji besin zincirinde üreticiden tüketicilere tek yönde akar ve her basamakta azalır; madde ise ayrıştırıcılar sayesinde döngü hâlinde tekrar kullanılır.",
+   "title": "Enerji akar, madde döner",
+   "need": "Bir ekosistemde bir canlının azalmasının diğerlerini nasıl etkilediğini ve neden en üstteki tüketicilerin sayıca az olduğunu anlamak için.",
+   "logic": "Üreticiler (yeşil bitkiler) Güneş enerjisini fotosentezle besindeki kimyasal enerjiye dönüştürür. Bir canlı yediği besinin enerjisinin büyük kısmını yaşamsal faaliyetlerinde kullanır ve ısı olarak kaybeder; bir üst basamağa ancak küçük bir kısmı geçer. Bu yüzden zincirin sonuna doğru toplam enerji ve genellikle birey sayısı azalır.",
+   "visual": "Bir enerji piramidi düşün: tabanda çok geniş bir bitki katmanı, üstte daha dar otçullar, en tepede çok az sayıda yırtıcı.",
+   "check": "Örnek zincir: ot → çekirge → kurbağa → yılan → kartal. Otların toplam enerjisi en fazla, kartalınki en azdır. Kurbağalar azalırsa çekirgeler önce artar, yılanlar azalır.",
+   "when": "Doğal ekosistemlerde; besin zincirleri ve besin ağlarında.",
+   "whenNot": "Enerji geri dönmez; ölü canlıları ayrıştırıcılar parçaladığında geri dönen enerji değil maddedir (mineraller).",
+   "recognize": "'Üretici', 'tüketici', 'ayrıştırıcı', 'enerji piramidi', 'bir canlı ortadan kalkarsa' ifadeleri.",
+   "misconceptions": [
+    "Enerjinin besin zincirinde döngü hâlinde dolaştığını sanmak.",
+    "Ayrıştırıcıların gereksiz olduğunu düşünmek.",
+    "Üst basamaklara enerjinin artarak geçtiğini sanmak."
+   ]
+  },
+  {
+   "id": "f-fotosentez",
+   "rule": "Fotosentez: karbondioksit + su —(ışık, klorofil)→ besin (glikoz) + oksijen. Işık enerjisi besindeki kimyasal enerjiye dönüşür.",
+   "title": "Fotosentez: ışıktan besin yapmak",
+   "need": "Yeryüzündeki neredeyse bütün besin zincirlerinin ve soluduğumuz oksijenin kaynağını anlamak için.",
+   "logic": "Yeşil bitkiler klorofil sayesinde ışık enerjisini yakalar; havadaki karbondioksiti ve topraktan aldığı suyu kullanarak besin üretir, yan ürün olarak oksijen verir. Işık şiddeti, karbondioksit miktarı ve uygun sıcaklık arttıkça (belli bir sınıra kadar) fotosentez hızlanır.",
+   "visual": "Bitkiyi bir mutfak gibi düşün: malzemeler karbondioksit ve su, ocak Güneş ışığı, aşçı klorofil, yemek glikoz; mutfaktan çıkan koku da oksijen.",
+   "check": "Su bitkisi elodeayı ışığa koyduğunda gaz kabarcıkları (oksijen) çıkar; lambayı uzaklaştırınca kabarcık sayısı azalır.",
+   "when": "Klorofil içeren canlılarda ve ışığın bulunduğu ortamlarda.",
+   "whenNot": "Karanlıkta fotosentez olmaz; ama solunum gece gündüz sürer. Bitkiler yalnızca fotosentez değil, solunum da yapar.",
+   "recognize": "'Klorofil', 'ışık şiddeti', 'gaz kabarcığı sayısı', 'karbondioksit tüketimi', 'oksijen üretimi' ifadeleri.",
+   "misconceptions": [
+    "Bitkilerin solunum yapmadığını sanmak.",
+    "Bitkilerin besinini topraktan hazır aldığını düşünmek.",
+    "Fotosentezin yalnızca gündüz oksijen üretmekten ibaret olduğunu sanmak (asıl ürün besindir)."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LF7",
+   "skill": "F62",
+   "title": "Fotosentez hızını ne etkiler?",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Akvaryuma koyduğun bir su bitkisi lambaya yaklaştırıldığında daha çok kabarcık çıkarıyor. Bu kabarcıklar ne ve neden artıyor?",
+    "binicilik": "Meraların yazın daha gür olmasının, atlara daha çok ot sağlamasının ardında ne var?",
+    "arkadaslar": "Sınıfınızın penceresindeki saksı çiçeği karanlık köşeye taşınınca soldu. Neden?"
+   },
+   "recall": [
+    {
+     "id": "LF7-r1",
+     "skill": "F61",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Besin zincirinde kendi besinini kendisi üreten canlılara ne ad verilir?",
+     "hints": [
+      "Zincirin ilk halkası"
+     ],
+     "solution": "Üreticiler (yeşil bitkiler) fotosentezle besin üretir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Üretici",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Tüketici",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Ayrıştırıcı",
+       "errorType": "kavramsal",
+       "feedback": "Ölü canlıları parçalar."
+      },
+      {
+       "id": "d",
+       "text": "Otçul",
+       "errorType": "kavramsal",
+       "feedback": "Otçullar birincil tüketicidir."
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "f-fotosentez",
+    "summary": "Fotosentezde karbondioksit ve su, ışık ve klorofil yardımıyla besine ve oksijene dönüşür. Işık şiddeti, karbondioksit miktarı ve uygun sıcaklık fotosentez hızını artırır (belli bir sınıra kadar)."
+   },
+   "worked": {
+    "problem": "Elodea deneyinde lamba bitkiye yaklaştırılınca kabarcık sayısı neden artar?",
+    "steps": [
+     {
+      "do": "Kabarcıklar oksijendir.",
+      "why": "Oksijen fotosentezin ürünüdür."
+     },
+     {
+      "do": "Lamba yaklaşınca bitkiye ulaşan ışık şiddeti artar.",
+      "why": "Değiştirilen değişken ışık şiddeti."
+     },
+     {
+      "do": "Işık arttıkça fotosentez hızlanır → daha çok oksijen.",
+      "why": "Işık, fotosentez için gereken enerjiyi sağlar."
+     },
+     {
+      "do": "Sonuç: kabarcık sayısı artar.",
+      "why": "Bağımlı değişken: kabarcık sayısı."
+     }
+    ],
+    "check": "Kontrol: Lamba çok yakına getirilirse su ısınabilir; deneyde sıcaklığın sabit tutulması gerekir (kontrol değişkeni)."
+   },
+   "firstStep": [
+    {
+     "id": "LF7-f1",
+     "skill": "F62",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir fotosentez deneyinin tablosu verilmiş, 'hangi değişken fotosentez hızını etkiler?' soruluyor. <b>İlk adım?</b>",
+     "hints": [
+      "Kontrollü deney mantığı"
+     ],
+     "solution": "Tek farklı değişken = bağımsız değişken.",
+     "type": "firststep",
+     "given": [
+      "Deney düzenekleri",
+      "Ölçüm tablosu"
+     ],
+     "asked": "Etkili değişken",
+     "concept": "Değişkenleri ayırmak",
+     "options": [
+      {
+       "id": "a",
+       "text": "Düzenekler arasında yalnızca hangi değişkenin farklı olduğunu bulmak",
+       "correct": true,
+       "feedback": "Evet; etkiyi ancak tek farklı değişkenle yorumlayabilirsin."
+      },
+      {
+       "id": "b",
+       "text": "En çok kabarcığı olan düzeneği seçmek",
+       "errorType": "baslangic",
+       "feedback": "Önce nedenini anlamalısın."
+      },
+      {
+       "id": "c",
+       "text": "Bitkinin türünü değiştirmek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "Tüm değişkenlerin etkili olduğunu söylemek",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LF7-i1",
+     "skill": "F62",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Fotosentezde kullanılan maddeler hangileridir?",
+     "hints": [
+      "Girdi mi, ürün mü?"
+     ],
+     "solution": "Girdiler: CO₂ ve su; ürünler: besin ve O₂.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Karbondioksit ve su",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Oksijen ve besin",
+       "errorType": "kuralYanlis",
+       "feedback": "Bunlar fotosentezin ürünleridir."
+      },
+      {
+       "id": "c",
+       "text": "Oksijen ve su",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "Karbondioksit ve oksijen",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    },
+    {
+     "id": "LF7-i2",
+     "skill": "F62",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Fotosentezde ışık enerjisi hangi enerji türüne dönüşür?",
+     "hints": [
+      "Besin = depolanmış enerji"
+     ],
+     "solution": "Işık enerjisi glikozun kimyasal enerjisine dönüşür.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Besindeki kimyasal enerjiye",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Isı enerjisine",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "c",
+       "text": "Elektrik enerjisine",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "Ses enerjisine",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    },
+    {
+     "id": "LF7-i3",
+     "skill": "F62",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdakilerden hangisi fotosentez hızını <b>artırmaz</b>?",
+     "hints": [
+      "CO₂ bir girdidir."
+     ],
+     "solution": "Girdi azalırsa fotosentez yavaşlar.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Ortamdaki karbondioksit miktarının azalması",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Işık şiddetinin (belli bir sınıra kadar) artması",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Sıcaklığın uygun değere yükselmesi",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Karbondioksit miktarının (belli bir sınıra kadar) artması",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LF7-i4",
+     "skill": "F63",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Bitkilerle ilgili aşağıdakilerden hangisi doğrudur?",
+     "hints": [
+      "Solunum enerji elde etmektir; canlı her an enerjiye ihtiyaç duyar."
+     ],
+     "solution": "Solunum sürekli, fotosentez ışıkta olur.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bitkiler gece ve gündüz solunum yapar, yalnızca ışıkta fotosentez yapar.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Bitkiler yalnızca gece solunum yapar.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Bitkiler solunum yapmaz, yalnızca fotosentez yapar.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Bitkiler karanlıkta da fotosentez yapar.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LF7-i5",
+     "skill": "F62",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir öğrenci üç özdeş elodea bitkisini aynı sıcaklıktaki suya koyup lambaları farklı uzaklıklara yerleştiriyor: K: 10 cm, L: 30 cm, M: 50 cm. Bir dakikadaki kabarcık sayılarını sayıyor.<br><br>Bu deneyde bağımsız değişken ve beklenen sonuç nedir?",
+     "hints": [
+      "Deneyci neyi değiştiriyor?",
+      "Işık yakınken şiddet büyük."
+     ],
+     "solution": "Değiştirilen: lamba uzaklığı (ışık şiddeti). Ölçülen: kabarcık sayısı. K'ye en çok ışık → en hızlı fotosentez.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bağımsız değişken ışık şiddeti (lamba uzaklığı); en çok kabarcık K'de beklenir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Bağımsız değişken sıcaklık; en çok kabarcık M'de beklenir.",
+       "errorType": "kavramsal",
+       "feedback": "Sıcaklık sabit tutulmuş (kontrol değişkeni)."
+      },
+      {
+       "id": "c",
+       "text": "Bağımsız değişken kabarcık sayısı; en çok kabarcık L'de beklenir.",
+       "errorType": "kavramsal",
+       "feedback": "Kabarcık sayısı ölçülen (bağımlı) değişkendir."
+      },
+      {
+       "id": "d",
+       "text": "Bağımsız değişken ışık şiddeti; en çok kabarcık M'de beklenir.",
+       "errorType": "kuralYanlis",
+       "feedback": "Uzak lamba = az ışık."
+      }
+     ]
+    },
+    {
+     "id": "LF7-i6",
+     "skill": "F64",
+     "dims": [
+      "gerekce",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Fotosentez ve oksijenli solunum karbon ve oksijen döngüsünde birbirini nasıl tamamlar?",
+     "hints": [
+      "Girdileri ve ürünleri yan yana yaz."
+     ],
+     "solution": "Fotosentez: CO₂ + su → besin + O₂. Solunum: besin + O₂ → CO₂ + su + enerji. Biri diğerinin girdisini üretir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Fotosentezin ürünleri (besin ve oksijen) solunumda kullanılır; solunumun ürünleri (karbondioksit ve su) fotosentezde kullanılır.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "İki olayın da ürünleri aynıdır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Fotosentez oksijeni, solunum besini üretir.",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "Solunum yalnızca hayvanlarda, fotosentez yalnızca bitkilerde olduğu için birbirinden bağımsızdır.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LF7-d1",
+    "skill": "F62",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin bitkilerle ilgili açıklaması. Hata hangi satırda?",
+    "hints": [
+     "Bitkiler solunum yapar mı?"
+    ],
+    "solution": "3. satır.",
+    "type": "detective",
+    "steps": [
+     "Bitkiler fotosentezle besin üretir.",
+     "Fotosentez sırasında karbondioksit kullanılır, oksijen açığa çıkar.",
+     "Bitkiler oksijen ürettiği için hiç oksijen kullanmaz."
+    ],
+    "wrongStep": 2,
+    "errorType": "kavramsal",
+    "explanation": "Bitkiler de solunum yapar ve oksijen kullanır; gündüz fotosentezle ürettikleri oksijen, solunumda kullandıklarından fazladır.",
+    "fixed": "Bitkiler solunumda oksijen kullanır; ışıkta ürettikleri oksijen kullandıklarından fazladır."
+   },
+   "transfer": [
+    {
+     "id": "LF7-x1",
+     "skill": "F62",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Seralarda ürün verimini artırmak için ortama karbondioksit verilmesinin nedeni nedir?",
+     "hints": [
+      "CO₂ fotosentezde ne işe yarar?"
+     ],
+     "solution": "CO₂ fotosentezin girdisidir; artması (belli sınıra kadar) fotosentezi hızlandırır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Fotosentezin girdisini artırarak bitkilerin daha çok besin üretmesini sağlamak",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Bitkilerin solunumunu durdurmak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Seradaki oksijeni artırmak",
+       "errorType": "kuralYanlis",
+       "feedback": "CO₂ verilmesi doğrudan oksijeni artırmaz; fotosentez sonucu artabilir."
+      },
+      {
+       "id": "d",
+       "text": "Zararlı böcekleri öldürmek",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Fotosentez şeması",
+     "body": "Bir yaprak çiz: yukarıdan Güneş ışığı, havadan CO₂ ok ile yaprağa, kökten su gövde boyunca yaprağa giriyor. Yapraktan dışarı O₂ çıkıyor, içeride glikoz oluşuyor."
+    },
+    {
+     "mode": "analoji",
+     "title": "Güneş enerjili mutfak",
+     "body": "Bitki bir mutfak; malzemeler CO₂ ve su, ocak ışık, aşçı klorofil. Ocak ne kadar güçlüyse yemek o kadar hızlı pişer (belli bir sınıra kadar)."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Deney okuma reçetesi",
+     "body": "1) Neyi değiştiriyorlar? (bağımsız) 2) Neyi ölçüyorlar? (bağımlı) 3) Neyi sabit tutuyorlar? (kontrol) 4) Bağımsız değişken arttıkça bağımlı değişken ne yapıyor?"
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Bitkiler oksijen kullanmaz mı?",
+     "body": "Karanlık bir odaya kapatılmış bitki oksijen üretmez ama yaşamaya devam ettiği sürece oksijen kullanır. Bu, bitkilerin de solunum yaptığını gösterir."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "F6-1",
+   "skill": "F61",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Ölü bitki ve hayvanları parçalayarak maddelerin doğaya dönmesini sağlayan canlılar hangileridir?",
+   "hints": [
+    "Döngüyü kapatan canlılar"
+   ],
+   "solution": "Ayrıştırıcılar ölü canlıları parçalayıp mineralleri toprağa geri kazandırır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ayrıştırıcılar (bazı bakteri ve mantarlar)",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Üreticiler",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Etçiller",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Otçullar",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F6-2",
+   "skill": "F61",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 2,
+   "prompt": "Ot → çekirge → kurbağa → yılan besin zincirinde kurbağalar azalırsa kısa sürede ne olması beklenir?",
+   "hints": [
+    "Avı ve avcısı ne olur?"
+   ],
+   "solution": "Kurbağanın avı (çekirge) çoğalır, kurbağayla beslenen yılan azalır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Çekirgeler artar, yılanlar azalır.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Çekirgeler azalır, yılanlar artar.",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "c",
+     "text": "Otlar ve yılanlar artar.",
+     "errorType": "kuralYanlis",
+     "feedback": "Çekirgeler artınca otlar azalır."
+    },
+    {
+     "id": "d",
+     "text": "Hiçbir canlı etkilenmez.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F6-3",
+   "skill": "F61",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Besin zincirinde enerji ile ilgili hangisi doğrudur?",
+   "hints": [
+    "Enerjinin çoğu ısı olarak kaybolur."
+   ],
+   "solution": "Her basamakta enerjinin büyük kısmı kullanılır ve ısıyla kaybolur.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Enerji üst basamaklara geçerken azalır.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Enerji üst basamaklara geçerken artar.",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "c",
+     "text": "Enerji döngü hâlinde tekrar üreticiye döner.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Her basamakta enerji eşittir.",
+     "errorType": "kuralYanlis"
+    }
+   ]
+  },
+  {
+   "id": "F6-4",
+   "skill": "F63",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Oksijensiz solunum (fermantasyon) ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "hints": [
+    "Hamurun mayalanması, yoğurt yapımı"
+   ],
+   "solution": "Oksijensiz solunumda besin tam parçalanmaz; az enerji açığa çıkar.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Oksijenli solunuma göre daha az enerji açığa çıkar.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Oksijenli solunumdan daha çok enerji verir.",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "c",
+     "text": "Yalnızca bitkilerde görülür.",
+     "errorType": "kavramsal",
+     "feedback": "Maya, bazı bakteriler ve yorgun kas hücrelerinde de görülür."
+    },
+    {
+     "id": "d",
+     "text": "Oksijen kullanılır.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F6-5",
+   "skill": "F64",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Su döngüsünde aşağıdaki olaylardan hangisi gerçekleşmez?",
+   "hints": [
+    "Döngüdeki adımları say: buharlaşma, yoğuşma, yağış, akış…"
+   ],
+   "solution": "Suyun döngüdeki halleri buharlaşma, terleme, yoğuşma, yağış ve akıştır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Suyun fotosentezle oksijene dönüşüp tamamen yok olması",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Buharlaşma",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Yoğuşma",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Yağış",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F6-6",
+   "skill": "F64",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Azot döngüsünde baklagil bitkilerinin köklerindeki bakterilerin rolü nedir?",
+   "hints": [
+    "Bitkiler havadaki azotu doğrudan kullanamaz."
+   ],
+   "solution": "Bu bakteriler azotu bağlayarak toprağı verimli kılar; bu yüzden tarımda münavebe (ekim nöbeti) uygulanır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Havadaki azotu bitkilerin kullanabileceği bileşiklere dönüştürmek",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Havaya oksijen vermek",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Fotosentez yapmak",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Topraktaki suyu buharlaştırmak",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F6-7",
+   "skill": "F65",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdakilerden hangisi sürdürülebilir kalkınmaya katkı sağlayan bir davranıştır?",
+   "hints": [
+    "Kaynakları gelecek kuşaklar için koru."
+   ],
+   "solution": "Pilleri ayrı toplamak toprağı ve suyu korur, geri dönüşümü sağlar.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Atık pilleri pil toplama kutularına atmak",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kâğıtları çöpe atmak",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Musluğu açık bırakarak diş fırçalamak",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Kullanılmayan odaların ışığını açık bırakmak",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F6-8",
+   "skill": "F65",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 3,
+   "prompt": "Bir okulda bir ay boyunca kâğıt atıklar geri dönüşüme gönderildi. Bu uygulamanın çevreye etkileri ile ilgili aşağıdakilerden hangisi <b>doğru değildir</b>?",
+   "hints": [
+    "'Doğru değildir' soruyor."
+   ],
+   "solution": "Kâğıt geri dönüşümü ağaçların korunmasına katkı sağlar; fotosentez yapan canlıları azaltmaz.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fotosentez yapan canlıların sayısını azaltır.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kesilen ağaç sayısının azalmasına katkı sağlar.",
+     "errorType": "kavramsal",
+     "feedback": "Bu doğru bir etki."
+    },
+    {
+     "id": "c",
+     "text": "Enerji ve su tasarrufu sağlar.",
+     "errorType": "kavramsal",
+     "feedback": "Bu doğru."
+    },
+    {
+     "id": "d",
+     "text": "Çöp alanlarına giden atık miktarını azaltır.",
+     "errorType": "kavramsal",
+     "feedback": "Bu doğru."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Üretici",
+   "b": "Kendi besinini üretir"
+  },
+  {
+   "a": "Ayrıştırıcı",
+   "b": "Ölü canlıları parçalar"
+  },
+  {
+   "a": "Fotosentez",
+   "b": "CO₂ + su → besin + O₂"
+  },
+  {
+   "a": "Klorofil",
+   "b": "Işığı yakalayan yeşil pigment"
+  },
+  {
+   "a": "Oksijenli solunum",
+   "b": "Besin + O₂ → CO₂ + su + çok enerji"
+  },
+  {
+   "a": "Fermantasyon",
+   "b": "Oksijensiz solunum"
+  },
+  {
+   "a": "Enerji piramidi",
+   "b": "Üst basamaklara enerji azalarak geçer"
+  },
+  {
+   "a": "Azot bağlayan bakteri",
+   "b": "Baklagil köklerinde yaşar"
+  },
+  {
+   "a": "Geri dönüşüm",
+   "b": "Atıkların yeniden hammaddeye dönüşmesi"
+  },
+  {
+   "a": "Sürdürülebilir kalkınma",
+   "b": "Gelecek kuşakların kaynağını tüketmeden gelişmek"
+  }
+ ]
+}

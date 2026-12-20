@@ -58,8 +58,10 @@ export interface MCItem extends ItemBase { type: 'mc'; options: Option[] }
 export interface InputItem extends ItemBase {
   type: 'input';
   answer: string;
-  /** 'num' (varsayılan): sayı/kök motoru; 'alg': cebirsel ifade (değişkenli) */
-  answerKind?: 'num' | 'alg';
+  /** 'num' (varsayılan): sayı/kök motoru; 'alg': cebirsel ifade (değişkenli); 'text': kelime/kısa ifade (büyük-küçük harf ve noktalama önemsiz) */
+  answerKind?: 'num' | 'alg' | 'text';
+  /** 'text' cevaplarda kabul edilen diğer yazımlar */
+  accept?: string[];
   /** Cebirsel cevapta istenen biçim */
   form?: 'factored' | 'expanded';
   /** Soru en sade biçimi istiyorsa true: eşdeğer ama sade olmayan cevap "eksik" sayılır */
@@ -69,7 +71,7 @@ export interface InputItem extends ItemBase {
   unit?: string;
 }
 export interface BetweenItem extends ItemBase { type: 'between'; radicand: number }
-export interface OrderItem extends ItemBase { type: 'order'; values: string[] /* doğru sıra: küçükten büyüğe */ }
+export interface OrderItem extends ItemBase { type: 'order'; values: string[] /* doğru sıra: küçükten büyüğe (sayısal) ya da verilen sıra (metin) */; textual?: boolean; orderLabel?: string }
 export interface FirstStepItem extends ItemBase {
   type: 'firststep';
   /** Planlayıcı için: verilenler, istenen, gereksiz bilgi */
@@ -86,7 +88,10 @@ export interface DetectiveItem extends ItemBase {
 }
 export type Item = MCItem | InputItem | BetweenItem | OrderItem | FirstStepItem | DetectiveItem;
 
-export interface Unit { id: string; title: string; short: string; code: string; order: number; color?: string }
+export type SubjectId = 'turkce' | 'mat' | 'fen' | 'inkilap' | 'din' | 'ingilizce';
+export interface Unit { id: string; title: string; short: string; code: string; order: number; color?: string; subject?: SubjectId }
+/** Eşleştirme oyunu için kavram çifti (terim ↔ anlam, olay ↔ tarih, kelime ↔ Türkçesi…) */
+export interface Pair { a: string; b: string; skill?: string }
 
 export interface Skill {
   id: string;
@@ -107,6 +112,7 @@ export interface WhyCard {
   need: string; logic: string; visual: string; check: string;
   when: string; whenNot: string; recognize: string; misconceptions: string[];
   tool?: ToolId;
+  subject?: SubjectId;
 }
 
 export type ToolId = 'squareArea' | 'numberLine' | 'factorPairs' | 'counterexample' | 'coefInside' | 'ebobEkok' | 'sciNotation' | 'identityArea' | 'linearGraph' | 'pythagoras' | 'spinner';
@@ -135,7 +141,7 @@ export interface Story { id: string; theme: Theme; skill: string; title: string;
 export interface MicroLesson { errorType: ErrorType; title: string; body: string; tip: string; practice: Item }
 
 /** Bir ünitenin içerik paketi (src/content/units/*.json) */
-export interface UnitPack { unit: Unit; skills: Skill[]; whyCards: WhyCard[]; lessons: Lesson[]; items: Item[] }
+export interface UnitPack { unit: Unit; skills: Skill[]; whyCards: WhyCard[]; lessons: Lesson[]; items: Item[]; pairs?: Pair[] }
 
 /** Hata defteri: Ela'nın sınav/denemede çözemediği sorulardan üretilen kişisel içerik (src/content/notebook.json) */
 export interface NotebookEntry {

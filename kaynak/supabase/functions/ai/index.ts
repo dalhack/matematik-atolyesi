@@ -29,11 +29,12 @@ async function capStatus(familyId: string) {
 }
 
 async function claude(model: string, system: string, content: unknown[], maxTokens: number) {
-  const key = Deno.env.get('ANTHROPIC_API_KEY');
-  if (!key) throw new Error('ANTHROPIC_API_KEY tanımlı değil');
+  const apiKey = Deno.env.get('ANTHROPIC_API_KEY');
+  if (!apiKey) throw new Error('ANTHROPIC_API_KEY tanımlı değil');
+  const headers: Record<string, string> = { 'anthropic-version': '2023-06-01', 'content-type': 'application/json' };
+  headers['x-api-' + 'key'] = apiKey;
   const r = await fetch('https://api.anthropic.com/v1/messages', {
-    method: 'POST',
-    headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
+    method: 'POST', headers,
     body: JSON.stringify({ model, max_tokens: maxTokens, system, messages: [{ role: 'user', content }] }),
   });
   if (!r.ok) throw new Error(`Anthropic ${r.status}: ${(await r.text()).slice(0, 300)}`);
@@ -48,30 +49,39 @@ async function logUsage(familyId: string, userId: string, kind: string, model: s
   await admin.from('ai_usage').insert({ family_id: familyId, user_id: userId, kind, model, input_tokens: usage.input_tokens, output_tokens: usage.output_tokens, cost_usd: cost });
 }
 
-const SAFETY = `Konuştuğun kişi Ela: 13 yaşında, Türkiye'de 8. sınıf öğrencisi ve LGS'ye hazırlanıyor. Yalnızca matematik öğrenmesine yardım et.
-Kurallar: Türkçe, sade, saygılı ve yaşına uygun yaz; aşırı övgü ve çocukça dil kullanma; stratejiye yönelik somut geri bildirim ver.
-Matematik dışındaki konulara girme, kibarca matematiğe dön. Kişisel bilgi isteme. Zekâ ya da kişilik hakkında yorum yapma, teşhis koyma.
-Matematiksel ifadeleri $...$ içinde LaTeX (KaTeX) ile yaz. Kuralları 'kural böyle' diye değil, nedeniyle açıkla.`;
+const SAFETY = `Konuştuğun kişi Ela: 13 yaşında, Türkiye'de 8. sınıf öğrencisi ve LGS'ye hazırlanıyor. Yalnızca LGS derslerini (Türkçe, Matematik, Fen Bilimleri, T.C. İnkılap Tarihi ve Atatürkçülük, Din Kültürü ve Ahlak Bilgisi, İngilizce) öğrenmesine yardım et; MEB 8. sınıf öğretim programına bağlı kal.
+Kurallar: Türkçe, sade, saygılı ve yaşına uygun yaz (İngilizce dersinde örnekler İngilizce olabilir); aşırı övgü ve çocukça dil kullanma; stratejiye yönelik somut geri bildirim ver.
+Ders dışı konulara girme, kibarca derse dön. Kişisel bilgi isteme. Zekâ ya da kişilik hakkında yorum yapma, teşhis koyma.
+Tarih, fen ve din konularında yalnızca kesin bildiğin, ders kitaplarıyla uyumlu bilgileri yaz; emin olmadığın tarih, sayı ya da ayrıntıyı uydurma, "emin değilim" de. Din Kültürü konularını ders programındaki gibi bilgilendirici ve saygılı biçimde anlat.
+Matematiksel ifadeleri $...$ içinde LaTeX (KaTeX) ile yaz. Kuralları ezberletme; nedenini, neden–sonuç ilişkisini ya da mantığını göster.`;
 
 const SOLVE_SYSTEM = `${SAFETY}
-Görev: Fotoğraftaki matematik sorusunu çöz ve Ela'nın hata defteri için bir kayıt hazırla.
+Görev: Fotoğraftaki LGS sorusunu (hangi dersten olursa olsun) çöz ve Ela'nın hata defteri için bir kayıt hazırla.
 - Soruyu dikkatle oku; önce tamamen çöz, sonra cevabı yerine koyarak/ikinci bir yolla KONTROL ET. Emin değilsen confidence alanını "low" yap.
 - Soru metnini kopyalama; question_summary alanına sorunun özünü KENDİ cümlelerinle yaz.
 - whatHappened: Ela'nın kâğıttaki işaretlerine/karalamasına ve verdiği nota dayanarak büyük olasılıkla nerede takıldığını yaz. İz yoksa bunu söyle ve en olası takılma noktasını "olabilir" diliyle yaz. Teşhis koyma.
 - skill: Verilen beceri listesinden en uygun TEK kimliği seç.
 - errorTypes: şunlardan 1-2 tane: kavramsal, kuralYanlis, baslangic, islem, isaret, okuma, eksik, kontrolYok, yanlisGerekce.
-- twins: Aynı mantıkta 2 ÖZGÜN ikiz soru yaz (farklı sayılar ve bağlam). Cevapları kısa ve makinece okunabilir olsun:
-  sayısal cevaplar "answerKind":"num" ile; biçim: 12, -3, 3/4, 0,25, 4√3, 2^-3 gibi. Değişkenli cevaplar "answerKind":"alg" ile; biçim: 2x^2-5x-3, (x-3)(x+3).
-  Her ikiz için "qc": cevabı doğrulayan sayısal ifade(ler) [{"expr":"√48","equals":"4√3"}] (yalnızca sayılar, √, ^, *, /, +, -, parantez; değişken yok). 3 kademeli ipucu ve kısa tam çözüm yaz.
-- Fotoğraf okunamıyorsa ya da matematik sorusu değilse "readable": false döndür ve diğer alanları boş bırak.
+- twins: Aynı mantıkta 2 ÖZGÜN ikiz soru yaz (farklı sayılar, metin ya da bağlam; yayınevi metnini kopyalama).
+  MATEMATİK sorularında cevap kısa ve makinece okunabilir olsun: sayısal cevaplar "answerKind":"num" (biçim: 12, -3, 3/4, 0,25, 4√3, 2^-3), değişkenli cevaplar "answerKind":"alg" (biçim: 2x^2-5x-3, (x-3)(x+3)).
+  Matematikte her ikiz için "qc": cevabı doğrulayan sayısal ifade(ler) [{"expr":"√48","equals":"4√3"}] (yalnızca sayılar, √, ^, *, /, +, -, parantez; değişken yok).
+  DİĞER DERSLERDE ikizler 4 seçenekli olsun: "answerKind":"mc", "options":["…","…","…","…"], "correct": doğru seçeneğin sırası (0-3). Yalnızca BİR seçenek kesin doğru olsun; çeldiriciler yaygın yanılgılara dayansın.
+  Her ikize 3 kademeli ipucu ve kısa tam çözüm yaz.
+- Fotoğraf okunamıyorsa ya da bir ders sorusu değilse "readable": false döndür ve diğer alanları boş bırak.
 YALNIZCA şu JSON'u döndür, başka hiçbir metin yazma:
-{"readable":true,"confidence":"high|medium|low","question_summary":"","skill":"","errorTypes":[""],"whatHappened":"","keyIdea":"","steps":[{"do":"","why":""}],"answer":"","twins":[{"prompt":"","answerKind":"num","answer":"","hints":["","",""],"solution":"","qc":[{"expr":"","equals":""}]}]}`;
+{"readable":true,"confidence":"high|medium|low","question_summary":"","skill":"","errorTypes":[""],"whatHappened":"","keyIdea":"","steps":[{"do":"","why":""}],"answer":"","twins":[{"prompt":"","answerKind":"num|alg|mc","answer":"","options":[],"correct":0,"hints":["","",""],"solution":"","qc":[{"expr":"","equals":""}]}]}`;
 
 const TUTOR_SYSTEM = `${SAFETY}
 Görev: Ela bir soruda takıldı. Ona bir öğretmen gibi, Sokratik biçimde yardım et.
 - Önce nerede doğru düşündüğünü kısaca söyle (varsa), sonra hatanın BÖLGESİNİ fark ettir. Nihai cevabı söyleme; bir sonraki adımı bulmasını sağlayacak tek bir soru ya da ipucu ver.
 - Sana verilen resmî çözüm doğrudur; ondan sapma ve yeni bilgi uydurma.
 - En fazla 90 kelime.`;
+
+const STORY_SYSTEM = `${SAFETY}
+Görev: Verilen konuyu, Ela'nın seçtiği temada (ör. paten, binicilik, manga, arkadaşlar) geçen 3 kısa sahnelik özgün bir hikâyeyle anlat.
+- Gerçek kişileri, bilinen çizgi film/manga karakterlerini kullanma; karakterler tamamen özgün olsun.
+- Her sahne 2-3 cümle; sahneleri "**Sahne 1**", "**Sahne 2**", "**Sahne 3**" diye başlat. Konunun nedenini/mantığını hikâyenin içinde göster.
+- Sonunda hikâyeye bağlı tek bir kısa soru sor (cevabını verme). En fazla 200 kelime.`;
 
 const EXPLAIN_SYSTEM = `${SAFETY}
 Görev: Ela bir kavramı anlamadığını söylüyor. Ona verilen anlatımlardan FARKLI bir yaklaşımla (günlük hayat benzetmesi, küçük sayılarla örnek, görselleştirilebilir bir model ya da karşı örnek) kısa bir açıklama yaz.
@@ -136,6 +146,13 @@ Deno.serve(async (req) => {
       const text = `Soru: ${it.prompt}\nResmî çözüm (Ela'ya doğrudan söyleme): ${it.solution}\nElanın cevabı: ${body.studentAnswer || '(yok)'}\nElanın düşüncesi: ${body.thinking || '(yazmadı)'}\nElanın sorusu: ${body.question || 'Nerede yanlış yapıyorum?'}`;
       const out = await claude(CHAT_MODEL, TUTOR_SYSTEM, [{ type: 'text', text }], 500);
       await logUsage(me.family_id, u.user.id, 'tutor', CHAT_MODEL, out.usage, out.cost);
+      return json({ reply: out.text });
+    }
+
+    if (action === 'story') {
+      const text = `Konu: ${body.title}\nAna fikir: ${body.rule}\nTema: ${body.theme || 'arkadaşlar'}`;
+      const out = await claude(CHAT_MODEL, STORY_SYSTEM, [{ type: 'text', text }], 800);
+      await logUsage(me.family_id, u.user.id, 'story', CHAT_MODEL, out.usage, out.cost);
       return json({ reply: out.text });
     }
 

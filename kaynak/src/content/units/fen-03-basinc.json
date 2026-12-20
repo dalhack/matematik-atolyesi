@@ -1,0 +1,875 @@
+{
+ "unit": {
+  "id": "basinc",
+  "title": "Basınç",
+  "short": "Basınç",
+  "code": "F.8.3",
+  "order": 3,
+  "subject": "fen"
+ },
+ "skills": [
+  {
+   "id": "F31",
+   "unit": "basinc",
+   "title": "Katı basıncı",
+   "short": "Katı basıncı",
+   "kazanim": "F.8.3.1.1",
+   "kazanimText": "Katı basıncını etkileyen değişkenleri (kuvvet/ağırlık ve yüzey alanı) deneyerek keşfeder.",
+   "requires": [],
+   "whyCards": [
+    "f-basinc"
+   ]
+  },
+  {
+   "id": "F32",
+   "unit": "basinc",
+   "title": "Sıvı basıncı",
+   "short": "Sıvı basıncı",
+   "kazanim": "F.8.3.2.1",
+   "kazanimText": "Sıvı basıncının derinlik ve sıvının yoğunluğuyla ilişkisini keşfeder; kap şeklinin etkisiz olduğunu fark eder.",
+   "requires": [
+    "F31"
+   ],
+   "whyCards": [
+    "f-sivi"
+   ]
+  },
+  {
+   "id": "F33",
+   "unit": "basinc",
+   "title": "Gaz basıncı ve açık hava basıncı",
+   "short": "Gaz basıncı",
+   "kazanim": "F.8.3.3.1",
+   "kazanimText": "Gaz basıncını ve açık hava basıncının yükseklikle değişimini açıklar.",
+   "requires": [
+    "F31"
+   ]
+  },
+  {
+   "id": "F34",
+   "unit": "basinc",
+   "title": "Basıncın günlük hayattaki uygulamaları",
+   "short": "Basınç uygulamaları",
+   "kazanim": "F.8.3.4.1",
+   "kazanimText": "Katı, sıvı ve gaz basıncının günlük yaşam ve teknolojideki uygulamalarına örnekler verir.",
+   "requires": [
+    "F32",
+    "F33"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "f-basinc",
+   "rule": "Katı basıncı = dik etki eden kuvvet (ağırlık) ÷ yüzey alanı. Aynı kuvvet daha küçük alana etki ederse basınç artar.",
+   "title": "Basınç: kuvvetin alana paylaştırılması",
+   "need": "Bıçağın neden kesip kaşığın kesmediğini, karda neden kar ayakkabısı giyildiğini, ağır kamyonların neden çok tekerlekli olduğunu açıklamak için.",
+   "logic": "Kuvvet aynı kalsa bile, onu taşıyan yüzey küçüldükçe her bir parçaya düşen pay büyür. Yüzey büyüdükçe kuvvet paylaşılır, her noktaya düşen etki azalır. Bu yüzden basınç, kuvvetle doğru, yüzey alanıyla ters orantılıdır.",
+   "visual": "Bir kutu pizzayı 2 kişi ya da 8 kişi paylaşsın: pizza aynı (kuvvet), kişi sayısı (alan) arttıkça kişi başına düşen dilim (basınç) azalır.",
+   "check": "Aynı tuğlayı geniş yüzü üzerine koyunca kumda az, dar yüzü üzerine koyunca daha çok batar. Ağırlık aynı, alan küçüldü → basınç arttı.",
+   "when": "Katı cisimlerin bir yüzeye uyguladığı basınçta; kuvvet yüzeye dik etki ettiğinde.",
+   "whenNot": "Sıvı ve gaz basıncı bu formülle değil, derinlik/yoğunluk ve yükseklik ile yorumlanır. Ayrıca basınç kuvvetle aynı şey değildir: kütleyi değiştirmeden basıncı değiştirebiliriz.",
+   "recognize": "'Batma miktarı', 'iz derinliği', 'yüzey alanı değişti, ağırlık aynı', 'sivri uç', 'geniş taban' ifadeleri.",
+   "misconceptions": [
+    "Basınç ile ağırlığı (kuvveti) aynı şey sanmak.",
+    "Cismi ters çevirince ağırlığının değiştiğini düşünmek.",
+    "Yüzey alanı büyüyünce basıncın arttığını sanmak."
+   ]
+  },
+  {
+   "id": "f-sivi",
+   "rule": "Sıvı basıncı derinlik arttıkça ve sıvının yoğunluğu arttıkça artar; kabın şekline ve sıvının miktarına bağlı değildir.",
+   "title": "Sıvı basıncı derinliği dinler, kabın şeklini değil",
+   "need": "Barajların neden alta doğru kalınlaştığını, dalgıçların derine indikçe neden kulak ağrısı hissettiğini açıklamak için.",
+   "logic": "Derindeki bir nokta, üstündeki sıvı sütununun ağırlığını taşır. Daha derin = daha yüksek sütun = daha fazla basınç. Daha yoğun sıvıda aynı yükseklikteki sütun daha ağırdır. Kabın geniş ya da dar olması, o noktanın üstündeki sütunun yüksekliğini değiştirmez.",
+   "visual": "Delikli bir pet şişeyi suyla doldur: en alttaki delikten su en uzağa fışkırır, en üstteki delikten en yakına düşer.",
+   "check": "Aynı yükseklikte su doldurulmuş geniş bir kova ile ince bir bardağın tabanındaki sıvı basıncı eşittir; kovadaki su miktarı çok daha fazla olsa da.",
+   "when": "Durgun sıvılarda; aynı sıvı ve aynı derinlik için her yönde eşit basınç vardır.",
+   "whenNot": "Sıvı miktarı, kabın tabanındaki toplam kuvveti değiştirebilir ama basıncı (birim alana düşen etki) belirleyen derinlik ve yoğunluktur.",
+   "recognize": "'Delikten fışkıran su', 'baraj', 'dalgıç', 'farklı şekilli kaplar', 'aynı seviyede' ifadeleri.",
+   "misconceptions": [
+    "Çok su olan kapta basıncın her zaman daha büyük olduğunu sanmak.",
+    "Sıvının yalnızca aşağı doğru basınç yaptığını düşünmek (her yöne yapar).",
+    "Yoğunluğu ağırlıkla karıştırmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LF4",
+   "skill": "F32",
+   "title": "Sıvı basıncı neye bağlıdır?",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Bir barajın duvarı neden en altta çok kalın, en üstte ince yapılır?",
+    "paten": "Buz pistinin altındaki su tankının tabanı neden yan duvarlardan daha sağlam yapılır?",
+    "arkadaslar": "Havuzda arkadaşınla dibe dalıyorsunuz; derinleştikçe kulaklarınız neden basınç hissediyor?"
+   },
+   "recall": [
+    {
+     "id": "LF4-r1",
+     "skill": "F31",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Ağırlığı aynı olan bir cismin yere temas eden yüzey alanı küçülürse katı basıncı nasıl değişir?",
+     "hints": [
+      "Pizza paylaşımı benzetmesi"
+     ],
+     "solution": "Basınç alanla ters orantılı: alan küçülürse artar.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Artar",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Azalır",
+       "errorType": "kuralYanlis",
+       "feedback": "Alan küçülünce kuvvet daha az noktaya paylaşılır."
+      },
+      {
+       "id": "c",
+       "text": "Değişmez",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "Önce artar sonra azalır",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "f-sivi",
+    "summary": "Sıvı basıncı derinlikle ve sıvının yoğunluğuyla artar; kabın şekline ve sıvı miktarına bağlı değildir. Durgun sıvı, aynı derinlikte her yöne eşit basınç uygular."
+   },
+   "worked": {
+    "problem": "Aynı yüksekliğe kadar su doldurulmuş geniş bir kap ile ince bir kabın tabanındaki sıvı basınçlarını karşılaştıralım.",
+    "steps": [
+     {
+      "do": "Sıvı aynı: su → yoğunluk eşit.",
+      "why": "Basıncı etkileyen ilk değişken yoğunluk."
+     },
+     {
+      "do": "Taban noktalarının derinliği eşit (aynı yükseklik).",
+      "why": "İkinci değişken derinlik."
+     },
+     {
+      "do": "Kabın genişliği ve su miktarı basıncı etkilemez.",
+      "why": "Basınç birim alana düşen etkidir; derinlik ve yoğunluk aynıysa aynıdır."
+     },
+     {
+      "do": "Sonuç: taban basınçları eşittir.",
+      "why": "Çok su = çok basınç düşüncesi yanlıştır."
+     }
+    ],
+    "check": "Kontrol: Delikli şişe deneyinde fışkırma mesafesi deliğin derinliğine bağlıdır, şişenin genişliğine değil."
+   },
+   "firstStep": [
+    {
+     "id": "LF4-f1",
+     "skill": "F32",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "Farklı şekillerde kaplarda farklı sıvılar var ve taban basınçları soruluyor. <b>İlk adım?</b>",
+     "hints": [
+      "Gereksiz bilgiyi ayıkla: kabın şekli."
+     ],
+     "solution": "Yoğunluk + derinlik.",
+     "type": "firststep",
+     "given": [
+      "Kapların şekli",
+      "Sıvı türleri",
+      "Sıvı yükseklikleri"
+     ],
+     "asked": "Taban basınçlarının sıralaması",
+     "concept": "Sıvı basıncını belirleyen iki değişken",
+     "options": [
+      {
+       "id": "a",
+       "text": "Sıvıların yoğunluklarını ve yüksekliklerini belirlemek",
+       "correct": true,
+       "feedback": "Evet; basıncı yalnızca bunlar belirler."
+      },
+      {
+       "id": "b",
+       "text": "Kaplardaki sıvı miktarlarını hesaplamak",
+       "errorType": "kavramsal",
+       "feedback": "Miktar basıncı belirlemez."
+      },
+      {
+       "id": "c",
+       "text": "Kap tabanlarının alanlarını ölçmek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "En geniş kabın basıncının en büyük olduğunu varsaymak",
+       "errorType": "kavramsal"
+      }
+     ],
+     "noise": [
+      "Kapların şekli"
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LF4-i1",
+     "skill": "F32",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Sıvı basıncı aşağıdakilerden hangisine <b>bağlı değildir</b>?",
+     "hints": [
+      "İki değişken: derinlik, yoğunluk."
+     ],
+     "solution": "Kabın şekli ve sıvı miktarı sıvı basıncını etkilemez.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kabın şekline",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Sıvının derinliğine",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Sıvının yoğunluğuna",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Noktanın sıvı yüzeyine uzaklığına",
+       "errorType": "kavramsal",
+       "feedback": "Bu zaten derinliktir."
+      }
+     ]
+    },
+    {
+     "id": "LF4-i2",
+     "skill": "F32",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Yan yüzünde üç delik bulunan su dolu bir şişede suyun en uzağa fışkırdığı delik hangisidir?",
+     "hints": [
+      "Derinlik arttıkça basınç artar."
+     ],
+     "solution": "En alttaki delik en derinde → basınç en büyük → su en uzağa fışkırır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "En alttaki delik",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "En üstteki delik",
+       "errorType": "kuralYanlis",
+       "feedback": "En az derinlik burada."
+      },
+      {
+       "id": "c",
+       "text": "Ortadaki delik",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "Hepsinden eşit uzaklığa fışkırır",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    },
+    {
+     "id": "LF4-i3",
+     "skill": "F32",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aynı derinlikteki iki noktadan biri suda, diğeri tuzlu suda bulunuyor. Hangi noktada sıvı basıncı daha büyüktür ve neden?",
+     "hints": [
+      "Derinlik eşitse karar veren değişken ne?"
+     ],
+     "solution": "Aynı derinlikte, yoğunluğu büyük olan sıvıda basınç büyüktür.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tuzlu sudaki noktada; çünkü tuzlu suyun yoğunluğu daha fazladır.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Sudaki noktada; çünkü su daha akışkandır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "İkisi eşittir; çünkü derinlikler aynıdır.",
+       "errorType": "eksik",
+       "feedback": "Derinlik aynı ama yoğunluk farklı."
+      },
+      {
+       "id": "d",
+       "text": "Tuzlu sudaki noktada; çünkü tuz suyun hacmini azaltır.",
+       "errorType": "yanlisGerekce",
+       "feedback": "Sonuç doğru, gerekçe yanlış."
+      }
+     ]
+    },
+    {
+     "id": "LF4-i4",
+     "skill": "F32",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir dalgıç 5 m derinlikten 15 m derinliğe iniyor. Dalgıca etki eden sıvı basıncı ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "hints": [
+      "Derinlik → basınç."
+     ],
+     "solution": "Derinlik arttıkça üstteki sıvı sütunu yükselir → basınç artar.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Artar, çünkü üzerindeki su sütununun yüksekliği artar.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Azalır, çünkü yüzeyden uzaklaşır.",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "c",
+       "text": "Değişmez, çünkü deniz suyunun miktarı aynıdır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Artar, çünkü suyun sıcaklığı artar.",
+       "errorType": "yanlisGerekce",
+       "feedback": "Derinlerde su genellikle daha soğuktur; gerekçe yanlış."
+      }
+     ]
+    },
+    {
+     "id": "LF4-i5",
+     "skill": "F32",
+     "dims": [
+      "islem",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir öğrenci aynı boyutlardaki üç özdeş kaba farklı sıvılar koyuyor: K'ye 20 cm su, L'ye 20 cm zeytinyağı, M'ye 30 cm su. Zeytinyağının yoğunluğu sudan azdır.<br><br>Kapların tabanındaki sıvı basınçları arasındaki ilişki nedir?",
+     "hints": [
+      "Önce aynı sıvıları karşılaştır (K–M).",
+      "Sonra aynı yüksekliktekileri (K–L)."
+     ],
+     "solution": "K ile M aynı sıvı, M daha derin → M > K. K ile L aynı yükseklik, su daha yoğun → K > L. Sonuç: M > K > L.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "M > K > L",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "K = L < M",
+       "errorType": "kavramsal",
+       "feedback": "Aynı yükseklikte yoğunluğu az olan yağın basıncı daha küçüktür."
+      },
+      {
+       "id": "c",
+       "text": "L > K > M",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "K > M > L",
+       "errorType": "kuralYanlis",
+       "feedback": "M daha derin ve aynı sıvı → daha büyük."
+      }
+     ]
+    },
+    {
+     "id": "LF4-i6",
+     "skill": "F34",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Barajlarda duvarın tabana doğru kalınlaştırılmasının ve denizaltıların çok sağlam gövdeyle yapılmasının ortak nedeni aşağıdakilerden hangisidir?",
+     "hints": [
+      "İki yapıda da derinlik büyük."
+     ],
+     "solution": "İkisi de derinlerde artan sıvı basıncına dayanacak şekilde tasarlanır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Sıvı basıncının derinlikle artması",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Suyun sıcaklığının derinlikle artması",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Açık hava basıncının yükseklikle azalması",
+       "errorType": "kavramsal",
+       "feedback": "Bu gaz basıncıyla ilgili."
+      },
+      {
+       "id": "d",
+       "text": "Sıvı basıncının kabın şekline bağlı olması",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LF4-d1",
+    "skill": "F32",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "'Geniş bir kova ve ince bir bardak aynı yüksekliğe kadar suyla dolduruluyor' sorusunun çözümü. Hata nerede?",
+    "hints": [
+     "Basınç hangi iki değişkene bağlı?"
+    ],
+    "solution": "2. satır.",
+    "type": "detective",
+    "steps": [
+     "İki kapta da sıvı sudur; yoğunluklar eşittir.",
+     "Kovada daha fazla su olduğu için kovanın tabanındaki sıvı basıncı daha büyüktür.",
+     "Bu yüzden basınçlar eşit değildir."
+    ],
+    "wrongStep": 1,
+    "errorType": "kavramsal",
+    "explanation": "Sıvı basıncı sıvının miktarına bağlı değildir; derinlik ve yoğunluk eşitse basınç eşittir.",
+    "fixed": "Derinlik ve yoğunluk eşit → taban basınçları eşittir."
+   },
+   "transfer": [
+    {
+     "id": "LF4-x1",
+     "skill": "F34",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Su kulelerinin şehirdeki evlerden daha yüksek yerlere yapılmasının nedeni hangisidir?",
+     "hints": [
+      "Musluk, kulenin suyuna göre 'derinde' kalır."
+     ],
+     "solution": "Musluklar kulenin su yüzeyinden aşağıda olduğu için su basınçla akar.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Yükseklik farkı sayesinde suya basınç kazandırıp evlere ulaştırmak",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Suyun daha çabuk ısınmasını sağlamak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Açık hava basıncını artırmak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Suyun yoğunluğunu artırmak",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Delikli şişe",
+     "body": "Bir pet şişenin yan yüzüne alt alta üç delik açtığını düşün. Suyla doldurunca alttaki delikten su en uzağa, üsttekinden en yakına düşer. Su ne kadar 'yüksek bir sütunun altında' kalıyorsa o kadar güçlü itilir."
+    },
+    {
+     "mode": "analoji",
+     "title": "Üst üste kitaplar",
+     "body": "Masaya üst üste kitap koyduğunu düşün: en alttaki kitap, üstündeki tüm kitapların ağırlığını hisseder. Derindeki su da üstündeki tüm suyun etkisini taşır."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Karşılaştırma reçetesi",
+     "body": "1) Sıvılar aynı mı? Değilse yoğunluğu büyük olanın basıncı büyük. 2) Derinlikler aynı mı? Değilse derin olanın basıncı büyük. 3) Kabın şekli ve sıvı miktarını görmezden gel."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Göl ve havuz",
+     "body": "Bir göl, aynı derinlikteki bir havuzdan milyonlarca kat fazla su içerir. Basınç su miktarıyla artsaydı gölün 2 metre derinliğinde bir dalgıç ezilirdi; oysa havuzda da gölde de 2 metrede aynı basıncı hisseder."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "F3-1",
+   "skill": "F31",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Karda yürürken batmamak için kar ayakkabısı giyilmesinin nedeni nedir?",
+   "hints": [
+    "Alan ↑ → basınç ↓"
+   ],
+   "solution": "Geniş taban ağırlığı daha büyük alana yayar, basınç azalır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yüzey alanını artırarak basıncı azaltmak",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Ağırlığı azaltmak",
+     "errorType": "kavramsal",
+     "feedback": "Ağırlık değişmez."
+    },
+    {
+     "id": "c",
+     "text": "Yüzey alanını azaltarak basıncı artırmak",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "d",
+     "text": "Sürtünmeyi tamamen ortadan kaldırmak",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F3-2",
+   "skill": "F31",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdakilerden hangisinde basıncı <b>artırmak</b> amaçlanmıştır?",
+   "hints": [
+    "Hangi örnekte yüzey küçültülmüş?"
+   ],
+   "solution": "Keskin ağız → çok küçük temas alanı → büyük basınç.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bıçağın ağzının keskinleştirilmesi",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Tır ve kamyonların çok sayıda tekerlekle yapılması",
+     "errorType": "kuralYanlis",
+     "feedback": "Bu basıncı azaltır."
+    },
+    {
+     "id": "c",
+     "text": "Ördeklerin perdeli ayaklarının olması",
+     "errorType": "kuralYanlis",
+     "feedback": "Bu da basıncı azaltır."
+    },
+    {
+     "id": "d",
+     "text": "Sırt çantasının askılarının geniş yapılması",
+     "errorType": "kuralYanlis"
+    }
+   ]
+  },
+  {
+   "id": "F3-3",
+   "skill": "F31",
+   "dims": [
+    "islem",
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Kütlesi 6 kg olan özdeş üç tuğla önce yan yana, sonra üst üste kuma yerleştiriliyor. Üst üste dizildiğinde kuma uygulanan basınç ve toplam ağırlık için ne söylenebilir?",
+   "hints": [
+    "Ağırlık aynı, temas alanı ne oldu?"
+   ],
+   "solution": "Üst üste dizilince temas alanı 1/3'e iner → basınç 3 katına çıkar; ağırlık aynı.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Toplam ağırlık değişmez, basınç artar.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Toplam ağırlık ve basınç artar.",
+     "errorType": "kavramsal",
+     "feedback": "Tuğla sayısı değişmedi; ağırlık aynı."
+    },
+    {
+     "id": "c",
+     "text": "Toplam ağırlık azalır, basınç değişmez.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "İkisi de değişmez.",
+     "errorType": "kuralYanlis",
+     "feedback": "Temas alanı küçüldü."
+    }
+   ]
+  },
+  {
+   "id": "F3-4",
+   "skill": "F33",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Yükseklere çıkıldıkça açık hava basıncı nasıl değişir?",
+   "hints": [
+    "Yükseldikçe üstündeki hava sütunu…"
+   ],
+   "solution": "Yükseldikçe üstteki hava sütunu kısalır ve hava seyrekleşir → basınç azalır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Azalır",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Artar",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "c",
+     "text": "Değişmez",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "d",
+     "text": "Önce artar sonra azalır",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F3-5",
+   "skill": "F33",
+   "dims": [
+    "transfer",
+    "gerekce"
+   ],
+   "difficulty": 2,
+   "prompt": "Ağzı kapalı boş bir pet şişe dağın tepesinde kapatılıp deniz seviyesine indirildiğinde içe doğru büzülüyor. Bunun nedeni nedir?",
+   "hints": [
+    "Şişenin içi tepedeki basınçta kaldı."
+   ],
+   "solution": "İçerideki basınç dağ tepesindeki (düşük) basınca eşit; aşağıda dıştaki basınç daha büyük olduğu için şişe büzülür.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deniz seviyesinde açık hava basıncı şişenin içindeki gaz basıncından büyüktür.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Şişenin içindeki hava aşağıda çoğalmıştır.",
+     "errorType": "kavramsal",
+     "feedback": "Şişe kapalı; içindeki hava miktarı aynı."
+    },
+    {
+     "id": "c",
+     "text": "Deniz seviyesinde açık hava basıncı daha küçüktür.",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "d",
+     "text": "Plastik soğukta büzülür.",
+     "errorType": "yanlisGerekce",
+     "feedback": "Asıl neden basınç farkı."
+    }
+   ]
+  },
+  {
+   "id": "F3-6",
+   "skill": "F34",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Pipetle meyve suyu içebilmemizi sağlayan temel etken nedir?",
+   "hints": [
+    "Pipetin içiyle bardaktaki sıvı yüzeyini karşılaştır."
+   ],
+   "solution": "Pipetin içindeki basınç azalır; bardaktaki sıvı yüzeyine etki eden açık hava basıncı sıvıyı pipete iter.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pipetin içindeki havayı çekince açık hava basıncının sıvıyı pipete itmesi",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Pipetin sıvıyı kendisinin çekmesi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Sıvı basıncının yukarı doğru olmaması",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Meyve suyunun yoğunluğunun azalması",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F3-7",
+   "skill": "F34",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Hidrolik bir kaldıraçta küçük pistona uygulanan kuvvet, sıvı aracılığıyla büyük pistonda çok daha büyük bir kuvvet oluşturur. Bu sistemin çalışmasını sağlayan özellik hangisidir?",
+   "hints": [
+    "Basınç aynı, büyük pistonun alanı büyük → kuvvet?"
+   ],
+   "solution": "Sıvılar basıncı her yöne aynen iletir (Pascal ilkesi). Büyük pistonda aynı basınç büyük alana etki eder → büyük kuvvet.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kapalı kaptaki sıvının uygulanan basıncı her yöne aynen iletmesi",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Sıvıların sıkıştırılabilmesi",
+     "errorType": "kuralYanlis",
+     "feedback": "Sıvılar neredeyse sıkıştırılamaz; bu yüzden basıncı iletir."
+    },
+    {
+     "id": "c",
+     "text": "Sıvı basıncının kabın şekline bağlı olması",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "d",
+     "text": "Açık hava basıncının yükseklikle azalması",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F3-8",
+   "skill": "F32",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 3,
+   "prompt": "Bir akvaryumda K noktası sol köşede, L noktası ön camın hemen yanında, M noktası tam ortadadır. Üç nokta da su yüzeyinden 20 cm derinliktedir. Bu noktalardaki sıvı basınçları için ne söylenebilir?",
+   "hints": [
+    "Aynı sıvı + aynı derinlik"
+   ],
+   "solution": "Durgun sıvıda aynı derinlikteki tüm noktalarda basınç eşittir (her yöne).",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Üçünde de eşittir.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "K'de en büyüktür, çünkü köşededir.",
+     "errorType": "kavramsal",
+     "feedback": "Derinlikleri aynı."
+    },
+    {
+     "id": "c",
+     "text": "L'de en büyüktür, çünkü duvar basıncı artırır.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "M'de en küçüktür, çünkü ortada su hareketlidir.",
+     "errorType": "kavramsal"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Katı basıncı",
+   "b": "Kuvvet ÷ yüzey alanı"
+  },
+  {
+   "a": "Kar ayakkabısı",
+   "b": "Alanı artırıp basıncı azaltır"
+  },
+  {
+   "a": "Keskin bıçak",
+   "b": "Alanı azaltıp basıncı artırır"
+  },
+  {
+   "a": "Sıvı basıncı",
+   "b": "Derinlik ve yoğunlukla artar"
+  },
+  {
+   "a": "Baraj duvarı",
+   "b": "Tabanda kalın: derinlikte basınç büyük"
+  },
+  {
+   "a": "Açık hava basıncı",
+   "b": "Yükseklik arttıkça azalır"
+  },
+  {
+   "a": "Hidrolik fren",
+   "b": "Sıvının basıncı iletmesi"
+  },
+  {
+   "a": "Pipet",
+   "b": "Açık hava basıncı sıvıyı iter"
+  },
+  {
+   "a": "Vantuz",
+   "b": "Dıştaki hava basıncıyla yapışır"
+  }
+ ]
+}

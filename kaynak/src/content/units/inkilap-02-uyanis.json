@@ -1,0 +1,794 @@
+{
+ "unit": {
+  "id": "uyanis",
+  "title": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+  "short": "Millî uyanış",
+  "code": "İTA.8.2",
+  "order": 2,
+  "subject": "inkilap"
+ },
+ "skills": [
+  {
+   "id": "I21",
+   "unit": "uyanis",
+   "title": "I. Dünya Savaşı ve Osmanlı",
+   "short": "I. Dünya Savaşı",
+   "kazanim": "İTA.8.2.1",
+   "kazanimText": "I. Dünya Savaşı'nın sebeplerini ve Osmanlı Devleti'nin savaştığı cepheleri açıklar.",
+   "requires": []
+  },
+  {
+   "id": "I22",
+   "unit": "uyanis",
+   "title": "Mondros Ateşkesi ve işgaller",
+   "short": "Mondros ve işgaller",
+   "kazanim": "İTA.8.2.2",
+   "kazanimText": "Mondros Ateşkes Antlaşması'nın imzalanması ve uygulanması karşısında Osmanlı yönetiminin ve halkın tutumunu kavrar.",
+   "requires": [
+    "I21"
+   ],
+   "whyCards": [
+    "i-mondros"
+   ]
+  },
+  {
+   "id": "I23",
+   "unit": "uyanis",
+   "title": "Cemiyetler",
+   "short": "Cemiyetler",
+   "kazanim": "İTA.8.2.3",
+   "kazanimText": "Millî varlığa düşman ve yararlı cemiyetleri ayırt eder.",
+   "requires": [
+    "I22"
+   ]
+  },
+  {
+   "id": "I24",
+   "unit": "uyanis",
+   "title": "Samsun'dan Ankara'ya: genelge ve kongreler",
+   "short": "Genelge ve kongreler",
+   "kazanim": "İTA.8.2.4",
+   "kazanimText": "Mustafa Kemal'in Samsun'a çıkışından TBMM'nin açılışına kadar atılan adımları ve bunların önemini açıklar.",
+   "requires": [
+    "I22"
+   ],
+   "whyCards": [
+    "i-amasya"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "i-mondros",
+   "rule": "Mondros Ateşkes Antlaşması (30 Ekim 1918) ile Osmanlı Devleti fiilen sona erdi; 7. madde İtilaf Devletleri'ne 'güvenliklerini tehdit eden bir durumda' istedikleri yeri işgal etme hakkı verdi.",
+   "title": "Mondros: işgallere açılan kapı",
+   "need": "Anadolu'nun neden hızla işgal edildiğini ve Millî Mücadele'nin neden kaçınılmaz olduğunu anlamak için.",
+   "logic": "I. Dünya Savaşı'nda yenilen Osmanlı, Mondros'u imzalayarak ordusunu terhis etti, silahlarını teslim etti. 7. maddenin belirsiz ifadesi, İtilaf Devletleri'nin her yeri 'güvenlik' gerekçesiyle işgal edebilmesini sağladı. 24. madde ise Doğu Anadolu'daki altı vilayette karışıklık çıkması durumunda bu bölgelerin işgaline izin veriyordu. Bu maddeler, Anadolu'nun parça parça işgal edilmesinin yasal kılıfı oldu.",
+   "visual": "Bir evin kapısını açık bırakıp 'Güvenliğiniz tehlikedeyse istediğiniz odaya girebilirsiniz' yazan bir not asmak gibidir: kimin, ne zaman, hangi odaya gireceği belirsizdir.",
+   "check": "Kanıt: Mondros'tan sonra Musul, İskenderun, Antep, Maraş, Urfa, İzmir gibi yerler işgal edildi; 15 Mayıs 1919'da Yunanlar İzmir'e çıktı.",
+   "when": "I. Dünya Savaşı sonrası Osmanlı Devleti ve İtilaf Devletleri ilişkilerinde.",
+   "whenNot": "Mondros bir barış antlaşması değil, ateşkes antlaşmasıdır; kesin barış Sevr'de (1920) dayatılmış ama uygulanamamış, Lozan'da (1923) sağlanmıştır.",
+   "recognize": "'7. madde', '24. madde', 'işgal', 'terhis', 'ateşkes' ifadeleri.",
+   "misconceptions": [
+    "Mondros'u bir barış antlaşması sanmak.",
+    "İşgallerin yalnızca Yunanlar tarafından yapıldığını düşünmek.",
+    "7. ve 24. maddeleri karıştırmak (24. madde Doğu Anadolu'daki altı vilayetle ilgilidir)."
+   ]
+  },
+  {
+   "id": "i-amasya",
+   "rule": "Amasya Genelgesi (22 Haziran 1919): 'Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir. İstanbul hükûmeti görevini yapamamaktadır. Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.' Bu genelge Millî Mücadele'nin gerekçesini, amacını ve yöntemini ilk kez açıkça ortaya koydu.",
+   "title": "Amasya Genelgesi: Millî Mücadele'nin ilk bildirisi",
+   "need": "Millî Mücadele'nin neden padişaha değil millete dayandığını ve egemenliğin millete geçişinin ilk adımını anlamak için.",
+   "logic": "İstanbul hükûmeti işgaller karşısında etkisiz kalınca kurtuluşun ancak milletin kendi iradesiyle mümkün olduğu görüldü. Genelge, Sivas'ta bir kongre toplanmasını istedi; böylece millî iradeyi temsil eden bir kurul oluşturulacaktı. 'Milletin azim ve kararı' ifadesi, millî egemenlik fikrinin ilk işaretidir.",
+   "visual": "Bir okulun yöneticileri çatı akarken bir şey yapmıyorsa, öğrencilerin ve velilerin bir araya gelip çözüm üretmesi gibi: karar yetkisi tabana geçer.",
+   "check": "Sonraki adımlar bunu doğrular: Erzurum ve Sivas kongrelerinde manda ve himaye reddedildi; 23 Nisan 1920'de TBMM açıldı ve millî egemenliğe dayanan yeni bir meclis kuruldu.",
+   "when": "Millî Mücadele'nin hazırlık dönemi (1919–1920).",
+   "whenNot": "Amasya Genelgesi bir kongre değil, bir bildiridir; kongreler Erzurum ve Sivas'ta toplanmıştır.",
+   "recognize": "'Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır', 'millî egemenlik', 'ilk kez' ifadeleri.",
+   "misconceptions": [
+    "Amasya Genelgesi'ni Amasya Görüşmeleri ile karıştırmak.",
+    "Genelgenin padişahı desteklemek için yayımlandığını sanmak.",
+    "Kongreleri sıralarken Sivas'ı Erzurum'dan önce yazmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LI2",
+   "skill": "I24",
+   "title": "Samsun'dan Ankara'ya: kurtuluşun yol haritası",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "19 Mayıs 1919'da Samsun'a çıkan bir subayın bir yıl içinde yeni bir meclis açabilmesi nasıl mümkün oldu?",
+    "arkadaslar": "Okul yönetimi bir sorunu çözmüyor ve siz arkadaşlarınızla bir öğrenci meclisi kurmaya karar veriyorsunuz. İlk ne yaparsınız? Millî Mücadele'nin ilk adımları da buna benziyordu."
+   },
+   "recall": [
+    {
+     "id": "LI2-r1",
+     "skill": "I22",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Mondros Ateşkes Antlaşması'nın hangi maddesi İtilaf Devletleri'ne 'güvenliklerini tehdit eden bir durumda' istedikleri yeri işgal etme hakkı vermiştir?",
+     "hints": [
+      "Belirsiz ifade, her yer"
+     ],
+     "solution": "7. madde",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "7. madde",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "24. madde",
+       "errorType": "kavramsal",
+       "feedback": "Doğu'daki altı vilayetle ilgili."
+      },
+      {
+       "id": "c",
+       "text": "1. madde",
+       "errorType": "kavramsal",
+       "feedback": "Boğazlarla ilgili."
+      },
+      {
+       "id": "d",
+       "text": "5. madde",
+       "errorType": "kavramsal",
+       "feedback": "Ordunun terhisiyle ilgili."
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "i-amasya",
+    "summary": "Samsun'a çıkış (19 Mayıs 1919) → Amasya Genelgesi (22 Haziran 1919) → Erzurum Kongresi (23 Temmuz–7 Ağustos 1919) → Sivas Kongresi (4–11 Eylül 1919) → Amasya Görüşmeleri (Ekim 1919) → Misak-ı Millî (28 Ocak 1920) → İstanbul'un resmen işgali (16 Mart 1920) → TBMM'nin açılışı (23 Nisan 1920)."
+   },
+   "worked": {
+    "problem": "Sivas Kongresi'ni Erzurum Kongresi'nden ayıran özellik nedir?",
+    "steps": [
+     {
+      "do": "Erzurum Kongresi bölgeseldir: Doğu Anadolu illerinden temsilciler katıldı.",
+      "why": "Toplanma şekli bölgesel."
+     },
+     {
+      "do": "Ancak aldığı kararlar tüm yurdu kapsar: 'Millî sınırlar içinde vatan bir bütündür.'",
+      "why": "Karar ulusal."
+     },
+     {
+      "do": "Sivas Kongresi hem toplanma şekli hem kararlarıyla ulusaldır: yurdun her yerinden temsilciler katıldı.",
+      "why": "Toplanma ve karar ulusal."
+     },
+     {
+      "do": "Sivas'ta bütün millî cemiyetler 'Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti' adıyla birleştirildi; Heyet-i Temsiliye tüm yurdu temsil eder hâle geldi.",
+      "why": "Birleşme ve tek merkez."
+     }
+    ],
+    "check": "Kontrol: Manda ve himaye iki kongrede de reddedildi; Sivas'ta kesin olarak reddedildi."
+   },
+   "firstStep": [
+    {
+     "id": "LI2-f1",
+     "skill": "I24",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir soruda kongre kararları verilmiş ve 'Bu kararlar hangi kongreye aittir?' soruluyor. <b>İlk adım?</b>",
+     "hints": [
+      "Ayırt edici bilgi"
+     ],
+     "solution": "Özgün karar → kongre.",
+     "type": "firststep",
+     "given": [
+      "Kongre kararları"
+     ],
+     "asked": "Kongrenin adı",
+     "concept": "Ayırt edici kararı bulmak",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kararlar arasında yalnızca bir kongreye özgü olanı (ör. cemiyetlerin birleştirilmesi) aramak",
+       "correct": true,
+       "feedback": "Evet; ortak kararlar ayırt etmez."
+      },
+      {
+       "id": "b",
+       "text": "İlk okuduğun kararla karar vermek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "Tarihleri ezberden yazmak",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "Her kongrenin manda reddettiğini düşünüp rastgele seçmek",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LI2-i1",
+     "skill": "I24",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Mustafa Kemal Samsun'a hangi tarihte çıkmıştır?",
+     "hints": [
+      "Gençlik ve Spor Bayramı"
+     ],
+     "solution": "19 Mayıs 1919",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "19 Mayıs 1919",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "23 Nisan 1920",
+       "errorType": "kavramsal",
+       "feedback": "TBMM'nin açılışı."
+      },
+      {
+       "id": "c",
+       "text": "30 Ağustos 1922",
+       "errorType": "kavramsal",
+       "feedback": "Büyük Zafer."
+      },
+      {
+       "id": "d",
+       "text": "29 Ekim 1923",
+       "errorType": "kavramsal",
+       "feedback": "Cumhuriyet."
+      }
+     ]
+    },
+    {
+     "id": "LI2-i2",
+     "skill": "I24",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "'Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.' ifadesi hangi belgede yer alır?",
+     "hints": [
+      "Haziran 1919"
+     ],
+     "solution": "Amasya Genelgesi (22 Haziran 1919).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Amasya Genelgesi",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Misak-ı Millî",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Erzurum Kongresi kararları",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Lozan Antlaşması",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LI2-i3",
+     "skill": "I23",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdakilerden hangisi millî varlığa <b>yararlı</b> cemiyetlerden biridir?",
+     "hints": [
+      "Türk halkının bölgesel savunma örgütleri"
+     ],
+     "solution": "Kilikyalılar Cemiyeti Adana ve çevresini savunmak için kurulmuş yararlı bir cemiyettir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kilikyalılar Cemiyeti",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Mavri Mira Cemiyeti",
+       "errorType": "kavramsal",
+       "feedback": "Rum cemiyeti; Bizans'ı yeniden kurmak istedi."
+      },
+      {
+       "id": "c",
+       "text": "Pontus Rum Cemiyeti",
+       "errorType": "kavramsal",
+       "feedback": "Karadeniz'de Rum devleti kurmak istedi."
+      },
+      {
+       "id": "d",
+       "text": "Taşnak Cemiyeti",
+       "errorType": "kavramsal",
+       "feedback": "Ermeni cemiyeti."
+      }
+     ]
+    },
+    {
+     "id": "LI2-i4",
+     "skill": "I24",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Sivas Kongresi'nin önemi ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "hints": [
+      "Birleşme"
+     ],
+     "solution": "Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adıyla birleşme sağlandı.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bütün millî cemiyetler tek çatı altında birleştirilmiştir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "İlk kez manda ve himaye tartışılmıştır.",
+       "errorType": "kavramsal",
+       "feedback": "Erzurum'da da ele alındı."
+      },
+      {
+       "id": "c",
+       "text": "Yalnızca Doğu Anadolu'dan temsilciler katılmıştır.",
+       "errorType": "kavramsal",
+       "feedback": "Bu Erzurum Kongresi."
+      },
+      {
+       "id": "d",
+       "text": "TBMM bu kongrede açılmıştır.",
+       "errorType": "kavramsal",
+       "feedback": "TBMM Ankara'da, 23 Nisan 1920'de açıldı."
+      }
+     ]
+    },
+    {
+     "id": "LI2-i5",
+     "skill": "I24",
+     "dims": [
+      "gerekce",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "İstanbul'un 16 Mart 1920'de İtilaf Devletleri tarafından resmen işgal edilmesi ve Osmanlı Mebusan Meclisi'nin dağıtılması, Millî Mücadele açısından hangi sonucu doğurmuştur?",
+     "hints": [
+      "Meclis dağıtılınca millî iradeyi kim temsil edecek?"
+     ],
+     "solution": "Mebusan Meclisi dağıtılınca millî iradeyi temsil eden yeni bir meclis gerekti; 23 Nisan 1920'de TBMM açıldı.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Mustafa Kemal'in çağrısıyla Ankara'da olağanüstü yetkilere sahip yeni bir meclisin (TBMM) açılması",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Saltanatın hemen kaldırılması",
+       "errorType": "kavramsal",
+       "feedback": "1 Kasım 1922."
+      },
+      {
+       "id": "c",
+       "text": "Mondros Ateşkesi'nin imzalanması",
+       "errorType": "kavramsal",
+       "feedback": "1918'de imzalanmıştı."
+      },
+      {
+       "id": "d",
+       "text": "Lozan Barış Antlaşması'nın imzalanması",
+       "errorType": "kavramsal",
+       "feedback": "1923."
+      }
+     ]
+    },
+    {
+     "id": "LI2-i6",
+     "skill": "I22",
+     "dims": [
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Mondros Ateşkes Antlaşması'ndan sonra Anadolu'da halkın kendi bölgesini korumak için Kuvâ-yı Millîye birlikleri oluşturması aşağıdakilerden hangisinin göstergesidir?",
+     "hints": [
+      "Ordu terhis edilmiş, hükûmet tepkisiz."
+     ],
+     "solution": "Kuvâ-yı Millîye, devletin koruyamadığı bir ortamda millî iradenin kendiliğinden ortaya çıkışıdır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Osmanlı hükûmetinin işgaller karşısında etkisiz kalmasıyla halkın kendi savunmasını üstlenmesi",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Osmanlı ordusunun çok güçlü olması",
+       "errorType": "kavramsal",
+       "feedback": "Ordu terhis edilmişti."
+      },
+      {
+       "id": "c",
+       "text": "İtilaf Devletleri'nin işgalden vazgeçmesi",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Halkın Mondros'u desteklemesi",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LI2-d1",
+    "skill": "I24",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin Millî Mücadele hazırlık dönemi notları. Hata hangi satırda?",
+    "hints": [
+     "Hangi kongre önce?"
+    ],
+    "solution": "2. satır.",
+    "type": "detective",
+    "steps": [
+     "19 Mayıs 1919'da Mustafa Kemal Samsun'a çıktı.",
+     "Sivas Kongresi'nde Doğu Anadolu illeri temsil edildi, ardından Erzurum Kongresi'nde tüm cemiyetler birleşti.",
+     "23 Nisan 1920'de Ankara'da TBMM açıldı."
+    ],
+    "wrongStep": 1,
+    "errorType": "kavramsal",
+    "explanation": "Sıra ve içerik karışmış: Önce Erzurum Kongresi (bölgesel, Temmuz–Ağustos 1919), sonra Sivas Kongresi (ulusal, Eylül 1919) toplandı; cemiyetler Sivas'ta birleşti.",
+    "fixed": "Erzurum Kongresi (bölgesel) → Sivas Kongresi (ulusal, cemiyetlerin birleşmesi)."
+   },
+   "transfer": [
+    {
+     "id": "LI2-x1",
+     "skill": "I24",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Misak-ı Millî kararları son Osmanlı Mebusan Meclisi'nde kabul edilmiştir. Bu durumun Millî Mücadele açısından önemi nedir?",
+     "hints": [
+      "Millî sınırlar ve bağımsızlık hedefleri"
+     ],
+     "solution": "Misak-ı Millî, Millî Mücadele'nin hedeflerini meclis kararıyla resmîleştirdi.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Millî Mücadele'nin hedefleri, seçilmiş bir meclis tarafından resmî olarak benimsenmiştir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Misak-ı Millî padişah tarafından reddedilmiştir.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Bu kararlar TBMM'nin ilk yasasıdır.",
+       "errorType": "kavramsal",
+       "feedback": "TBMM henüz açılmamıştı."
+      },
+      {
+       "id": "d",
+       "text": "Kararlar yalnızca Doğu Anadolu'yu kapsar.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Harita üzerinde yolculuk",
+     "body": "Bir Türkiye haritasında Samsun → Havza → Amasya → Erzurum → Sivas → Ankara yolunu çiz. Her durağa tarihini ve bir anahtar kelimeyi yaz (genelge, bölgesel kongre, ulusal kongre, meclis)."
+    },
+    {
+     "mode": "analoji",
+     "title": "Bir okul meclisinin kuruluşu",
+     "body": "Önce sorunu duyuran bir bildiri yayımlanır (Amasya Genelgesi), sonra bir sınıfın temsilcileri toplanır (Erzurum), ardından tüm sınıflar bir araya gelir (Sivas), en sonunda tam yetkili bir meclis kurulur (TBMM)."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Tarih zinciri",
+     "body": "19 Mayıs 1919 → 22 Haziran 1919 → Temmuz 1919 → Eylül 1919 → Ocak 1920 → 16 Mart 1920 → 23 Nisan 1920. Her halkada 'neden bu adım gerekti?' diye sor."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Neden padişahtan beklemediler?",
+     "body": "Padişah ve İstanbul hükûmeti işgallere karşı çıkmadı; hatta Kuvâ-yı Millîye'ye karşı isyanlar destekledi. Bu yüzden kurtuluşun padişahtan değil 'milletin azim ve kararından' geleceği vurgulandı."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "I2-1",
+   "skill": "I24",
+   "dims": [
+    "kavram",
+    "gerekce"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki olayları oluş sırasına göre diz.",
+   "hints": [
+    "1918 → 1919 → 1920"
+   ],
+   "solution": "Mondros (Ekim 1918) → Samsun (Mayıs 1919) → Amasya (Haziran 1919) → Erzurum (Temmuz 1919) → Sivas (Eylül 1919) → TBMM (Nisan 1920).",
+   "type": "order",
+   "values": [
+    "Mondros Ateşkes Antlaşması",
+    "Mustafa Kemal'in Samsun'a çıkışı",
+    "Amasya Genelgesi",
+    "Erzurum Kongresi",
+    "Sivas Kongresi",
+    "TBMM'nin açılışı"
+   ],
+   "textual": true,
+   "orderLabel": "Yukarıdan aşağıya: en eskiden en yeniye"
+  },
+  {
+   "id": "I2-2",
+   "skill": "I21",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "I. Dünya Savaşı'nda Osmanlı Devleti'nin kesin zafer kazandığı cephe hangisidir?",
+   "hints": [
+    "1915, 'Çanakkale geçilmez'"
+   ],
+   "solution": "Çanakkale'de İtilaf Devletleri'nin Boğazları geçme girişimi başarısız oldu.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Çanakkale Cephesi",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kafkas Cephesi",
+     "errorType": "kavramsal",
+     "feedback": "Sarıkamış'ta ağır kayıp verildi."
+    },
+    {
+     "id": "c",
+     "text": "Kanal Cephesi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Suriye-Filistin Cephesi",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "I2-3",
+   "skill": "I22",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "15 Mayıs 1919'da gerçekleşen ve Anadolu'da Kuvâ-yı Millîye'nin yaygınlaşmasında etkili olan olay hangisidir?",
+   "hints": [
+    "Batı Anadolu"
+   ],
+   "solution": "Yunanların İzmir'e çıkması üzerine halk silahlı direnişe geçti; ilk kurşun Hasan Tahsin tarafından atıldı.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yunanların İzmir'i işgali",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "İstanbul'un resmen işgali",
+     "errorType": "kavramsal",
+     "feedback": "16 Mart 1920."
+    },
+    {
+     "id": "c",
+     "text": "TBMM'nin açılması",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Sevr Antlaşması",
+     "errorType": "kavramsal",
+     "feedback": "10 Ağustos 1920."
+    }
+   ]
+  },
+  {
+   "id": "I2-4",
+   "skill": "I24",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Erzurum Kongresi'nde alınan 'Manda ve himaye kabul edilemez.' kararı hangi ilkeyi ön plana çıkarır?",
+   "hints": [
+    "Başka bir devletin yönetimini reddetme"
+   ],
+   "solution": "Manda ve himayenin reddi tam bağımsızlık ilkesinin ifadesidir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tam bağımsızlık",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Saltanatın korunması",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Laiklik",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Devletçilik",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "I2-5",
+   "skill": "I23",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki cemiyetlerden hangisi azınlıklar tarafından kurulan ve millî varlığa <b>düşman</b> olan cemiyetlerdendir?",
+   "hints": [
+    "Bizans'ı yeniden kurmak isteyen"
+   ],
+   "solution": "Mavri Mira, Rumların Bizans'ı yeniden kurma amacıyla oluşturduğu cemiyettir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mavri Mira Cemiyeti",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Trakya Paşaeli Cemiyeti",
+     "errorType": "kavramsal",
+     "feedback": "Yararlı cemiyet."
+    },
+    {
+     "id": "c",
+     "text": "Millî Kongre Cemiyeti",
+     "errorType": "kavramsal",
+     "feedback": "Yararlı cemiyet."
+    },
+    {
+     "id": "d",
+     "text": "İzmir Müdafaa-i Hukuk Cemiyeti",
+     "errorType": "kavramsal",
+     "feedback": "Yararlı cemiyet."
+    }
+   ]
+  },
+  {
+   "id": "I2-6",
+   "skill": "I24",
+   "dims": [
+    "gerekce"
+   ],
+   "difficulty": 3,
+   "prompt": "Amasya Görüşmeleri'nde (Ekim 1919) İstanbul hükûmetinin Heyet-i Temsiliye'yi muhatap alması neyin göstergesidir?",
+   "hints": [
+    "İki taraf masaya oturuyor."
+   ],
+   "solution": "İstanbul hükûmeti, Heyet-i Temsiliye ile görüşerek onu fiilen tanımış oldu.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Heyet-i Temsiliye'nin ve Millî Mücadele'nin İstanbul hükûmetince resmen tanınması",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "İstanbul hükûmetinin Millî Mücadele'yi tamamen ortadan kaldırması",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Saltanatın kaldırılması",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "TBMM'nin kapatılması",
+     "errorType": "kavramsal"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "30 Ekim 1918",
+   "b": "Mondros Ateşkes Antlaşması"
+  },
+  {
+   "a": "15 Mayıs 1919",
+   "b": "Yunanların İzmir'i işgali"
+  },
+  {
+   "a": "19 Mayıs 1919",
+   "b": "Samsun'a çıkış"
+  },
+  {
+   "a": "22 Haziran 1919",
+   "b": "Amasya Genelgesi"
+  },
+  {
+   "a": "Erzurum Kongresi",
+   "b": "Toplanma bölgesel, kararlar ulusal"
+  },
+  {
+   "a": "Sivas Kongresi",
+   "b": "Cemiyetler birleştirildi"
+  },
+  {
+   "a": "28 Ocak 1920",
+   "b": "Misak-ı Millî"
+  },
+  {
+   "a": "16 Mart 1920",
+   "b": "İstanbul'un resmen işgali"
+  },
+  {
+   "a": "23 Nisan 1920",
+   "b": "TBMM'nin açılışı"
+  },
+  {
+   "a": "Mavri Mira",
+   "b": "Zararlı Rum cemiyeti"
+  },
+  {
+   "a": "Kuvâ-yı Millîye",
+   "b": "Halkın kendi kendini savunma birlikleri"
+  }
+ ]
+}

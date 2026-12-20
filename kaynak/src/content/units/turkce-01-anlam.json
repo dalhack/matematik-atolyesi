@@ -1,0 +1,853 @@
+{
+ "unit": {
+  "id": "anlam",
+  "title": "Sözcükte ve Cümlede Anlam",
+  "short": "Sözcük ve cümlede anlam",
+  "code": "T.8.3",
+  "order": 1,
+  "subject": "turkce"
+ },
+ "skills": [
+  {
+   "id": "T11",
+   "unit": "anlam",
+   "title": "Gerçek, mecaz ve terim anlam",
+   "short": "Gerçek/mecaz/terim",
+   "kazanim": "T.8.3.10",
+   "kazanimText": "Bağlamdan yararlanarak sözcüğün gerçek, mecaz ve terim anlamını ayırt eder.",
+   "requires": [],
+   "whyCards": [
+    "t-mecaz"
+   ]
+  },
+  {
+   "id": "T12",
+   "unit": "anlam",
+   "title": "Deyimler, atasözleri ve özdeyişler",
+   "short": "Deyim ve atasözü",
+   "kazanim": "T.8.3.12",
+   "kazanimText": "Deyim, atasözü ve özdeyişlerin metne katkısını belirler.",
+   "requires": [
+    "T11"
+   ]
+  },
+  {
+   "id": "T13",
+   "unit": "anlam",
+   "title": "Cümlede neden-sonuç, amaç-sonuç, koşul",
+   "short": "Neden-sonuç, amaç-sonuç",
+   "kazanim": "T.8.3.14",
+   "kazanimText": "Cümlede neden-sonuç, amaç-sonuç ve koşul ilişkilerini belirler.",
+   "requires": [],
+   "whyCards": [
+    "t-neden"
+   ]
+  },
+  {
+   "id": "T14",
+   "unit": "anlam",
+   "title": "Öznel ve nesnel anlatım",
+   "short": "Öznel/nesnel",
+   "kazanim": "T.8.3.15",
+   "kazanimText": "Metindeki öznel ve nesnel yargıları ayırt eder.",
+   "requires": [
+    "T13"
+   ]
+  },
+  {
+   "id": "T15",
+   "unit": "anlam",
+   "title": "Örtülü anlam ve karşılaştırma",
+   "short": "Örtülü anlam",
+   "kazanim": "T.8.3.16",
+   "kazanimText": "Cümledeki örtülü anlamı ve karşılaştırmayı fark eder.",
+   "requires": [
+    "T13"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "t-mecaz",
+   "rule": "Bir sözcük ilk ve temel anlamında kullanılırsa gerçek, bu anlamdan uzaklaşıp yeni bir anlam kazanırsa mecaz, bir bilim/sanat dalına özgü anlamda kullanılırsa terim anlamlıdır.",
+   "title": "Sözcüğün anlamını cümle belirler",
+   "need": "Aynı sözcüğün farklı cümlelerde farklı anlamlar taşıdığını fark edip metni doğru anlamak için.",
+   "logic": "Sözcükler sözlükte tek başına değil, cümle içinde anlam kazanır. 'Ağır' bir valizde gerçek anlamdadır (kütlesi büyük); 'ağır sözler'de mecazdır (kırıcı). Mecaz anlam, gerçek anlamdaki bir özelliğin (ağırlık → yük olma, insanı zorlama) başka bir duruma taşınmasıyla oluşur.",
+   "visual": "Sözcüğü bir anahtar gibi düşün: aynı anahtar farklı kapılarda farklı odaları açar. Kapı, cümlenin bağlamıdır.",
+   "check": "'Soğuk su içti' → gerçek. 'Bana soğuk davrandı' → mecaz (sevgisiz). 'Açının kenarları' (matematik) → terim.",
+   "when": "Her türlü metinde; özellikle sözcüğün cümledeki anlamı sorulduğunda.",
+   "whenNot": "Sözcüğün sözlükteki ilk anlamı her zaman cümledeki anlamı değildir. Somut bir varlığı ya da eylemi anlatsa bile mecaz olabilir.",
+   "recognize": "'Hangisinde altı çizili sözcük mecaz anlamda kullanılmıştır?', 'terim anlamlı sözcük' ifadeleri.",
+   "misconceptions": [
+    "Soyut her sözcüğü mecaz sanmak (sevgi, düşünce gerçek anlamlı soyut sözcüklerdir).",
+    "Terim anlamı mecazla karıştırmak.",
+    "Sözcüğün yalnızca bir anlamı olduğunu düşünmek."
+   ]
+  },
+  {
+   "id": "t-neden",
+   "rule": "Neden-sonuçta bir yargı diğerinin gerekçesidir (çünkü, -dığı için, -den dolayı). Amaç-sonuçta eylem bir amaca ulaşmak için yapılır (için, diye, -mek üzere). Koşulda bir yargının gerçekleşmesi şarta bağlanır (-sa, -dıkça).",
+   "title": "Neden mi, amaç mı? 'Niçin' sorusu ayırır",
+   "need": "Cümleler arasındaki ilişkiyi doğru kurmak; LGS'de sık sorulan 'hangisinde neden-sonuç ilişkisi vardır' sorularını çözmek için.",
+   "logic": "Neden-sonuçta neden zaten gerçekleşmiştir ya da bir olgudur: 'Yağmur yağdığı için maç ertelendi.' Amaç-sonuçta amaç henüz gerçekleşmemiş bir istektir: 'Maçı izlemek için erken çıktı.' Koşulda ise gerçekleşmesi belirsiz bir şart vardır: 'Yağmur yağarsa maç ertelenir.'",
+   "visual": "Neden geçmişe/gerçeğe bakan bir ok, amaç geleceğe bakan bir hedef, koşul ise kapısı açılırsa geçilecek bir eşik gibidir.",
+   "check": "'Ders çalışmak için kütüphaneye gitti' → amaç (henüz gerçekleşmemiş istek). 'Kütüphane kapalı olduğu için eve döndü' → neden (gerçekleşmiş durum).",
+   "when": "'İçin' bağlacı iki ilişkide de geçebilir; belirleyici olan anlamdır.",
+   "whenNot": "Bir bağlaç tek başına karar verdirmez: 'Hastalandığı için gelemedi' (neden) – 'Hastaları görmek için geldi' (amaç). İkisinde de 'için' var.",
+   "recognize": "'Hangisinde amaç-sonuç ilişkisi vardır?', 'neden-sonuç', 'koşul' ifadeleri; 'çünkü, için, diye, -dan dolayı, -sa' ekleri.",
+   "misconceptions": [
+    "'İçin' gördüğü her cümleyi amaç-sonuç sanmak.",
+    "Koşul ile neden-sonucu karıştırmak.",
+    "'Diye'nin yalnızca alıntı yaptığını düşünmek (amaç da bildirebilir)."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LT1",
+   "skill": "T13",
+   "title": "Neden-sonuç mu, amaç-sonuç mu?",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "'Sınavı kazanmak için çok çalıştı' ile 'Çok çalıştığı için sınavı kazandı' cümleleri aynı şeyi mi söylüyor?",
+    "paten": "'Yarışmaya hazırlanmak için her sabah buza çıkıyor' ile 'Her sabah buza çıktığı için yarışmada başarılı oldu' arasındaki fark ne?",
+    "arkadaslar": "Arkadaşın 'Seni görmek için geldim' dedi, öbürü 'Seni gördüğüm için mutluyum'. İki cümlenin mantığı aynı mı?"
+   },
+   "recall": [
+    {
+     "id": "LT1-r1",
+     "skill": "T11",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdaki cümlelerin hangisinde 'sıcak' sözcüğü <b>mecaz</b> anlamda kullanılmıştır?",
+     "hints": [
+      "Isı mı, davranış mı?"
+     ],
+     "solution": "'Sıcak karşılamak' → içten, samimi (mecaz).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Komşularımız bizi çok sıcak karşıladı.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Sıcak çorbayı üfleyerek içti.",
+       "errorType": "kavramsal",
+       "feedback": "Gerçek anlam: ısısı yüksek."
+      },
+      {
+       "id": "c",
+       "text": "Bugün hava çok sıcaktı.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Fırından sıcak ekmek aldık.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "t-neden",
+    "summary": "Neden-sonuçta gerekçe gerçekleşmiş bir durumdur; amaç-sonuçta eylem, henüz gerçekleşmemiş bir hedefe ulaşmak için yapılır. Ayırmak için sor: 'Bu, olmuş bir durum mu, istenen bir hedef mi?'"
+   },
+   "worked": {
+    "problem": "'Otobüsü kaçırmamak için koşarak durağa gitti.' cümlesindeki ilişkiyi bulalım.",
+    "steps": [
+     {
+      "do": "Yargıları ayır: 1) Otobüsü kaçırmamak 2) Koşarak durağa gitti.",
+      "why": "İki yargı arasındaki bağa bakacağız."
+     },
+     {
+      "do": "Niçin koştu? → Otobüsü kaçırmamak için.",
+      "why": "Cevap bir hedef bildiriyor."
+     },
+     {
+      "do": "'Otobüsü kaçırmamak' henüz gerçekleşmemiş bir istek.",
+      "why": "Amaç geleceğe dönüktür."
+     },
+     {
+      "do": "Sonuç: amaç-sonuç ilişkisi.",
+      "why": "'İçin' + gerçekleşmemiş istek = amaç."
+     }
+    ],
+    "check": "Karşılaştır: 'Otobüsü kaçırdığı için okula geç kaldı' → otobüsü kaçırmak gerçekleşmiş → neden-sonuç."
+   },
+   "firstStep": [
+    {
+     "id": "LT1-f1",
+     "skill": "T13",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "'Aşağıdakilerin hangisinde amaç-sonuç ilişkisi yoktur?' sorusunda <b>ilk adım</b> ne olmalı?",
+     "hints": [
+      "Olumsuz soru kökü"
+     ],
+     "solution": "Önce kökü işaretle, sonra her seçeneği test et.",
+     "type": "firststep",
+     "given": [
+      "Dört cümle",
+      "Olumsuz soru kökü"
+     ],
+     "asked": "Amaç-sonuç olmayan cümle",
+     "concept": "Soru kökünü doğru okumak",
+     "options": [
+      {
+       "id": "a",
+       "text": "Soru kökündeki 'yoktur' ifadesinin altını çizip her cümlede amaç olup olmadığını işaretlemek",
+       "correct": true,
+       "feedback": "Evet; olumsuz soru kökleri sık hataya yol açar."
+      },
+      {
+       "id": "b",
+       "text": "İçinde 'için' geçmeyen cümleyi hemen seçmek",
+       "errorType": "kavramsal",
+       "feedback": "'Diye', '-mek üzere' de amaç bildirebilir."
+      },
+      {
+       "id": "c",
+       "text": "En uzun cümleyi seçmek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "İlk cümlenin doğru olduğunu varsaymak",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LT1-i1",
+     "skill": "T13",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdaki cümlelerin hangisinde <b>neden-sonuç</b> ilişkisi vardır?",
+     "hints": [
+      "Gerekçe gerçekleşmiş mi?"
+     ],
+     "solution": "Yolların buz tutması gerçekleşmiş bir durum → neden.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Yollar buz tuttuğu için okullar tatil edildi.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Kitap almak için kırtasiyeye gitti.",
+       "errorType": "kavramsal",
+       "feedback": "Bu amaç-sonuç."
+      },
+      {
+       "id": "c",
+       "text": "Hava güzel olursa pikniğe gideceğiz.",
+       "errorType": "kavramsal",
+       "feedback": "Bu koşul."
+      },
+      {
+       "id": "d",
+       "text": "Erkenden yatıp uyudu.",
+       "errorType": "kavramsal",
+       "feedback": "İlişki yok."
+      }
+     ]
+    },
+    {
+     "id": "LT1-i2",
+     "skill": "T13",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdaki cümlelerin hangisinde <b>amaç-sonuç</b> ilişkisi vardır?",
+     "hints": [
+      "Hedef bildiren yargı"
+     ],
+     "solution": "'Kardeşini sevindirmek' henüz gerçekleşmemiş bir hedef → amaç.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kardeşini sevindirmek için ona bir hediye aldı.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Çok yorulduğu için erkenden uyudu.",
+       "errorType": "kavramsal",
+       "feedback": "Neden-sonuç."
+      },
+      {
+       "id": "c",
+       "text": "Yağmur yağınca sokaklar boşaldı.",
+       "errorType": "kavramsal",
+       "feedback": "Zaman/neden."
+      },
+      {
+       "id": "d",
+       "text": "Ödevini bitirirse dışarı çıkabilir.",
+       "errorType": "kavramsal",
+       "feedback": "Koşul."
+      }
+     ]
+    },
+    {
+     "id": "LT1-i3",
+     "skill": "T13",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdaki cümlelerin hangisinde <b>koşul</b> anlamı vardır?",
+     "hints": [
+      "-sa / -se eki genellikle şart bildirir."
+     ],
+     "solution": "Öğrenme, düzenli çalışma şartına bağlanmış.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Düzenli çalışırsan bu konuyu kısa sürede öğrenirsin.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Düzenli çalıştığı için konuyu öğrendi.",
+       "errorType": "kavramsal",
+       "feedback": "Neden-sonuç."
+      },
+      {
+       "id": "c",
+       "text": "Konuyu öğrenmek için düzenli çalışıyor.",
+       "errorType": "kavramsal",
+       "feedback": "Amaç-sonuç."
+      },
+      {
+       "id": "d",
+       "text": "Düzenli çalışarak konuyu öğrendi.",
+       "errorType": "kavramsal",
+       "feedback": "Durum/yöntem."
+      }
+     ]
+    },
+    {
+     "id": "LT1-i4",
+     "skill": "T14",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdaki cümlelerden hangisi <b>nesneldir</b>?",
+     "hints": [
+      "Kanıtlanabilir mi, kişiden kişiye değişir mi?"
+     ],
+     "solution": "Kızılırmak bilgisi doğrulanabilir → nesnel.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Türkiye'nin en uzun nehri Kızılırmak'tır.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Kızılırmak'ın kıyısında gün batımı büyüleyicidir.",
+       "errorType": "kavramsal",
+       "feedback": "'Büyüleyici' kişisel yargı."
+      },
+      {
+       "id": "c",
+       "text": "Bu nehir kıyısı yürüyüş için en güzel yerdir.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Bence herkes bu nehri görmeli.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LT1-i5",
+     "skill": "T15",
+     "dims": [
+      "kavram",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "'Bu yıl da kütüphanenin yeni kitapları zamanında gelmedi.' cümlesinden aşağıdakilerin hangisi <b>çıkarılabilir</b>?",
+     "hints": [
+      "'de/da' bağlacı burada ne anlatıyor?"
+     ],
+     "solution": "'Bu yıl da' → daha önceki yıllarda da aynı durum yaşanmış (örtülü anlam).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kütüphanenin yeni kitapları daha önce de zamanında gelmemiştir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Kütüphane bu yıl hiç kitap almamıştır.",
+       "errorType": "kavramsal",
+       "feedback": "Cümle kitapların geldiğini ama geç geldiğini söylüyor."
+      },
+      {
+       "id": "c",
+       "text": "Gelecek yıl kitaplar zamanında gelecektir.",
+       "errorType": "kavramsal",
+       "feedback": "Bu konuda bilgi yok."
+      },
+      {
+       "id": "d",
+       "text": "Kütüphanede çok az okuyucu vardır.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LT1-i6",
+     "skill": "T13",
+     "dims": [
+      "gerekce",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Aşağıdaki cümlelerin hangisinde 'için' sözcüğü diğerlerinden <b>farklı</b> bir ilişki kurmuştur?",
+     "hints": [
+      "Her cümlede 'için'den önceki yargı gerçekleşmiş mi, yoksa bir hedef mi?"
+     ],
+     "solution": "Üç cümlede 'için' amaç bildirir; 'Bacağı ağrıdığı için' ise gerçekleşmiş bir gerekçe → neden-sonuç.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bacağı ağrıdığı için maça çıkamadı.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Spor yapmak için parka gitti.",
+       "errorType": "kavramsal",
+       "feedback": "Amaç."
+      },
+      {
+       "id": "c",
+       "text": "Kitap okumak için sessiz bir köşe aradı.",
+       "errorType": "kavramsal",
+       "feedback": "Amaç."
+      },
+      {
+       "id": "d",
+       "text": "Sınava hazırlanmak için erken kalktı.",
+       "errorType": "kavramsal",
+       "feedback": "Amaç."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LT1-d1",
+    "skill": "T13",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin 'Para biriktirmek için harçlığını harcamadı.' cümlesi hakkındaki çözümü. Hata nerede?",
+    "hints": [
+     "Hedef mi, gerçekleşmiş durum mu?"
+    ],
+    "solution": "2. satır.",
+    "type": "detective",
+    "steps": [
+     "Cümlede 'için' bağlacı var.",
+     "'Para biriktirmek' gerçekleşmiş bir durumdur.",
+     "Bu yüzden cümlede neden-sonuç ilişkisi vardır."
+    ],
+    "wrongStep": 1,
+    "errorType": "kavramsal",
+    "explanation": "'Para biriktirmek' henüz ulaşılmak istenen bir hedeftir, gerçekleşmiş bir durum değildir. Bu yüzden ilişki amaç-sonuçtur.",
+    "fixed": "'Para biriktirmek' bir hedef → amaç-sonuç."
+   },
+   "transfer": [
+    {
+     "id": "LT1-x1",
+     "skill": "T13",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir öğretmen öğrencilerinden şu iki bilgiyi tek cümlede <b>neden-sonuç</b> ilişkisi kuracak biçimde birleştirmelerini istiyor: 'Fabrikanın atıkları dereye karıştı.' / 'Dere kenarındaki balıklar öldü.' Aşağıdakilerden hangisi bu isteğe uygundur?",
+     "hints": [
+      "'-dığından' eki neden bildirir."
+     ],
+     "solution": "Atıkların karışması (neden) → balıkların ölmesi (sonuç).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Fabrikanın atıkları dereye karıştığından dere kenarındaki balıklar öldü.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Fabrikanın atıkları dereye karışırsa balıklar ölür.",
+       "errorType": "kavramsal",
+       "feedback": "Koşul kuruldu."
+      },
+      {
+       "id": "c",
+       "text": "Balıkları öldürmek için atıklar dereye karıştırıldı.",
+       "errorType": "kavramsal",
+       "feedback": "Amaç kuruldu ve anlam değişti."
+      },
+      {
+       "id": "d",
+       "text": "Fabrikanın atıkları dereye karıştı ve balıklar dere kenarına geldi.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Zaman çizgisi",
+     "body": "Bir zaman çizgisi çiz. Neden-sonuçta gerekçe çizginin geçmiş tarafındadır (olmuş). Amaç-sonuçta hedef çizginin gelecek tarafındadır (olması istenen). Koşulda ise çizginin üstünde bir 'kapı' vardır: açılırsa sonuç gelir."
+    },
+    {
+     "mode": "analoji",
+     "title": "Dedektif soruları",
+     "body": "Neden-sonuç için 'Ne oldu da?' diye sor. Amaç-sonuç için 'Ne olsun diye?' diye sor. Koşul için 'Ne olursa?' diye sor."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Dört adımlı test",
+     "body": "1) Cümleyi iki yargıya böl. 2) Birinci yargı gerçekleşmiş mi? Evet → neden. 3) Bir istek/hedef mi? → amaç. 4) Gerçekleşmesi belirsiz bir şart mı? → koşul."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "'İçin' yanıltıcıdır",
+     "body": "'Hastalandığı için gelmedi' ile 'Hastasını ziyaret için geldi' cümlelerinin ikisinde de 'için' var ama biri neden, biri amaç. Demek ki bağlaca değil, anlama bakmalıyız."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "T1-1",
+   "skill": "T11",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük <b>terim</b> anlamlıdır?",
+   "hints": [
+    "Bir bilim dalına özgü mü?"
+   ],
+   "solution": "Matematikte 'açı' terimdir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bu üçgenin <u>açı</u>larının toplamı 180 derecedir.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Konuya farklı bir <u>açı</u>dan bakmalıyız.",
+     "errorType": "kavramsal",
+     "feedback": "Bakış açısı → mecaz."
+    },
+    {
+     "id": "c",
+     "text": "Pencereyi <u>aç</u>ınca oda serinledi.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Bu kumaşın rengi çok <u>açık</u>.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T1-2",
+   "skill": "T12",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "'Damlaya damlaya göl olur.' atasözü aşağıdaki durumların hangisini en iyi anlatır?",
+   "hints": [
+    "Küçük birikimler…"
+   ],
+   "solution": "Küçük şeyler birikerek büyük bir sonuç oluşturur.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Her gün biraz biriktirerek bir yılda bisiklet parasını toplamak",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Bir anda çok para kazanıp hepsini harcamak",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Yağmurlu bir günde dışarı çıkmamak",
+     "errorType": "kavramsal",
+     "feedback": "Gerçek anlama takılma."
+    },
+    {
+     "id": "d",
+     "text": "Bir işi son güne bırakmak",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T1-3",
+   "skill": "T12",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki cümlelerin hangisinde bir <b>deyim</b> kullanılmıştır?",
+   "hints": [
+    "Kalıplaşmış, mecaz anlamlı söz grubu"
+   ],
+   "solution": "'Ağzı kulaklarına varmak' → çok sevinmek (deyim).",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sınav sonucunu öğrenince <u>ağzı kulaklarına vardı</u>.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Sınav sonucunu öğrenince çok sevindi.",
+     "errorType": "kavramsal",
+     "feedback": "Deyim yok."
+    },
+    {
+     "id": "c",
+     "text": "Sınav sonucunu öğrenince annesini aradı.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Sınav sonucunu öğrenince güldü.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T1-4",
+   "skill": "T14",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdakilerden hangisi <b>öznel</b> bir yargıdır?",
+   "hints": [
+    "Kişiden kişiye değişir mi?"
+   ],
+   "solution": "'Derinden etkiliyor' kişisel bir değerlendirme.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bu romanın sonu okuyanı derinden etkiliyor.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Roman 2015 yılında yayımlandı.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Roman üç bölümden oluşuyor.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Roman on dile çevrildi.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T1-5",
+   "skill": "T15",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "'Ali bile bu soruyu çözdü.' cümlesinde aşağıdakilerden hangisi <b>örtülü</b> olarak anlatılmıştır?",
+   "hints": [
+    "'Bile' beklenmedik bir durumu vurgular."
+   ],
+   "solution": "'Bile' → Ali'den beklenmiyordu; demek ki soru zor sanılıyordu.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sorunun Ali'nin çözemeyeceği kadar zor olduğu düşünülüyordu.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Ali soruyu çözemedi.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Soruyu yalnızca Ali çözdü.",
+     "errorType": "kavramsal",
+     "feedback": "'Bile' başkalarının da çözdüğünü düşündürür."
+    },
+    {
+     "id": "d",
+     "text": "Ali matematikte en başarılı öğrencidir.",
+     "errorType": "kavramsal",
+     "feedback": "'Bile' tersini ima ediyor."
+    }
+   ]
+  },
+  {
+   "id": "T1-6",
+   "skill": "T15",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 3,
+   "prompt": "Aşağıdaki cümlelerin hangisinde <b>karşılaştırma</b> yapılmıştır?",
+   "hints": [
+    "İki varlık bir yönüyle kıyaslanıyor mu?"
+   ],
+   "solution": "'Benden daha çok' → iki kişi kıyaslanmış.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kardeşim benden daha çok kitap okur.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kardeşim her gün kitap okur.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Kardeşim kitap okumayı sever.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Kardeşim bu kitabı iki günde bitirdi.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T1-7",
+   "skill": "T11",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "'Dünyanın en <u>tatlı</u> kızı benim kardeşim.' cümlesindeki altı çizili sözcüğün anlamıyla aynı anlamda kullanılan sözcük hangisidir?",
+   "hints": [
+    "Sevimli, hoş anlamı"
+   ],
+   "solution": "İki cümlede de 'tatlı' → sevimli, hoş (mecaz).",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "O kadar <u>tatlı</u> konuşuyor ki herkes onu dinliyor.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Bu kek fazla <u>tatlı</u> olmuş.",
+     "errorType": "kavramsal",
+     "feedback": "Gerçek anlam: şekerli."
+    },
+    {
+     "id": "c",
+     "text": "Yemekten sonra <u>tatlı</u> yedik.",
+     "errorType": "kavramsal",
+     "feedback": "Ad olarak: tatlı yiyecek."
+    },
+    {
+     "id": "d",
+     "text": "<u>Tatlı</u> su balıkları nehirlerde yaşar.",
+     "errorType": "kavramsal",
+     "feedback": "Terim: tuzsuz su."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Gerçek anlam",
+   "b": "Sözcüğün ilk, temel anlamı"
+  },
+  {
+   "a": "Mecaz anlam",
+   "b": "Temel anlamdan uzaklaşan yeni anlam"
+  },
+  {
+   "a": "Terim anlam",
+   "b": "Bilim/sanat dalına özgü anlam"
+  },
+  {
+   "a": "Neden-sonuç",
+   "b": "Gerekçe gerçekleşmiş bir durum"
+  },
+  {
+   "a": "Amaç-sonuç",
+   "b": "Eylem bir hedef için yapılır"
+  },
+  {
+   "a": "Koşul",
+   "b": "Gerçekleşme şarta bağlı (-sa)"
+  },
+  {
+   "a": "Öznel yargı",
+   "b": "Kişiden kişiye değişir"
+  },
+  {
+   "a": "Nesnel yargı",
+   "b": "Kanıtlanabilir"
+  },
+  {
+   "a": "Deyim",
+   "b": "Kalıplaşmış, çoğu mecaz anlamlı söz"
+  },
+  {
+   "a": "Atasözü",
+   "b": "Öğüt veren kalıplaşmış söz"
+  }
+ ]
+}

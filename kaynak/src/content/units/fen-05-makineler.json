@@ -1,0 +1,831 @@
+{
+ "unit": {
+  "id": "makineler",
+  "title": "Basit Makineler",
+  "short": "Basit makineler",
+  "code": "F.8.5",
+  "order": 5,
+  "subject": "fen"
+ },
+ "skills": [
+  {
+   "id": "F51",
+   "unit": "makineler",
+   "title": "Basit makinelerin işlevi",
+   "short": "Basit makine nedir?",
+   "kazanim": "F.8.5.1.1",
+   "kazanimText": "Basit makinelerin sağladığı kolaylıkları (kuvvetten kazanç, yön değiştirme) açıklar; işten kazanç olmadığını fark eder.",
+   "requires": [],
+   "whyCards": [
+    "f-makine"
+   ]
+  },
+  {
+   "id": "F52",
+   "unit": "makineler",
+   "title": "Kaldıraç",
+   "short": "Kaldıraç",
+   "kazanim": "F.8.5.1.2",
+   "kazanimText": "Kaldıracın destek, yük ve kuvvet noktalarını belirler; kuvvet kolu–yük kolu ilişkisini açıklar.",
+   "requires": [
+    "F51"
+   ],
+   "whyCards": [
+    "f-kaldirac"
+   ]
+  },
+  {
+   "id": "F53",
+   "unit": "makineler",
+   "title": "Makaralar ve palanga",
+   "short": "Makara",
+   "kazanim": "F.8.5.1.3",
+   "kazanimText": "Sabit ve hareketli makara ile palanganın sağladığı kolaylıkları karşılaştırır.",
+   "requires": [
+    "F51"
+   ]
+  },
+  {
+   "id": "F54",
+   "unit": "makineler",
+   "title": "Eğik düzlem, çıkrık, dişli, kasnak",
+   "short": "Eğik düzlem, çıkrık",
+   "kazanim": "F.8.5.1.4",
+   "kazanimText": "Eğik düzlem, çıkrık, dişli ve kasnak sistemlerinin çalışma ilkesini açıklar.",
+   "requires": [
+    "F51"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "f-makine",
+   "rule": "Basit makineler işten kazanç sağlamaz: kuvvetten kazanç sağlarsa yoldan kaybettirir (iş = kuvvet × yol aynı kalır).",
+   "title": "Bedava iş yok: kuvvet azalırsa yol uzar",
+   "need": "Ağır bir yükü daha az kuvvetle kaldırmanın 'bedeli' olduğunu anlamak ve makineleri doğru seçmek için.",
+   "logic": "Bir işi yapmak için gereken enerji sabittir. Makine kuvveti küçültebilir ama aynı işi yapmak için bu küçük kuvveti daha uzun bir yol boyunca uygulamamız gerekir. Tersine, yol kısalırsa daha büyük kuvvet gerekir. Bazı makineler yalnızca kuvvetin yönünü değiştirir.",
+   "visual": "Bir rampadan bavul çekmek ile merdivenden taşımak: rampada daha az zorlanırsın ama daha uzun yol yürürsün. İkisinde de bavulu aynı yüksekliğe çıkarırsın.",
+   "check": "Hareketli makarayla 100 N'luk yük 50 N kuvvetle kaldırılır; ama yükü 1 m yükseltmek için ipi 2 m çekmek gerekir. 50 N × 2 m = 100 N × 1 m.",
+   "when": "Sürtünmenin ve makine ağırlığının ihmal edildiği ideal durumlarda.",
+   "whenNot": "Gerçekte sürtünme yüzünden harcanan iş biraz daha fazladır; hiçbir makine işten kazanç sağlamaz.",
+   "recognize": "'Kuvvetten kazanç', 'yoldan kayıp', 'işten kazanç', 'yön değiştirme', 'en az kuvvetle' ifadeleri.",
+   "misconceptions": [
+    "Basit makinelerin işten kazanç sağladığını sanmak.",
+    "Her basit makinenin kuvvetten kazanç sağladığını düşünmek (sabit makara sağlamaz).",
+    "Kuvvet azalınca yapılan işin de azaldığını sanmak."
+   ]
+  },
+  {
+   "id": "f-kaldirac",
+   "rule": "Kaldıraçta kuvvet kolu yük kolundan uzunsa kuvvetten kazanç sağlanır. Denge için: kuvvet × kuvvet kolu = yük × yük kolu.",
+   "title": "Kaldıraç: uzun kol, küçük kuvvet",
+   "need": "Tahterevalli, makas, el arabası, cımbız gibi araçların neden o şekilde yapıldığını açıklamak için.",
+   "logic": "Destek noktası etrafında dönebilen bir çubukta, destek noktasına uzaktan uygulanan küçük bir kuvvet, yakındaki büyük bir yükü dengeleyebilir. Kolların uzunlukları ile kuvvetler ters orantılıdır.",
+   "visual": "Tahterevallide ağır bir yetişkin, destek noktasına yakın oturursa uzakta oturan bir çocukla dengelenebilir.",
+   "check": "Destek noktasına 1 m uzaklıktaki 600 N'luk yük, destekten 3 m uzağa uygulanan 200 N'luk kuvvetle dengelenir: 600 × 1 = 200 × 3.",
+   "when": "Çubuğun ağırlığı ihmal edildiğinde ve denge durumunda.",
+   "whenNot": "Kuvvet kolu yük kolundan kısaysa (ör. cımbız, maşa) kuvvetten kayıp vardır; bu kaldıraçlar hassasiyet ya da hız kazandırır.",
+   "recognize": "'Destek noktası', 'kuvvet kolu', 'yük kolu', 'dengede', 'en az kuvvetle' ifadeleri.",
+   "misconceptions": [
+    "Kuvvet kolunu, kuvvetin uygulandığı nokta ile yük arasındaki uzaklık sanmak (destek noktasından ölçülür).",
+    "Destek noktasının her zaman ortada olduğunu düşünmek.",
+    "Tüm kaldıraçların kuvvetten kazanç sağladığını sanmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LF6",
+   "skill": "F52",
+   "title": "Kaldıraç: dengenin matematiği",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Bir kayayı tek başına yerinden oynatamıyorsun ama uzun bir sopa ve küçük bir taşla kaldırabiliyorsun. Nasıl?",
+    "arkadaslar": "Tahterevallide senden ağır bir arkadaşınla dengede kalmak için ne yapmalısınız?",
+    "binicilik": "Ahırda ağır saman balyasını el arabasıyla taşımak neden kucakta taşımaktan kolaydır?"
+   },
+   "recall": [
+    {
+     "id": "LF6-r1",
+     "skill": "F51",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Basit makineler ile ilgili hangisi doğrudur?",
+     "hints": [
+      "Kuvvet × yol"
+     ],
+     "solution": "Basit makineler işten kazanç sağlamaz; kuvvet, yön ya da hız kolaylığı sağlar.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "İşten kazanç sağlamazlar.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Her zaman kuvvetten kazanç sağlarlar.",
+       "errorType": "kavramsal",
+       "feedback": "Sabit makara sağlamaz."
+      },
+      {
+       "id": "c",
+       "text": "İşten kazanç sağlarlar.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Yapılan işi yarıya indirirler.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "f-kaldirac",
+    "summary": "Kaldıraçta denge: kuvvet × kuvvet kolu = yük × yük kolu. Kollar destek noktasından ölçülür. Kuvvet kolu uzun olan kaldıraç kuvvetten kazanç sağlar."
+   },
+   "worked": {
+    "problem": "Destek noktasına 0,5 m uzaklıktaki 400 N'luk yük, destekten 2 m uzaktan uygulanan kuvvetle dengeleniyor. Kuvvet kaç N'dur?",
+    "steps": [
+     {
+      "do": "Yük kolu: 0,5 m; kuvvet kolu: 2 m",
+      "why": "Kollar destek noktasından ölçülür."
+     },
+     {
+      "do": "Denge: F × 2 = 400 × 0,5",
+      "why": "Kuvvet × kuvvet kolu = yük × yük kolu"
+     },
+     {
+      "do": "F × 2 = 200 → F = 100 N",
+      "why": "Kuvvet kolu 4 kat uzun → kuvvet 4 kat küçük."
+     },
+     {
+      "do": "Kontrol: 100 × 2 = 400 × 0,5 = 200 ✓",
+      "why": "İki taraf eşit."
+     }
+    ],
+    "check": "Kuvvetten 4 kat kazanç var; ama yükü 10 cm kaldırmak için kuvvet ucunu 40 cm itmek gerekir (yoldan kayıp)."
+   },
+   "firstStep": [
+    {
+     "id": "LF6-f1",
+     "skill": "F52",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "Bir kaldıraç şekli verilmiş ve dengedeki kuvvet soruluyor. <b>İlk adım?</b>",
+     "hints": [
+      "Kollar hep destekten ölçülür."
+     ],
+     "solution": "Destek → kollar → F × kk = Y × yk.",
+     "type": "firststep",
+     "given": [
+      "Yükün ağırlığı",
+      "Kolların uzunlukları"
+     ],
+     "asked": "Denge kuvveti",
+     "concept": "Destek noktasını bulup kolları ölçmek",
+     "options": [
+      {
+       "id": "a",
+       "text": "Destek noktasını bulup kuvvet ve yük kollarını belirlemek",
+       "correct": true,
+       "feedback": "Evet; denklemi kurmak için gerekli."
+      },
+      {
+       "id": "b",
+       "text": "Yük ile kuvvet arasındaki uzaklığı ölçmek",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "c",
+       "text": "Çubuğun toplam boyunu kullanmak",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "Yükün ağırlığını ikiye bölmek",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LF6-i1",
+     "skill": "F52",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Kaldıraçta kuvvet kolu nasıl ölçülür?",
+     "hints": [
+      "Her şey destek noktasından ölçülür."
+     ],
+     "solution": "Kuvvet kolu: destek – kuvvet uzaklığı.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Destek noktası ile kuvvetin uygulandığı nokta arasındaki uzaklık",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Yük ile kuvvet arasındaki uzaklık",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "c",
+       "text": "Çubuğun toplam uzunluğu",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "Destek noktası ile yük arasındaki uzaklık",
+       "errorType": "kuralYanlis",
+       "feedback": "Bu yük koludur."
+      }
+     ]
+    },
+    {
+     "id": "LF6-i2",
+     "skill": "F52",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdaki araçlardan hangisi kuvvet kolu yük kolundan <b>kısa</b> olan bir kaldıraçtır?",
+     "hints": [
+      "Hangisinde parmaklar yüke daha yakın ve hassasiyet amaçlanıyor?"
+     ],
+     "solution": "Cımbızda kuvvet ortada uygulanır; kuvvet kolu kısa → kuvvetten kayıp, hassasiyetten kazanç.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Cımbız",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "El arabası",
+       "errorType": "kuralYanlis",
+       "feedback": "Kuvvet kolu uzundur."
+      },
+      {
+       "id": "c",
+       "text": "Ceviz kıracağı",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "Kerpeten",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    },
+    {
+     "id": "LF6-i3",
+     "skill": "F52",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "Destek noktasına 1 m uzaklıkta 300 N'luk bir yük var. Destekten 3 m uzaktan uygulanması gereken denge kuvveti kaç N'dur?",
+     "hints": [
+      "F × 3 = 300 × 1"
+     ],
+     "solution": "F = 300 ÷ 3 = 100 N",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "100 N",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "900 N",
+       "errorType": "kuralYanlis",
+       "feedback": "Kollar ters orantılı; çarpmadın, bölmelisin."
+      },
+      {
+       "id": "c",
+       "text": "300 N",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "150 N",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    },
+    {
+     "id": "LF6-i4",
+     "skill": "F52",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir kaldıraçta yük ve kuvvet sabit tutularak destek noktası yüke yaklaştırılıyor. Dengeyi sağlamak için gereken kuvvet nasıl değişir?",
+     "hints": [
+      "Destek yüke yaklaşınca hangi kol uzar?"
+     ],
+     "solution": "Yük kolu kısalır, kuvvet kolu uzar → daha az kuvvet yeter.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Azalır",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Artar",
+       "errorType": "kuralYanlis",
+       "feedback": "Yük kolu kısalır, kuvvet kolu uzar."
+      },
+      {
+       "id": "c",
+       "text": "Değişmez",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "Önce artar sonra azalır",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LF6-i5",
+     "skill": "F52",
+     "dims": [
+      "islem",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Tahterevallinin bir ucunda destek noktasına 2 m uzaklıkta 300 N ağırlığındaki Ayşe oturuyor. Diğer tarafta 400 N ağırlığındaki Mert dengede kalmak için destek noktasına kaç metre uzağa oturmalıdır?",
+     "hints": [
+      "300 × 2 = 400 × x",
+      "Ağır olan desteğe daha yakın oturur."
+     ],
+     "solution": "300 × 2 = 600; 600 ÷ 400 = 1,5 m.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "1,5 m",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "2,7 m",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "c",
+       "text": "2 m",
+       "errorType": "kuralYanlis",
+       "feedback": "Ağırlıklar farklıyken kollar eşit olamaz."
+      },
+      {
+       "id": "d",
+       "text": "1 m",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    },
+    {
+     "id": "LF6-i6",
+     "skill": "F51",
+     "dims": [
+      "gerekce",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir öğrenci aynı yükü önce kaldıraç kullanmadan 1 m yükseltiyor, sonra kuvvetten 4 kat kazanç sağlayan bir kaldıraçla 1 m yükseltiyor. İkinci durum için aşağıdakilerden hangisi doğrudur?",
+     "hints": [
+      "İş = kuvvet × yol",
+      "Basit makineler işten kazanç sağlar mı?"
+     ],
+     "solution": "Kuvvetten kazanç = yoldan kayıp. İş sabit kalır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Uyguladığı kuvvet 4 kat azalır, kuvveti uyguladığı yol 4 kat artar; yapılan iş değişmez.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Kuvvet de yol da 4 kat azalır.",
+       "errorType": "kuralYanlis",
+       "feedback": "Bu işten kazanç olurdu."
+      },
+      {
+       "id": "c",
+       "text": "Yapılan iş 4 kat azalır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Kuvvet 4 kat azalır, yol değişmez.",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LF6-d1",
+    "skill": "F52",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "'Destekten 0,5 m uzaktaki 200 N yük, destekten 2 m uzaktan dengeleniyor' sorusunun çözümü. Hata nerede?",
+    "hints": [
+     "Her kuvvet kendi koluyla çarpılır."
+    ],
+    "solution": "2. satır.",
+    "type": "detective",
+    "steps": [
+     "Yük kolu 0,5 m, kuvvet kolu 2 m'dir.",
+     "Denge için: F × 0,5 = 200 × 2",
+     "F = 800 N"
+    ],
+    "wrongStep": 1,
+    "errorType": "kuralYanlis",
+    "explanation": "Kollar yer değiştirilmiş. Doğrusu: F × kuvvet kolu = yük × yük kolu → F × 2 = 200 × 0,5.",
+    "fixed": "F × 2 = 100 → F = 50 N"
+   },
+   "transfer": [
+    {
+     "id": "LF6-x1",
+     "skill": "F52",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Kapı kolunun menteşelerden uzak tarafa takılmasının nedeni nedir?",
+     "hints": [
+      "Menteşe = destek noktası."
+     ],
+     "solution": "Menteşeden uzak kol → uzun kuvvet kolu → az kuvvet.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kuvvet kolunu uzatarak kapıyı daha az kuvvetle açmak",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Kapının daha hafif olmasını sağlamak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Kuvvet kolunu kısaltmak",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "Kapının sürtünmesini artırmak",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Tahterevalli çizimi",
+     "body": "Bir tahterevalli çiz, ortaya bir üçgen (destek) koy. İki tarafa ağırlıklar ve desteğe uzaklıklarını yaz. Ağırlık × uzaklık iki tarafta eşitse tahterevalli düz durur."
+    },
+    {
+     "mode": "analoji",
+     "title": "Anahtar uzatması",
+     "body": "Sıkışmış bir cıvatayı kısa anahtarla açamazsın; anahtarın ucuna boru takarsan kolayca açılır. Boru kuvvet kolunu uzatır."
+    },
+    {
+     "mode": "basitSayi",
+     "title": "Önce küçük sayılarla",
+     "body": "Destekten 1 birim uzakta 4 kg, 4 birim uzakta 1 kg: 4 × 1 = 1 × 4 → denge. Uzaklık kaç katına çıkarsa gereken kuvvet o kadar küçülür."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Cımbız neden işe yarar?",
+     "body": "Cımbızda kuvvet kolu kısa olduğu için kuvvetten kayıp vardır. Yine de kullanırız: amaç kuvvet değil, küçük şeyleri hassas tutmak. Kaldıraçlar her zaman kuvvet kazandırmak için yapılmaz."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "F5-1",
+   "skill": "F53",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Sabit makara ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "hints": [
+    "Bayrak direğinin tepesindeki makara"
+   ],
+   "solution": "Sabit makarada kuvvet = yük; yalnızca yön değişir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kuvvetin yönünü değiştirir, kuvvetten kazanç sağlamaz.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kuvvetten iki kat kazanç sağlar.",
+     "errorType": "kuralYanlis",
+     "feedback": "Bu hareketli makaranın özelliği."
+    },
+    {
+     "id": "c",
+     "text": "İşten kazanç sağlar.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Yükü yarı yola kaldırır.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F5-2",
+   "skill": "F53",
+   "dims": [
+    "islem"
+   ],
+   "difficulty": 2,
+   "prompt": "Ağırlığı ihmal edilen hareketli bir makarayla 120 N'luk yük dengede tutuluyor. Uygulanan kuvvet kaç N'dur?",
+   "hints": [
+    "Yük iki ip tarafından taşınır."
+   ],
+   "solution": "Hareketli makarada yük iki ip koluna paylaşılır: 120 ÷ 2 = 60 N.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "60 N",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "120 N",
+     "errorType": "kuralYanlis",
+     "feedback": "Bu sabit makara için geçerli."
+    },
+    {
+     "id": "c",
+     "text": "240 N",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "d",
+     "text": "40 N",
+     "errorType": "kuralYanlis"
+    }
+   ]
+  },
+  {
+   "id": "F5-3",
+   "skill": "F54",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aynı yüksekliğe çıkan iki rampadan K'nin uzunluğu 4 m, L'nin uzunluğu 8 m'dir. Aynı yükü sürtünmesiz olarak çıkarmak için hangisinde daha az kuvvet gerekir?",
+   "hints": [
+    "İş aynı; yol uzarsa kuvvet?"
+   ],
+   "solution": "Aynı işi daha uzun yolda yaparsın → daha az kuvvet.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'de, çünkü eğik düzlem uzadıkça gereken kuvvet azalır.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "K'de, çünkü yol kısadır.",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "c",
+     "text": "İkisinde eşit, çünkü yükseklik aynıdır.",
+     "errorType": "kuralYanlis",
+     "feedback": "Yapılan iş eşittir ama kuvvet farklıdır."
+    },
+    {
+     "id": "d",
+     "text": "L'de, çünkü yük hafifler.",
+     "errorType": "yanlisGerekce"
+    }
+   ]
+  },
+  {
+   "id": "F5-4",
+   "skill": "F54",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Kuyudan su çekmek için kullanılan çıkrıkta kolun silindirden daha büyük bir çember çizmesinin nedeni nedir?",
+   "hints": [
+    "Kol yarıçapı > silindir yarıçapı"
+   ],
+   "solution": "Kolun yarıçapı büyük olduğu için küçük kuvvetle büyük yük kaldırılır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kuvvetten kazanç sağlamak",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "İşten kazanç sağlamak",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Suyu daha hızlı ısıtmak",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Kuvvetten kayıp sağlamak",
+     "errorType": "kuralYanlis"
+    }
+   ]
+  },
+  {
+   "id": "F5-5",
+   "skill": "F54",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Bisiklette pedala bağlı büyük dişli 1 tur döndüğünde arka tekerleğe bağlı küçük dişli 3 tur dönüyor. Bu durumla ilgili hangisi doğrudur?",
+   "hints": [
+    "Diş sayısı az olan daha çok tur atar."
+   ],
+   "solution": "Büyük dişli 1 tur → küçük dişli 3 tur: hız kazancı (kuvvetten kayıp).",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Küçük dişli büyük dişliden daha hızlı döner; bisiklet hızdan kazanç sağlar.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "İki dişli aynı sayıda tur atar.",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "c",
+     "text": "Küçük dişli daha yavaş döner.",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "d",
+     "text": "Bu sistem işten kazanç sağlar.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F5-6",
+   "skill": "F53",
+   "dims": [
+    "islem",
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Bir inşaat işçisi 600 N'luk bir yükü, 1 sabit ve 2 hareketli makaradan oluşan bir palanga ile kaldırıyor (yük 4 ip tarafından taşınıyor). Sürtünme ve makara ağırlıkları ihmal edilirse işçinin uyguladığı kuvvet kaç N'dur?",
+   "hints": [
+    "Yükü taşıyan ip sayısı: 4"
+   ],
+   "solution": "600 ÷ 4 = 150 N. Ama yükü 1 m kaldırmak için ipi 4 m çekmek gerekir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "150 N",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "600 N",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "c",
+     "text": "300 N",
+     "errorType": "kuralYanlis",
+     "feedback": "Yük 4 ip koluna paylaşılıyor."
+    },
+    {
+     "id": "d",
+     "text": "200 N",
+     "errorType": "kuralYanlis"
+    }
+   ]
+  },
+  {
+   "id": "F5-7",
+   "skill": "F51",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdakilerden hangisi basit makinelerin sağladığı kolaylıklardan biri <b>değildir</b>?",
+   "hints": [
+    "Bedava iş yok."
+   ],
+   "solution": "Hiçbir makine işten kazanç sağlamaz.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "İşten kazanç",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kuvvetten kazanç",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Kuvvetin yönünü değiştirme",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Hızdan ya da yoldan kazanç",
+     "errorType": "kavramsal"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Sabit makara",
+   "b": "Yalnızca yön değiştirir"
+  },
+  {
+   "a": "Hareketli makara",
+   "b": "Kuvvetten 2 kat kazanç"
+  },
+  {
+   "a": "Palanga",
+   "b": "Sabit + hareketli makaralar"
+  },
+  {
+   "a": "Eğik düzlem",
+   "b": "Rampa: yol uzar, kuvvet azalır"
+  },
+  {
+   "a": "Kaldıraç",
+   "b": "Destek etrafında dönen çubuk"
+  },
+  {
+   "a": "Kuvvet kolu",
+   "b": "Destek – kuvvet uzaklığı"
+  },
+  {
+   "a": "Yük kolu",
+   "b": "Destek – yük uzaklığı"
+  },
+  {
+   "a": "Çıkrık",
+   "b": "Kuyudan su çekme düzeneği"
+  },
+  {
+   "a": "Cımbız",
+   "b": "Kuvvetten kayıp, hassasiyetten kazanç"
+  },
+  {
+   "a": "İş",
+   "b": "Kuvvet × yol"
+  }
+ ]
+}

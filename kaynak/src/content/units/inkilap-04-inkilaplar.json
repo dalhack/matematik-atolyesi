@@ -1,0 +1,790 @@
+{
+ "unit": {
+  "id": "inkilaplar",
+  "title": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+  "short": "İnkılaplar ve ilkeler",
+  "code": "İTA.8.4",
+  "order": 4,
+  "subject": "inkilap"
+ },
+ "skills": [
+  {
+   "id": "I41",
+   "unit": "inkilaplar",
+   "title": "Siyasi alandaki inkılaplar",
+   "short": "Siyasi inkılaplar",
+   "kazanim": "İTA.8.4.1",
+   "kazanimText": "Saltanatın kaldırılması, Cumhuriyetin ilanı ve halifeliğin kaldırılmasının nedenlerini ve sonuçlarını açıklar.",
+   "requires": [],
+   "whyCards": [
+    "i-cumhuriyet"
+   ]
+  },
+  {
+   "id": "I42",
+   "unit": "inkilaplar",
+   "title": "Hukuk, eğitim ve kültür alanındaki inkılaplar",
+   "short": "Hukuk, eğitim, kültür",
+   "kazanim": "İTA.8.4.2",
+   "kazanimText": "Medeni Kanun, Tevhid-i Tedrisat, harf inkılabı gibi düzenlemelerin toplumsal hayata etkilerini değerlendirir.",
+   "requires": [
+    "I41"
+   ]
+  },
+  {
+   "id": "I43",
+   "unit": "inkilaplar",
+   "title": "Toplumsal hayat ve ekonomi",
+   "short": "Toplum ve ekonomi",
+   "kazanim": "İTA.8.4.3",
+   "kazanimText": "Soyadı Kanunu, kadınlara siyasi haklar, İzmir İktisat Kongresi gibi gelişmeleri açıklar.",
+   "requires": [
+    "I41"
+   ]
+  },
+  {
+   "id": "I44",
+   "unit": "inkilaplar",
+   "title": "Atatürk ilkeleri",
+   "short": "Atatürk ilkeleri",
+   "kazanim": "İTA.8.4.4",
+   "kazanimText": "Atatürk ilkelerini (cumhuriyetçilik, milliyetçilik, halkçılık, devletçilik, laiklik, inkılapçılık) ve inkılaplarla ilişkisini açıklar.",
+   "requires": [
+    "I42",
+    "I43"
+   ],
+   "whyCards": [
+    "i-ilkeler"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "i-cumhuriyet",
+   "rule": "Cumhuriyet (29 Ekim 1923), egemenliğin kayıtsız şartsız millete ait olduğunu devlet biçimi olarak kesinleştirdi; saltanatın kaldırılması (1 Kasım 1922) bu yolu açmış, halifeliğin kaldırılması (3 Mart 1924) ise tamamlamıştır.",
+   "title": "Egemenlik padişahtan millete",
+   "need": "Bugünkü devlet yapımızın nasıl kurulduğunu ve inkılapların hangi sırayla, neden yapıldığını anlamak için.",
+   "logic": "TBMM 23 Nisan 1920'de millî egemenliğe dayanarak açılmıştı; ancak saltanat varlığını sürdürüyordu (iki başlılık). Lozan'a hem TBMM hem İstanbul hükûmetinin çağrılması üzerine saltanat kaldırıldı. 29 Ekim 1923'te devletin biçimi 'cumhuriyet' olarak belirlendi, ilk cumhurbaşkanı Mustafa Kemal oldu. Halifelik ise cumhuriyetle bağdaşmadığı için 3 Mart 1924'te kaldırıldı.",
+   "visual": "Bir okulun eski müdürü ile öğrenci meclisinin aynı anda karar vermeye çalıştığını düşün: çatışma kaçınılmazdır. Saltanatın kaldırılması bu ikiliği bitirdi; cumhuriyet de kararı kalıcı olarak meclise ve halka verdi.",
+   "check": "Kanıt: 'Egemenlik kayıtsız şartsız milletindir' ilkesi 1921 Teşkilat-ı Esasiye'de yer aldı; cumhuriyet bu ilkenin devlet biçimine dönüşmesidir.",
+   "when": "1920–1924 arası siyasi inkılaplar.",
+   "whenNot": "Saltanatın kaldırılması ile halifeliğin kaldırılması aynı gün yapılmamıştır; aradaki zamanda halifelik bir süre devam etmiştir.",
+   "recognize": "'Egemenlik kayıtsız şartsız milletindir', 'iki başlılık', 'Lozan'a davet', 'devlet biçimi' ifadeleri.",
+   "misconceptions": [
+    "Saltanat ile halifeliğin aynı anda kaldırıldığını sanmak.",
+    "Cumhuriyetin TBMM'nin açıldığı gün ilan edildiğini düşünmek.",
+    "Cumhuriyeti yalnızca bir isim değişikliği sanmak."
+   ]
+  },
+  {
+   "id": "i-ilkeler",
+   "rule": "Atatürk ilkeleri: Cumhuriyetçilik (millî egemenlik), Milliyetçilik (millî birlik ve bağımsızlık), Halkçılık (eşitlik, halk için yönetim), Devletçilik (ekonomide devletin öncülüğü), Laiklik (din ve devlet işlerinin ayrılması), İnkılapçılık (çağdaşlaşmayı sürdürme ve inkılapları koruma).",
+   "title": "Altı ok: inkılapların pusulası",
+   "need": "İnkılapları ezberlemek yerine her birinin hangi ilkeye dayandığını görmek ve LGS'deki ilke–inkılap eşleştirmelerini yapabilmek için.",
+   "logic": "İlkeler inkılapların 'neden'idir. Saltanatın kaldırılması ve cumhuriyetin ilanı cumhuriyetçilikle; halifeliğin kaldırılması, Tevhid-i Tedrisat ve Medeni Kanun laiklikle; soyadı kanunu ve kadınlara siyasi haklar halkçılıkla; Türk Tarih ve Dil kurumları milliyetçilikle; 1929 ekonomik bunalımından sonra devlet eliyle fabrikalar kurulması devletçilikle ilişkilidir. İnkılapçılık ise hepsini koruyup geliştirmeyi ifade eder.",
+   "visual": "Bir pusulanın altı yönünü düşün: her inkılap gemisi en az bir yöne doğru yol alır. Gemi birden fazla yöne de dayanabilir.",
+   "check": "Medeni Kanun (1926): kadın-erkek eşitliği (halkçılık) ve dinden bağımsız hukuk (laiklik) — bir inkılap birden çok ilkeyle ilişkili olabilir.",
+   "when": "Atatürk dönemi inkılaplarının yorumlanmasında.",
+   "whenNot": "Bir inkılabı yalnızca tek bir ilkeyle eşleştirmek her zaman doğru değildir; soru 'en çok' ya da 'doğrudan' ilişkili ilkeyi sorar.",
+   "recognize": "'Hangi ilkeyle doğrudan ilişkilidir?', 'eşitlik', 'millî egemenlik', 'din ve devlet işleri', 'devletin ekonomideki rolü' ifadeleri.",
+   "misconceptions": [
+    "Laikliği dinsizlik sanmak (laiklik inanç özgürlüğünü güvence altına alır).",
+    "Halkçılık ile cumhuriyetçiliği karıştırmak.",
+    "Devletçiliğin özel girişimi tamamen yasakladığını düşünmek."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LI4",
+   "skill": "I44",
+   "title": "İnkılaplar ve ilkeler: hangisi hangisine dayanır?",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Kadınların milletvekili seçilebilmesi, soyadı kanunu ve harf inkılabı… Bu değişikliklerin hepsi aynı amaca mı hizmet ediyordu?",
+    "arkadaslar": "Sınıfta herkesin eşit söz hakkı olsun diye bir kural koyuyorsunuz. Bu kural hangi ilkeye benzer: halkçılık mı, devletçilik mi?"
+   },
+   "recall": [
+    {
+     "id": "LI4-r1",
+     "skill": "I41",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Cumhuriyet hangi tarihte ilan edilmiştir?",
+     "hints": [
+      "Cumhuriyet Bayramı"
+     ],
+     "solution": "29 Ekim 1923",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "29 Ekim 1923",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "23 Nisan 1920",
+       "errorType": "kavramsal",
+       "feedback": "TBMM'nin açılışı."
+      },
+      {
+       "id": "c",
+       "text": "1 Kasım 1922",
+       "errorType": "kavramsal",
+       "feedback": "Saltanatın kaldırılması."
+      },
+      {
+       "id": "d",
+       "text": "3 Mart 1924",
+       "errorType": "kavramsal",
+       "feedback": "Halifeliğin kaldırılması."
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "i-ilkeler",
+    "summary": "İnkılap → ilke eşleştirmesi: Cumhuriyetin ilanı → cumhuriyetçilik; halifeliğin kaldırılması, Tevhid-i Tedrisat → laiklik; kadınlara siyasi haklar, soyadı → halkçılık; Türk Tarih ve Dil kurumları → milliyetçilik; devlet fabrikaları → devletçilik; inkılapları koruma ve sürdürme → inkılapçılık."
+   },
+   "worked": {
+    "problem": "Kadınlara milletvekili seçme ve seçilme hakkının verilmesi (1934) hangi ilkeyle en çok ilişkilidir?",
+    "steps": [
+     {
+      "do": "Düzenleme: kadınlar seçme ve seçilme hakkı kazandı.",
+      "why": "Olayı net yaz."
+     },
+     {
+      "do": "Temel kavram: kadın ve erkeğin siyasi haklarda eşitliği.",
+      "why": "Olayın özünü bul."
+     },
+     {
+      "do": "Eşitlik ve halkın yönetime katılımı → halkçılık.",
+      "why": "Özü ilkeye bağla."
+     },
+     {
+      "do": "Ayrıca millî egemenliği tüm topluma yaydığı için cumhuriyetçilikle de ilişkilidir.",
+      "why": "Birden çok ilke ilişkili olabilir; 'en çok' sorulursa halkçılık."
+     }
+    ],
+    "check": "Kontrol: Laiklik din–devlet ayrımıyla, devletçilik ekonomiyle ilgilidir; bu düzenlemeyle doğrudan ilişkili değildir."
+   },
+   "firstStep": [
+    {
+     "id": "LI4-f1",
+     "skill": "I44",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "'Aşağıdaki inkılaplardan hangisi laiklik ilkesiyle doğrudan ilişkili değildir?' <b>İlk adım?</b>",
+     "hints": [
+      "Ölçüt → eleme"
+     ],
+     "solution": "İlke tanımı → her seçeneği test et.",
+     "type": "firststep",
+     "given": [
+      "Dört inkılap",
+      "Olumsuz soru kökü"
+     ],
+     "asked": "Laiklikle ilişkisi olmayan inkılap",
+     "concept": "Laikliğin anahtar kelimesini hatırlamak",
+     "options": [
+      {
+       "id": "a",
+       "text": "Laikliğin 'din ve devlet işlerinin ayrılması' olduğunu hatırlayıp her inkılabı bu ölçütle sınamak",
+       "correct": true,
+       "feedback": "Evet; ölçüt net olunca eleme kolaylaşır."
+      },
+      {
+       "id": "b",
+       "text": "Tarihi en eski olanı seçmek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "En uzun seçeneği seçmek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "Soru kökündeki 'değildir'i atlamak",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LI4-i1",
+     "skill": "I44",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Din ve devlet işlerinin birbirinden ayrılmasını ifade eden ilke hangisidir?",
+     "hints": [
+      "Din ↔ devlet"
+     ],
+     "solution": "Laiklik.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Laiklik",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Halkçılık",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Devletçilik",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Milliyetçilik",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LI4-i2",
+     "skill": "I42",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Bütün eğitim ve öğretim kurumlarını Millî Eğitim Bakanlığına bağlayan kanun hangisidir?",
+     "hints": [
+      "Eğitimde birlik (3 Mart 1924)"
+     ],
+     "solution": "Tevhid-i Tedrisat = öğretimin birleştirilmesi.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tevhid-i Tedrisat Kanunu",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Medeni Kanun",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Soyadı Kanunu",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Teşkilat-ı Esasiye",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LI4-i3",
+     "skill": "I43",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "İzmir İktisat Kongresi'nin (1923) toplanma amacı nedir?",
+     "hints": [
+      "Ekonomi"
+     ],
+     "solution": "Siyasi bağımsızlığın ekonomik bağımsızlıkla tamamlanması için ekonomi politikası belirlendi.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Yeni Türk devletinin ekonomi politikasını belirlemek",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Cumhuriyeti ilan etmek",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Harf inkılabını yapmak",
+       "errorType": "kavramsal",
+       "feedback": "1928."
+      },
+      {
+       "id": "d",
+       "text": "Lozan'a gidecek heyeti seçmek",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LI4-i4",
+     "skill": "I42",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Harf inkılabının (1 Kasım 1928) temel amaçlarından biri hangisidir?",
+     "hints": [
+      "Türkçenin seslerine uygun alfabe"
+     ],
+     "solution": "Latin harflerine dayalı yeni alfabe Türkçenin seslerine uygundu; Millet Mektepleri ile okuma-yazma seferberliği başladı.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Okuma-yazma öğrenmeyi kolaylaştırarak okuryazar oranını artırmak",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Osmanlıca kitapları yasaklamak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Saltanatı kaldırmak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Dış borçları ödemek",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LI4-i5",
+     "skill": "I44",
+     "dims": [
+      "gerekce",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Türk Tarih Kurumu (1931) ve Türk Dil Kurumu'nun (1932) kurulması aşağıdaki ilkelerden hangisiyle <b>en çok</b> ilişkilidir?",
+     "hints": [
+      "Kurumların amacı ne? Millî tarih ve dil."
+     ],
+     "solution": "Millî kültürü, tarihi ve dili araştırıp güçlendirme amacı → milliyetçilik.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Milliyetçilik",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Devletçilik",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Laiklik",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Halkçılık",
+       "errorType": "kavramsal",
+       "feedback": "İlişkili olabilir ama asıl amaç millî tarih ve dil bilincidir."
+      }
+     ]
+    },
+    {
+     "id": "LI4-i6",
+     "skill": "I41",
+     "dims": [
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Saltanatın kaldırılmasının (1 Kasım 1922) <b>doğrudan</b> nedeni aşağıdakilerden hangisidir?",
+     "hints": [
+      "Lozan'a kim gidecek?"
+     ],
+     "solution": "İki ayrı hükûmetin davet edilmesi iki başlılığı açığa çıkardı; TBMM saltanatı kaldırarak tek temsilci olduğunu gösterdi.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "İtilaf Devletleri'nin Lozan Konferansı'na hem TBMM'yi hem İstanbul hükûmetini çağırması",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Cumhuriyetin ilan edilmiş olması",
+       "errorType": "kavramsal",
+       "feedback": "Cumhuriyet daha sonra ilan edildi."
+      },
+      {
+       "id": "c",
+       "text": "Halifeliğin kaldırılmış olması",
+       "errorType": "kavramsal",
+       "feedback": "1924."
+      },
+      {
+       "id": "d",
+       "text": "Harf inkılabının yapılması",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LI4-d1",
+    "skill": "I41",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin siyasi inkılaplar sıralaması. Hata hangi satırda?",
+    "hints": [
+     "Saltanat ve halifelik aynı gün mü kaldırıldı?"
+    ],
+    "solution": "3. satır.",
+    "type": "detective",
+    "steps": [
+     "1 Kasım 1922: Saltanat kaldırıldı.",
+     "29 Ekim 1923: Cumhuriyet ilan edildi.",
+     "1 Kasım 1922: Halifelik de saltanatla aynı gün kaldırıldı."
+    ],
+    "wrongStep": 2,
+    "errorType": "kavramsal",
+    "explanation": "Halifelik 3 Mart 1924'te, cumhuriyetin ilanından sonra kaldırılmıştır.",
+    "fixed": "3 Mart 1924: Halifelik kaldırıldı."
+   },
+   "transfer": [
+    {
+     "id": "LI4-x1",
+     "skill": "I43",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Soyadı Kanunu (1934) ile kişilere soyadı verilmesi ve ağa, paşa, hacı gibi lakap ve unvanların kaldırılması hangi ilkeyle doğrudan ilişkilidir?",
+     "hints": [
+      "Ayrıcalık bildiren unvanların kaldırılması"
+     ],
+     "solution": "Toplumda eşitliği sağlamaya yönelik → halkçılık.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Halkçılık",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Devletçilik",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Laiklik",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Cumhuriyetçilik",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Altı ok tablosu",
+     "body": "Altı sütunlu bir tablo çiz: her sütuna bir ilke yaz. İnkılapları ilgili sütuna yerleştir; birden çok sütuna giren inkılapları ok ile bağla."
+    },
+    {
+     "mode": "analoji",
+     "title": "Bir evin temeli ve odaları",
+     "body": "İlkeler evin temeli, inkılaplar odalarıdır. Her oda bir ya da birkaç temel üzerine oturur. Temel olmadan oda ayakta duramaz."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Anahtar kelime yöntemi",
+     "body": "Egemenlik → cumhuriyetçilik. Eşitlik → halkçılık. Din–devlet → laiklik. Millî kültür, dil, tarih → milliyetçilik. Ekonomi, fabrika → devletçilik. Koruma ve sürdürme → inkılapçılık."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Laiklik dinsizlik mi?",
+     "body": "Laiklik, devletin bütün inançlara eşit uzaklıkta durması ve din işlerinin devlet işlerine karışmamasıdır. Herkesin inancını özgürce yaşaması laiklikle güvence altına alınır; bu yüzden 'dinsizlik' değildir."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "I4-1",
+   "skill": "I41",
+   "dims": [
+    "kavram",
+    "gerekce"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki inkılapları oluş sırasına göre diz.",
+   "hints": [
+    "1922 → 1934"
+   ],
+   "solution": "Saltanat (1922) → Cumhuriyet (1923) → Halifelik ve Tevhid-i Tedrisat (1924) → Medeni Kanun (1926) → Harf inkılabı (1928) → Soyadı Kanunu (1934).",
+   "type": "order",
+   "values": [
+    "Saltanatın kaldırılması",
+    "Cumhuriyetin ilanı",
+    "Halifeliğin kaldırılması ve Tevhid-i Tedrisat",
+    "Medeni Kanun",
+    "Harf inkılabı",
+    "Soyadı Kanunu"
+   ],
+   "textual": true,
+   "orderLabel": "Yukarıdan aşağıya: en eskiden en yeniye"
+  },
+  {
+   "id": "I4-2",
+   "skill": "I43",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Türk kadınının milletvekili seçme ve seçilme hakkını kazandığı yıl hangisidir?",
+   "hints": [
+    "Önce belediye (1930), muhtarlık (1933), sonra milletvekilliği"
+   ],
+   "solution": "1934",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "1934",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "1923",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "1930",
+     "errorType": "kavramsal",
+     "feedback": "Belediye seçimlerinde hak."
+    },
+    {
+     "id": "d",
+     "text": "1928",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "I4-3",
+   "skill": "I44",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "1929 Dünya Ekonomik Bunalımı'ndan sonra devletin fabrikalar kurarak ekonomide öncü rol üstlenmesi hangi ilkeyle ilgilidir?",
+   "hints": [
+    "Ekonomi + devlet"
+   ],
+   "solution": "Devletçilik.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Devletçilik",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Laiklik",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Milliyetçilik",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Halkçılık",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "I4-4",
+   "skill": "I42",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Medeni Kanun'un (1926) kabulüyle gerçekleşen değişikliklerden biri hangisidir?",
+   "hints": [
+    "Aile ve medeni haklar"
+   ],
+   "solution": "Medeni Kanun, aile ve kişi hukukunda kadın-erkek eşitliği getirdi.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kadınlara miras, boşanma ve tanıklık gibi konularda erkeklerle eşit haklar tanınması",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kadınlara milletvekili seçilme hakkı verilmesi",
+     "errorType": "kavramsal",
+     "feedback": "1934."
+    },
+    {
+     "id": "c",
+     "text": "Soyadı alınması",
+     "errorType": "kavramsal",
+     "feedback": "1934."
+    },
+    {
+     "id": "d",
+     "text": "Latin harflerinin kabulü",
+     "errorType": "kavramsal",
+     "feedback": "1928."
+    }
+   ]
+  },
+  {
+   "id": "I4-5",
+   "skill": "I44",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 3,
+   "prompt": "'İnkılapçılık' ilkesinin anlamı aşağıdakilerden hangisidir?",
+   "hints": [
+    "İnkılapların sürekliliği"
+   ],
+   "solution": "İnkılapçılık, inkılapları korumayı ve çağdaşlaşmayı sürdürmeyi ifade eder.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yapılan inkılapları korumak ve toplumu çağdaş uygarlık seviyesine ulaştırmak için yenileşmeyi sürdürmek",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Yalnızca geçmişteki gelenekleri korumak",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Ekonomide devletin öncülüğü",
+     "errorType": "kavramsal",
+     "feedback": "Devletçilik."
+    },
+    {
+     "id": "d",
+     "text": "Egemenliğin millete ait olması",
+     "errorType": "kavramsal",
+     "feedback": "Cumhuriyetçilik."
+    }
+   ]
+  },
+  {
+   "id": "I4-6",
+   "skill": "I42",
+   "dims": [
+    "gerekce"
+   ],
+   "difficulty": 3,
+   "prompt": "Şapka Kanunu (1925), tekke ve zaviyelerin kapatılması (1925), uluslararası saat ve takvimin kabulü (1925–1926) gibi düzenlemelerin ortak amacı nedir?",
+   "hints": [
+    "Hepsi günlük hayatla ilgili."
+   ],
+   "solution": "Bu düzenlemeler toplumsal hayatın çağdaşlaşmasını hedefledi.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Toplumsal hayatı çağdaş dünyayla uyumlu hâle getirmek",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Saltanatı yeniden kurmak",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Ekonomiyi devletleştirmek",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Dış politikada ittifak kurmak",
+     "errorType": "kavramsal"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "1 Kasım 1922",
+   "b": "Saltanatın kaldırılması"
+  },
+  {
+   "a": "29 Ekim 1923",
+   "b": "Cumhuriyetin ilanı"
+  },
+  {
+   "a": "3 Mart 1924",
+   "b": "Halifeliğin kaldırılması, Tevhid-i Tedrisat"
+  },
+  {
+   "a": "1926",
+   "b": "Medeni Kanun"
+  },
+  {
+   "a": "1 Kasım 1928",
+   "b": "Harf inkılabı"
+  },
+  {
+   "a": "1934",
+   "b": "Soyadı Kanunu, kadınlara milletvekilliği hakkı"
+  },
+  {
+   "a": "Cumhuriyetçilik",
+   "b": "Millî egemenlik"
+  },
+  {
+   "a": "Halkçılık",
+   "b": "Eşitlik"
+  },
+  {
+   "a": "Laiklik",
+   "b": "Din ve devlet işlerinin ayrılması"
+  },
+  {
+   "a": "Devletçilik",
+   "b": "Ekonomide devletin öncülüğü"
+  },
+  {
+   "a": "Milliyetçilik",
+   "b": "Millî birlik ve kültür"
+  },
+  {
+   "a": "İnkılapçılık",
+   "b": "İnkılapları koruma ve sürdürme"
+  }
+ ]
+}

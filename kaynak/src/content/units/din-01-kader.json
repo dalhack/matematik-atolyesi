@@ -1,0 +1,783 @@
+{
+ "unit": {
+  "id": "kader",
+  "title": "Kader İnancı",
+  "short": "Kader inancı",
+  "code": "DKAB.8.1",
+  "order": 1,
+  "subject": "din"
+ },
+ "skills": [
+  {
+   "id": "D11",
+   "unit": "kader",
+   "title": "Kader ve kaza kavramları",
+   "short": "Kader ve kaza",
+   "kazanim": "DKAB.8.1.1",
+   "kazanimText": "Kader ve kaza kavramlarını açıklar; Allah'ın ilim, irade ve kudret sıfatlarıyla ilişkilendirir.",
+   "requires": [],
+   "whyCards": [
+    "d-kader"
+   ]
+  },
+  {
+   "id": "D12",
+   "unit": "kader",
+   "title": "Evrendeki yasalar",
+   "short": "Evrendeki yasalar",
+   "kazanim": "DKAB.8.1.2",
+   "kazanimText": "Evrendeki fiziksel, biyolojik, toplumsal ve ahlaki yasaları örneklerle açıklar.",
+   "requires": [
+    "D11"
+   ]
+  },
+  {
+   "id": "D13",
+   "unit": "kader",
+   "title": "İnsan iradesi, sorumluluk ve tevekkül",
+   "short": "İrade ve tevekkül",
+   "kazanim": "DKAB.8.1.3",
+   "kazanimText": "İnsanın irade sahibi bir varlık olarak sorumluluğunu ve tevekkül kavramını açıklar.",
+   "requires": [
+    "D11"
+   ],
+   "whyCards": [
+    "d-tevekkul"
+   ]
+  },
+  {
+   "id": "D14",
+   "unit": "kader",
+   "title": "Ecel, rızık, ömür ve Ayete'l-Kürsi",
+   "short": "Ecel, rızık, Ayete'l-Kürsi",
+   "kazanim": "DKAB.8.1.4",
+   "kazanimText": "Kaderle ilgili kavramları (ecel, ömür, rızık) açıklar; Ayete'l-Kürsi'nin anlamını yorumlar.",
+   "requires": [
+    "D11"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "d-kader",
+   "rule": "İslam inancına göre kader, Allah'ın ezelî ilmiyle her şeyi bilmesi ve belirlemesi; kaza ise bu belirlemenin zamanı gelince gerçekleşmesidir. İnsan ise irade sahibidir ve seçimlerinden sorumludur.",
+   "title": "Kader: bilgi ve düzen; irade: insanın seçimi",
+   "need": "Kader kavramının 'her şey önceden yazıldı, benim yapacağım bir şey yok' şeklinde yanlış anlaşılmasını önlemek için.",
+   "logic": "Ders kitabında kader, Allah'ın evreni bir ölçü ve düzen içinde yaratması olarak anlatılır. Evrendeki yasalar (ateşin yakması, suyun 100 °C'de kaynaması, ekilen tohumun yetişmesi) bu düzenin parçasıdır. İnsan bu yasaları bilerek seçim yapar ve seçimlerinin sonucundan sorumlu olur. Allah'ın bilmesi, insanı seçim yapmaya zorlamak anlamına gelmez.",
+   "visual": "Bir öğretmenin öğrencilerini çok iyi tanıdığı için kimin çalışıp kimin çalışmayacağını önceden bilmesini düşün. Öğretmenin bilmesi öğrenciyi çalışmaya ya da tembelliğe zorlamaz; seçim yine öğrencinindir.",
+   "check": "Örnek: Kırmızı ışıkta karşıya geçen kişi bir kazaya uğrarsa bunu 'kaderim' diye açıklamak yanlıştır; kurallara uymama seçimi kişiye aittir.",
+   "when": "Kader, kaza, irade ve sorumlulukla ilgili konularda.",
+   "whenNot": "Kader inancı tembellik ya da sorumluluktan kaçmak için gerekçe olarak kullanılamaz; ders kitabı bu yanlış anlayışı açıkça eleştirir.",
+   "recognize": "'Kader', 'kaza', 'irade', 'sorumluluk', 'evrendeki yasalar', 'tevekkül' ifadeleri.",
+   "misconceptions": [
+    "Kaderin insanı seçimlerinden sorumlu olmaktan kurtardığını sanmak.",
+    "Kader ile kazayı aynı anlamda kullanmak.",
+    "Kadere inanmanın çalışmayı gereksiz kıldığını düşünmek."
+   ]
+  },
+  {
+   "id": "d-tevekkul",
+   "rule": "Tevekkül, bir iş için gereken bütün çabayı gösterdikten sonra sonucu Allah'a bırakmaktır; çaba göstermeden beklemek tevekkül değildir.",
+   "title": "Tevekkül: önce çaba, sonra güven",
+   "need": "Tevekkül kavramını doğru anlamak ve 'çalışmadan beklemek' ile karıştırmamak için.",
+   "logic": "Tevekkülün ön koşulu çalışmaktır. Bir öğrenci sınava düzenli hazırlanır, sonra sonucu kaygıyla değil güvenle bekler. Hz. Muhammed'in devesini bağlamadan 'Allah'a tevekkül ettim' diyen kişiye 'Önce deveni bağla, sonra tevekkül et' dediği rivayet edilir; bu, çaba ile tevekkülün birlikte olduğunu gösterir.",
+   "visual": "Bir çiftçi toprağı sürer, tohumu eker, sular; yağmuru ve hasadı ise bekler. Toprağı sürmeden hasat beklemek tevekkül değil, tembelliktir.",
+   "check": "Sınavdan önce düzenli çalışan bir öğrencinin 'Elimden geleni yaptım, gerisi için kaygılanmıyorum' demesi tevekküle bir örnektir.",
+   "when": "Gayret gösterilen her türlü işte.",
+   "whenNot": "Hiç çalışmadan 'nasılsa olacaksa olur' demek tevekkül değildir; ders kitabında buna karşı çıkılır.",
+   "recognize": "'Tevekkül', 'çaba', 'deveni bağla' ifadeleri; çalışma–bekleme ilişkisini anlatan senaryolar.",
+   "misconceptions": [
+    "Tevekkülü hiçbir şey yapmadan beklemek sanmak.",
+    "Tevekkül eden kişinin plan yapmaması gerektiğini düşünmek.",
+    "Tevekkülü yalnızca zor durumlarda geçerli sanmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LDK1",
+   "skill": "D13",
+   "title": "İrade, sorumluluk ve tevekkül",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Bir arkadaşın 'Sınavda ne olacaksa o olur, çalışmama gerek yok' diyor. Bu düşünce kader ve tevekkül kavramlarıyla uyuşuyor mu?",
+    "binicilik": "Bir binici yarış öncesi atını aylarca çalıştırır, sonra yarışa güvenle çıkar. Bu davranış hangi kavramı örneklendirir?"
+   },
+   "recall": [
+    {
+     "id": "LDK1-r1",
+     "skill": "D11",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Allah'ın ezelî ilmiyle her şeyi bilmesi ve belirlemesine ne ad verilir?",
+     "hints": [
+      "Bilme ve belirleme"
+     ],
+     "solution": "Kader.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kader",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Kaza",
+       "errorType": "kavramsal",
+       "feedback": "Kaza, belirlenenin zamanı gelince gerçekleşmesidir."
+      },
+      {
+       "id": "c",
+       "text": "Tevekkül",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Rızık",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "d-tevekkul",
+    "summary": "İnsan irade sahibidir; seçimlerinden sorumludur. Tevekkül, gereken bütün çabayı gösterdikten sonra sonucu Allah'a bırakmaktır."
+   },
+   "worked": {
+    "problem": "'Önce deveni bağla, sonra tevekkül et.' sözü tevekkül hakkında ne anlatır?",
+    "steps": [
+     {
+      "do": "Deveyi bağlamak: insanın yapabileceği önlem ve çaba.",
+      "why": "Önce insanın üzerine düşeni yapması."
+     },
+     {
+      "do": "Tevekkül: çabadan sonra sonucu Allah'a bırakmak.",
+      "why": "Sıralama önemlidir: önce çaba."
+     },
+     {
+      "do": "Çaba göstermeden beklemek tevekkül sayılmaz.",
+      "why": "Sözün vurguladığı nokta."
+     },
+     {
+      "do": "Sonuç: Tevekkül çalışmayla birlikte olan bir güven duygusudur.",
+      "why": "Kavramın özü."
+     }
+    ],
+    "check": "Kontrol: Sınava hiç çalışmayıp 'tevekkül ettim' diyen birinin durumu bu sözle uyuşmaz."
+   },
+   "firstStep": [
+    {
+     "id": "LDK1-f1",
+     "skill": "D13",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir senaryoda bir kişinin davranışı anlatılıyor ve 'Bu davranış hangi kavramla ilişkilidir?' soruluyor. <b>İlk adım?</b>",
+     "hints": [
+      "Süreç önemli"
+     ],
+     "solution": "Çaba → bekleyiş → kavram.",
+     "type": "firststep",
+     "given": [
+      "Senaryo",
+      "Kavram seçenekleri"
+     ],
+     "asked": "İlişkili kavram",
+     "concept": "Davranışın aşamalarını ayırmak",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kişinin önce çaba gösterip göstermediğini, sonra nasıl beklediğini belirlemek",
+       "correct": true,
+       "feedback": "Evet; tevekkül ile tembelliği ayıran budur."
+      },
+      {
+       "id": "b",
+       "text": "Seçeneklerdeki en bilinen kavramı seçmek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "Senaryodaki kişinin adına bakmak",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "Yalnızca sonucu dikkate almak",
+       "errorType": "eksik"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LDK1-i1",
+     "skill": "D13",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Tevekkül nedir?",
+     "hints": [
+      "Önce çaba"
+     ],
+     "solution": "Tevekkül çaba + güvendir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Gereken çabayı gösterdikten sonra sonucu Allah'a bırakmak",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Hiç çalışmadan sonucu beklemek",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Bir işi yarım bırakmak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Başkalarından yardım beklemek",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LDK1-i2",
+     "skill": "D12",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Suyun deniz seviyesinde 100 °C'de kaynaması evrendeki hangi tür yasaya örnektir?",
+     "hints": [
+      "Madde ve enerji"
+     ],
+     "solution": "Fiziksel yasa.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Fiziksel yasa",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Toplumsal yasa",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Ahlaki yasa",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Biyolojik yasa",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LDK1-i3",
+     "skill": "D12",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "'Adaletin olmadığı toplumlar zamanla dağılır.' ifadesi evrendeki hangi yasayla ilgilidir?",
+     "hints": [
+      "Toplumların yükselişi ve çöküşü"
+     ],
+     "solution": "Toplumsal yasalar toplumların yaşayışını düzenler.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Toplumsal yasa",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Fiziksel yasa",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Biyolojik yasa",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Kimyasal yasa",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LDK1-i4",
+     "skill": "D13",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdakilerden hangisi kader inancının <b>yanlış</b> anlaşılmasına örnektir?",
+     "hints": [
+      "Sorumluluktan kaçmak"
+     ],
+     "solution": "Kendi seçiminin sonucunu kadere yüklemek yanlış bir anlayıştır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Ödevini yapmayan bir öğrencinin 'Kaderimde düşük not almak varmış' demesi",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Sınava çalıştıktan sonra sonucu güvenle beklemek",
+       "errorType": "kavramsal",
+       "feedback": "Bu tevekküldür."
+      },
+      {
+       "id": "c",
+       "text": "Trafik kurallarına uyarak dikkatli araç kullanmak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Hastalanınca doktora gitmek",
+       "errorType": "kavramsal",
+       "feedback": "Bu, yasalara uygun önlemdir."
+      }
+     ]
+    },
+    {
+     "id": "LDK1-i5",
+     "skill": "D14",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Ders kitabında 'rızık' kavramı yalnızca yiyecek ve içecek olarak değil, sağlık, bilgi, yetenek gibi yararlanılan her şey olarak açıklanır. Buna göre aşağıdakilerden hangisi rızkın kapsamına <b>girer</b>?",
+     "hints": [
+      "Rızık: yararlanılan her şey"
+     ],
+     "solution": "Rızık, insanın yararlandığı maddi ve manevi her şeyi kapsar; yetenek de bunlardandır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bir öğrencinin matematik yeteneği",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Yalnızca evdeki yiyecekler",
+       "errorType": "eksik",
+       "feedback": "Rızık bundan daha geniştir."
+      },
+      {
+       "id": "c",
+       "text": "Yalnızca para",
+       "errorType": "eksik"
+      },
+      {
+       "id": "d",
+       "text": "Yalnızca ekmek",
+       "errorType": "eksik"
+      }
+     ]
+    },
+    {
+     "id": "LDK1-i6",
+     "skill": "D13",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir öğrenci sınav öncesi düzenli çalışıyor, uykusuna ve beslenmesine dikkat ediyor, sınav günü de 'Üzerime düşeni yaptım' diyerek sakin kalıyor. Bu öğrencinin tutumu aşağıdaki kavramların hangisiyle <b>en çok</b> ilişkilidir?",
+     "hints": [
+      "Çaba + sonucu güvenle beklemek"
+     ],
+     "solution": "Önce çaba gösterip sonra sonucu güvenle beklemek tevekküldür.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tevekkül",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Kaza",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Ecel",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Fitre",
+       "errorType": "kavramsal",
+       "feedback": "Zekât ünitesinin konusu."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LDK1-d1",
+    "skill": "D13",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin tevekkül ile ilgili açıklaması. Hata hangi satırda?",
+    "hints": [
+     "Tevekkülün ön koşulu nedir?"
+    ],
+    "solution": "2. satır.",
+    "type": "detective",
+    "steps": [
+     "Tevekkül, Allah'a güvenmek demektir.",
+     "Bu yüzden tevekkül eden kişinin çalışmasına gerek yoktur.",
+     "Sonuç ne olursa olsun kişi bunu kabul eder."
+    ],
+    "wrongStep": 1,
+    "errorType": "kavramsal",
+    "explanation": "Tevekkülün ön koşulu çalışmaktır; çaba göstermeden beklemek tevekkül değildir.",
+    "fixed": "Tevekkül eden kişi önce gereken bütün çabayı gösterir."
+   },
+   "transfer": [
+    {
+     "id": "LDK1-x1",
+     "skill": "D12",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir çiftçinin tohum ekip düzenli sulaması ve gübrelemesi sonucunda verimli bir hasat alması, evrendeki hangi yasaların varlığını gösterir?",
+     "hints": [
+      "Canlıların büyüme ve gelişmesi"
+     ],
+     "solution": "Bitkilerin büyümesi biyolojik yasalarla ilgilidir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Biyolojik yasalar",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Toplumsal yasalar",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Ahlaki yasalar",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Fiziksel yasalar",
+       "errorType": "kavramsal",
+       "feedback": "Isı, ışık da etkiler ama burada canlının büyümesi öne çıkıyor."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Çiftçi örneği",
+     "body": "Bir tarla çiz: toprağı sürmek, tohum ekmek, sulamak insanın çabasıdır; yağmur, güneş ve büyüme ise evrendeki yasalardır. Tevekkül, çiftçinin çabasını yaptıktan sonra hasadı güvenle beklemesidir."
+    },
+    {
+     "mode": "analoji",
+     "title": "Öğretmenin bilmesi",
+     "body": "Öğrencilerini iyi tanıyan bir öğretmen kimin çalışacağını tahmin edebilir; ama bu bilgi öğrenciyi zorlamaz. Seçim öğrencinindir. Kader ve irade ilişkisi ders kitabında buna benzer bir örnekle açıklanır."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Üç kavram",
+     "body": "İrade → seçme gücü. Sorumluluk → seçimin sonucunu üstlenmek. Tevekkül → çabadan sonra sonucu Allah'a bırakmak."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Kader bahane olabilir mi?",
+     "body": "Ödevini yapmayan öğrenci 'kaderim' derse, kendi seçiminin sorumluluğunu başkasına yüklemiş olur. Ders kitabına göre kader inancı sorumluluktan kaçmanın gerekçesi olamaz."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "D1-1",
+   "skill": "D11",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Allah'ın kaderde belirlediği bir şeyin zamanı gelince gerçekleşmesine ne ad verilir?",
+   "hints": [
+    "Gerçekleşme"
+   ],
+   "solution": "Kaza.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kaza",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kader",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Tevekkül",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Ecel",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "D1-2",
+   "skill": "D14",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Ayete'l-Kürsi Kur'an-ı Kerim'in hangi suresinde yer alır?",
+   "hints": [
+    "Kur'an'ın en uzun suresi"
+   ],
+   "solution": "Ayete'l-Kürsi, Bakara suresinin 255. ayetidir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bakara suresi",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Fatiha suresi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Yasin suresi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "İhlas suresi",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "D1-3",
+   "skill": "D14",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Ayete'l-Kürsi'de Allah'ın hangi özelliği vurgulanır?",
+   "hints": [
+    "Kürsî: egemenlik"
+   ],
+   "solution": "Ayette Allah'ın ilmi, kudreti ve egemenliği anlatılır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Her şeyi bilen, her şeye gücü yeten, uyuklamayan ve uyumayan, kâinatın yegâne hâkimi olduğu",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "İnsanlara benzediği",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Yalnızca bir kavme ait olduğu",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Yorulduğu ve dinlendiği",
+     "errorType": "kavramsal",
+     "feedback": "Ayette bunun tersi vurgulanır."
+    }
+   ]
+  },
+  {
+   "id": "D1-4",
+   "skill": "D12",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Doğru sözlü olanın güven kazanması, yalan söyleyenin ise güvenini kaybetmesi evrendeki hangi yasaya örnektir?",
+   "hints": [
+    "İyilik–kötülük"
+   ],
+   "solution": "Ahlaki yasalar davranışların sonuçlarıyla ilgilidir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ahlaki yasa",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Fiziksel yasa",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Biyolojik yasa",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Kimyasal yasa",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "D1-5",
+   "skill": "D14",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Her canlının hayatının sona ereceği vakte ne ad verilir?",
+   "hints": [
+    "Ömrün sonu"
+   ],
+   "solution": "Ecel.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ecel",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Rızık",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Kaza",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Tevekkül",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "D1-6",
+   "skill": "D13",
+   "dims": [
+    "gerekce"
+   ],
+   "difficulty": 3,
+   "prompt": "Aşağıdakilerden hangisi insanın irade sahibi bir varlık olduğunu <b>en iyi</b> gösterir?",
+   "hints": [
+    "Seçme gücü"
+   ],
+   "solution": "İrade, seçme ve karar verme gücüdür.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "İnsanın doğru ile yanlış arasında seçim yapabilmesi ve seçimlerinden sorumlu tutulması",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "İnsanın nefes alması",
+     "errorType": "kavramsal",
+     "feedback": "Bu isteğe bağlı olmayan biyolojik bir olaydır."
+    },
+    {
+     "id": "c",
+     "text": "Kalbin kendiliğinden çalışması",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Dünya'nın Güneş etrafında dönmesi",
+     "errorType": "kavramsal"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Kader",
+   "b": "Allah'ın her şeyi bilmesi ve belirlemesi"
+  },
+  {
+   "a": "Kaza",
+   "b": "Belirlenenin zamanı gelince gerçekleşmesi"
+  },
+  {
+   "a": "Tevekkül",
+   "b": "Çabadan sonra sonucu Allah'a bırakmak"
+  },
+  {
+   "a": "İrade",
+   "b": "Seçme ve karar verme gücü"
+  },
+  {
+   "a": "Ecel",
+   "b": "Ömrün sona erdiği vakit"
+  },
+  {
+   "a": "Rızık",
+   "b": "Yararlanılan maddi ve manevi her şey"
+  },
+  {
+   "a": "Ayete'l-Kürsi",
+   "b": "Bakara suresi 255. ayet"
+  },
+  {
+   "a": "Fiziksel yasa",
+   "b": "Suyun 100 °C'de kaynaması"
+  },
+  {
+   "a": "Toplumsal yasa",
+   "b": "Adaletsiz toplumların dağılması"
+  }
+ ]
+}

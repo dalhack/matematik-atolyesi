@@ -1,4 +1,28 @@
-# Ela'nın Matematik Atölyesi (v0.2) — 8. sınıf LGS matematiği
+# Ela'nın Matematik Atölyesi — v0.4 (LGS'nin 6 dersi)
+
+Yayın: https://matematik.korhanturgut.com
+
+## İçerik
+| Ders | Ünite | Beceri | Soru | Mikro ders | Neden kartı |
+|---|---|---|---|---|---|
+| Türkçe | 7 | 29 | 112 | 7 | 12 |
+| Matematik | 12 | 54 | 331 | 15 | 21 |
+| Fen Bilimleri | 7 | 33 | 132 | 8 | 14 |
+| İnkılap Tarihi | 5 | 18 | 79 | 5 | 10 |
+| Din Kültürü | 4 | 15 | 61 | 4 | 6 |
+| İngilizce | 5 | 20 | 75 | 5 | 10 |
+
+Toplam 790 soru, 287 kavram çifti. 2027 LGS, 2026–2027'de 8. sınıfta uygulanan öğretim programlarından sorulacağı için içerik bu programlara göre hazırlandı (Maarif Modeli 8. sınıfa henüz geçmedi).
+
+## Yeni (v0.4)
+- Ana sayfada 6 ders, her ders için keşif turu, konu haritası, dersler, LGS tarzı sorular.
+- Günün karışığı (araya serpiştirilmiş tekrar), Mini LGS denemesi (4-4-4-2-2-2, isteğe bağlı ileri sayan süre).
+- Kavram eşleştirme oyunu, Neden kartı koleksiyonu.
+- Yazılı cevap (İngilizce), metin sıralama (tarih kronolojisi), seçenekler her soruda karıştırılır.
+- Yapay zekâ: tüm dersler için fotoğraftan çözüm (sözel derslerde 4 seçenekli ikiz sorular), öğretmen, farklı anlatım ve konu hikâyesi.
+
+Kaynak üreteçler: `tools/content-gen/` (fen/, tr/, ink/, din/, eng/).
+
 
 Ela için kişiselleştirilmiş, kavram odaklı bir matematik öğrenme uygulaması. **8. sınıf programının 12 konusunun tamamı** (M.8.1–M.8.5): her konuda en az bir A–K mikro ders, "Neden?" kartları, alıştırmalar ve LGS düzeyinde sorular. Ayrıca **Hata defteri**: sınavda çözülemeyen sorulardan kişisel çözüm, ikiz soru ve özel anlatım (bkz. `docs/06-hata-defteri.md`).
 Ezber yerine "neden?" sorusunu merkeze alır; ilk adımı bulma, hata dedektifliği, aşamalı ipucu, uyarlanabilir zorluk ve aralıklı tekrar içerir.

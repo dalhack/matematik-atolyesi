@@ -1,4 +1,4 @@
-import type { NotebookEntry, ErrorType, InputItem } from '../content/types';
+import type { NotebookEntry, ErrorType, InputItem, MCItem, Item } from '../content/types';
 import { skills, skillById } from '../content';
 import { parse, nfEq } from '../math/radical';
 import { checkAlg } from '../math/algebra';
@@ -16,7 +16,12 @@ export function safeAi(s: unknown): string {
 /** Bir ikiz sorunun cevabını uygulamanın kendi matematik motoruyla bağımsız olarak doğrular. */
 export function verifyTwin(t: any): boolean {
   try {
-    if (!t || typeof t.prompt !== 'string' || t.prompt.length < 8 || typeof t.answer !== 'string' || !t.answer.trim()) return false;
+    if (!t || typeof t.prompt !== 'string' || t.prompt.length < 8) return false;
+    if (t.answerKind === 'mc') {
+      const o = Array.isArray(t.options) ? t.options.map((x: any) => String(x ?? '').trim()) : [];
+      return o.length >= 3 && o.length <= 5 && o.every(Boolean) && new Set(o).size === o.length && Number.isInteger(t.correct) && t.correct >= 0 && t.correct < o.length;
+    }
+    if (typeof t.answer !== 'string' || !t.answer.trim()) return false;
     if (t.answerKind === 'alg') { const r = checkAlg(t.answer, t.answer); return r.ok; }
     const ans = parse(t.answer);
     const qc = Array.isArray(t.qc) ? t.qc : [];
@@ -39,9 +44,14 @@ export function resultToEntry(submissionId: string, source: string, r: any): { e
   const skill = typeof r.skill === 'string' && skills.some((s) => s.id === r.skill) ? r.skill : skills[0].id;
   const raw = Array.isArray(r.twins) ? r.twins : [];
   const ok = raw.filter(verifyTwin);
-  const twins: InputItem[] = ok.map((t: any, i: number) => {
+  const twins: Item[] = ok.map((t: any, i: number) => {
     const hints = (Array.isArray(t.hints) ? t.hints : []).map(safeAi).filter(Boolean).slice(0, 4);
     while (hints.length < 2) hints.push(hints.length ? 'Soruda verilenleri ve isteneni ayrı ayrı yaz; aralarındaki köprü hangi kural?' : 'Bu soru, defterdeki ana soruyla aynı mantıkta. Akılda kalacak fikri hatırla.');
+    if (t.answerKind === 'mc') return {
+      id: `${id}-t${i + 1}`, type: 'mc', skill, dims: ['transfer', 'kavram'], difficulty: 2, prompt: safeAi(t.prompt), hints,
+      solution: safeAi(t.solution || 'Ana sorudaki çözümü izle.'),
+      options: t.options.map((x: any, k: number) => ({ id: 'abcde'[k], text: safeAi(String(x)), ...(k === t.correct ? { correct: true } : {}) })),
+    } as MCItem;
     return {
       id: `${id}-t${i + 1}`, type: 'input', skill, dims: ['transfer', 'islem'], difficulty: 2,
       prompt: safeAi(t.prompt), hints, solution: safeAi(t.solution || 'Çözüm adımları için ana sorudaki çözümü izle.'),

@@ -1,0 +1,815 @@
+{
+ "unit": {
+  "id": "fiilimsi",
+  "title": "Fiilimsiler",
+  "short": "Fiilimsiler",
+  "code": "T.8.4",
+  "order": 3,
+  "subject": "turkce"
+ },
+ "skills": [
+  {
+   "id": "T31",
+   "unit": "fiilimsi",
+   "title": "Fiilimsi nedir?",
+   "short": "Fiilimsi kavramı",
+   "kazanim": "T.8.4.1",
+   "kazanimText": "Fiilimsilerin cümledeki işlevlerini kavrar; fiilimsiyi çekimli fiilden ayırır.",
+   "requires": [],
+   "whyCards": [
+    "t-fiilimsi"
+   ]
+  },
+  {
+   "id": "T32",
+   "unit": "fiilimsi",
+   "title": "İsim-fiiller (-ma, -ış, -mak)",
+   "short": "İsim-fiil",
+   "kazanim": "T.8.4.1",
+   "kazanimText": "İsim-fiil eklerini tanır ve cümlede isim görevinde kullanıldığını fark eder.",
+   "requires": [
+    "T31"
+   ]
+  },
+  {
+   "id": "T33",
+   "unit": "fiilimsi",
+   "title": "Sıfat-fiiller (-an, -ası, -mez, -ar, -dik, -ecek, -miş)",
+   "short": "Sıfat-fiil",
+   "kazanim": "T.8.4.1",
+   "kazanimText": "Sıfat-fiil eklerini tanır; sıfat-fiilin bir ismi nitelediğini fark eder.",
+   "requires": [
+    "T31"
+   ]
+  },
+  {
+   "id": "T34",
+   "unit": "fiilimsi",
+   "title": "Zarf-fiiller (-ip, -arak, -ınca, -ken, -madan, -dıkça…)",
+   "short": "Zarf-fiil",
+   "kazanim": "T.8.4.1",
+   "kazanimText": "Zarf-fiil eklerini tanır; zarf-fiilin yükleme zaman, durum anlamı kattığını fark eder.",
+   "requires": [
+    "T31"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "t-fiilimsi",
+   "rule": "Fiilimsi, fiil kök ya da gövdesine getirilen eklerle oluşan; cümlede isim, sıfat ya da zarf görevinde kullanılan ve çoğunlukla yüklem olmayan sözcüklerdir.",
+   "title": "Fiilimsi: fiilden doğup başka göreve geçen sözcük",
+   "need": "Uzun cümleleri doğru çözümlemek, cümlenin ögelerini ve türünü bulmak, LGS'de sık çıkan fiilimsi sorularını çözmek için.",
+   "logic": "Fiilimsiler fiilin anlamını (bir hareket, oluş) korur ama aldığı ek onu başka bir sözcük türüne çevirir. 'Okumak' bir eylem anlamı taşır ama cümlede bir isim gibi kullanılır: 'Okumak beni dinlendirir.' Çekimli fiil kip ve kişi eki alır (okudum, okuyacaksın); fiilimsi almaz.",
+   "visual": "Fiilimsiyi kıyafet değiştiren bir oyuncu gibi düşün: aynı oyuncu (fiil) bir sahnede isim, başka sahnede sıfat, bir başkasında zarf kostümü giyer. Kostümü ek belirler.",
+   "check": "Gel- fiili: gelmek (isim-fiil: 'Gelmek istiyorum'), gelen (sıfat-fiil: 'gelen misafir'), gelince (zarf-fiil: 'Gelince haber ver').",
+   "when": "Fiil kök ya da gövdesine fiilimsi eki geldiğinde.",
+   "whenNot": "Kalıcı isim olmuş sözcükler fiilimsi sayılmaz: 'dondurma, çakmak, yemek (aş anlamında), dolma' gibi. Ayrıca çekimli fiillerdeki -mış, -acak gibi ekler fiilimsi değil, kip ekidir ('Gelmiş.' 'Gelecek.').",
+   "recognize": "'Hangisinde fiilimsi yoktur?', 'sıfat-fiil', 'zarf-fiil', 'isim-fiil' ifadeleri.",
+   "misconceptions": [
+    "Kalıcı isimleri (dondurma, kazak) fiilimsi sanmak.",
+    "Çekimli fiildeki -mış/-ecek eklerini sıfat-fiil saymak.",
+    "İsimden türemiş sözcüklerde de fiilimsi aramak (fiilimsi yalnızca fiilden türer)."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LT3",
+   "skill": "T33",
+   "title": "Fiilimsiyi kostümünden tanı",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "'Koşan çocuk', 'koşmak', 'koşarak'... Hepsinde 'koş-' var ama hiçbiri cümlenin yüklemi değil. Ne iş yapıyorlar?",
+    "paten": "'Buzda kayan sporcu', 'kaymayı öğrenmek', 'kayarak gelmek' — 'kay-' fiili üç farklı rolde. Hangi rol hangisi?",
+    "binicilik": "'Dörtnala koşan at', 'ata binmek', 'atı görünce'… Fiiller kılık değiştirmiş! Nasıl yakalarsın?"
+   },
+   "recall": [
+    {
+     "id": "LT3-r1",
+     "skill": "T31",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdakilerden hangisi çekimli bir fiildir?",
+     "hints": [
+      "Kip ve kişi eki var mı?"
+     ],
+     "solution": "'Geldiler' → -di (kip), -ler (kişi): çekimli fiil.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "geldiler",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "gelen",
+       "errorType": "kavramsal",
+       "feedback": "Sıfat-fiil."
+      },
+      {
+       "id": "c",
+       "text": "gelince",
+       "errorType": "kavramsal",
+       "feedback": "Zarf-fiil."
+      },
+      {
+       "id": "d",
+       "text": "gelmek",
+       "errorType": "kavramsal",
+       "feedback": "İsim-fiil."
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "t-fiilimsi",
+    "summary": "Fiilimsi = fiil kök/gövdesi + fiilimsi eki. İsim-fiil (-ma, -ış, -mak) isim gibi; sıfat-fiil (-an, -ası, -mez, -ar, -dik, -ecek, -miş) bir ismi niteler; zarf-fiil (-ip, -arak, -ınca, -ken, -madan, -dıkça, -alı…) yükleme zaman ya da durum katar."
+   },
+   "worked": {
+    "problem": "'Bahçede oynayan çocuklar, akşam olunca eve döndüler.' cümlesindeki fiilimsileri bulalım.",
+    "steps": [
+     {
+      "do": "Yüklem: döndüler (çekimli fiil).",
+      "why": "Önce çekimli fiili ayır; o fiilimsi değildir."
+     },
+     {
+      "do": "'oynayan': oyna- + -yan → 'çocuklar'ı niteliyor → sıfat-fiil.",
+      "why": "Kim olan çocuklar? Oynayan çocuklar."
+     },
+     {
+      "do": "'olunca': ol- + -unca → dönme eyleminin zamanını bildiriyor → zarf-fiil.",
+      "why": "Ne zaman döndüler? Akşam olunca."
+     },
+     {
+      "do": "Cümlede iki fiilimsi var: oynayan (sıfat-fiil), olunca (zarf-fiil).",
+      "why": "Ekler ve görevler eşleşiyor."
+     }
+    ],
+    "check": "Kontrol: 'çocuklar', 'bahçede', 'eve' fiilden türemediği için fiilimsi değildir."
+   },
+   "firstStep": [
+    {
+     "id": "LT3-f1",
+     "skill": "T31",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "'Aşağıdakilerin hangisinde zarf-fiil kullanılmamıştır?' <b>İlk adım?</b>",
+     "hints": [
+      "Ekleri hatırla, görevi kontrol et."
+     ],
+     "solution": "Ek listesi → her cümlede ara → görevi doğrula.",
+     "type": "firststep",
+     "given": [
+      "Dört cümle"
+     ],
+     "asked": "Zarf-fiil olmayan cümle",
+     "concept": "Zarf-fiil eklerini hatırlamak",
+     "options": [
+      {
+       "id": "a",
+       "text": "Zarf-fiil eklerini (-ıp, -arak, -ınca, -ken, -madan, -dıkça, -alı) hatırlayıp her cümlede aramak",
+       "correct": true,
+       "feedback": "Evet; ardından bulunan sözcüğün görevi kontrol edilir."
+      },
+      {
+       "id": "b",
+       "text": "İçinde -an eki olan cümleyi seçmek",
+       "errorType": "kuralYanlis",
+       "feedback": "-an sıfat-fiil ekidir; zarf-fiil sorusunda yanıltır."
+      },
+      {
+       "id": "c",
+       "text": "Yüklemi olmayan cümleyi aramak",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "En kısa cümleyi seçmek",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LT3-i1",
+     "skill": "T32",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdaki cümlelerin hangisinde <b>isim-fiil</b> vardır?",
+     "hints": [
+      "-ma, -ış, -mak"
+     ],
+     "solution": "'Okumak' → isim-fiil.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kitap okumak beni dinlendirir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Okuyan öğrenciler sessizdi.",
+       "errorType": "kavramsal",
+       "feedback": "Sıfat-fiil."
+      },
+      {
+       "id": "c",
+       "text": "Okuyunca uykum geldi.",
+       "errorType": "kavramsal",
+       "feedback": "Zarf-fiil."
+      },
+      {
+       "id": "d",
+       "text": "Kitabı dün okudum.",
+       "errorType": "kavramsal",
+       "feedback": "Çekimli fiil."
+      }
+     ]
+    },
+    {
+     "id": "LT3-i2",
+     "skill": "T34",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdaki cümlelerin hangisinde <b>zarf-fiil</b> vardır?",
+     "hints": [
+      "Ne zaman? Nasıl?"
+     ],
+     "solution": "'Gelince' → zaman bildiren zarf-fiil.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Eve gelince annesine sarıldı.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Eve gelmek istiyordu.",
+       "errorType": "kavramsal",
+       "feedback": "İsim-fiil."
+      },
+      {
+       "id": "c",
+       "text": "Eve gelen misafirler çok mutluydu.",
+       "errorType": "kavramsal",
+       "feedback": "Sıfat-fiil."
+      },
+      {
+       "id": "d",
+       "text": "Eve erken geldi.",
+       "errorType": "kavramsal",
+       "feedback": "Çekimli fiil."
+      }
+     ]
+    },
+    {
+     "id": "LT3-i3",
+     "skill": "T33",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "'Yarın gidilecek yeri henüz bilmiyoruz.' cümlesindeki fiilimsinin türü nedir?",
+     "hints": [
+      "Hangi yer? → gidilecek yer"
+     ],
+     "solution": "'gidilecek' → 'yer' ismini nitelediği için sıfat-fiil.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Sıfat-fiil",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "İsim-fiil",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Zarf-fiil",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Çekimli fiil",
+       "errorType": "kavramsal",
+       "feedback": "'gidilecek' kişi eki almamış ve 'yer'i niteliyor."
+      }
+     ]
+    },
+    {
+     "id": "LT3-i4",
+     "skill": "T31",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdaki cümlelerin hangisinde <b>fiilimsi yoktur</b>?",
+     "hints": [
+      "'Dondurma' kalıcı isimdir ama 'yerken' fiilimsidir."
+     ],
+     "solution": "İlk cümlede fiilden türeyen ve fiilimsi eki alan sözcük yok.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Annem bize sıcak bir çorba yaptı.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Kardeşim dondurma yerken çok mutluydu.",
+       "errorType": "kavramsal",
+       "feedback": "'yerken' zarf-fiil."
+      },
+      {
+       "id": "c",
+       "text": "Bu, okunası bir kitap.",
+       "errorType": "kavramsal",
+       "feedback": "'okunası' sıfat-fiil."
+      },
+      {
+       "id": "d",
+       "text": "Yüzmeyi yazın öğrendim.",
+       "errorType": "kavramsal",
+       "feedback": "'yüzme' isim-fiil."
+      }
+     ]
+    },
+    {
+     "id": "LT3-i5",
+     "skill": "T31",
+     "dims": [
+      "kavram",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük kalıcı isim olduğu için <b>fiilimsi değildir</b>?",
+     "hints": [
+      "'Kazak' bir fiilden mi türemiş, kalıcı bir eşya adı mı?"
+     ],
+     "solution": "'Kazak' (giysi) kalıcı bir isimdir; fiilimsi sayılmaz.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Soğuk havalarda yün <u>kazak</u> giyerim.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Bu soruyu <u>çözmek</u> sandığımdan kolaymış.",
+       "errorType": "kavramsal",
+       "feedback": "İsim-fiil."
+      },
+      {
+       "id": "c",
+       "text": "<u>Gülerek</u> yanıma geldi.",
+       "errorType": "kavramsal",
+       "feedback": "Zarf-fiil."
+      },
+      {
+       "id": "d",
+       "text": "<u>Çalışan</u> kazanır.",
+       "errorType": "kavramsal",
+       "feedback": "Sıfat-fiil (adlaşmış)."
+      }
+     ]
+    },
+    {
+     "id": "LT3-i6",
+     "skill": "T34",
+     "dims": [
+      "islem",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "'Ders çalışırken müzik dinlemek, bazı öğrencilerin dikkatini dağıtabilir.' cümlesinde kaç fiilimsi vardır ve türleri nelerdir?",
+     "hints": [
+      "Önce yüklemi bul ve ayır.",
+      "-ken hangi tür ek?"
+     ],
+     "solution": "Yüklem 'dağıtabilir'. Fiilimsiler: çalış-ırken (zarf-fiil), dinle-mek (isim-fiil).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "İki fiilimsi: çalışırken (zarf-fiil), dinlemek (isim-fiil)",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Bir fiilimsi: dinlemek (isim-fiil)",
+       "errorType": "eksik",
+       "feedback": "'çalışırken' de fiilimsidir."
+      },
+      {
+       "id": "c",
+       "text": "Üç fiilimsi: çalışırken, dinlemek, dağıtabilir",
+       "errorType": "kavramsal",
+       "feedback": "'dağıtabilir' çekimli fiil (yüklem)."
+      },
+      {
+       "id": "d",
+       "text": "İki fiilimsi: çalışırken (sıfat-fiil), dinlemek (isim-fiil)",
+       "errorType": "kuralYanlis",
+       "feedback": "-ken zarf-fiil ekidir."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LT3-d1",
+    "skill": "T33",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin 'Kardeşim çok yorulmuş.' cümlesi için çözümü. Hata nerede?",
+    "hints": [
+     "Sözcük cümlenin yüklemi mi, bir ismi mi niteliyor?"
+    ],
+    "solution": "3. satır (ve 2. satırdaki genelleme).",
+    "type": "detective",
+    "steps": [
+     "'yorulmuş' sözcüğünde yorul- fiiline -muş eki gelmiş.",
+     "-mış eki sıfat-fiil ekidir.",
+     "Bu yüzden cümlede bir sıfat-fiil vardır."
+    ],
+    "wrongStep": 2,
+    "errorType": "kuralYanlis",
+    "explanation": "Bu cümlede 'yorulmuş' yüklemdir ve -muş burada kip (duyulan geçmiş zaman) ekidir. -mış ancak bir ismi nitelediğinde sıfat-fiil olur: 'yorulmuş çocuk'.",
+    "fixed": "'yorulmuş' çekimli fiil; cümlede fiilimsi yoktur."
+   },
+   "transfer": [
+    {
+     "id": "LT3-x1",
+     "skill": "T33",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir öğrenci 'Sınıfa ___ öğretmen, herkesi tek tek selamladı.' cümlesindeki boşluğa bir <b>sıfat-fiil</b> getirmek istiyor. Hangisi uygundur?",
+     "hints": [
+      "Hangi öğretmen?"
+     ],
+     "solution": "'giren öğretmen' → sıfat-fiil öğretmeni niteliyor.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "giren",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "girince",
+       "errorType": "kavramsal",
+       "feedback": "Zarf-fiil; 'öğretmen'i nitelemez."
+      },
+      {
+       "id": "c",
+       "text": "girmek",
+       "errorType": "kavramsal",
+       "feedback": "İsim-fiil."
+      },
+      {
+       "id": "d",
+       "text": "girdi",
+       "errorType": "kavramsal",
+       "feedback": "Çekimli fiil."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Renk kodu",
+     "body": "Bir cümle okurken isim-fiillerin altını maviyle, sıfat-fiillerin altını yeşille, zarf-fiillerin altını turuncuyla çiz. Yeşil olanın hemen arkasında bir isim olur (koşan → çocuk); turuncu olan yüklemi bekler."
+    },
+    {
+     "mode": "analoji",
+     "title": "Kostüm değiştiren oyuncu",
+     "body": "Aynı fiil 'oku-' bir sahnede isim kostümüyle (okumak), bir sahnede sıfat (okuyan), bir sahnede zarf (okuyunca) kostümüyle çıkar. Kostümü ek belirler."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Soru sorarak bul",
+     "body": "1) Yüklemi bul ve ayır. 2) Fiilden türeyen sözcükleri işaretle. 3) 'Ne?' sorusuna cevapsa isim-fiil; 'Nasıl/Hangi ___?' sorusuyla bir ismi niteliyorsa sıfat-fiil; 'Ne zaman/Nasıl?' sorusuyla yükleme bağlanıyorsa zarf-fiil."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Dondurma neden fiilimsi değil?",
+     "body": "'Dondurma' don- fiilinden türese de bugün bir tatlının adıdır; 'dondurmak' eylemini anlatmaz. Fiilimsi, eylem anlamını korumalıdır. 'Suyu dondurma işlemi' cümlesinde ise 'dondurma' eylem bildirdiği için isim-fiildir."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "T3-1",
+   "skill": "T32",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Aşağıdaki sözcüklerden hangisi isim-fiildir?",
+   "hints": [
+    "-ma, -ış, -mak"
+   ],
+   "solution": "bak- + -ış → isim-fiil.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "bakış",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "bakan",
+     "errorType": "kavramsal",
+     "feedback": "Sıfat-fiil."
+    },
+    {
+     "id": "c",
+     "text": "bakınca",
+     "errorType": "kavramsal",
+     "feedback": "Zarf-fiil."
+    },
+    {
+     "id": "d",
+     "text": "baktı",
+     "errorType": "kavramsal",
+     "feedback": "Çekimli fiil."
+    }
+   ]
+  },
+  {
+   "id": "T3-2",
+   "skill": "T33",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "'Kırılan vazoyu ben yapıştırdım.' cümlesindeki fiilimsi hangisidir?",
+   "hints": [
+    "Hangi vazo?"
+   ],
+   "solution": "'Kırılan' → 'vazo'yu niteleyen sıfat-fiil.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kırılan",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "vazoyu",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "yapıştırdım",
+     "errorType": "kavramsal",
+     "feedback": "Yüklem."
+    },
+    {
+     "id": "d",
+     "text": "ben",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T3-3",
+   "skill": "T34",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki cümlelerin hangisinde zarf-fiil <b>durum</b> bildirmektedir?",
+   "hints": [
+    "Nasıl yetişti?"
+   ],
+   "solution": "'Koşarak' → nasıl sorusunun cevabı → durum.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Koşarak otobüse yetişti.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Eve gelince yemek yedik.",
+     "errorType": "kavramsal",
+     "feedback": "Zaman."
+    },
+    {
+     "id": "c",
+     "text": "Ders bitince dışarı çıktık.",
+     "errorType": "kavramsal",
+     "feedback": "Zaman."
+    },
+    {
+     "id": "d",
+     "text": "Okula gideli iki saat oldu.",
+     "errorType": "kavramsal",
+     "feedback": "Zaman."
+    }
+   ]
+  },
+  {
+   "id": "T3-4",
+   "skill": "T31",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki cümlelerin hangisinde iki farklı türde fiilimsi vardır?",
+   "hints": [
+    "Tür sayısını say."
+   ],
+   "solution": "'Gülümseyen' (sıfat-fiil) + 'görünce' (zarf-fiil).",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gülümseyen kız, bizi görünce el salladı.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Bütün gün kitap okudu.",
+     "errorType": "kavramsal",
+     "feedback": "Fiilimsi yok."
+    },
+    {
+     "id": "c",
+     "text": "Okumayı ve yazmayı erken öğrendi.",
+     "errorType": "kavramsal",
+     "feedback": "İkisi de isim-fiil."
+    },
+    {
+     "id": "d",
+     "text": "Konuşan, gülen çocuklar bahçedeydi.",
+     "errorType": "kavramsal",
+     "feedback": "İkisi de sıfat-fiil."
+    }
+   ]
+  },
+  {
+   "id": "T3-5",
+   "skill": "T34",
+   "dims": [
+    "islem"
+   ],
+   "difficulty": 2,
+   "prompt": "'Çantasını alıp hızla dışarı çıktı.' cümlesindeki zarf-fiili yaz.",
+   "hints": [
+    "-ıp eki"
+   ],
+   "solution": "al- + -ıp → zarf-fiil.",
+   "type": "input",
+   "answer": "alıp",
+   "answerKind": "text",
+   "traps": [
+    {
+     "answer": "çıktı",
+     "errorType": "kavramsal",
+     "feedback": "Bu yüklem, çekimli fiil."
+    }
+   ]
+  },
+  {
+   "id": "T3-6",
+   "skill": "T33",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Aşağıdaki cümlelerin hangisindeki sıfat-fiil <b>adlaşmıştır</b> (nitelediği isim düşmüş, isim gibi kullanılmıştır)?",
+   "hints": [
+    "Sıfat-fiil çoğul eki almış, arkasında isim yok."
+   ],
+   "solution": "'Okuyanlar' → 'okuyan insanlar' yerine kullanılmış: adlaşmış sıfat-fiil.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Okuyanlar daha geniş bir bakış açısı kazanır.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Okuyan öğrenciler başarılı olur.",
+     "errorType": "kavramsal",
+     "feedback": "İsmi niteliyor; adlaşmamış."
+    },
+    {
+     "id": "c",
+     "text": "Kitap okuyarak zaman geçirdi.",
+     "errorType": "kavramsal",
+     "feedback": "Zarf-fiil."
+    },
+    {
+     "id": "d",
+     "text": "Kitap okumak güzeldir.",
+     "errorType": "kavramsal",
+     "feedback": "İsim-fiil."
+    }
+   ]
+  },
+  {
+   "id": "T3-7",
+   "skill": "T32",
+   "dims": [
+    "gerekce"
+   ],
+   "difficulty": 3,
+   "prompt": "Aşağıdakilerin hangisinde '-ma/-me' eki <b>isim-fiil</b> eki değildir?",
+   "hints": [
+    "Olumsuzluk eki -ma/-me ile isim-fiil eki -ma/-me aynı görünür."
+   ],
+   "solution": "'Unutma!' → olumsuz emir (çekimli fiil); -ma olumsuzluk ekidir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bu konuyu sakın unutma!",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Yürüme mesafesindeki parka gittik.",
+     "errorType": "kavramsal",
+     "feedback": "İsim-fiil (yürüme mesafesi)."
+    },
+    {
+     "id": "c",
+     "text": "Sabah koşması sağlığa yararlıdır.",
+     "errorType": "kavramsal",
+     "feedback": "İsim-fiil."
+    },
+    {
+     "id": "d",
+     "text": "Bu bilgiyi not etmeyi unuttum.",
+     "errorType": "kavramsal",
+     "feedback": "İsim-fiil (-me + -yi)."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "İsim-fiil ekleri",
+   "b": "-ma, -ış, -mak"
+  },
+  {
+   "a": "Sıfat-fiil ekleri",
+   "b": "-an, -ası, -mez, -ar, -dik, -ecek, -miş"
+  },
+  {
+   "a": "Zarf-fiil ekleri",
+   "b": "-ıp, -arak, -ınca, -ken, -madan, -dıkça, -alı"
+  },
+  {
+   "a": "koşan çocuk",
+   "b": "Sıfat-fiil"
+  },
+  {
+   "a": "koşmak",
+   "b": "İsim-fiil"
+  },
+  {
+   "a": "koşarak",
+   "b": "Zarf-fiil"
+  },
+  {
+   "a": "dondurma",
+   "b": "Kalıcı isim (fiilimsi değil)"
+  },
+  {
+   "a": "Adlaşmış sıfat-fiil",
+   "b": "Okuyanlar, gelenler"
+  }
+ ]
+}

@@ -1,0 +1,822 @@
+{
+ "unit": {
+  "id": "paragraf",
+  "title": "Paragrafta Anlam",
+  "short": "Paragraf",
+  "code": "T.8.3",
+  "order": 2,
+  "subject": "turkce"
+ },
+ "skills": [
+  {
+   "id": "T21",
+   "unit": "paragraf",
+   "title": "Konu ve ana düşünce",
+   "short": "Konu, ana düşünce",
+   "kazanim": "T.8.3.20",
+   "kazanimText": "Metnin konusunu ve ana düşüncesini belirler.",
+   "requires": [],
+   "whyCards": [
+    "t-anafikir"
+   ]
+  },
+  {
+   "id": "T22",
+   "unit": "paragraf",
+   "title": "Yardımcı düşünceler",
+   "short": "Yardımcı düşünce",
+   "kazanim": "T.8.3.21",
+   "kazanimText": "Metindeki yardımcı düşünceleri belirler; metinde olmayan bilgiyi ayırt eder.",
+   "requires": [
+    "T21"
+   ]
+  },
+  {
+   "id": "T23",
+   "unit": "paragraf",
+   "title": "Düşünceyi geliştirme yolları",
+   "short": "Düşünceyi geliştirme",
+   "kazanim": "T.8.3.22",
+   "kazanimText": "Tanımlama, örnekleme, karşılaştırma, tanık gösterme ve sayısal verilerden yararlanma yollarını belirler.",
+   "requires": [
+    "T21"
+   ],
+   "whyCards": [
+    "t-gelistirme"
+   ]
+  },
+  {
+   "id": "T24",
+   "unit": "paragraf",
+   "title": "Anlatım biçimleri",
+   "short": "Anlatım biçimleri",
+   "kazanim": "T.8.3.23",
+   "kazanimText": "Açıklayıcı, öyküleyici, betimleyici ve tartışmacı anlatımı ayırt eder.",
+   "requires": [
+    "T21"
+   ]
+  },
+  {
+   "id": "T25",
+   "unit": "paragraf",
+   "title": "Paragraf yapısı: giriş, akış, sonuç",
+   "short": "Paragraf yapısı",
+   "kazanim": "T.8.3.24",
+   "kazanimText": "Paragrafın akışını bozan cümleyi, giriş ve sonuç cümlelerini belirler.",
+   "requires": [
+    "T22"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "t-anafikir",
+   "rule": "Konu, metnin 'neyden' söz ettiğidir; ana düşünce, yazarın bu konuda okura 'ne demek istediği' iletisidir. Ana düşünce genellikle paragrafın başında ya da sonunda, genel bir yargı olarak yer alır.",
+   "title": "Konu 'ne?', ana düşünce 'ne demek istiyor?'",
+   "need": "LGS Türkçe sorularının yarısından fazlası paragraf sorusudur; metnin özünü hızlı ve doğru yakalamak için.",
+   "logic": "Paragraftaki bütün cümleler bir ortak düşünceyi desteklemek için oradadır. Örnekler, açıklamalar, veriler yardımcı düşüncedir; hepsinin birleştiği genel yargı ana düşüncedir. Seçeneklerden biri paragraftaki tek bir ayrıntıyı anlatıyorsa yardımcı düşüncedir; bütün paragrafı kapsıyorsa ana düşünce olabilir.",
+   "visual": "Paragrafı bir şemsiye gibi düşün: kumaşın tamamı ana düşünce, onu taşıyan teller yardımcı düşünceler. Tek bir tel şemsiyenin tamamı değildir.",
+   "check": "Paragraf: Arılar çiçekleri dolaşırken polen taşır. Bu sayede pek çok meyve ağacı tozlaşır. Arılar azalırsa meyve üretimi de azalır. Ana düşünce: 'Arılar tarım ve doğa için çok önemlidir.' Konu: 'arıların önemi'.",
+   "when": "Bilgilendirici ve düşünce yazılarında; tek bir paragrafta ya da metnin bütününde.",
+   "whenNot": "Seçenek paragraftaki bir cümleyi aynen tekrar ediyorsa çoğunlukla yardımcı düşüncedir. Paragrafta geçmeyen, doğru da olsa yorumu genişleten seçenek ana düşünce olamaz.",
+   "recognize": "'Bu metinde asıl anlatılmak istenen', 'yazarın vurguladığı', 'metne göre çıkarılabilecek en kapsamlı yargı' ifadeleri.",
+   "misconceptions": [
+    "En güzel ya da en doğru görünen cümleyi ana düşünce sanmak.",
+    "Paragrafta geçmeyen ama doğru bilgiyi seçmek.",
+    "Konuyu ana düşünceyle karıştırmak."
+   ]
+  },
+  {
+   "id": "t-gelistirme",
+   "rule": "Yazar düşüncesini inandırıcı kılmak için yollar kullanır: tanımlama (… nedir?), örnekleme (örneğin…), karşılaştırma (… daha…), benzetme (… gibi, … benzer), tanık gösterme (ünlü birinin sözünü aktarma), sayısal veri (yüzde, istatistik).",
+   "title": "Yazarın araç çantası",
+   "need": "Bir metnin nasıl ikna ettiğini görmek ve LGS'deki 'hangi düşünceyi geliştirme yoluna başvurulmamıştır' sorularını çözmek için.",
+   "logic": "Her yolun bir izi vardır: Tanımlama bir kavramın ne olduğunu söyler ('… denir', '… -dır'). Örnekleme somut bir durum verir. Karşılaştırma iki şeyi benzerlik ya da farklılık yönünden kıyaslar. Tanık gösterme düşünceyi güvenilir birinin sözüyle destekler. Sayısal veri rakamlarla kanıtlar.",
+   "visual": "Bir avukatı düşün: tanımlarla başlar, örnek olay anlatır, iki durumu karşılaştırır, bir uzmanı tanık olarak çağırır, istatistik sunar. Yazar da aynı araçları kullanır.",
+   "check": "'Ülkemizde her yıl yaklaşık %30 ekmek israf ediliyor.' → sayısal veri. 'Mevlana'nın dediği gibi…' → tanık gösterme.",
+   "when": "Düşünce yazılarında ve bilgilendirici metinlerde.",
+   "whenNot": "Paragrafta ünlü bir kişiden söz edilmesi her zaman tanık göstermek değildir; düşünceyi desteklemek için onun sözü ya da görüşü aktarılmalıdır. Bir sayı geçmesi de her zaman 'sayısal verilerden yararlanma' değildir (ör. bir tarih).",
+   "recognize": "'Hangi düşünceyi geliştirme yoluna başvurulmuştur?', 'örnekleme', 'karşılaştırma', 'tanık gösterme' ifadeleri.",
+   "misconceptions": [
+    "Her sayıyı sayısal veri sanmak.",
+    "Benzetmeyi karşılaştırma ile karıştırmak.",
+    "Tanımlamayı, bir şeyin özelliklerini sıralamayla karıştırmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LT2",
+   "skill": "T21",
+   "title": "Ana düşünceyi bulmak",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Bir paragraf okudun ve dört seçeneğin dördü de doğru görünüyor. Hangisi 'ana düşünce'? Bunu bulmanın bir yolu var mı?",
+    "manga": "Bir manganın arka kapağına tek cümlelik bir özet yazman gerekiyor. Tüm sahneleri değil, hikâyenin özünü yazmalısın. Nasıl seçersin?"
+   },
+   "recall": [
+    {
+     "id": "LT2-r1",
+     "skill": "T14",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdaki cümlelerden hangisi kanıtlanabilir bir bilgi içerir?",
+     "hints": [
+      "Nesnel mi?"
+     ],
+     "solution": "Tarih bilgisi doğrulanabilir → nesnel.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Ankara 1923'te başkent oldu.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Ankara en güzel şehirdir.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Ankara'da yaşamak çok keyiflidir.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Ankara'nın havası insanı mutlu eder.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "t-anafikir",
+    "summary": "Ana düşünce paragraftaki tüm cümlelerin desteklediği genel yargıdır. Seçenek yalnızca bir ayrıntıyı anlatıyorsa yardımcı düşüncedir; paragrafta olmayan bir yorumu ekliyorsa yanlıştır."
+   },
+   "worked": {
+    "problem": "Paragraf: 'Bazı insanlar kitap okumayı zaman kaybı sayar. Oysa her kitap bize başka bir hayatı yaşatır. Okuduğumuz bir romanla başka bir ülkeye gider, bir bilim kitabıyla evrenin sırlarına dokunuruz. Kitaplar, tek bir ömre birçok ömür sığdırmamızı sağlar.' Ana düşünce nedir?",
+    "steps": [
+     {
+      "do": "Konuyu bul: kitap okumanın insana kattıkları.",
+      "why": "Paragraf 'ne'den söz ediyor?"
+     },
+     {
+      "do": "Ayrıntıları ayıkla: başka ülkeye gitmek, evrenin sırları → örnekler.",
+      "why": "Örnekler yardımcı düşüncedir."
+     },
+     {
+      "do": "Genel yargıyı bul: son cümle tüm örnekleri kapsıyor.",
+      "why": "Ana düşünce çoğunlukla başta ya da sonda."
+     },
+     {
+      "do": "Ana düşünce: Kitap okumak insana birçok hayat yaşatır, ufkunu genişletir.",
+      "why": "Tüm cümleler bu yargıyı destekliyor."
+     }
+    ],
+    "check": "Kontrol: 'Bazı insanlar kitap okumayı zaman kaybı sayar' ana düşünce değildir; yazarın karşı çıktığı görüştür."
+   },
+   "firstStep": [
+    {
+     "id": "LT2-f1",
+     "skill": "T21",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "Uzun bir paragraf ve 'Bu metinde asıl anlatılmak istenen nedir?' sorusu var. <b>İlk adım</b> ne olmalı?",
+     "hints": [
+      "Önce konu, sonra ileti."
+     ],
+     "solution": "Konu → genel yargı → seçenek eleme.",
+     "type": "firststep",
+     "given": [
+      "Paragraf",
+      "Dört seçenek"
+     ],
+     "asked": "Ana düşünce",
+     "concept": "Paragrafın konusunu tek kelimeyle belirlemek",
+     "options": [
+      {
+       "id": "a",
+       "text": "Paragrafı okuyup konuyu bir-iki kelimeyle not etmek",
+       "correct": true,
+       "feedback": "Evet; sonra seçenekleri konuya göre elersin."
+      },
+      {
+       "id": "b",
+       "text": "Seçenekleri okumadan en uzununu işaretlemek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "Yalnızca ilk cümleyi okumak",
+       "errorType": "eksik",
+       "feedback": "Ana düşünce sonda da olabilir."
+      },
+      {
+       "id": "d",
+       "text": "Bilmediğin bir kelimeyi sözlükte aramak",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LT2-i1",
+     "skill": "T21",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Bir metnin konusu ile ana düşüncesi arasındaki fark nedir?",
+     "hints": [
+      "Ne? / Ne demek istiyor?"
+     ],
+     "solution": "Konu 'ne?', ana düşünce 'ne demek istiyor?'",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Konu metnin neyden söz ettiği, ana düşünce yazarın okura vermek istediği iletidir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "İkisi de aynı şeydir.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Konu yalnızca hikâyelerde, ana düşünce yalnızca şiirlerde bulunur.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Ana düşünce metindeki ilk cümledir.",
+       "errorType": "kavramsal",
+       "feedback": "Her zaman değil."
+      }
+     ]
+    },
+    {
+     "id": "LT2-i2",
+     "skill": "T21",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "'Düzenli uyku, öğrenmenin en büyük yardımcısıdır. Uyku sırasında beyin gün içinde öğrendiklerimizi düzenler ve kalıcı hâle getirir. Bu yüzden sınav öncesi sabahlamak, çoğu zaman bildiklerimizi bile unutmamıza yol açar.'<br><br>Bu paragrafın ana düşüncesi nedir?",
+     "hints": [
+      "İlk cümle genel yargı."
+     ],
+     "solution": "Diğer cümleler, düzenli uykunun öğrenmeye katkısını destekliyor.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Düzenli uyku öğrenmenin kalıcı olmasını sağlar.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Sınav öncesi sabahlamak gerekir.",
+       "errorType": "kavramsal",
+       "feedback": "Yazar bunun tersini söylüyor."
+      },
+      {
+       "id": "c",
+       "text": "Beyin uykuda hiç çalışmaz.",
+       "errorType": "kavramsal",
+       "feedback": "Metne aykırı."
+      },
+      {
+       "id": "d",
+       "text": "Herkes günde sekiz saat uyumalıdır.",
+       "errorType": "kavramsal",
+       "feedback": "Metinde böyle bir bilgi yok."
+      }
+     ]
+    },
+    {
+     "id": "LT2-i3",
+     "skill": "T22",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "'Deniz kaplumbağaları yumurtalarını kumsallara bırakır. Yavrular yumurtadan çıkınca ay ışığının parıltısını izleyerek denize ulaşır. Ancak kıyıdaki yapay ışıklar yavruların yönünü şaşırtır ve pek çoğu denize ulaşamaz.'<br><br>Bu paragrafta aşağıdakilerden hangisine <b>değinilmemiştir</b>?",
+     "hints": [
+      "Her seçeneği metinde ara."
+     ],
+     "solution": "Beslenmeden hiç söz edilmemiş.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Deniz kaplumbağalarının ne ile beslendiğine",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Yumurtalarını nereye bıraktıklarına",
+       "errorType": "kavramsal",
+       "feedback": "Değinilmiş: kumsallar."
+      },
+      {
+       "id": "c",
+       "text": "Yavruların denize nasıl ulaştığına",
+       "errorType": "kavramsal",
+       "feedback": "Değinilmiş: ay ışığı."
+      },
+      {
+       "id": "d",
+       "text": "Yapay ışıkların yavrulara etkisine",
+       "errorType": "kavramsal",
+       "feedback": "Değinilmiş."
+      }
+     ]
+    },
+    {
+     "id": "LT2-i4",
+     "skill": "T23",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "'Bilim insanlarına göre bir insan ömrü boyunca yaklaşık 25 yılını uykuda geçirir. Bu süre, ömrümüzün üçte birine denk gelir.'<br><br>Bu paragrafta hangi düşünceyi geliştirme yoluna başvurulmuştur?",
+     "hints": [
+      "25 yıl, üçte bir…"
+     ],
+     "solution": "Düşünce rakamlarla desteklenmiş.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Sayısal verilerden yararlanma",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Karşılaştırma",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Tanımlama",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Benzetme",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LT2-i5",
+     "skill": "T24",
+     "dims": [
+      "kavram",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "'Kasabanın girişindeki çınar, yüz yıllık gövdesiyle meydanı gölgeliyordu. Dalları, rüzgârda yaşlı bir adamın elleri gibi titriyor; yapraklarının arasından süzülen ışık, taş yolda altın lekeler bırakıyordu.'<br><br>Bu paragrafta ağırlıklı olarak hangi anlatım biçimi kullanılmıştır?",
+     "hints": [
+      "Okurun gözünde bir resim mi canlanıyor, yoksa bir olay mı akıyor?"
+     ],
+     "solution": "Ağacın görünüşü duyulara seslenerek çiziliyor → betimleme.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Betimleme",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Tartışma",
+       "errorType": "kavramsal",
+       "feedback": "Bir görüşü savunma yok."
+      },
+      {
+       "id": "c",
+       "text": "Açıklama",
+       "errorType": "kavramsal",
+       "feedback": "Bilgi verme amacı yok."
+      },
+      {
+       "id": "d",
+       "text": "Öyküleme",
+       "errorType": "kavramsal",
+       "feedback": "Olay akışı yok; bir görüntü çiziliyor."
+      }
+     ]
+    },
+    {
+     "id": "LT2-i6",
+     "skill": "T25",
+     "dims": [
+      "gerekce",
+      "kavram"
+     ],
+     "difficulty": 3,
+     "prompt": "(I) Su, yaşamın temel kaynağıdır. (II) Vücudumuzun yaklaşık %60'ı sudan oluşur. (III) Yeterli su içmediğimizde baş ağrısı ve yorgunluk görülebilir. (IV) Okyanuslarda binlerce balık türü yaşar. (V) Bu nedenle gün içinde düzenli su içmeliyiz.<br><br>Numaralanmış cümlelerden hangisi paragrafın <b>akışını bozmaktadır</b>?",
+     "hints": [
+      "Paragrafın konusu: suyun insan sağlığı için önemi."
+     ],
+     "solution": "IV. cümle okyanus canlılarından söz ediyor; insan sağlığı konusundan sapıyor.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "IV",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "II",
+       "errorType": "kavramsal",
+       "feedback": "Suyun vücuttaki önemini destekler."
+      },
+      {
+       "id": "c",
+       "text": "III",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "V",
+       "errorType": "kavramsal",
+       "feedback": "Sonuç cümlesi."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LT2-d1",
+    "skill": "T21",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrenci paragrafın ana düşüncesini şöyle bulmuş. Hata hangi adımda?",
+    "hints": [
+     "Seçilen cümle tüm paragrafı kapsıyor mu?"
+    ],
+    "solution": "3. adım.",
+    "type": "detective",
+    "steps": [
+     "Paragrafın her cümlesi düzenli sporun yararlarını anlatıyor.",
+     "İkinci cümlede 'yüzme kalbi güçlendirir' deniyor.",
+     "O hâlde ana düşünce: 'Yüzme kalbi güçlendirir.'"
+    ],
+    "wrongStep": 2,
+    "errorType": "eksik",
+    "explanation": "Yüzme örneği tek bir ayrıntıdır (yardımcı düşünce). Ana düşünce tüm cümleleri kapsamalı: 'Düzenli spor sağlığa pek çok yarar sağlar.'",
+    "fixed": "Ana düşünce: Düzenli spor yapmak sağlığa çok yönlü yarar sağlar."
+   },
+   "transfer": [
+    {
+     "id": "LT2-x1",
+     "skill": "T21",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "'Bir şehir yalnızca binalarıyla değil, insanlarının birbirine nasıl davrandığıyla da güzelleşir. En görkemli meydanlar bile, orada yaşayanlar birbirine selam vermiyorsa soğuk görünür. Komşusuna bir tabak yemek götüren, yaşlı birine yolda yardım eden insanlar, şehirlere hiçbir mimarın veremeyeceği bir sıcaklık katar.'<br><br>Bu metinden çıkarılabilecek <b>en kapsamlı</b> yargı hangisidir?",
+     "hints": [
+      "Tüm cümlelerin birleştiği yargı"
+     ],
+     "solution": "Binalar ile insan ilişkileri karşılaştırılıyor; ağırlık insanlarda.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bir şehri güzel kılan, binalardan çok insanların birbirine karşı tutumudur.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Görkemli meydanlar şehri güzelleştirmez.",
+       "errorType": "kavramsal",
+       "feedback": "Fazla kesin ve eksik."
+      },
+      {
+       "id": "c",
+       "text": "Komşulara yemek götürmek gelenektir.",
+       "errorType": "kavramsal",
+       "feedback": "Tek ayrıntı."
+      },
+      {
+       "id": "d",
+       "text": "Mimarlar şehirlere sıcaklık katamaz.",
+       "errorType": "kavramsal",
+       "feedback": "Metin bunu genel bir yargı olarak söylemiyor."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Şemsiye çizimi",
+     "body": "Paragrafı bir şemsiye olarak çiz: kumaşa ana düşünceyi, tellere her yardımcı düşünceyi yaz. Bir seçenek yalnızca tek bir teli anlatıyorsa ana düşünce olamaz."
+    },
+    {
+     "mode": "analoji",
+     "title": "Fotoğraf albümü başlığı",
+     "body": "Bir tatil albümüne başlık koyuyorsun. 'Plajda dondurma' tek bir fotoğrafı anlatır; 'Unutulmaz yaz tatilimiz' tüm albümü. Ana düşünce albümün başlığıdır."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Üç eleme kuralı",
+     "body": "1) Paragrafta geçmeyen bilgileri ele. 2) Yalnızca bir cümleyi anlatanları ele. 3) Kalanlar arasında bütün paragrafı kapsayanı seç."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Doğru ama ana düşünce değil",
+     "body": "'Kitaplar kâğıttan yapılır' cümlesi doğrudur ama 'kitap okumanın önemi' paragrafının ana düşüncesi değildir. Doğruluk yetmez; paragrafla ilgili ve kapsayıcı olmalı."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "T2-1",
+   "skill": "T23",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "'Mevlana, \"Ne olursan ol, yine gel\" derken hoşgörünün sınırsızlığını anlatır. Gerçekten de hoşgörü, insanları bir arada tutan en güçlü bağdır.'<br><br>Bu paragrafta hangi düşünceyi geliştirme yoluna başvurulmuştur?",
+   "hints": [
+    "Ünlü bir kişinin sözü aktarılıyor."
+   ],
+   "solution": "Düşünce, Mevlana'nın sözüyle desteklenmiş → tanık gösterme.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tanık gösterme",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Sayısal veri",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Karşılaştırma",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Örnekleme",
+     "errorType": "kavramsal",
+     "feedback": "Bir olay örneği verilmemiş; bir sözü aktarılmış."
+    }
+   ]
+  },
+  {
+   "id": "T2-2",
+   "skill": "T23",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "'Kitap okumak, bahçe sulamaya benzer. Bahçe düzenli sulanmazsa çiçekler solar; zihin de düzenli okumayla beslenmezse körelir.'<br><br>Bu paragrafta asıl başvurulan düşünceyi geliştirme yolu hangisidir?",
+   "hints": [
+    "'Benzer' sözcüğüne dikkat"
+   ],
+   "solution": "Kitap okuma bahçe sulamaya benzetilmiş.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Benzetme",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Tanımlama",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Sayısal veri",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Tanık gösterme",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T2-3",
+   "skill": "T24",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdakilerden hangisi <b>öyküleyici</b> anlatıma örnektir?",
+   "hints": [
+    "Olaylar zaman sırasıyla anlatılıyor mu?"
+   ],
+   "solution": "Olaylar sıralanıyor: yola çıkma, varma, bulma → öyküleme.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sabah erkenden yola çıktık; öğlene doğru köye vardık ve dedemi bahçede bulduk.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kediler, memeliler sınıfında yer alan evcil hayvanlardır.",
+     "errorType": "kavramsal",
+     "feedback": "Açıklayıcı."
+    },
+    {
+     "id": "c",
+     "text": "Bence herkes bir müzik aleti çalmayı öğrenmeli.",
+     "errorType": "kavramsal",
+     "feedback": "Tartışmacı/öznel."
+    },
+    {
+     "id": "d",
+     "text": "Gökyüzü, kırmızı ve morun binbir tonuyla boyanmıştı.",
+     "errorType": "kavramsal",
+     "feedback": "Betimleme."
+    }
+   ]
+  },
+  {
+   "id": "T2-4",
+   "skill": "T21",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "'İnsan beyni, sürekli yeni bir şey öğrendiğinde yeni bağlantılar kurar. Bu yüzden yaşlılıkta bile yeni bir dil öğrenmek, bir enstrüman çalmak beyni genç tutar. Kısacası öğrenmenin yaşı yoktur.'<br><br>Bu paragrafın ana düşüncesi hangisidir?",
+   "hints": [
+    "'Kısacası' genellikle sonucu bağlar."
+   ],
+   "solution": "Son cümle tüm paragrafı özetliyor.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Öğrenmenin yaşı yoktur; öğrenmek her yaşta beyne yarar.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Yaşlılar enstrüman çalmalıdır.",
+     "errorType": "kavramsal",
+     "feedback": "Örnek."
+    },
+    {
+     "id": "c",
+     "text": "İnsan beyni bağlantılardan oluşur.",
+     "errorType": "kavramsal",
+     "feedback": "Ayrıntı."
+    },
+    {
+     "id": "d",
+     "text": "Yeni bir dil öğrenmek zordur.",
+     "errorType": "kavramsal",
+     "feedback": "Metinde yok."
+    }
+   ]
+  },
+  {
+   "id": "T2-5",
+   "skill": "T25",
+   "dims": [
+    "gerekce",
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Aşağıdaki cümlelerle anlamlı bir paragraf oluşturulmak isteniyor:<br>I. Bu yüzden pek çok ülkede ağaçlandırma kampanyaları düzenlenmektedir.<br>II. Ormanlar havadaki karbondioksiti emerek iklimi dengeler.<br>III. Ancak son yüzyılda ormanların önemli bir kısmı yok oldu.<br>IV. Ormanlar Dünya'nın akciğerleridir.<br><br>Doğru sıralama hangisidir?",
+   "hints": [
+    "Giriş cümlesi genel bir yargıdır ve bağlaçla başlamaz.",
+    "'Ancak' bir karşıtlık, 'Bu yüzden' bir sonuç bildirir."
+   ],
+   "solution": "Genel yargı (IV) → açıklama (II) → sorun (III) → çözüm/sonuç (I).",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "IV – II – III – I",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "II – IV – I – III",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "IV – III – II – I",
+     "errorType": "kavramsal",
+     "feedback": "Önce önem, sonra sorun anlatılmalı."
+    },
+    {
+     "id": "d",
+     "text": "I – IV – II – III",
+     "errorType": "kavramsal",
+     "feedback": "'Bu yüzden' ile başlayan cümle giriş olamaz."
+    }
+   ]
+  },
+  {
+   "id": "T2-6",
+   "skill": "T22",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 3,
+   "prompt": "'Zürafalar, uzun boyunları sayesinde ağaçların en üst dallarındaki yaprakları yiyebilir. Bu boy avantajı, aynı zamanda çevreyi uzaktan izleyip tehlikeyi erken fark etmelerini sağlar. Ancak su içmek için eğildiklerinde savunmasız kalırlar.'<br><br>Bu paragrafa göre aşağıdakilerden hangisi <b>söylenemez</b>?",
+   "hints": [
+    "'Ancak' cümlesi bir dezavantaj söylüyor."
+   ],
+   "solution": "Su içerken savunmasız kaldıkları belirtilmiş; 'her zaman güvende' denemez.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Zürafalar her zaman güvendedir.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Uzun boyun beslenmeyi kolaylaştırır.",
+     "errorType": "kavramsal",
+     "feedback": "Söylenebilir."
+    },
+    {
+     "id": "c",
+     "text": "Zürafalar tehlikeyi uzaktan görebilir.",
+     "errorType": "kavramsal",
+     "feedback": "Söylenebilir."
+    },
+    {
+     "id": "d",
+     "text": "Su içmek zürafalar için risklidir.",
+     "errorType": "kavramsal",
+     "feedback": "Söylenebilir."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Konu",
+   "b": "Metnin neyden söz ettiği"
+  },
+  {
+   "a": "Ana düşünce",
+   "b": "Yazarın vermek istediği ileti"
+  },
+  {
+   "a": "Yardımcı düşünce",
+   "b": "Ana düşünceyi destekleyen ayrıntı"
+  },
+  {
+   "a": "Tanık gösterme",
+   "b": "Ünlü birinin sözüyle destekleme"
+  },
+  {
+   "a": "Örnekleme",
+   "b": "Somut bir örnek verme"
+  },
+  {
+   "a": "Sayısal veri",
+   "b": "Rakam ve istatistikle kanıtlama"
+  },
+  {
+   "a": "Betimleme",
+   "b": "Sözcüklerle resim çizme"
+  },
+  {
+   "a": "Öyküleme",
+   "b": "Olayları zaman sırasıyla anlatma"
+  },
+  {
+   "a": "Açıklama",
+   "b": "Bilgi verme"
+  },
+  {
+   "a": "Tartışma",
+   "b": "Bir görüşü savunup karşıtını çürütme"
+  }
+ ]
+}

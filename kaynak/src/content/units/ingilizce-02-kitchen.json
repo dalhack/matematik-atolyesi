@@ -1,0 +1,729 @@
+{
+ "unit": {
+  "id": "kitchen",
+  "title": "In the Kitchen & On the Phone",
+  "short": "Kitchen, Phone",
+  "code": "E.8.3–4",
+  "order": 2,
+  "subject": "ingilizce"
+ },
+ "skills": [
+  {
+   "id": "E21",
+   "unit": "kitchen",
+   "title": "Describing a process (recipes)",
+   "short": "Describing a process",
+   "kazanim": "E8.3.SP1",
+   "kazanimText": "Bir süreci sıralama sözcükleriyle (first, then, next, after that, finally) anlatır.",
+   "requires": [],
+   "whyCards": [
+    "e-process"
+   ]
+  },
+  {
+   "id": "E22",
+   "unit": "kitchen",
+   "title": "Kitchen vocabulary",
+   "short": "Kitchen vocabulary",
+   "kazanim": "E8.3.V1",
+   "kazanimText": "Mutfak ve yemek yapımıyla ilgili kelimeleri (chop, boil, mix, add, slice) kullanır.",
+   "requires": [
+    "E21"
+   ]
+  },
+  {
+   "id": "E23",
+   "unit": "kitchen",
+   "title": "Phone conversations",
+   "short": "Phone conversations",
+   "kazanim": "E8.4.SP1",
+   "kazanimText": "Telefon konuşmasında kalıpları kullanır (Can I speak to…? Hold on, please. Can I leave a message?).",
+   "requires": [],
+   "whyCards": [
+    "e-phone"
+   ]
+  },
+  {
+   "id": "E24",
+   "unit": "kitchen",
+   "title": "Making and following plans on the phone",
+   "short": "Phone plans",
+   "kazanim": "E8.4.R1",
+   "kazanimText": "Telefon diyaloglarından plan ve mesaj bilgisini çıkarır.",
+   "requires": [
+    "E23"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "e-process",
+   "rule": "Bir süreci anlatırken sıralama sözcükleri kullanılır: First, … Then, … Next, … After that, … Finally, … Talimatlar emir kipiyle (fiilin yalın hâli) verilir: 'Chop the onions.'",
+   "title": "First → Then → Next → Finally",
+   "need": "Tarif, deney ya da bir işin adımlarını anlatırken ve LGS'de adımları doğru sıraya koyarken.",
+   "logic": "Sıralama sözcükleri okuyucuya 'şimdi hangi adımdayız?' bilgisini verir. 'First' her zaman başta, 'Finally' her zaman sonda olur. Talimat cümleleri özne kullanmaz; doğrudan fiille başlar: 'Boil the water. Add the pasta.'",
+   "visual": "Bir merdiven düşün: First ilk basamak, Finally son basamak; Then, Next, After that aradaki basamaklardır. Basamak atlarsan düşersin.",
+   "check": "First, boil some water. Then, add the pasta. Next, cook it for 10 minutes. Finally, serve it with sauce.",
+   "when": "Tarifler, deney adımları, kullanım kılavuzları.",
+   "whenNot": "'Finally' sürecin ortasında kullanılmaz; 'first' son adımda kullanılmaz. Adımlar mantıklı bir sırada olmalı (pişirmeden önce doğramak gibi).",
+   "recognize": "'first, then, next, after that, finally', 'recipe', 'ingredients', 'chop, slice, boil, mix, add' kelimeleri.",
+   "misconceptions": [
+    "Talimatlara özne eklemek ('You chop the onions' yerine genellikle 'Chop the onions').",
+    "Sıralama sözcüklerini rastgele kullanmak.",
+    "'Boil' ile 'fry'ı karıştırmak (haşlamak / kızartmak)."
+   ]
+  },
+  {
+   "id": "e-phone",
+   "rule": "Telefonda kalıplar: 'Hello, can I speak to Elif, please?' — 'Speaking.' (Benim.) / 'Hold on, please.' (Bekleyin lütfen.) / 'She isn't available. Can I take a message?' / 'Can I leave a message?'",
+   "title": "Telefon kalıpları",
+   "need": "Telefon konuşmalarını anlamak ve LGS'deki diyalog tamamlama sorularını çözmek için.",
+   "logic": "Telefonda yüz yüze olmadığımız için kalıplaşmış ifadeler iletişimi kolaylaştırır. Arayan kişi 'Can I speak to…?' der; aranan kişi telefona gelince 'Speaking' der. Kişi yoksa 'Can I take a message?' (mesaj alabilir miyim?) diye sorulur; arayan da 'Can I leave a message?' (mesaj bırakabilir miyim?) diyebilir.",
+   "visual": "Telefon konuşmasını bir top oyunu gibi düşün: her kalıp topun karşı tarafa nasıl atılacağını belirler.",
+   "check": "A: Hello, can I speak to Mert, please? B: Sorry, he's out. Can I take a message? A: Yes, please tell him to call me back.",
+   "when": "Telefon ve mesajlaşma diyaloglarında.",
+   "whenNot": "'Take a message' (mesajı alan kişi söyler) ile 'leave a message' (mesajı bırakan kişi söyler) karıştırılmamalı.",
+   "recognize": "'Hold on', 'speaking', 'call back', 'take/leave a message', 'wrong number', 'available' ifadeleri.",
+   "misconceptions": [
+    "'Take a message' ile 'leave a message'ı karıştırmak.",
+    "'Speaking' cevabını anlamamak.",
+    "'Call back' (geri aramak) ile 'call on' (uğramak)ı karıştırmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LE2",
+   "skill": "E21",
+   "title": "How to describe a recipe",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Bir İngiliz arkadaşına en sevdiğin yemeğin tarifini göndermek istiyorsun. Adımları nasıl sıralarsın?",
+    "manga": "In a manga cooking scene, the character explains how to make onigiri step by step. Which words show the order of the steps?"
+   },
+   "recall": [
+    {
+     "id": "LE2-r1",
+     "skill": "E22",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "What does 'chop' mean in the kitchen?",
+     "hints": [
+      "doğramak"
+     ],
+     "solution": "chop = doğramak",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "to cut into small pieces",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "to cook in hot water",
+       "errorType": "kavramsal",
+       "feedback": "That's 'boil'."
+      },
+      {
+       "id": "c",
+       "text": "to put in the oven",
+       "errorType": "kavramsal",
+       "feedback": "That's 'bake'."
+      },
+      {
+       "id": "d",
+       "text": "to mix with a spoon",
+       "errorType": "kavramsal",
+       "feedback": "That's 'stir'."
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "e-process",
+    "summary": "Process: First → Then → Next → After that → Finally. Use the imperative: 'Chop…', 'Add…', 'Mix…'."
+   },
+   "worked": {
+    "problem": "Put the steps for making a cheese sandwich in order.",
+    "steps": [
+     {
+      "do": "First, take two slices of bread.",
+      "why": "İlk adım: malzemeyi hazırla."
+     },
+     {
+      "do": "Then, put some butter on the bread.",
+      "why": "Ara adım."
+     },
+     {
+      "do": "Next, add a slice of cheese.",
+      "why": "Ara adım."
+     },
+     {
+      "do": "Finally, put the other slice on top and enjoy!",
+      "why": "Son adım: 'Finally'."
+     }
+    ],
+    "check": "Check: Could the steps be in another order? 'Finally' can't come before 'First'."
+   },
+   "firstStep": [
+    {
+     "id": "LE2-f1",
+     "skill": "E21",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "Mixed-up recipe steps are given and you must order them. <b>First step?</b>",
+     "hints": [
+      "Logic first"
+     ],
+     "solution": "Prepare → cook → serve.",
+     "type": "firststep",
+     "given": [
+      "Five recipe steps"
+     ],
+     "asked": "Correct order",
+     "concept": "Find the step that must come first logically",
+     "options": [
+      {
+       "id": "a",
+       "text": "Find the step about preparing ingredients (washing, cutting) first.",
+       "correct": true,
+       "feedback": "Yes; you prepare before you cook."
+      },
+      {
+       "id": "b",
+       "text": "Start with the longest sentence.",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "Start with 'Finally'.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Translate every word.",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LE2-i1",
+     "skill": "E21",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Which word shows the <b>last</b> step of a recipe?",
+     "hints": [
+      "son adım"
+     ],
+     "solution": "Finally = son olarak",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Finally",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "First",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Then",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Next",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LE2-i2",
+     "skill": "E22",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "'Put the eggs in hot water and cook them for 8 minutes.' Which verb describes this?",
+     "hints": [
+      "sıcak suda pişirmek"
+     ],
+     "solution": "boil = haşlamak, kaynatmak",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "boil",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "fry",
+       "errorType": "kavramsal",
+       "feedback": "kızartmak (yağda)"
+      },
+      {
+       "id": "c",
+       "text": "slice",
+       "errorType": "kavramsal",
+       "feedback": "dilimlemek"
+      },
+      {
+       "id": "d",
+       "text": "pour",
+       "errorType": "kavramsal",
+       "feedback": "dökmek"
+      }
+     ]
+    },
+    {
+     "id": "LE2-i3",
+     "skill": "E21",
+     "dims": [
+      "kavram",
+      "gerekce"
+     ],
+     "difficulty": 2,
+     "prompt": "Put the steps for making a cup of tea in the correct order.",
+     "hints": [
+      "First you need hot water."
+     ],
+     "solution": "Boil → put the tea bag → pour → wait and remove.",
+     "type": "order",
+     "values": [
+      "Boil some water.",
+      "Put a tea bag in a cup.",
+      "Pour the hot water into the cup.",
+      "Wait for three minutes and remove the tea bag."
+     ],
+     "textual": true,
+     "orderLabel": "Top to bottom: first step to last step"
+    },
+    {
+     "id": "LE2-i4",
+     "skill": "E22",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "'Cut the bread into thin pieces.' Which verb can replace this sentence?",
+     "hints": [
+      "thin pieces"
+     ],
+     "solution": "slice = ince dilimlemek",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Slice the bread.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Boil the bread.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Stir the bread.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Melt the bread.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LE2-i5",
+     "skill": "E21",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Read the recipe: 'First, wash and chop the vegetables. Then, heat some oil in a pan. Next, fry the onions until they are golden. After that, add the other vegetables and some salt. Finally, cook for 15 minutes.'<br><br>What do you do <b>right after</b> heating the oil?",
+     "hints": [
+      "heat the oil → Next → ?"
+     ],
+     "solution": "Then: heat the oil. Next: fry the onions.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Fry the onions.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Add salt.",
+       "errorType": "kavramsal",
+       "feedback": "This comes after frying the onions."
+      },
+      {
+       "id": "c",
+       "text": "Wash the vegetables.",
+       "errorType": "kavramsal",
+       "feedback": "This is the first step."
+      },
+      {
+       "id": "d",
+       "text": "Cook for 15 minutes.",
+       "errorType": "kavramsal",
+       "feedback": "This is the last step."
+      }
+     ]
+    },
+    {
+     "id": "LE2-i6",
+     "skill": "E21",
+     "dims": [
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Which instruction is in the <b>wrong</b> place?<br>First, put the cake in the oven. Then, mix the flour, eggs and sugar. Next, pour the mixture into a cake tin. Finally, bake it for 40 minutes.",
+     "hints": [
+      "Can you put the cake in the oven before mixing the ingredients?"
+     ],
+     "solution": "You can't put the cake in the oven first; mixing must come first.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "'First, put the cake in the oven.'",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "'Then, mix the flour, eggs and sugar.'",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "'Next, pour the mixture into a cake tin.'",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "'Finally, bake it for 40 minutes.'",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LE2-d1",
+    "skill": "E21",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "A student's recipe for an omelette. Which line has the mistake?",
+    "hints": [
+     "Which word is for the last step?"
+    ],
+    "solution": "Line 2.",
+    "type": "detective",
+    "steps": [
+     "First, break two eggs into a bowl.",
+     "Finally, mix the eggs with a fork.",
+     "Then, cook them in a hot pan."
+    ],
+    "wrongStep": 1,
+    "errorType": "kuralYanlis",
+    "explanation": "'Finally' shows the last step, but mixing is not the last step; cooking comes after it.",
+    "fixed": "Then, mix the eggs with a fork. Finally, cook them in a hot pan."
+   },
+   "transfer": [
+    {
+     "id": "LE2-x1",
+     "skill": "E22",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Which item do you need to <b>measure</b> ingredients?",
+     "hints": [
+      "ölçmek"
+     ],
+     "solution": "a measuring cup = ölçü kabı",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "a measuring cup",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "a frying pan",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "a fork",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "an oven",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Comic strip",
+     "body": "Draw four boxes for four steps. Write First, Then, Next, Finally above them and draw the action in each box."
+    },
+    {
+     "mode": "analoji",
+     "title": "Merdiven",
+     "body": "Bir merdivenin basamakları gibi: First en alt basamak, Finally en üst basamak. Basamakları karıştırırsan yemek de karışır."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Check list",
+     "body": "1) Find the first action (preparing ingredients). 2) Find the cooking actions. 3) Find the last action (serve/eat). 4) Add the sequence words."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Bake before mixing?",
+     "body": "You can't bake a cake before mixing the flour and eggs. Logical order matters more than the words; sequence words only show the order you choose."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "E2-1",
+   "skill": "E23",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "On the phone: 'Can I speak to Zeynep, please?' — 'Speaking.' What does 'Speaking' mean here?",
+   "hints": [
+    "Telefona gelen kişi"
+   ],
+   "solution": "'Speaking' = 'Benim.'",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "I am Zeynep.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Zeynep is not here.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Please speak louder.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Wrong number.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "E2-2",
+   "skill": "E23",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "A: Hello, can I speak to Mr. Demir?<br>B: I'm sorry, he's in a meeting. ________<br>A: Yes, please tell him I called.",
+   "hints": [
+    "B mesajı alacak."
+   ],
+   "solution": "'Can I take a message?' is said by the person who answers.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Can I take a message?",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Can I leave a message?",
+     "errorType": "kuralYanlis",
+     "feedback": "The caller says 'leave'; B is taking the message."
+    },
+    {
+     "id": "c",
+     "text": "Hold on, I'll call you back.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "You have the wrong number.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "E2-3",
+   "skill": "E23",
+   "dims": [
+    "islem"
+   ],
+   "difficulty": 2,
+   "prompt": "Complete with one word: 'Hold ___, please. I'll get her.'",
+   "hints": [
+    "Telefonda 'bekleyin'"
+   ],
+   "solution": "Hold on = Bekleyin.",
+   "type": "input",
+   "answer": "on",
+   "answerKind": "text",
+   "accept": [
+    "on."
+   ]
+  },
+  {
+   "id": "E2-4",
+   "skill": "E24",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Read the message: 'Hi Can, it's Ece. The science club meeting is not on Monday; it's on Wednesday at 4 pm in the library. Please bring your notebook.' Which is <b>correct</b>?",
+   "hints": [
+    "Look for the changed information."
+   ],
+   "solution": "'not on Monday; it's on Wednesday … in the library'",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "The meeting is on Wednesday in the library.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "The meeting is on Monday at 4 pm.",
+     "errorType": "kavramsal",
+     "feedback": "It was changed."
+    },
+    {
+     "id": "c",
+     "text": "Can should bring a laptop.",
+     "errorType": "kavramsal",
+     "feedback": "notebook"
+    },
+    {
+     "id": "d",
+     "text": "The meeting is at the cinema.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "E2-5",
+   "skill": "E24",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "You call your friend but another person answers and says 'Sorry, there's no one called Deniz here.' What happened?",
+   "hints": [
+    "There's no one with that name"
+   ],
+   "solution": "wrong number = yanlış numara",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "You called the wrong number.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Deniz is busy.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Deniz will call you back.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "The line is busy.",
+     "errorType": "kavramsal"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "chop",
+   "b": "doğramak"
+  },
+  {
+   "a": "slice",
+   "b": "dilimlemek"
+  },
+  {
+   "a": "boil",
+   "b": "haşlamak, kaynatmak"
+  },
+  {
+   "a": "fry",
+   "b": "kızartmak"
+  },
+  {
+   "a": "stir",
+   "b": "karıştırmak (kaşıkla)"
+  },
+  {
+   "a": "pour",
+   "b": "dökmek"
+  },
+  {
+   "a": "ingredients",
+   "b": "malzemeler"
+  },
+  {
+   "a": "Hold on, please.",
+   "b": "Bekleyin lütfen."
+  },
+  {
+   "a": "Speaking.",
+   "b": "Benim. (telefonda)"
+  },
+  {
+   "a": "leave a message",
+   "b": "mesaj bırakmak"
+  },
+  {
+   "a": "call back",
+   "b": "geri aramak"
+  },
+  {
+   "a": "wrong number",
+   "b": "yanlış numara"
+  }
+ ]
+}

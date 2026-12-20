@@ -1,0 +1,734 @@
+{
+ "unit": {
+  "id": "ornek",
+  "title": "Hz. Muhammed'in Örnekliği ve Kur'an-ı Kerim",
+  "short": "Örneklik ve Kur'an",
+  "code": "DKAB.8.4–5",
+  "order": 4,
+  "subject": "din"
+ },
+ "skills": [
+  {
+   "id": "D41",
+   "unit": "ornek",
+   "title": "Hz. Muhammed'in güvenilirliği, merhameti ve adaleti",
+   "short": "Hz. Muhammed'in örnekliği",
+   "kazanim": "DKAB.8.4.1",
+   "kazanimText": "Hz. Muhammed'in güvenilirliğini, merhametini ve adaletini örneklerle açıklar.",
+   "requires": [],
+   "whyCards": [
+    "d-ornek"
+   ]
+  },
+  {
+   "id": "D42",
+   "unit": "ornek",
+   "title": "İstişare ve Kâfirûn suresi",
+   "short": "İstişare, Kâfirûn",
+   "kazanim": "DKAB.8.4.2",
+   "kazanimText": "Hz. Muhammed'in istişareye verdiği önemi açıklar; Kâfirûn suresini yorumlar.",
+   "requires": [
+    "D41"
+   ]
+  },
+  {
+   "id": "D43",
+   "unit": "ornek",
+   "title": "Kur'an-ı Kerim'in indirilişi ve korunması",
+   "short": "Kur'an'ın indirilişi",
+   "kazanim": "DKAB.8.5.1",
+   "kazanimText": "Kur'an-ı Kerim'in indirilişini, kitap hâline getirilmesini ve çoğaltılmasını açıklar.",
+   "requires": [],
+   "whyCards": [
+    "d-kuran"
+   ]
+  },
+  {
+   "id": "D44",
+   "unit": "ornek",
+   "title": "Kur'an-ı Kerim'in temel konuları",
+   "short": "Kur'an'ın konuları",
+   "kazanim": "DKAB.8.5.2",
+   "kazanimText": "Kur'an-ı Kerim'in temel konularını (inanç, ibadet, ahlak, kıssalar) açıklar.",
+   "requires": [
+    "D43"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "d-ornek",
+   "rule": "Hz. Muhammed peygamberlikten önce de dürüstlüğü nedeniyle 'el-Emin' (güvenilir kişi) olarak tanınıyordu. Ders kitabında onun güvenilirliği, merhameti, adaleti ve istişareye önem vermesi örnek davranışlar olarak anlatılır.",
+   "title": "El-Emin: güvenin adı",
+   "need": "Ders kitabında Hz. Muhammed'in hayatından örneklerle iyi ahlakın nasıl yaşanabileceğinin anlatılmasını kavramak için.",
+   "logic": "Mekkeliler, peygamberlik öncesinde bile değerli eşyalarını Hz. Muhammed'e emanet ederdi. Hicret sırasında bu emanetlerin sahiplerine geri verilmesi için Hz. Ali'yi Mekke'de bıraktığı anlatılır. Kâbe hakemlik olayında Hacerü'l-Esved'i bir örtünün üzerine koyup kabile temsilcilerine birlikte taşıtması, onun adaletine ve barışçı çözüm arayışına örnek gösterilir.",
+   "visual": "Bir sınıfta herkesin ödevini, sırrını ve eşyasını gönül rahatlığıyla emanet ettiği bir arkadaş düşün: o arkadaşın adı zamanla 'güvenilir' sıfatıyla anılır.",
+   "check": "Örnek: Hacerü'l-Esved olayında kabilelerin anlaşmazlığı, herkesin katılımını sağlayan bir çözümle sona erdi; bu, adalet ve barışçılığa örnektir.",
+   "when": "Hz. Muhammed'in örnek ahlakıyla ilgili konularda.",
+   "whenNot": "Örnek davranışları yalnızca bilgi olarak değil, günlük hayattaki karşılıklarıyla düşünmek gerekir; ders kitabı da bu bağlantıyı kurar.",
+   "recognize": "'El-Emin', 'emanet', 'Hacerü'l-Esved', 'istişare', 'merhamet', 'adalet' ifadeleri.",
+   "misconceptions": [
+    "El-Emin unvanının peygamberlikten sonra verildiğini sanmak.",
+    "Hacerü'l-Esved olayını yalnızca bir yer değişikliği olarak görmek (asıl önemi barışçı çözümdür).",
+    "İstişarenin yalnızca yöneticiler için geçerli olduğunu düşünmek."
+   ]
+  },
+  {
+   "id": "d-kuran",
+   "rule": "Kur'an-ı Kerim 610 yılında Hira mağarasında Alak suresinin ilk ayetleriyle inmeye başladı ve yaklaşık 23 yılda tamamlandı. Hz. Ebubekir döneminde kitap hâline getirildi (Mushaf), Hz. Osman döneminde çoğaltılarak farklı bölgelere gönderildi.",
+   "title": "Kur'an: 23 yılda inen, titizlikle korunan kitap",
+   "need": "Kur'an-ı Kerim'in nasıl indirildiğini, nasıl yazıya geçirilip korunduğunu öğrenmek için.",
+   "logic": "Ayetler olaylara ve ihtiyaçlara göre parça parça indi; vahiy katipleri tarafından yazıldı ve pek çok kişi tarafından ezberlendi (hafızlar). Yemâme Savaşı'nda birçok hafızın şehit olması üzerine Hz. Ebubekir döneminde ayetler bir araya getirilip Mushaf oluşturuldu. İslam'ın yayıldığı bölgelerde okuyuş farklılıklarının artması üzerine Hz. Osman döneminde çoğaltılıp merkezlere gönderildi.",
+   "visual": "Değerli bir defteri hem yazıya geçirip hem de birçok kişiye ezberleterek korumayı düşün: kopyalardan biri kaybolsa bile içerik korunur.",
+   "check": "Sıralama: İlk vahiy (610) → yaklaşık 23 yılda tamamlanma → Hz. Ebubekir döneminde kitap hâline getirilme → Hz. Osman döneminde çoğaltılma.",
+   "when": "Kur'an-ı Kerim'in tarihine dair sorularda.",
+   "whenNot": "Kur'an'ın kitap hâline getirilmesi (Hz. Ebubekir) ile çoğaltılması (Hz. Osman) farklı dönemlerde gerçekleşmiştir; karıştırılmamalıdır.",
+   "recognize": "'Hira', 'Alak suresi', 'vahiy katipleri', 'Mushaf', 'Hz. Ebubekir', 'Hz. Osman' ifadeleri.",
+   "misconceptions": [
+    "Kur'an'ın tek seferde indiğini sanmak.",
+    "Kitap hâline getirme ile çoğaltmayı aynı halifeye bağlamak.",
+    "İlk inen ayetlerin Fatiha suresinden olduğunu sanmak (Alak suresinin ilk ayetleri)."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LDK4",
+   "skill": "D41",
+   "title": "Güvenilirlik, merhamet ve adalet",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Bir şehirde insanlar değerli eşyalarını, aralarında görüş ayrılığı olsa bile aynı kişiye emanet ediyor. Bu kişiye nasıl bir sıfat verilirdi?",
+    "arkadaslar": "Sınıfınızda iki grup bir konuda anlaşamıyor. Herkesin kabul edeceği bir çözümü nasıl bulursunuz? Hacerü'l-Esved olayı bu konuda ne anlatır?"
+   },
+   "recall": [
+    {
+     "id": "LDK4-r1",
+     "skill": "D41",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Hz. Muhammed'e peygamberlikten önce verilen ve 'güvenilir kişi' anlamına gelen unvan hangisidir?",
+     "hints": [
+      "Emanet ile aynı kökten"
+     ],
+     "solution": "El-Emin.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "El-Emin",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Halife",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Hafız",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Mütevekkil",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "d-ornek",
+    "summary": "Hz. Muhammed'in örnekliği: güvenilirlik (el-Emin, emanetler), adalet ve barışçılık (Hacerü'l-Esved olayı), merhamet (yetimlere, hayvanlara, herkese şefkat), istişare (danışarak karar verme)."
+   },
+   "worked": {
+    "problem": "Hacerü'l-Esved olayından hangi değerleri çıkarabiliriz?",
+    "steps": [
+     {
+      "do": "Olay: Kâbe onarılırken Hacerü'l-Esved'i yerine kimin koyacağı konusunda kabileler anlaşamadı.",
+      "why": "Anlaşmazlık bir çatışmaya dönüşebilirdi."
+     },
+     {
+      "do": "Hz. Muhammed taşı bir örtünün üzerine koydu, her kabilenin temsilcisine örtünün bir ucundan tutturdu.",
+      "why": "Herkesi sürece katan bir çözüm."
+     },
+     {
+      "do": "Taşı yerine kendisi yerleştirdi.",
+      "why": "Bütün taraflar onurlandırıldı."
+     },
+     {
+      "do": "Değerler: adalet, barışçılık, akıllıca çözüm üretme.",
+      "why": "Olaydan değere geçiş."
+     }
+    ],
+    "check": "Kontrol: Çözüm hiçbir kabileyi dışarıda bırakmadı; bu yüzden adil kabul edildi."
+   },
+   "firstStep": [
+    {
+     "id": "LDK4-f1",
+     "skill": "D41",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir olay anlatılıyor ve 'Bu olayda Hz. Muhammed'in hangi özelliği öne çıkar?' soruluyor. <b>İlk adım?</b>",
+     "hints": [
+      "Davranış → özellik"
+     ],
+     "solution": "Ne yaptı? → hangi değer?",
+     "type": "firststep",
+     "given": [
+      "Olay anlatımı"
+     ],
+     "asked": "Öne çıkan özellik",
+     "concept": "Olaydaki davranışı belirlemek",
+     "options": [
+      {
+       "id": "a",
+       "text": "Olayda Hz. Muhammed'in ne yaptığını tek cümleyle yazmak",
+       "correct": true,
+       "feedback": "Evet; davranış özelliği gösterir."
+      },
+      {
+       "id": "b",
+       "text": "Olayın tarihini bulmak",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "Bildiğin tüm özellikleri sıralamak",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "En uzun seçeneği işaretlemek",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LDK4-i1",
+     "skill": "D43",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Kur'an-ı Kerim'in ilk ayetleri nerede inmiştir?",
+     "hints": [
+      "610"
+     ],
+     "solution": "Hira mağarası.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Hira mağarasında",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Medine'de",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Kâbe'nin içinde",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Sevr mağarasında",
+       "errorType": "kavramsal",
+       "feedback": "Hicret sırasında saklandıkları mağara."
+      }
+     ]
+    },
+    {
+     "id": "LDK4-i2",
+     "skill": "D43",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Kur'an-ı Kerim'in kitap hâline getirilmesi (Mushaf) hangi halife döneminde gerçekleşmiştir?",
+     "hints": [
+      "İlk halife"
+     ],
+     "solution": "Hz. Ebubekir döneminde kitap hâline getirildi.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Hz. Ebubekir",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Hz. Osman",
+       "errorType": "kavramsal",
+       "feedback": "Çoğaltma onun döneminde."
+      },
+      {
+       "id": "c",
+       "text": "Hz. Ömer",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Hz. Ali",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LDK4-i3",
+     "skill": "D42",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Kâfirûn suresinin temel mesajı aşağıdakilerden hangisidir?",
+     "hints": [
+      "'Sizin dininiz size, benim dinim bana.'"
+     ],
+     "solution": "Sure, inanç özgürlüğüne vurgu yapar.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "İnanç konusunda zorlama olmaması, herkesin inancının kendine ait olması",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Zekâtın kimlere verileceği",
+       "errorType": "kavramsal",
+       "feedback": "Tevbe 60."
+      },
+      {
+       "id": "c",
+       "text": "Zamanın değeri",
+       "errorType": "kavramsal",
+       "feedback": "Asr suresi."
+      },
+      {
+       "id": "d",
+       "text": "Küçük yardımları engellemenin eleştirisi",
+       "errorType": "kavramsal",
+       "feedback": "Mâûn suresi."
+      }
+     ]
+    },
+    {
+     "id": "LDK4-i4",
+     "skill": "D42",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Hz. Muhammed'in önemli kararlardan önce arkadaşlarına danışması hangi kavramla ifade edilir?",
+     "hints": [
+      "Danışma"
+     ],
+     "solution": "İstişare = danışarak karar verme.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "İstişare",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Tevekkül",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "İnfak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Kaza",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LDK4-i5",
+     "skill": "D41",
+     "dims": [
+      "gerekce",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Hz. Muhammed'in hicret sırasında, kendisine emanet edilen eşyaları sahiplerine geri vermesi için Hz. Ali'yi Mekke'de bırakması onun hangi özelliğini <b>en iyi</b> gösterir?",
+     "hints": [
+      "Emanet → güven"
+     ],
+     "solution": "Zor bir anda bile emanetleri sahiplerine ulaştırmaya özen göstermesi güvenilirliğinin göstergesidir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Güvenilirliğini ve emanete gösterdiği özeni",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Cesaretini",
+       "errorType": "kavramsal",
+       "feedback": "İlişkili olabilir ama asıl vurgu emanettir."
+      },
+      {
+       "id": "c",
+       "text": "Cömertliğini",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Sabrını",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LDK4-i6",
+     "skill": "D44",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 3,
+     "prompt": "Kur'an-ı Kerim'de geçmiş peygamberlerin ve toplumların hayatından anlatılan olaylara ne ad verilir ve amacı nedir?",
+     "hints": [
+      "Geçmişten bugüne mesaj"
+     ],
+     "solution": "Kıssalar, geçmişteki olaylardan ders ve öğüt alınması amacı taşır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kıssa; ders ve öğüt alınması",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Hadis; ibadetlerin nasıl yapılacağını anlatmak",
+       "errorType": "kavramsal",
+       "feedback": "Hadis, Hz. Muhammed'in söz ve davranışlarıdır."
+      },
+      {
+       "id": "c",
+       "text": "Kıssa; eğlendirmek",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Sure; yalnızca tarih bilgisi vermek",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LDK4-d1",
+    "skill": "D43",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin Kur'an'ın tarihiyle ilgili notları. Hata hangi satırda?",
+    "hints": [
+     "Kitap hâline getirme ↔ çoğaltma"
+    ],
+    "solution": "3. satır.",
+    "type": "detective",
+    "steps": [
+     "Kur'an-ı Kerim 610 yılında inmeye başladı.",
+     "Yaklaşık 23 yılda tamamlandı.",
+     "Hz. Osman döneminde ilk kez kitap hâline getirildi."
+    ],
+    "wrongStep": 2,
+    "errorType": "kavramsal",
+    "explanation": "Kitap hâline getirilmesi Hz. Ebubekir döneminde gerçekleşti; Hz. Osman döneminde ise çoğaltılıp merkezlere gönderildi.",
+    "fixed": "Hz. Ebubekir döneminde kitap hâline getirildi; Hz. Osman döneminde çoğaltıldı."
+   },
+   "transfer": [
+    {
+     "id": "LDK4-x1",
+     "skill": "D41",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir okulun öğrenci meclisinde iki grup arasında anlaşmazlık çıkıyor. Meclis başkanı, her iki grubun temsilcilerini çözüm sürecine katan bir öneri getiriyor. Bu davranış Hz. Muhammed'in hayatındaki hangi olayla benzerlik gösterir?",
+     "hints": [
+      "Herkesi kapsayan çözüm"
+     ],
+     "solution": "Hacerü'l-Esved olayında da bütün tarafların katıldığı adil bir çözüm üretilmişti.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Hacerü'l-Esved'in yerine konulması olayı",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Hira mağarasında ilk vahyin gelmesi",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Hicret",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Kur'an'ın çoğaltılması",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Değer kartları",
+     "body": "Dört kart hazırla: güvenilirlik, adalet, merhamet, istişare. Her kartın arkasına Hz. Muhammed'in hayatından bir örnek ve bugünden bir benzer durum yaz."
+    },
+    {
+     "mode": "analoji",
+     "title": "Herkesin tuttuğu örtü",
+     "body": "Hacerü'l-Esved olayını, sınıfta herkesin bir ucundan tuttuğu bir pankart taşımaya benzet: kimse dışarıda kalmaz, iş birlikte yapılır."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Olay → değer",
+     "body": "1) Olayı kısaca anlat. 2) Hz. Muhammed nasıl davrandı? 3) Bu davranış hangi değeri gösteriyor? 4) Bugün benzer bir durumda ne yapılabilir?"
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Güvenilirlik yalnızca para mı?",
+     "body": "Güvenilirlik yalnızca emanet edilen eşyayı korumak değildir; sözünde durmak, sır saklamak ve doğru söylemek de güvenilirliktir."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "D4-1",
+   "skill": "D43",
+   "dims": [
+    "kavram",
+    "gerekce"
+   ],
+   "difficulty": 2,
+   "prompt": "Kur'an-ı Kerim'le ilgili gelişmeleri oluş sırasına göre diz.",
+   "hints": [
+    "İniş → tamamlanma → kitap → çoğaltma"
+   ],
+   "solution": "610 → yaklaşık 632 → Hz. Ebubekir → Hz. Osman.",
+   "type": "order",
+   "values": [
+    "Hira mağarasında ilk vahyin gelmesi",
+    "Ayetlerin yaklaşık 23 yılda tamamlanması",
+    "Hz. Ebubekir döneminde kitap hâline getirilmesi",
+    "Hz. Osman döneminde çoğaltılması"
+   ],
+   "textual": true,
+   "orderLabel": "Yukarıdan aşağıya: en eskiden en yeniye"
+  },
+  {
+   "id": "D4-2",
+   "skill": "D43",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "İlk inen ayetler hangi surede yer alır?",
+   "hints": [
+    "'Oku!'"
+   ],
+   "solution": "Alak suresinin ilk ayetleri.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alak suresi",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Fatiha suresi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Bakara suresi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "İhlas suresi",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "D4-3",
+   "skill": "D44",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in temel konularından biri <b>değildir</b>?",
+   "hints": [
+    "'Değildir' soruyor."
+   ],
+   "solution": "Kur'an'ın temel konuları inanç, ibadet, ahlak ve kıssalardır; teknik bilimsel hesaplar onun temel konusu değildir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gezegenlerin yörünge hesapları",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "İnanç (iman esasları)",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "İbadet",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Ahlak",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "D4-4",
+   "skill": "D41",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Hz. Muhammed'in hayvanlara bile şefkatle davranılmasını öğütlemesi hangi özelliğini gösterir?",
+   "hints": [
+    "Şefkat"
+   ],
+   "solution": "Merhamet.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Merhametini",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Adaletini",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "İstişareye önem vermesini",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Cesaretini",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "D4-5",
+   "skill": "D42",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Hz. Muhammed'in Uhud Savaşı öncesinde savaşın şehir içinde mi dışında mı yapılacağı konusunda arkadaşlarının görüşünü alıp çoğunluğun görüşüne uyması hangi kavramla ilişkilidir?",
+   "hints": [
+    "Danışarak karar"
+   ],
+   "solution": "İstişare.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "İstişare",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Tevekkül",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Kaza",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Fitre",
+     "errorType": "kavramsal"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "El-Emin",
+   "b": "Güvenilir kişi"
+  },
+  {
+   "a": "Hacerü'l-Esved olayı",
+   "b": "Adil ve barışçı çözüm"
+  },
+  {
+   "a": "İstişare",
+   "b": "Danışarak karar verme"
+  },
+  {
+   "a": "Kâfirûn suresi",
+   "b": "İnançta zorlama yoktur"
+  },
+  {
+   "a": "Hira mağarası",
+   "b": "İlk vahyin indiği yer"
+  },
+  {
+   "a": "Alak suresi",
+   "b": "İlk inen ayetler"
+  },
+  {
+   "a": "Hz. Ebubekir",
+   "b": "Kur'an'ın kitap hâline getirilmesi"
+  },
+  {
+   "a": "Hz. Osman",
+   "b": "Kur'an'ın çoğaltılması"
+  },
+  {
+   "a": "Kıssa",
+   "b": "Geçmişten ders alınacak anlatılar"
+  },
+  {
+   "a": "Vahiy katipleri",
+   "b": "Ayetleri yazanlar"
+  }
+ ]
+}

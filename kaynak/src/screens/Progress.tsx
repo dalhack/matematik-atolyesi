@@ -2,7 +2,8 @@ import { useMemo, useState } from 'react';
 import { useApp } from '../app';
 import { AccountCard } from './Cloud';
 import { Page, Bar } from '../components/Layout';
-import { skills, skillById, dimLabel, errorTypeLabel, whyCards, lessons, units, unitOf, notebook } from '../content';
+import { skills, skillById, dimLabel, errorTypeLabel, whyCards, lessons, units, unitOf, notebook, subjects, subjectById } from '../content';
+import type { SubjectId } from '../content/types';
 import { indicators, mastery, masteryLabel, route, calibration, firstStepSupport, errorCounts, confidenceCalibration, DAY, weakPoints, type Mastery } from '../engine/adaptive';
 import type { State } from '../engine/store';
 import type { ErrorType } from '../content/types';
@@ -10,14 +11,16 @@ import { Tex } from '../components/Tex';
 import { defaultState } from '../engine/store';
 
 // ---------------- Konu haritası ----------------
-export function MapScreen() {
+export function MapScreen({ subject }: { subject?: SubjectId }) {
   const { state, go } = useApp();
+  const shown = units.filter((u) => (u.subject ?? 'mat') === (subject ?? 'mat'));
   const st = (id: string): Mastery => { const m = mastery(state.attempts, id); return m === 'baslanmadi' && state.diagnosticResult?.[id] === 'guclu' ? 'gelisiyor' : m; };
   const [uid, setUid] = useState<string | null>(null);
   if (!uid) return (
-    <Page title="Konu haritam" sub="8. sınıf LGS matematiği · 12 konu">
+    <Page title="Konu haritam" sub={`${subjectById(subject ?? 'mat').title} · ${shown.length} konu`}>
+      <div className="chips">{subjects.map((x) => <button key={x.id} className={`chip ${(subject ?? 'mat') === x.id ? 'on' : ''}`} onClick={() => go({ name: 'map', subject: x.id })}>{x.short}</button>)}</div>
       <div className="unit-grid">
-        {units.map((u) => {
+        {shown.map((u) => {
           const us = skills.filter((s) => (s.unit ?? 'karekok') === u.id);
           const done = us.filter((s) => st(s.id) === 'ustalasti').length, prog = us.filter((s) => st(s.id) === 'gelisiyor').length;
           const hasLesson = lessons.some((l) => unitOf(l.skill).id === u.id);

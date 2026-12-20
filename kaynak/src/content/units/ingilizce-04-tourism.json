@@ -1,0 +1,739 @@
+{
+ "unit": {
+  "id": "tourism",
+  "title": "Tourism & Chores",
+  "short": "Tourism, Chores",
+  "code": "E.8.7–8",
+  "order": 4,
+  "subject": "ingilizce"
+ },
+ "skills": [
+  {
+   "id": "E41",
+   "unit": "tourism",
+   "title": "Describing places and travel experiences",
+   "short": "Tourism",
+   "kazanim": "E8.7.SP1",
+   "kazanimText": "Gezdiği yerleri betimler, deneyimlerini anlatır ve öneride bulunur.",
+   "requires": [],
+   "whyCards": [
+    "e-ever"
+   ]
+  },
+  {
+   "id": "E42",
+   "unit": "tourism",
+   "title": "Travel vocabulary",
+   "short": "Travel vocabulary",
+   "kazanim": "E8.7.V1",
+   "kazanimText": "Seyahatle ilgili kelimeleri (sightseeing, accommodation, souvenir, guided tour) kullanır.",
+   "requires": [
+    "E41"
+   ]
+  },
+  {
+   "id": "E43",
+   "unit": "tourism",
+   "title": "Chores: have to / don't have to",
+   "short": "Chores, have to",
+   "kazanim": "E8.8.SP1",
+   "kazanimText": "Ev işlerini ve sorumlulukları 'have to / don't have to / must' ile anlatır.",
+   "requires": [],
+   "whyCards": [
+    "e-haveto"
+   ]
+  },
+  {
+   "id": "E44",
+   "unit": "tourism",
+   "title": "Expressing likes and complaints about chores",
+   "short": "Chores opinions",
+   "kazanim": "E8.8.R1",
+   "kazanimText": "Ev işleriyle ilgili hoşlanma, şikâyet ve görüş bildiren metinleri anlar.",
+   "requires": [
+    "E43"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "e-ever",
+   "rule": "Deneyim sorarken: 'Have you ever been to Antalya?' — 'Yes, I have.' / 'No, I haven't.' Daha önce yapılmış ama zamanı belli olmayan deneyimler için have/has + V3 kullanılır.",
+   "title": "Have you ever…? : hayatındaki deneyimler",
+   "need": "Gezi ve deneyimlerden söz etmek; LGS'deki 'Have you ever…?' diyaloglarını anlamak için.",
+   "logic": "'Ever' (hiç, şimdiye kadar) hayatın herhangi bir anını kapsar; bu yüzden belirli bir zaman söylenmez. Belirli bir zaman verilirse (last summer, in 2023) geçmiş zaman kullanılır: 'I went to Antalya last summer.'",
+   "visual": "Bir yolculuk haritası düşün: 'Have you ever been…?' haritada o şehrin işaretli olup olmadığını sorar; 'When did you go?' ise ne zaman gittiğini.",
+   "check": "A: Have you ever visited Cappadocia? B: Yes, I have. I went there last year. It was amazing!",
+   "when": "Deneyim, gezi ve hayattaki ilkler hakkında konuşurken.",
+   "whenNot": "'Have you ever been to…?' (gidip dönmüş müsün?) ile 'Have you ever gone to…?' farklıdır; deneyim sorarken 'been' kullanılır. Belirli zaman ifadesiyle (yesterday, last week) 'have + V3' kullanılmaz.",
+   "recognize": "'Have you ever…?', 'never', 'been to', 'Yes, I have / No, I haven't' ifadeleri.",
+   "misconceptions": [
+    "'Have you ever went…?' demek (V3: gone/been).",
+    "Belirli bir zamanla 'have been' kullanmak (I have been there last year ✗).",
+    "'Yes, I did' ile cevap vermek ('Yes, I have' olmalı)."
+   ]
+  },
+  {
+   "id": "e-haveto",
+   "rule": "'Have to' zorunluluk bildirir: 'I have to clean my room.' 'Don't have to' zorunlu olmadığını bildirir: 'I don't have to cook.' (Yapmasan da olur.) 'Mustn't' ise yasak bildirir.",
+   "title": "Have to = zorunlu; don't have to = gerek yok",
+   "need": "Ev işleri ve sorumluluklar hakkında konuşurken; 'don't have to' ile 'mustn't' arasındaki farkı anlamak için.",
+   "logic": "'Have to' kişiye göre çekimlenir: I/you/we/they have to; he/she has to. Olumsuzu 'don't/doesn't have to' — anlamı 'yasak' değil 'gerek yok'tur. 'Mustn't' ise kesin yasaktır: 'You mustn't touch the hot oven.'",
+   "visual": "'Have to' bir ödev listesindeki zorunlu maddeler; 'don't have to' isteğe bağlı maddeler; 'mustn't' ise kırmızı ile çizilmiş yasaklar gibidir.",
+   "check": "I have to do the dishes every evening. My brother has to take out the rubbish. We don't have to iron our clothes; Mum does it.",
+   "when": "Sorumluluk, kural ve zorunluluk anlatırken.",
+   "whenNot": "'Don't have to' ile 'mustn't' aynı değildir: 'You don't have to come.' (Gelmesen de olur.) / 'You mustn't come.' (Gelmen yasak.)",
+   "recognize": "'have to', 'has to', 'don't have to', 'doesn't have to', 'chores', 'responsible for' ifadeleri.",
+   "misconceptions": [
+    "'He have to' demek (has to olmalı).",
+    "'Don't have to' anlamını yasak sanmak.",
+    "'Has to' ile fiile -s eklemek (has to cleans ✗)."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LE4",
+   "skill": "E43",
+   "title": "Chores: have to or don't have to?",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Evde hangi işler senin sorumluluğunda? Hangilerini yapmak zorundasın, hangilerini yapmasan da olur? İngilizce nasıl anlatırsın?",
+    "binicilik": "At bakımında bazı işler zorunlu (feeding the horse), bazıları değil (braiding its mane). Which ones do you have to do?"
+   },
+   "recall": [
+    {
+     "id": "LE4-r1",
+     "skill": "E44",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Which one is a household chore?",
+     "hints": [
+      "ev işi"
+     ],
+     "solution": "doing the laundry = çamaşır yıkamak",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "doing the laundry",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "playing football",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "watching a film",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "going shopping for fun",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "e-haveto",
+    "summary": "have to / has to = zorunluluk; don't / doesn't have to = gerek yok; mustn't = yasak."
+   },
+   "worked": {
+    "problem": "Ece: 'I make my bed every morning. My mum says it's my job. But I can sleep late on Sundays.' Write sentences with have to / don't have to.",
+    "steps": [
+     {
+      "do": "'It's my job' → zorunluluk.",
+      "why": "Sorumluluk = have to."
+     },
+     {
+      "do": "Ece has to make her bed every morning.",
+      "why": "Üçüncü tekil kişi → has to."
+     },
+     {
+      "do": "'I can sleep late on Sundays' → Pazar günü erken kalkma zorunluluğu yok.",
+      "why": "Zorunluluk yok = don't have to."
+     },
+     {
+      "do": "Ece doesn't have to get up early on Sundays.",
+      "why": "Olumsuz üçüncü tekil → doesn't have to."
+     }
+    ],
+    "check": "Check: 'Ece mustn't get up early on Sundays' would mean it's forbidden — that's wrong."
+   },
+   "firstStep": [
+    {
+     "id": "LE4-f1",
+     "skill": "E43",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "A chore chart is given and you must find the correct 'have to / don't have to' sentence. <b>First step?</b>",
+     "hints": [
+      "Chart first"
+     ],
+     "solution": "Person → chores → have to / don't have to.",
+     "type": "firststep",
+     "given": [
+      "Chore chart",
+      "Four sentences"
+     ],
+     "asked": "Correct sentence",
+     "concept": "Match each person with their chores",
+     "options": [
+      {
+       "id": "a",
+       "text": "Check each person's chores in the chart before reading the options.",
+       "correct": true,
+       "feedback": "Yes; then compare each sentence with the chart."
+      },
+      {
+       "id": "b",
+       "text": "Choose the sentence with 'must'.",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "Read only the first row.",
+       "errorType": "eksik"
+      },
+      {
+       "id": "d",
+       "text": "Choose the longest sentence.",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LE4-i1",
+     "skill": "E43",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Choose the correct sentence.",
+     "hints": [
+      "she/he → has to"
+     ],
+     "solution": "has to + base verb",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "My sister has to feed the cat.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "My sister have to feed the cat.",
+       "errorType": "kuralYanlis",
+       "feedback": "she → has to"
+      },
+      {
+       "id": "c",
+       "text": "My sister has to feeds the cat.",
+       "errorType": "kuralYanlis",
+       "feedback": "has to + yalın fiil"
+      },
+      {
+       "id": "d",
+       "text": "My sister having to feed the cat.",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    },
+    {
+     "id": "LE4-i2",
+     "skill": "E43",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "'You don't have to help me.' What does it mean?",
+     "hints": [
+      "gerek yok"
+     ],
+     "solution": "don't have to = gerek yok",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "It isn't necessary for you to help me.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "You must not help me.",
+       "errorType": "kavramsal",
+       "feedback": "That's a prohibition."
+      },
+      {
+       "id": "c",
+       "text": "You must help me.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "You helped me yesterday.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LE4-i3",
+     "skill": "E43",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "Complete with one word: 'Tom ______ to take out the rubbish every day. It's his job.'",
+     "hints": [
+      "Tom = he"
+     ],
+     "solution": "Tom has to take out the rubbish.",
+     "type": "input",
+     "answer": "has",
+     "answerKind": "text",
+     "traps": [
+      {
+       "answer": "have",
+       "errorType": "kuralYanlis",
+       "feedback": "he/she/it → has"
+      }
+     ]
+    },
+    {
+     "id": "LE4-i4",
+     "skill": "E44",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Read: 'I don't mind vacuuming, but I really hate ironing.' Which is <b>true</b>?",
+     "hints": [
+      "don't mind / hate"
+     ],
+     "solution": "He/she doesn't mind vacuuming but hates ironing.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "The speaker doesn't like ironing at all.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "The speaker loves ironing.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "The speaker hates vacuuming.",
+       "errorType": "kavramsal",
+       "feedback": "'don't mind' = sakıncası yok"
+      },
+      {
+       "id": "d",
+       "text": "The speaker never does any chores.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LE4-i5",
+     "skill": "E43",
+     "dims": [
+      "transfer",
+      "islem"
+     ],
+     "difficulty": 3,
+     "prompt": "Look at the chore chart: Mert — wash the dishes (every day), water the plants (Saturday). Duru — set the table (every day), walk the dog (Sunday).<br><br>Which sentence is <b>correct</b>?",
+     "hints": [
+      "Find each person's chores in the chart."
+     ],
+     "solution": "Watering the plants is Mert's job, so Duru doesn't have to do it.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Duru doesn't have to water the plants.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Mert has to walk the dog on Sunday.",
+       "errorType": "kavramsal",
+       "feedback": "That's Duru's job."
+      },
+      {
+       "id": "c",
+       "text": "Duru has to wash the dishes every day.",
+       "errorType": "kavramsal",
+       "feedback": "That's Mert's job."
+      },
+      {
+       "id": "d",
+       "text": "Mert doesn't have to wash the dishes.",
+       "errorType": "kavramsal",
+       "feedback": "It's his daily job."
+      }
+     ]
+    },
+    {
+     "id": "LE4-i6",
+     "skill": "E43",
+     "dims": [
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Which sentence is a <b>prohibition</b> (yasak)?",
+     "hints": [
+      "mustn't vs don't have to"
+     ],
+     "solution": "mustn't = yasak",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "You mustn't use your phone during the exam.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "You don't have to bring a pencil; we have extra.",
+       "errorType": "kavramsal",
+       "feedback": "Not necessary, not forbidden."
+      },
+      {
+       "id": "c",
+       "text": "You have to arrive at 9 o'clock.",
+       "errorType": "kavramsal",
+       "feedback": "Obligation."
+      },
+      {
+       "id": "d",
+       "text": "You should read the questions carefully.",
+       "errorType": "kavramsal",
+       "feedback": "Advice."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LE4-d1",
+    "skill": "E43",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "A student writes about chores. Which line has the mistake?",
+    "hints": [
+     "he/she → ?"
+    ],
+    "solution": "Line 3.",
+    "type": "detective",
+    "steps": [
+     "I have to make my bed every morning.",
+     "My father doesn't have to cook on weekdays; my mother cooks.",
+     "My brother have to clean the bathroom on Saturdays."
+    ],
+    "wrongStep": 2,
+    "errorType": "kuralYanlis",
+    "explanation": "'My brother' = he → 'has to'.",
+    "fixed": "My brother has to clean the bathroom on Saturdays."
+   },
+   "transfer": [
+    {
+     "id": "LE4-x1",
+     "skill": "E43",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "At a summer camp: 'Breakfast is at 8. Arriving late is not allowed. Joining the morning yoga is optional.' Which is correct?",
+     "hints": [
+      "optional = isteğe bağlı"
+     ],
+     "solution": "Optional → don't have to.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Campers don't have to join the morning yoga.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Campers mustn't have breakfast.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Campers don't have to arrive on time for breakfast.",
+       "errorType": "kavramsal",
+       "feedback": "Being late is not allowed."
+      },
+      {
+       "id": "d",
+       "text": "Campers have to do yoga every morning.",
+       "errorType": "kavramsal",
+       "feedback": "It's optional."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Three colours",
+     "body": "Green list: have to (zorunlu). Yellow list: don't have to (isteğe bağlı). Red list: mustn't (yasak). Write your chores in the right list."
+    },
+    {
+     "mode": "analoji",
+     "title": "Okul kuralları",
+     "body": "Okula üniforma giymek 'have to', okul kantininden alışveriş yapmak 'don't have to', sınıfta koşmak 'mustn't' gibidir."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Choose the right one",
+     "body": "1) Is it necessary? → have to. 2) Is it not necessary? → don't have to. 3) Is it forbidden? → mustn't. 4) He/she? → has to / doesn't have to."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Don't have to = mustn't?",
+     "body": "'You don't have to come to my party' means it's OK if you don't come. 'You mustn't come to my party' means you are not allowed to come. Very different!"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "E4-1",
+   "skill": "E41",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "A: Have you ever been to Istanbul?<br>B: ________ I went there last summer.",
+   "hints": [
+    "B went there."
+   ],
+   "solution": "'Have you ever…?' → 'Yes, I have.'",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes, I have.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "No, I haven't.",
+     "errorType": "kavramsal",
+     "feedback": "Then 'I went there' doesn't fit."
+    },
+    {
+     "id": "c",
+     "text": "Yes, I did.",
+     "errorType": "kuralYanlis",
+     "feedback": "'Have you…?' → 'Yes, I have.'"
+    },
+    {
+     "id": "d",
+     "text": "No, I didn't.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "E4-2",
+   "skill": "E42",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "What is a 'souvenir'?",
+   "hints": [
+    "hatıra eşyası"
+   ],
+   "solution": "souvenir = hediyelik eşya, hatıra",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "something you buy to remember a place you visited",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "a hotel room",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "a travel ticket",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "a tour guide",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "E4-3",
+   "skill": "E42",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Which word means 'a place to stay during your holiday' (hotel, hostel, etc.)?",
+   "hints": [
+    "konaklama"
+   ],
+   "solution": "accommodation = konaklama yeri",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "accommodation",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "sightseeing",
+     "errorType": "kavramsal",
+     "feedback": "visiting famous places"
+    },
+    {
+     "id": "c",
+     "text": "luggage",
+     "errorType": "kavramsal",
+     "feedback": "bags"
+    },
+    {
+     "id": "d",
+     "text": "destination",
+     "errorType": "kavramsal",
+     "feedback": "the place you travel to"
+    }
+   ]
+  },
+  {
+   "id": "E4-4",
+   "skill": "E41",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Read: 'Pamukkale is famous for its white travertines. You can walk barefoot on them and swim in the ancient pool. The best time to visit is spring.' Which question <b>cannot</b> be answered from the text?",
+   "hints": [
+    "Look for information that isn't in the text."
+   ],
+   "solution": "The text gives no price information.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "How much is the entrance ticket?",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "What is Pamukkale famous for?",
+     "errorType": "kavramsal",
+     "feedback": "white travertines"
+    },
+    {
+     "id": "c",
+     "text": "What can you do there?",
+     "errorType": "kavramsal",
+     "feedback": "walk barefoot, swim"
+    },
+    {
+     "id": "d",
+     "text": "When is the best time to visit?",
+     "errorType": "kavramsal",
+     "feedback": "spring"
+    }
+   ]
+  },
+  {
+   "id": "E4-5",
+   "skill": "E44",
+   "dims": [
+    "islem"
+   ],
+   "difficulty": 2,
+   "prompt": "Complete with one word: 'I don't ______ doing the dishes. It's quite relaxing.' (= I'm OK with it)",
+   "hints": [
+    "don't ___ = sakıncası yok"
+   ],
+   "solution": "I don't mind doing the dishes.",
+   "type": "input",
+   "answer": "mind",
+   "answerKind": "text",
+   "accept": [
+    "mind."
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "sightseeing",
+   "b": "gezip görme"
+  },
+  {
+   "a": "souvenir",
+   "b": "hediyelik eşya"
+  },
+  {
+   "a": "accommodation",
+   "b": "konaklama yeri"
+  },
+  {
+   "a": "guided tour",
+   "b": "rehberli tur"
+  },
+  {
+   "a": "Have you ever been to…?",
+   "b": "Hiç …a gittin mi?"
+  },
+  {
+   "a": "do the laundry",
+   "b": "çamaşır yıkamak"
+  },
+  {
+   "a": "do the dishes",
+   "b": "bulaşık yıkamak"
+  },
+  {
+   "a": "take out the rubbish",
+   "b": "çöpü çıkarmak"
+  },
+  {
+   "a": "have to",
+   "b": "zorunda olmak"
+  },
+  {
+   "a": "don't have to",
+   "b": "gerek yok"
+  },
+  {
+   "a": "mustn't",
+   "b": "yasak"
+  },
+  {
+   "a": "I don't mind…",
+   "b": "…ın sakıncası yok"
+  }
+ ]
+}

@@ -8,24 +8,31 @@ import lgsJson from './lgs.json';
 import storiesJson from './stories.json';
 import microJson from './microlessons.json';
 import notebookJson from './notebook.json';
-import type { Skill, WhyCard, Lesson, Item, FirstStepItem, DetectiveItem, Story, MicroLesson, ErrorType, Unit, UnitPack, Notebook, NotebookEntry } from './types';
+import type { Skill, WhyCard, Lesson, Item, FirstStepItem, DetectiveItem, Story, MicroLesson, ErrorType, Unit, UnitPack, Notebook, NotebookEntry, SubjectId, Pair } from './types';
+export { subjects, subjectById } from './subjects';
 
 // Ünite paketleri: src/content/units/*.json (her ünite kendi dosyasında; uygulama koduna dokunmadan eklenir)
 const packs = Object.values(import.meta.glob('./units/*.json', { eager: true, import: 'default' })) as UnitPack[];
 
-const karekokUnit: Unit = { id: 'karekok', title: 'Kareköklü İfadeler', short: 'Kareköklü ifadeler', code: 'M.8.1.3', order: 3 };
-export const units: Unit[] = [karekokUnit, ...packs.map((p) => p.unit)].sort((a, b) => a.order - b.order);
-export const unitById = (id: string): Unit => units.find((u) => u.id === id) ?? { id, title: id, short: id, code: '', order: 99 };
+const karekokUnit: Unit = { id: 'karekok', title: 'Kareköklü İfadeler', short: 'Kareköklü ifadeler', code: 'M.8.1.3', order: 3, subject: 'mat' };
+const SUBJECT_ORDER: SubjectId[] = ['turkce', 'mat', 'fen', 'inkilap', 'din', 'ingilizce'];
+const subj = (u: Unit): SubjectId => u.subject ?? 'mat';
+export const units: Unit[] = [karekokUnit, ...packs.map((p) => ({ ...p.unit, subject: subj(p.unit) }))]
+  .sort((a, b) => SUBJECT_ORDER.indexOf(subj(a)) - SUBJECT_ORDER.indexOf(subj(b)) || a.order - b.order);
+const unitRank = (u: Unit) => SUBJECT_ORDER.indexOf(subj(u)) * 100 + u.order;
+export const unitById = (id: string): Unit => units.find((u) => u.id === id) ?? { id, title: id, short: id, code: '', order: 99, subject: 'mat' };
+export const unitsOf = (sid: SubjectId) => units.filter((u) => subj(u) === sid);
+export const pairs: Pair[] = packs.flatMap((p) => (p.pairs ?? []).map((x) => ({ ...x, unit: p.unit.id }))) as (Pair & { unit: string })[];
 
 const packSkills = packs.flatMap((p) => p.skills);
 // Ünite sırasına göre: önce ünite sırası, sonra dosyadaki sıra
 export const skills: Skill[] = [...(skillsJson as Skill[]), ...packSkills]
   .map((s, i) => ({ s, i }))
-  .sort((a, b) => (unitById(a.s.unit ?? 'karekok').order - unitById(b.s.unit ?? 'karekok').order) || a.i - b.i)
+  .sort((a, b) => (unitRank(unitById(a.s.unit ?? 'karekok')) - unitRank(unitById(b.s.unit ?? 'karekok'))) || a.i - b.i)
   .map((x) => x.s);
-export const whyCards = [...(whyJson as WhyCard[]), ...packs.flatMap((p) => p.whyCards)];
+export const whyCards: WhyCard[] = [...(whyJson as WhyCard[]).map((w) => ({ ...w, subject: 'mat' as SubjectId })), ...packs.flatMap((p) => p.whyCards.map((w) => ({ ...w, subject: subj(p.unit) })))];
 export const lessons = [...(lessonsJson as unknown as Lesson[]), ...packs.flatMap((p) => p.lessons)]
-  .sort((a, b) => unitById(skillById(a.skill).unit ?? 'karekok').order - unitById(skillById(b.skill).unit ?? 'karekok').order);
+  .sort((a, b) => unitRank(unitById(skillById(a.skill).unit ?? 'karekok')) - unitRank(unitById(skillById(b.skill).unit ?? 'karekok')));
 export const diagnostic = diagJson as unknown as { section: string; gate?: string; item: Item }[];
 export const workshop = workshopJson as unknown as FirstStepItem[];
 export const detectives = detectiveJson as unknown as DetectiveItem[];
@@ -44,7 +51,9 @@ export function registerNotebookEntries(entries: NotebookEntry[]) {
 export function skillById(id: string): Skill { return [...(skillsJson as Skill[]), ...packSkills].find((s) => s.id === id)!; }
 export const whyById = (id: string) => whyCards.find((w) => w.id === id);
 export const lessonById = (id: string) => lessons.find((l) => l.id === id);
-export const unitOf = (skillId: string) => unitById(skillById(skillId).unit ?? 'karekok');
+export const unitOf = (skillId: string) => unitById(skillById(skillId)?.unit ?? 'karekok');
+export const subjectOf = (skillId: string): SubjectId => subj(unitOf(skillId));
+export const skillsOf = (sid: SubjectId) => skills.filter((s) => subjectOf(s.id) === sid);
 
 /** Tüm soruların düz listesi (tekrar havuzu ve kalite kontrol için) */
 export function allItems(): Item[] {

@@ -1,0 +1,893 @@
+{
+ "unit": {
+  "id": "madde",
+  "title": "Madde ve Endüstri",
+  "short": "Madde ve endüstri",
+  "code": "F.8.4",
+  "order": 4,
+  "subject": "fen"
+ },
+ "skills": [
+  {
+   "id": "F41",
+   "unit": "madde",
+   "title": "Periyodik sistem",
+   "short": "Periyodik sistem",
+   "kazanim": "F.8.4.1.1",
+   "kazanimText": "Elementlerin periyodik sistemdeki yerleşimini (grup, periyot) ve metal, ametal, yarı metal, soy gaz sınıflamasını açıklar.",
+   "requires": [],
+   "whyCards": [
+    "f-periyodik"
+   ]
+  },
+  {
+   "id": "F42",
+   "unit": "madde",
+   "title": "Fiziksel ve kimyasal değişimler",
+   "short": "Fiziksel/kimyasal değişim",
+   "kazanim": "F.8.4.2.1",
+   "kazanimText": "Fiziksel ve kimyasal değişimleri madde kimliğinin değişip değişmemesine göre ayırt eder.",
+   "requires": []
+  },
+  {
+   "id": "F43",
+   "unit": "madde",
+   "title": "Kimyasal tepkimeler ve kütlenin korunumu",
+   "short": "Kimyasal tepkimeler",
+   "kazanim": "F.8.4.3.1",
+   "kazanimText": "Kimyasal tepkimelerde kütlenin korunduğunu deneyle gösterir.",
+   "requires": [
+    "F42"
+   ]
+  },
+  {
+   "id": "F44",
+   "unit": "madde",
+   "title": "Asitler ve bazlar",
+   "short": "Asit ve baz",
+   "kazanim": "F.8.4.4.1",
+   "kazanimText": "Asit ve bazların genel özelliklerini, pH değerlerini ve günlük hayattaki etkilerini açıklar.",
+   "requires": [],
+   "whyCards": [
+    "f-asitbaz"
+   ]
+  },
+  {
+   "id": "F45",
+   "unit": "madde",
+   "title": "Maddenin ısı ile etkileşimi",
+   "short": "Isı ve sıcaklık, hal değişimi",
+   "kazanim": "F.8.4.5.1",
+   "kazanimText": "Isı ve sıcaklık farkını, öz ısıyı ve hal değişimi sırasında sıcaklığın sabit kaldığını açıklar.",
+   "requires": [
+    "F42"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "f-periyodik",
+   "rule": "Periyodik sistemde yatay sıralara periyot, düşey sütunlara grup denir. Aynı gruptaki elementlerin kimyasal özellikleri benzerdir.",
+   "title": "Periyodik tablo: elementlerin adresi",
+   "need": "Yüzden fazla elementi tek tek ezberlemek yerine, konumlarından özelliklerini tahmin edebilmek için.",
+   "logic": "Elementler artan atom numarasına göre dizilir. Benzer davranan elementler alt alta gelecek şekilde yeni satıra geçilir; bu yüzden bir sütundaki elementler 'aile' gibidir. Tablonun solunda metaller, sağında ametaller, en sağda soy gazlar, aradaki merdiven çizgisinin çevresinde yarı metaller bulunur.",
+   "visual": "Bir apartmanı düşün: katlar periyot, dikey daire sütunları grup. Aynı sütundaki daireler aynı planda yapılmıştır; aynı gruptaki elementler de benzer 'plandadır'.",
+   "check": "Lityum, sodyum ve potasyum aynı gruptadır (1A); üçü de parlak, yumuşak metallerdir ve suyla şiddetli tepkime verir. Helyum, neon ve argon aynı gruptadır (8A); üçü de tepkimeye çok isteksiz gazlardır.",
+   "when": "Elementlerin sınıflandırılmasında; aynı grup = benzer kimyasal özellik.",
+   "whenNot": "Aynı periyottaki elementlerin özellikleri benzer değildir; periyot boyunca soldan sağa metalden ametale geçilir. Hidrojen 1A grubunda olsa da metal değildir.",
+   "recognize": "'Grup', 'periyot', 'iletkenlik', 'tel ve levha hâline getirilebilme', 'parlaklık', 'tepkimeye girmeyen gaz' ifadeleri.",
+   "misconceptions": [
+    "Aynı periyottakilerin benzer özellik gösterdiğini sanmak.",
+    "Hidrojeni metal saymak.",
+    "Soy gazları 'hiç kullanılmayan' elementler sanmak (helyum balonlarda, neon tabelalarda kullanılır)."
+   ]
+  },
+  {
+   "id": "f-asitbaz",
+   "rule": "pH 7'den küçükse asidik, 7 ise nötr, 7'den büyükse baziktir. Asitler mavi turnusolü kırmızıya, bazlar kırmızı turnusolü maviye çevirir.",
+   "title": "pH ölçeği: 0'dan 14'e asitlikten bazlığa",
+   "need": "Mutfaktaki ve temizlikteki maddeleri güvenle kullanmak, asit yağmurlarını ve mide yanmasını anlamak için.",
+   "logic": "Asitler suda çözündüğünde ortamı asidik, bazlar bazik yapar. pH ölçeğinde 7'den uzaklaştıkça etki güçlenir: pH 1 olan bir madde pH 5 olandan çok daha asidiktir. Asit ile baz uygun miktarda karışınca birbirinin etkisini azaltır (nötrleşme).",
+   "visual": "Bir terazi düşün: ortada 7 dengedir. Sola (küçük sayılara) doğru asitlik, sağa (büyük sayılara) doğru bazlık ağır basar.",
+   "check": "Limon suyu (pH ≈ 2) ve sirke (pH ≈ 3) asidik; saf su (7) nötr; sabunlu su (≈ 9-10) ve çamaşır suyu (≈ 12-13) baziktir.",
+   "when": "Suda çözünmüş asit ve bazlarda; turnusol kâğıdı ve pH kâğıdı ile ölçüm.",
+   "whenNot": "Tatma ve dokunma ile asit-baz ayrımı yapılmaz; tehlikelidir. Her ekşi tatlı madde güvenli değildir.",
+   "recognize": "'Turnusol kâğıdının rengi', 'pH değeri', 'ekşi tat', 'kayganlık hissi', 'asit yağmuru', 'nötrleşme' ifadeleri.",
+   "misconceptions": [
+    "pH büyüdükçe asitliğin arttığını sanmak.",
+    "Bazların zararsız, asitlerin tehlikeli olduğunu düşünmek (ikisi de yakıcı olabilir).",
+    "Turnusolün asit ve bazdaki renklerini karıştırmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LF5",
+   "skill": "F44",
+   "title": "Asitler, bazlar ve pH",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Mideniz yandığında doktor neden 'antiasit' bir ilaç önerir? Bu ilaç midede ne yapar?",
+    "arkadaslar": "Pikniğe gittiniz ve arkadaşının elini arı soktu. Biri karbonatlı su sürmeyi öneriyor. Bu neden işe yarayabilir?",
+    "binicilik": "Ahırdaki atların içme suyu için pH 6,5–8 arası öneriliyor. pH ne demek ve neden önemli?"
+   },
+   "recall": [
+    {
+     "id": "LF5-r1",
+     "skill": "F42",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdakilerden hangisi kimyasal bir değişimdir?",
+     "hints": [
+      "Yeni bir madde oluşuyor mu?"
+     ],
+     "solution": "Paslanmada yeni madde (demir oksit) oluşur → kimyasal.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Demirin paslanması",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Buzun erimesi",
+       "errorType": "kavramsal",
+       "feedback": "Hal değişimi fizikseldir."
+      },
+      {
+       "id": "c",
+       "text": "Kâğıdın yırtılması",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Şekerin suda çözünmesi",
+       "errorType": "kavramsal",
+       "feedback": "Şeker kimliğini korur."
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "f-asitbaz",
+    "summary": "pH < 7 asidik, pH = 7 nötr, pH > 7 bazik. Asitler mavi turnusolü kırmızıya, bazlar kırmızı turnusolü maviye çevirir. Asit ve baz uygun oranda karışınca nötrleşme olur."
+   },
+   "worked": {
+    "problem": "pH'ı 2 olan K, 7 olan L ve 12 olan M çözeltilerini sınıflandıralım.",
+    "steps": [
+     {
+      "do": "K: pH 2 < 7 → asidik",
+      "why": "7'den küçük değerler asidiktir."
+     },
+     {
+      "do": "L: pH 7 → nötr",
+      "why": "Tam orta nokta."
+     },
+     {
+      "do": "M: pH 12 > 7 → bazik",
+      "why": "7'den büyük değerler baziktir."
+     },
+     {
+      "do": "K mavi turnusolü kırmızıya, M kırmızı turnusolü maviye çevirir; L rengi değiştirmez.",
+      "why": "Turnusol kâğıdı asit-baz ayrımı için güvenli bir göstergedir."
+     }
+    ],
+    "check": "Kontrol: K ile M uygun miktarda karıştırılırsa pH 7'ye yaklaşır (nötrleşme)."
+   },
+   "firstStep": [
+    {
+     "id": "LF5-f1",
+     "skill": "F44",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir tabloda maddelerin pH değerleri verilmiş, 'en zayıf baz hangisi?' soruluyor. <b>İlk adım?</b>",
+     "hints": [
+      "Önce sınıfla, sonra kıyasla."
+     ],
+     "solution": "pH > 7 olanlar içinde 7'ye en yakın olan.",
+     "type": "firststep",
+     "given": [
+      "Maddelerin pH değerleri"
+     ],
+     "asked": "En zayıf baz",
+     "concept": "Önce bazları ayırmak, sonra 7'ye yakınlığa bakmak",
+     "options": [
+      {
+       "id": "a",
+       "text": "pH değeri 7'den büyük olanları ayırmak",
+       "correct": true,
+       "feedback": "Evet; sonra 7'ye en yakını seçilir."
+      },
+      {
+       "id": "b",
+       "text": "En büyük pH değerini seçmek",
+       "errorType": "kuralYanlis",
+       "feedback": "Bu en kuvvetli bazdır."
+      },
+      {
+       "id": "c",
+       "text": "En küçük pH değerini seçmek",
+       "errorType": "kuralYanlis",
+       "feedback": "Bu en kuvvetli asittir."
+      },
+      {
+       "id": "d",
+       "text": "pH değerlerini toplamak",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LF5-i1",
+     "skill": "F44",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "pH değeri 7'den küçük olan çözeltiler için ne söylenebilir?",
+     "hints": [
+      "7 orta nokta."
+     ],
+     "solution": "pH < 7 → asidik.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Asidiktir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Baziktir.",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "c",
+       "text": "Nötrdür.",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "Elektriği hiç iletmez.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LF5-i2",
+     "skill": "F44",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdakilerden hangisi bazların özelliğidir?",
+     "hints": [
+      "Baz → mavi."
+     ],
+     "solution": "Bazlar kırmızı turnusolü maviye çevirir; pH > 7.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kırmızı turnusol kâğıdını maviye çevirir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Mavi turnusol kâğıdını kırmızıya çevirir.",
+       "errorType": "kuralYanlis",
+       "feedback": "Bu asitlerin özelliği."
+      },
+      {
+       "id": "c",
+       "text": "pH değeri 7'den küçüktür.",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "Tatları ekşidir.",
+       "errorType": "kuralYanlis",
+       "feedback": "Ekşi tat asitlerle ilgilidir; zaten tadına bakılmaz."
+      }
+     ]
+    },
+    {
+     "id": "LF5-i3",
+     "skill": "F44",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "pH değerleri 3, 5, 9 ve 13 olan dört çözeltiden <b>en kuvvetli asit</b> hangisidir?",
+     "hints": [
+      "7'den ne kadar uzak?"
+     ],
+     "solution": "Asitler arasında pH en küçük olan en kuvvetlidir: 3.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "pH 3",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "pH 5",
+       "errorType": "kuralYanlis",
+       "feedback": "7'ye daha yakın; daha zayıf."
+      },
+      {
+       "id": "c",
+       "text": "pH 13",
+       "errorType": "kuralYanlis",
+       "feedback": "Bu en kuvvetli baz."
+      },
+      {
+       "id": "d",
+       "text": "pH 9",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    },
+    {
+     "id": "LF5-i4",
+     "skill": "F44",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Mide yanmasında kullanılan antiasit ilaçların çalışma ilkesi aşağıdakilerden hangisidir?",
+     "hints": [
+      "Asit + baz → ?"
+     ],
+     "solution": "Bazik ilaç mide asidiyle tepkimeye girer, pH yükselir: nötrleşme.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bazik özellikteki ilaç, mide asidini nötrleştirir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "İlaç midedeki asidi artırır.",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "c",
+       "text": "İlaç midenin sıcaklığını düşürür.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "İlaç asidik olduğu için asidi seyreltir.",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    },
+    {
+     "id": "LF5-i5",
+     "skill": "F44",
+     "dims": [
+      "transfer",
+      "islem"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir öğrenci evdeki dört maddeyi turnusol kâğıtlarıyla test ediyor: Sirke mavi turnusolü kırmızıya çeviriyor; X maddesi kırmızı turnusolü maviye çeviriyor; Y maddesi iki kâğıdın da rengini değiştirmiyor; Z maddesi mavi turnusolü kırmızıya çeviriyor.<br><br>Aşağıdaki eşleştirmelerden hangisi <b>en uygundur</b>?",
+     "hints": [
+      "Kırmızıdan maviye → baz.",
+      "Renk değişmiyorsa → nötr."
+     ],
+     "solution": "X bazik (sabunlu su), Y nötr (saf su), Z asidik (limon suyu, sirke gibi).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "X: sabunlu su, Y: saf su, Z: limon suyu",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "X: limon suyu, Y: saf su, Z: sabunlu su",
+       "errorType": "kuralYanlis",
+       "feedback": "Limon suyu asidiktir; mavi turnusolü kırmızıya çevirir."
+      },
+      {
+       "id": "c",
+       "text": "X: saf su, Y: sabunlu su, Z: limon suyu",
+       "errorType": "kuralYanlis",
+       "feedback": "Saf su nötrdür; rengi değiştirmez."
+      },
+      {
+       "id": "d",
+       "text": "X: sabunlu su, Y: limon suyu, Z: saf su",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    },
+    {
+     "id": "LF5-i6",
+     "skill": "F44",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Asit yağmurlarının tarihî taş yapılara (mermer heykeller gibi) zarar vermesi ve göllerdeki canlıları etkilemesinin temel nedeni nedir?",
+     "hints": [
+      "Asit yağmuru → pH ?"
+     ],
+     "solution": "Fosil yakıtlardan çıkan kükürt ve azot oksitleri suyla asit oluşturur; yağmurun pH'ı düşer, mermeri aşındırır ve göl suyunu asitleştirir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Atmosfere salınan bazı gazların suyla birleşip yağmurun pH'ını düşürmesi",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Yağmurun pH'ının 7'den büyük olması",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "c",
+       "text": "Yağmur sularının çok soğuk olması",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Yağmurun nötr olması",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LF5-d1",
+    "skill": "F44",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Çözeltiler hakkında bir öğrencinin yorumu. Hata hangi satırda?",
+    "hints": [
+     "pH arttıkça ne artar?"
+    ],
+    "solution": "3. satır.",
+    "type": "detective",
+    "steps": [
+     "pH 2 olan çözelti asidiktir.",
+     "pH 11 olan çözelti baziktir.",
+     "pH 11 olan çözelti, pH 2 olandan daha kuvvetli bir asittir çünkü sayısı daha büyüktür."
+    ],
+    "wrongStep": 2,
+    "errorType": "kavramsal",
+    "explanation": "pH büyüdükçe asitlik değil bazlık artar. pH 11 olan çözelti asit değil bazdır.",
+    "fixed": "pH 11 bazik; pH 2 kuvvetli asidik."
+   },
+   "transfer": [
+    {
+     "id": "LF5-x1",
+     "skill": "F44",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Toprağı fazla asidik olan bir tarlada bitkiler iyi gelişmiyor. Çiftçi toprağa kireç (bazik) ekliyor. Bu uygulamanın amacı nedir?",
+     "hints": [
+      "Baz eklemek pH'ı ne yapar?"
+     ],
+     "solution": "Bazik kireç asidi nötrleştirir; pH yükselir, 7'ye yaklaşır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Toprağın pH değerini yükseltip nötre yaklaştırmak",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Toprağın pH değerini düşürmek",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "c",
+       "text": "Toprağı daha asidik yapmak",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "Toprağın sıcaklığını artırmak",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "pH şeridi",
+     "body": "0'dan 14'e kadar bir şerit hayal et: sol uç kırmızı (kuvvetli asit), ortası yeşil (nötr), sağ uç mor-mavi (kuvvetli baz). Limon solda, su ortada, sabun sağda durur."
+    },
+    {
+     "mode": "analoji",
+     "title": "Tahterevalli",
+     "body": "Asit ve baz bir tahterevallinin iki ucu gibidir. Asitli tarafa baz eklersen tahterevalli dengeye (pH 7) doğru gelir: nötrleşme."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Üç soru kuralı",
+     "body": "1) pH 7'den küçük mü, büyük mü? 2) 7'ye ne kadar uzak (kuvvet)? 3) Turnusol hangi rengi alır? (asit → kırmızı, baz → mavi)"
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Büyük sayı = güçlü asit mi?",
+     "body": "pH 13 en 'büyük' sayı ama asit değil, kuvvetli bir bazdır (ör. lavabo açıcı). Sayının büyüklüğü asitliği değil, 7'ye göre konumu gösterir."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "F4-1",
+   "skill": "F41",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Periyodik sistemde düşey sütunlara ne ad verilir?",
+   "hints": [
+    "Düşey = grup"
+   ],
+   "solution": "Düşey sütun: grup; yatay sıra: periyot.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Grup",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Periyot",
+     "errorType": "kavramsal",
+     "feedback": "Periyot yatay sıralardır."
+    },
+    {
+     "id": "c",
+     "text": "Element",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Bileşik",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F4-2",
+   "skill": "F41",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Parlak, ısı ve elektriği iyi ileten, tel ve levha hâline getirilebilen elementler hangi sınıftadır?",
+   "hints": [
+    "Bakır tel düşün."
+   ],
+   "solution": "Bu özellikler metallere aittir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Metaller",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Ametaller",
+     "errorType": "kavramsal",
+     "feedback": "Ametaller genellikle mat ve kırılgandır."
+    },
+    {
+     "id": "c",
+     "text": "Soy gazlar",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Yarı metaller",
+     "errorType": "kavramsal",
+     "feedback": "Bazı özellikleri metallere benzer ama tel-levha hâline getirilemezler."
+    }
+   ]
+  },
+  {
+   "id": "F4-3",
+   "skill": "F41",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Tabelalarda ve balonlarda kullanılan, kimyasal tepkimeye girmeye çok isteksiz elementler hangi gruptadır?",
+   "hints": [
+    "Helyum, neon, argon"
+   ],
+   "solution": "Helyum ve neon soy gazdır; tepkimeye girmeye isteksizdir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Soy gazlar (8A)",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Alkali metaller (1A)",
+     "errorType": "kavramsal",
+     "feedback": "Bunlar çok tepkimeye yatkındır."
+    },
+    {
+     "id": "c",
+     "text": "Halojenler (7A)",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Toprak alkali metaller (2A)",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F4-4",
+   "skill": "F43",
+   "dims": [
+    "kavram",
+    "gerekce"
+   ],
+   "difficulty": 2,
+   "prompt": "Kapalı bir kapta 10 g magnezyum yakılıyor ve tepkime sonunda kaptaki maddelerin toplam kütlesi ölçülüyor. Sonuç için ne söylenebilir?",
+   "hints": [
+    "Kapalı kap → madde girmiyor, çıkmıyor."
+   ],
+   "solution": "Kimyasal tepkimelerde kütle korunur.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Toplam kütle tepkimeden önceki toplam kütleye eşittir.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Toplam kütle azalır, çünkü yanma maddeyi yok eder.",
+     "errorType": "kavramsal",
+     "feedback": "Madde yok olmaz; dönüşür."
+    },
+    {
+     "id": "c",
+     "text": "Toplam kütle artar, çünkü yeni madde oluşur.",
+     "errorType": "kavramsal",
+     "feedback": "Kapalı kapta dışarıdan madde girmez."
+    },
+    {
+     "id": "d",
+     "text": "Kütle önce artar sonra azalır.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F4-5",
+   "skill": "F42",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdakilerden hangisi <b>fiziksel</b> bir değişimdir?",
+   "hints": [
+    "Maddenin kimliği değişiyor mu?"
+   ],
+   "solution": "Buharlaşan su yine sudur → fiziksel.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Suyun buharlaşması",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Odunun yanması",
+     "errorType": "kavramsal",
+     "feedback": "Yeni maddeler oluşur."
+    },
+    {
+     "id": "c",
+     "text": "Sütün ekşimesi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Elmanın kesilince kararması",
+     "errorType": "kavramsal",
+     "feedback": "Yeni madde oluşur (oksitlenme)."
+    }
+   ]
+  },
+  {
+   "id": "F4-6",
+   "skill": "F45",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Bir maddenin hal değiştirdiği sırada (ör. buz erirken) sıcaklığı için ne söylenebilir?",
+   "hints": [
+    "Erime sırasında alınan ısı nereye gider?"
+   ],
+   "solution": "Saf maddelerde hal değişimi sırasında alınan ısı tanecikler arası bağları gevşetmeye harcanır; sıcaklık sabit kalır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Saf maddelerde hal değişimi süresince sıcaklık sabit kalır.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Sürekli artar.",
+     "errorType": "kuralYanlis",
+     "feedback": "Alınan ısı hal değişimine harcanır."
+    },
+    {
+     "id": "c",
+     "text": "Sürekli azalır.",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "d",
+     "text": "Isı alınmadığı için değişmez.",
+     "errorType": "yanlisGerekce",
+     "feedback": "Isı alınır; ama hal değişimine harcanır."
+    }
+   ]
+  },
+  {
+   "id": "F4-7",
+   "skill": "F45",
+   "dims": [
+    "transfer",
+    "gerekce"
+   ],
+   "difficulty": 3,
+   "prompt": "Eşit kütlede su ve zeytinyağı aynı ısıtıcıda eşit süre ısıtılıyor. Zeytinyağının sıcaklığı daha fazla artıyor. Bunun nedeni nedir?",
+   "hints": [
+    "Aynı ısı, aynı kütle → farkı yaratan ne?",
+    "Öz ısı: 1 g maddenin sıcaklığını 1 °C artırmak için gereken ısı"
+   ],
+   "solution": "Su, öz ısısı büyük olduğu için aynı ısıyla daha az ısınır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Suyun öz ısısının zeytinyağınınkinden büyük olması",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Zeytinyağının kütlesinin daha fazla olması",
+     "errorType": "kavramsal",
+     "feedback": "Kütleler eşit."
+    },
+    {
+     "id": "c",
+     "text": "Suyun daha az ısı alması",
+     "errorType": "kavramsal",
+     "feedback": "Isıtıcı ve süre aynı → aldıkları ısı eşit."
+    },
+    {
+     "id": "d",
+     "text": "Zeytinyağının öz ısısının sudan büyük olması",
+     "errorType": "kuralYanlis",
+     "feedback": "Öz ısısı büyük olan daha az ısınır."
+    }
+   ]
+  },
+  {
+   "id": "F4-8",
+   "skill": "F45",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Isı ve sıcaklık ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "hints": [
+    "Hangisi enerji, hangisi ölçülen bir büyüklük?"
+   ],
+   "solution": "Isı aktarılan enerjidir (kalorimetre); sıcaklık taneciklerin ortalama hareket enerjisinin göstergesidir (termometre).",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Isı bir enerji türüdür; sıcaklık termometreyle ölçülür.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Isı ve sıcaklık aynı şeydir.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Sıcaklık bir enerji türüdür ve kalorimetreyle ölçülür.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Isı termometreyle ölçülür.",
+     "errorType": "kavramsal"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Grup",
+   "b": "Periyodik sistemde düşey sütun"
+  },
+  {
+   "a": "Periyot",
+   "b": "Periyodik sistemde yatay sıra"
+  },
+  {
+   "a": "Metal",
+   "b": "Parlak, iletken, tel-levha olur"
+  },
+  {
+   "a": "Soy gaz",
+   "b": "Tepkimeye girmeye isteksiz"
+  },
+  {
+   "a": "Kimyasal değişim",
+   "b": "Yeni madde oluşur"
+  },
+  {
+   "a": "Fiziksel değişim",
+   "b": "Maddenin kimliği değişmez"
+  },
+  {
+   "a": "pH < 7",
+   "b": "Asidik"
+  },
+  {
+   "a": "pH > 7",
+   "b": "Bazik"
+  },
+  {
+   "a": "Nötrleşme",
+   "b": "Asit + baz → tuz + su"
+  },
+  {
+   "a": "Öz ısı",
+   "b": "1 g maddeyi 1 °C ısıtmak için gereken ısı"
+  },
+  {
+   "a": "Termometre",
+   "b": "Sıcaklığı ölçer"
+  },
+  {
+   "a": "Kütlenin korunumu",
+   "b": "Tepkimede toplam kütle değişmez"
+  }
+ ]
+}

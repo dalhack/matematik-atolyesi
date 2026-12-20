@@ -1,4 +1,5 @@
 import { useApp } from '../app';
+import { SubjectGrid } from './Subjects';
 import { Page } from '../components/Layout';
 import { route, dueReviews, masteryLabel, recurringErrors, firstStepSupport } from '../engine/adaptive';
 import { skillById, lessons, microLessons, errorTypeLabel, lessonById, unitOf } from '../content';
@@ -6,17 +7,15 @@ import { lessonKeys } from './Lesson';
 import { Tex } from '../components/Tex';
 
 const TILES: { key: string; title: string; desc: string; screen: any; icon: string }[] = [
-  { key: 'today', title: 'Bugün ne öğrenelim?', desc: 'Sana göre küçük bir öneri', screen: { name: 'today' }, icon: '☀' },
-  { key: 'map', title: 'Konu haritam', desc: 'Hangi konu neye dayanıyor?', screen: { name: 'map' }, icon: '⌖' },
-  { key: 'lessons', title: 'Birlikte öğrenelim', desc: 'Adım adım mikro dersler', screen: { name: 'lessons' }, icon: '✎' },
-  { key: 'firststep', title: 'İlk adımı bul', desc: 'Çözmeden, sadece başlamayı çalış', screen: { name: 'firststep' }, icon: '➜' },
-  { key: 'notebook', title: 'Hata defterim', desc: 'Çözemediğin sınav soruları ve sana özel anlatımlar', screen: { name: 'notebook' }, icon: '✐' },
-  { key: 'ask', title: 'Soru gönder', desc: 'Çözemediğin sorunun fotoğrafını çek, çözümü deftere gelsin', screen: { name: 'ask' }, icon: '📷' },
+  { key: 'notebook', title: 'Hata defterim', desc: 'Çözemediğin sorular ve sana özel anlatımlar', screen: { name: 'notebook' }, icon: '✐' },
+  { key: 'ask', title: 'Soru gönder', desc: 'Fotoğrafını çek, çözümü deftere gelsin', screen: { name: 'ask' }, icon: '📷' },
+  { key: 'review', title: 'Tekrar zamanı', desc: 'Unutmadan önce kısa hatırlatma', screen: { name: 'review' }, icon: '↻' },
+  { key: 'match', title: 'Kavram eşleştirme', desc: 'Terimler, tarihler, kelimeler', screen: { name: 'match' }, icon: '⇄' },
+  { key: 'collection', title: 'Neden kartlarım', desc: 'Açtığın kartların koleksiyonu', screen: { name: 'collection' }, icon: '❖' },
   { key: 'detective', title: 'Hata dedektifi', desc: 'Hatalı çözümlerde hatayı yakala', screen: { name: 'detective' }, icon: '⌕' },
+  { key: 'firststep', title: 'İlk adımı bul', desc: 'Çözmeden, sadece başlamayı çalış', screen: { name: 'firststep' }, icon: '➜' },
   { key: 'explain', title: 'Bana farklı şekilde anlat', desc: 'Başka bir yoldan bak', screen: { name: 'explain' }, icon: '⟳' },
   { key: 'stories', title: 'Manga ve hikâye modu', desc: 'Kısa, özgün hikâyeler', screen: { name: 'stories' }, icon: '▦' },
-  { key: 'review', title: 'Tekrar zamanı', desc: 'Unutmadan önce kısa hatırlatma', screen: { name: 'review' }, icon: '↻' },
-  { key: 'lgs', title: 'LGS hazırlığı', desc: 'Yeni nesil, çok adımlı sorular', screen: { name: 'lgs' }, icon: '◆' },
   { key: 'progress', title: 'Gelişimim', desc: 'Neyi nasıl yapabildiğin', screen: { name: 'progress' }, icon: '↗' },
   { key: 'notes', title: 'Aklıma takılanlar', desc: 'Sorularını ve notlarını yaz', screen: { name: 'notes' }, icon: '?' },
 ];
@@ -29,7 +28,7 @@ export function Home() {
   const lastProg = last ? state.lessonProgress[last.id] : undefined;
   const resume = last && lastProg && !lastProg.done ? last : undefined;
   return (
-    <Page title={state.settings.appName} sub="8. sınıf LGS matematiği · 12 konu">
+    <Page title={state.settings.appName} sub="LGS'nin 6 dersi · tek atölye">
       {!cloud.enabled && /claude/.test(location.hostname) && (
         <div className="card highlight">
           <h3>Atölye taşındı: matematik.korhanturgut.com</h3>
@@ -44,25 +43,26 @@ export function Home() {
           <span className="small">{lessonKeys(resume).length - (lastProg?.step ?? 0)} adım kaldı →</span>
         </button>
       )}
-      {!resume && state.diagnosticDone && (
-        <button className="card highlight clickable resume" onClick={() => go({ name: 'today' })}>
+      <div className="mix-cards">
+        <button className="card highlight clickable resume" onClick={() => go({ name: 'mix' })}>
           <span className="small muted">Bugün</span>
-          <span className="resume-title">Bugün ne öğrenelim?</span>
-          <span className="small">Sana göre kısa bir öneri →</span>
+          <span className="resume-title">Günün karışığı</span>
+          <span className="small">6 dersten sana göre 8 soru →</span>
         </button>
-      )}
-      {!state.diagnosticDone && (
-        <div className="card highlight">
-          <h2>Kısa bir keşif turu (kareköklü ifadeler)</h2>
-          <p>Not yok, süre yok. Neyi zaten bildiğini görüp gereksiz tekrarı atlamamıza yardım eder. Bilmediğin bir soruda "Bunu henüz öğrenmedim" demen tamamen normal.</p>
-          <button className="btn primary" onClick={() => go({ name: 'diagnostic' })}>Keşfe başla (≈10 dk)</button>
-        </div>
-      )}
+        <button className="card clickable resume" onClick={() => go({ name: 'deneme' })}>
+          <span className="small muted">Sınav provası</span>
+          <span className="resume-title">Mini LGS denemesi</span>
+          <span className="small">18 soru, gerçek ders ağırlıkları →</span>
+        </button>
+      </div>
       {due.length > 0 && (
         <button className="card notice clickable" onClick={() => go({ name: 'review' })}>
           <b>Tekrar zamanı:</b> {due.map((d) => skillById(d).short).join(', ')} — 2–3 kısa soru.
         </button>
       )}
+      <h3 className="section-title">Derslerim</h3>
+      <SubjectGrid />
+      <h3 className="section-title">Atölye</h3>
       <div className="tiles">
         {tiles.map((t) => (
           <button key={t.key} className="tile" onClick={() => go(t.screen)}>
@@ -83,17 +83,16 @@ export function Welcome() {
     <Page title="Merhaba Ela" sub="Burası senin matematik atölyen">
       <div className="card">
         <p>Bu atölye, kuralları ezberletmek için değil, <b>neden öyle olduklarını</b> görmen için hazırlandı. Her kuralın arkasında bir "neden?" kartı, her soruda kademeli ipuçları ve "Bana farklı şekilde anlat" düğmesi var.</p>
-        <p>İlk konu: <b>kareköklü ifadeler</b>.</p>
+        <p>Burada LGS'nin altı dersi var: Türkçe, Matematik, Fen Bilimleri, İnkılap Tarihi, Din Kültürü ve İngilizce. Her gün "Günün karışığı" sana göre birkaç soru seçer; istediğin dersi kendin de açabilirsin.</p>
         <label className="field">Atölyenin adı (istersen değiştir)
           <input value={state.settings.appName} onChange={(e) => update((s) => { s.settings.appName = e.target.value || "Ela'nın Matematik Atölyesi"; })} />
         </label>
-        <label className="field">Köklü sayılarda kendini şu an kaç görüyorsun? <b>{state.selfRating0}/10</b>
+        <label className="field">LGS'ye hazırlıkta kendini şu an kaç görüyorsun? <b>{state.selfRating0}/10</b>
           <input type="range" min={0} max={10} value={state.selfRating0} onChange={(e) => update((s) => { s.selfRating0 = +e.target.value; })} />
         </label>
         <p className="small muted">Bu puan bir not değil. Zamanla kendi değerlendirmen ile yaptıklarını yan yana göreceksin.</p>
         <div className="actions">
-          <button className="btn primary" onClick={() => go({ name: 'diagnostic' })}>Keşif turuna başla</button>
-          <button className="btn ghost" onClick={() => go({ name: 'home' })}>Önce etrafa bakayım</button>
+          <button className="btn primary" onClick={() => { update(() => undefined); go({ name: 'home' }); }}>Başlayalım</button>
         </div>
       </div>
     </Page>

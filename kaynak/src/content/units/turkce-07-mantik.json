@@ -1,0 +1,683 @@
+{
+ "unit": {
+  "id": "mantik",
+  "title": "Sözel Mantık ve Görsel Okuma",
+  "short": "Sözel mantık",
+  "code": "T.8.3",
+  "order": 7,
+  "subject": "turkce"
+ },
+ "skills": [
+  {
+   "id": "T71",
+   "unit": "mantik",
+   "title": "Bilgileri tabloya dökme",
+   "short": "Tablo kurma",
+   "kazanim": "T.8.3.40",
+   "kazanimText": "Verilen bilgileri tablo ya da şema ile düzenleyerek sonuç çıkarır.",
+   "requires": [],
+   "whyCards": [
+    "t-mantik"
+   ]
+  },
+  {
+   "id": "T72",
+   "unit": "mantik",
+   "title": "Kesin ve olası bilgiyi ayırma",
+   "short": "Kesin/olası",
+   "kazanim": "T.8.3.41",
+   "kazanimText": "Verilen bilgilere göre kesin doğru, kesin yanlış ve olası durumları ayırt eder.",
+   "requires": [
+    "T71"
+   ]
+  },
+  {
+   "id": "T73",
+   "unit": "mantik",
+   "title": "Grafik, tablo ve görsel yorumlama",
+   "short": "Görsel okuma",
+   "kazanim": "T.8.3.42",
+   "kazanimText": "Grafik, tablo ve görsellerdeki bilgileri metinle ilişkilendirerek yorumlar.",
+   "requires": []
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "t-mantik",
+   "rule": "Sözel mantık sorularında önce kesin bilgiler tabloya yerleştirilir, sonra 'değil' bilgileriyle olasılıklar elenir. 'Kesinlikle' sorusunda tüm durumlarda doğru olan, 'olabilir' sorusunda en az bir durumda doğru olan seçilir.",
+   "title": "Mantık: önce kesini yerleştir, sonra ele",
+   "need": "LGS Türkçede her yıl birkaç soru sözel mantık ve görsel okumadır; düzenli düşünme becerisi diğer derslerde de işe yarar.",
+   "logic": "Bilgiler kafada tutulunca karışır; tabloya dökülünce çelişkiler ve boşluklar görünür hâle gelir. Önce 'X, Y'dir' gibi kesin bilgiler yerleşir; ardından 'X, Z değildir' gibi olumsuz bilgilerle bazı kutular kapanır. Geriye tek seçenek kalan kutular da kesinleşir.",
+   "visual": "Bir Sudoku gibi düşün: önce kesin sayıları yerleştirirsin, sonra 'bu satırda 5 olamaz' gibi elemelerle boşlukları doldurursun.",
+   "check": "Ali, Ece, Can üç farklı spor yapıyor: yüzme, tenis, futbol. Ece yüzmüyor, Can tenis oynuyor. → Can: tenis (kesin). Ece yüzme değil, tenis de değil → futbol. Ali → yüzme.",
+   "when": "Kişi–nesne–yer eşleştirmelerinde, sıralama ve gün/saat yerleştirme sorularında.",
+   "whenNot": "Bir bilgi tabloda tek bir yere yerleşemiyorsa durum kesin değil, olasıdır; 'kesinlikle' sorusunda bu durumu seçmek hatadır.",
+   "recognize": "'Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?', 'hangisi olabilir?', 'sıralama', 'tabloya göre' ifadeleri.",
+   "misconceptions": [
+    "Olası bir durumu kesin sanmak.",
+    "Bilgilerin hepsini aynı anda kafada tutmaya çalışmak (tablo kurmadan).",
+    "'Değildir' bilgisini gözden kaçırmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LT7",
+   "skill": "T71",
+   "title": "Tabloyla sözel mantık",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Üç arkadaş, üç farklı renkte bisiklet, üç farklı gün… Bilgiler karışık verilmiş. Kafanda tutmak yerine ne yaparsın?",
+    "binicilik": "Ahırda üç at var: Rüzgâr, Yıldız, Bulut. Her biri farklı renkte ve farklı günde antrenmana çıkıyor. İpuçlarından hangisinin hangisi olduğunu bulabilir misin?"
+   },
+   "recall": [
+    {
+     "id": "LT7-r1",
+     "skill": "T22",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Bir paragraf sorusunda 'metinde değinilmemiştir' ifadesi ne anlama gelir?",
+     "hints": [
+      "Değinilmemiş = hiç söz edilmemiş"
+     ],
+     "solution": "Metinde olmayan bilgi aranır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Metinde hiç bilgi verilmeyen konu aranır.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Metinde en çok bahsedilen konu aranır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Metnin ana düşüncesi aranır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Metinde yanlış verilen bilgi aranır.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "t-mantik",
+    "summary": "1) Satır-sütun tablosu kur. 2) Kesin bilgileri yerleştir. 3) 'Değil' bilgileriyle kutuları kapat. 4) Tek seçenek kalanları kesinleştir. 5) 'Kesinlikle' mi 'olabilir' mi soruluyor, dikkat et."
+   },
+   "worked": {
+    "problem": "Ayşe, Burak ve Cem pazartesi, salı ve çarşamba günlerinden farklı birinde kütüphaneye gidiyor. Burak pazartesi gitmiyor. Cem salı günü gidiyor. Kim hangi gün gidiyor?",
+    "steps": [
+     {
+      "do": "Tablo: kişiler satırda, günler sütunda.",
+      "why": "Bilgiler görünür hâle gelir."
+     },
+     {
+      "do": "Kesin bilgi: Cem → salı.",
+      "why": "Salı sütunu ve Cem satırı kapanır."
+     },
+     {
+      "do": "Burak pazartesi değil, salı da dolu → Burak: çarşamba.",
+      "why": "Olumsuz bilgi + dolu kutu → tek seçenek."
+     },
+     {
+      "do": "Ayşe: pazartesi.",
+      "why": "Geriye kalan tek gün."
+     }
+    ],
+    "check": "Kontrol: Her kişi bir gün, her gün bir kişi; tüm ipuçları sağlanıyor ✓"
+   },
+   "firstStep": [
+    {
+     "id": "LT7-f1",
+     "skill": "T71",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "Beş bilgi verilmiş ve 'Buna göre kim hangi gün nöbet tutar?' soruluyor. <b>İlk adım?</b>",
+     "hints": [
+      "Önce kesin bilgi"
+     ],
+     "solution": "Tablo → kesin bilgi → eleme.",
+     "type": "firststep",
+     "given": [
+      "Beş bilgi"
+     ],
+     "asked": "Kişi–gün eşleştirmesi",
+     "concept": "Tablo kurmak ve kesin bilgiyle başlamak",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kişi–gün tablosu çizip önce kesin bilgiyi yerleştirmek",
+       "correct": true,
+       "feedback": "Evet; sonra olumsuz bilgilerle ele."
+      },
+      {
+       "id": "b",
+       "text": "Bilgileri sırayla okuyup akılda tutmak",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "Seçenekleri tek tek denemek",
+       "errorType": "baslangic",
+       "feedback": "İşe yarayabilir ama uzun sürer."
+      },
+      {
+       "id": "d",
+       "text": "İlk bilgiyi atlamak",
+       "errorType": "eksik"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LT7-i1",
+     "skill": "T71",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Sözel mantık sorularında bilgileri düzenlemek için en uygun yöntem hangisidir?",
+     "hints": [
+      "Sudoku gibi"
+     ],
+     "solution": "Tablo, kesin ve olası bilgileri görünür kılar.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bilgileri bir tabloya yerleştirmek",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Bilgileri ezberlemek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "Seçenekleri rastgele denemek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "Yalnızca son bilgiyi kullanmak",
+       "errorType": "eksik"
+      }
+     ]
+    },
+    {
+     "id": "LT7-i2",
+     "skill": "T71",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Elif, Mert ve Zeynep'ten biri kedi, biri köpek, biri kuş besliyor. Mert kedi beslemiyor, Zeynep kuş besliyor. Buna göre Elif hangi hayvanı besliyor?",
+     "hints": [
+      "Zeynep: kuş. Mert: kedi değil →?"
+     ],
+     "solution": "Mert köpek; Elif kedi.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kedi",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Köpek",
+       "errorType": "kuralYanlis",
+       "feedback": "Mert kedi beslemiyor; kuş da Zeynep'te → Mert köpek."
+      },
+      {
+       "id": "c",
+       "text": "Kuş",
+       "errorType": "kuralYanlis",
+       "feedback": "Kuş Zeynep'in."
+      },
+      {
+       "id": "d",
+       "text": "Belirlenemez",
+       "errorType": "kavramsal",
+       "feedback": "Tüm kutular dolabiliyor."
+      }
+     ]
+    },
+    {
+     "id": "LT7-i3",
+     "skill": "T72",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Dört kitap rafa yan yana dizilecek: Roman, Şiir, Tarih, Bilim. Roman en solda. Bilim, Şiir'in hemen sağında. Buna göre aşağıdakilerden hangisi <b>kesinlikle doğrudur</b>?",
+     "hints": [
+      "Roman 1. sırada; 'Şiir-Bilim' ikilisi 2-3 ya da 3-4'te."
+     ],
+     "solution": "Olası diziler: R-Ş-B-T ve R-T-Ş-B. Tek kesin bilgi: Roman en solda olduğu için Tarih en solda olamaz.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tarih en solda değildir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Tarih en sağdadır.",
+       "errorType": "kavramsal",
+       "feedback": "Olabilir ama kesin değil."
+      },
+      {
+       "id": "c",
+       "text": "Şiir ikinci sıradadır.",
+       "errorType": "kavramsal",
+       "feedback": "Olabilir ama kesin değil."
+      },
+      {
+       "id": "d",
+       "text": "Bilim üçüncü sıradadır.",
+       "errorType": "kavramsal",
+       "feedback": "Olabilir ama kesin değil."
+      }
+     ]
+    },
+    {
+     "id": "LT7-i4",
+     "skill": "T73",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir sınıfın en sevdiği meyve anketinde 30 öğrenciden 12'si elmayı, 9'u muzu, 6'sı çileği, 3'ü portakalı seçmiştir. Aşağıdaki yorumlardan hangisi bu verilere göre <b>yapılamaz</b>?",
+     "hints": [
+      "Veride 'her gün yeme' bilgisi var mı?"
+     ],
+     "solution": "Anket 'en sevilen' meyveyi soruyor; yeme sıklığı hakkında bilgi yok.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Öğrencilerin çoğu elmayı her gün yer.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "En çok tercih edilen meyve elmadır.",
+       "errorType": "kavramsal",
+       "feedback": "Yapılabilir."
+      },
+      {
+       "id": "c",
+       "text": "Muzu seçenler, çileği seçenlerden fazladır.",
+       "errorType": "kavramsal",
+       "feedback": "Yapılabilir."
+      },
+      {
+       "id": "d",
+       "text": "Portakalı seçenler sınıfın onda biridir.",
+       "errorType": "kavramsal",
+       "feedback": "3/30 = 1/10, yapılabilir."
+      }
+     ]
+    },
+    {
+     "id": "LT7-i5",
+     "skill": "T72",
+     "dims": [
+      "islem",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "K, L, M, N, P adlı beş öğrenci bir sırada yan yana oturuyor. K en başta oturuyor. M ile N yan yana oturuyor. P, L'nin hemen sağında oturuyor. L ikinci sırada değil.<br><br>Buna göre baştan dördüncü sırada kim oturmaktadır?",
+     "hints": [
+      "K: 1. sıra. 'L-P' ikilisi yan yana; L 2. sırada değil.",
+      "L-P 3-4 ya da 4-5 olabilir. M-N de yan yana olmalı."
+     ],
+     "solution": "L-P 3-4'te olursa M-N için 2 ve 5 kalır, yan yana değiller ✗. L-P 4-5'te olursa M-N 2-3'te ✓. Sonuç: K, (M/N), (N/M), L, P → 4. sırada L.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "L",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "P",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "c",
+       "text": "M",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "N",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    },
+    {
+     "id": "LT7-i6",
+     "skill": "T73",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir okul kütüphanesinde ödünç alınan kitap sayıları: Ekim 120, Kasım 150, Aralık 90, Ocak 180. Kütüphaneci Aralık ayında yarıyıl tatili nedeniyle kütüphanenin iki hafta kapalı olduğunu belirtiyor.<br><br>Bu bilgilere göre aşağıdakilerden hangisi <b>en doğru</b> yorumdur?",
+     "hints": [
+      "Ek bilgi düşüşü açıklıyor mu?"
+     ],
+     "solution": "Veri ve ek açıklama birlikte değerlendirilince düşüşün en olası nedeni kapalı kalan iki haftadır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Aralık ayındaki düşüşün nedeni öğrencilerin kitaba ilgisinin azalması değil, kütüphanenin kapalı olması olabilir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Öğrenciler Aralık'ta kitap okumayı bırakmıştır.",
+       "errorType": "kavramsal",
+       "feedback": "Veri bunu kanıtlamaz."
+      },
+      {
+       "id": "c",
+       "text": "Ocak ayında kütüphane kapalı kalmıştır.",
+       "errorType": "kavramsal",
+       "feedback": "En yüksek değer Ocak'ta."
+      },
+      {
+       "id": "d",
+       "text": "Her ay ödünç alınan kitap sayısı artmıştır.",
+       "errorType": "kavramsal",
+       "feedback": "Aralık'ta düşüş var."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LT7-d1",
+    "skill": "T72",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin mantık sorusundaki çözümü: 'Ali, Banu, Cem farklı katlarda oturuyor (1, 2, 3). Banu 1. katta değil.' Soru: Hangisi kesinlikle doğrudur? Hata nerede?",
+    "hints": [
+     "Banu için kaç olasılık var?"
+    ],
+    "solution": "2. satır.",
+    "type": "detective",
+    "steps": [
+     "Banu 1. katta değil → Banu 2. ya da 3. katta.",
+     "Bu durumda Banu kesinlikle 2. kattadır.",
+     "Cevap: 'Banu 2. kattadır.'"
+    ],
+    "wrongStep": 1,
+    "errorType": "kavramsal",
+    "explanation": "Banu 2. ya da 3. katta olabilir; tek bir kat kesinleşmez. 'Kesinlikle' sorusunda yalnızca tüm durumlarda doğru olan bilgi seçilir.",
+    "fixed": "Kesin olan tek bilgi: Banu 1. katta değildir; Ali ya da Cem 1. kattadır."
+   },
+   "transfer": [
+    {
+     "id": "LT7-x1",
+     "skill": "T71",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Dört arkadaş (Defne, Emir, Fatma, Gökay) bir yarışmada ilk dört sırayı paylaştı. Defne, Emir'den önce bitirdi. Fatma birinci oldu. Gökay sonuncu değil. Buna göre <b>ikinci</b> kim olmuştur?",
+     "hints": [
+      "Fatma 1. Emir, Defne'den sonra. Gökay 4. değil.",
+      "Olası diziler: F-D-G-E ve F-G-D-E"
+     ],
+     "solution": "Fatma 1. Gökay 4. olamaz; Emir Defne'den sonra. F-D-G-E ve F-G-D-E dizilerinin ikisi de ipuçlarını sağlar; ikinci kesin belli değildir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Belirlenemez; Defne ya da Gökay olabilir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Defne",
+       "errorType": "kavramsal",
+       "feedback": "Gökay da ikinci olabilir: F-G-D-E."
+      },
+      {
+       "id": "c",
+       "text": "Emir",
+       "errorType": "kuralYanlis",
+       "feedback": "Defne Emir'den önce; Emir 2. olursa Defne 1. olmalı ama 1. Fatma."
+      },
+      {
+       "id": "d",
+       "text": "Gökay",
+       "errorType": "kavramsal",
+       "feedback": "Defne de ikinci olabilir: F-D-G-E."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Izgara tablo",
+     "body": "Kişileri satırlara, seçenekleri sütunlara yaz. Kesin bilgiye ✓, olumsuz bilgiye ✗ koy. Bir satırda tek boş kutu kalırsa ✓ ile doldur."
+    },
+    {
+     "mode": "analoji",
+     "title": "Dedektif panosu",
+     "body": "Dedektiflerin duvara ipuçlarını astığı panoyu düşün. Her ipucu bir şüpheliyi eler. Sonunda yalnızca bir kişi kalır; kalmıyorsa 'kesin' değil 'olası'dır."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Beş adım",
+     "body": "1) Tablo kur. 2) Kesinleri yerleştir. 3) 'Değil'leri işaretle. 4) Tek kalanları doldur. 5) Soru kökünü tekrar oku: 'kesinlikle' mi, 'olabilir' mi?"
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Olası ≠ kesin",
+     "body": "'Banu 1. katta değil' bilgisi Banu'nun 2. katta olduğunu kanıtlamaz; 3. katta da olabilir. Bir bilgiyi kesin saymadan önce karşı bir durumun mümkün olup olmadığını dene."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "T7-1",
+   "skill": "T72",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Bir sınıfta yapılan ankete göre 'Kitap okumayı seven herkes müzik dinlemeyi de seviyor.' Buna göre aşağıdakilerden hangisi <b>kesinlikle doğrudur</b>?",
+   "hints": [
+    "'Her A, B'dir' → B olmayan, A olamaz."
+   ],
+   "solution": "Kitap seven herkes müzik de seviyorsa, müziği sevmeyen biri kitap seven olamaz.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Müzik dinlemeyi sevmeyen biri kitap okumayı da sevmiyordur.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Müzik dinlemeyi seven herkes kitap okumayı sever.",
+     "errorType": "kavramsal",
+     "feedback": "Tersine çevirmek her zaman doğru değil."
+    },
+    {
+     "id": "c",
+     "text": "Kitap okumayı sevmeyen biri müzik dinlemeyi sevmez.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Sınıftaki herkes kitap okumayı sever.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T7-2",
+   "skill": "T71",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Üç kardeş (Ada, Bora, Cansu) farklı yaşlardadır. Ada, Bora'dan büyüktür. Cansu, Ada'dan büyüktür. En küçük kardeş kimdir?",
+   "hints": [
+    "Sıralama: Cansu > Ada > Bora"
+   ],
+   "solution": "En küçük Bora.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bora",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Ada",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "c",
+     "text": "Cansu",
+     "errorType": "kuralYanlis",
+     "feedback": "En büyük o."
+    },
+    {
+     "id": "d",
+     "text": "Belirlenemez",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T7-3",
+   "skill": "T73",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Bir grafik, bir şehirde yıllara göre bisiklet yolu uzunluğunu gösteriyor: 2022: 20 km, 2023: 35 km, 2024: 50 km. Buna göre aşağıdakilerden hangisi söylenebilir?",
+   "hints": [
+    "Grafikte ne var, ne yok?"
+   ],
+   "solution": "35 − 20 = 15 ve 50 − 35 = 15.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bisiklet yolu uzunluğu her yıl 15 km artmıştır.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Bisiklet kullanan kişi sayısı her yıl artmıştır.",
+     "errorType": "kavramsal",
+     "feedback": "Grafik kullanıcı sayısını göstermiyor."
+    },
+    {
+     "id": "c",
+     "text": "2025'te yol uzunluğu kesinlikle 65 km olacaktır.",
+     "errorType": "kavramsal",
+     "feedback": "Gelecek için kesin bilgi yok."
+    },
+    {
+     "id": "d",
+     "text": "Şehirdeki trafik azalmıştır.",
+     "errorType": "kavramsal",
+     "feedback": "Bilgi yok."
+    }
+   ]
+  },
+  {
+   "id": "T7-4",
+   "skill": "T72",
+   "dims": [
+    "gerekce",
+    "islem"
+   ],
+   "difficulty": 3,
+   "prompt": "Bir bilgi yarışmasında dört takım (A, B, C, D) yarışmıştır. A takımı B'den daha çok puan almıştır. D takımı A'dan daha çok puan almıştır. C takımı B'den daha çok puan almıştır. Puanlar birbirinden farklıdır. Buna göre aşağıdakilerden hangisi <b>kesinlikle doğrudur</b>?",
+   "hints": [
+    "D > A > B ve C > B.",
+    "C'nin yeri: D'nin önü, D ile A arası ya da A ile B arası."
+   ],
+   "solution": "Olası sıralamalar: C-D-A-B, D-C-A-B, D-A-C-B. Hepsinde B sonuncudur; diğerleri yalnızca olasıdır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "B takımı sonuncudur.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "D takımı birincidir.",
+     "errorType": "kavramsal",
+     "feedback": "C de birinci olabilir: C, D, A, B."
+    },
+    {
+     "id": "c",
+     "text": "C takımı ikincidir.",
+     "errorType": "kavramsal",
+     "feedback": "Olabilir ama kesin değil."
+    },
+    {
+     "id": "d",
+     "text": "A takımı üçüncüdür.",
+     "errorType": "kavramsal",
+     "feedback": "Olabilir ama kesin değil."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Kesinlikle doğru",
+   "b": "Tüm olası durumlarda doğru"
+  },
+  {
+   "a": "Olabilir",
+   "b": "En az bir durumda doğru"
+  },
+  {
+   "a": "Tablo yöntemi",
+   "b": "Kişileri satıra, seçenekleri sütuna yaz"
+  },
+  {
+   "a": "Eleme",
+   "b": "'Değil' bilgisiyle kutuları kapat"
+  },
+  {
+   "a": "Grafik yorumu",
+   "b": "Yalnızca verideki bilgiyle karar ver"
+  }
+ ]
+}

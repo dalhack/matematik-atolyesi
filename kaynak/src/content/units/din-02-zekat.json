@@ -1,0 +1,727 @@
+{
+ "unit": {
+  "id": "zekat",
+  "title": "Zekât ve Sadaka",
+  "short": "Zekât ve sadaka",
+  "code": "DKAB.8.2",
+  "order": 2,
+  "subject": "din"
+ },
+ "skills": [
+  {
+   "id": "D21",
+   "unit": "zekat",
+   "title": "İslam'ın paylaşmaya verdiği önem",
+   "short": "Paylaşma ve yardımlaşma",
+   "kazanim": "DKAB.8.2.1",
+   "kazanimText": "İslam dininin paylaşma ve yardımlaşmaya verdiği önemi fark eder.",
+   "requires": [],
+   "whyCards": [
+    "d-zekat"
+   ]
+  },
+  {
+   "id": "D22",
+   "unit": "zekat",
+   "title": "Zekât ibadeti ve verileceği yerler",
+   "short": "Zekât",
+   "kazanim": "DKAB.8.2.2",
+   "kazanimText": "Zekâtın kimlere farz olduğunu, miktarını ve kimlere verilebileceğini açıklar.",
+   "requires": [
+    "D21"
+   ]
+  },
+  {
+   "id": "D23",
+   "unit": "zekat",
+   "title": "Sadaka, fitre ve infak",
+   "short": "Sadaka ve fitre",
+   "kazanim": "DKAB.8.2.3",
+   "kazanimText": "Sadaka, sadaka-i fıtır (fitre) ve infak kavramlarını açıklar.",
+   "requires": [
+    "D21"
+   ]
+  },
+  {
+   "id": "D24",
+   "unit": "zekat",
+   "title": "Zekât ve sadakanın bireysel ve toplumsal yararları; Mâûn suresi",
+   "short": "Yararları, Mâûn",
+   "kazanim": "DKAB.8.2.4",
+   "kazanimText": "Zekât ve sadakanın bireysel ve toplumsal faydalarını değerlendirir; Mâûn suresini yorumlar.",
+   "requires": [
+    "D22",
+    "D23"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "d-zekat",
+   "rule": "Zekât, belirli bir zenginlik ölçüsüne (nisap) sahip Müslümanın, malının bir bölümünü (genellikle kırkta birini) yılda bir kez ihtiyaç sahiplerine vermesidir. Sadaka ise maddi ya da manevi her türlü iyiliktir; miktarı ve zamanı yoktur.",
+   "title": "Zekât belirli bir ölçüyle farz; sadaka her an, her iyilik",
+   "need": "Toplumdaki yardımlaşmanın dinî temelini anlamak ve zekât ile sadakayı birbirinden ayırabilmek için.",
+   "logic": "Zekât, zengin ile yoksul arasında bir köprü kurar; zenginin malını arındırır, yoksulun ihtiyacını giderir. Belirli şartlara bağlıdır: Müslüman, akıllı, ergenlik çağına girmiş, temel ihtiyaçlarının dışında nisap miktarı mala sahip olmak ve üzerinden bir yıl geçmiş olmak. Sadaka ise isteğe bağlıdır; güler yüz, yol göstermek, bir taşı yoldan kaldırmak da sadakadır.",
+   "visual": "Bir köprüyü düşün: zekât, iki yakayı (zengin ve yoksul) birbirine bağlayan sağlam taşlardır. Sadaka ise köprünün üzerinden geçenlere uzatılan her türlü yardım elidir.",
+   "check": "Örnek: Bir öğrencinin arkadaşına ders konusunu anlatması ya da birine gülümsemesi sadakadır; ama zekât yerine geçmez, çünkü zekât belirli şartları olan bir ibadettir.",
+   "when": "Zekâtta: nisap miktarına sahip, şartları taşıyan Müslümanlar. Sadakada: herkes.",
+   "whenNot": "Zekât; anne, baba, büyükanne, büyükbaba, çocuklar ve torunlar ile eşe verilmez (onlara bakmak zaten sorumluluktur). Ayrıca zekât, Tevbe suresi 60. ayette sayılan yerlere verilir.",
+   "recognize": "'Nisap', 'kırkta bir', 'farz', 'fitre', 'sadaka', 'infak', 'Tevbe suresi 60. ayet' ifadeleri.",
+   "misconceptions": [
+    "Zekât ile sadakayı aynı şey sanmak.",
+    "Sadakanın yalnızca para ile olduğunu düşünmek.",
+    "Zekâtın herkese, akrabaya bile sınırsız verilebileceğini sanmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LDK2",
+   "skill": "D22",
+   "title": "Zekât ve sadaka: paylaşmanın ölçüsü",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Bir komşu her yıl birikiminin bir kısmını ihtiyaç sahiplerine veriyor; bir başkası ise her gün güler yüzle selam veriyor. İkisi de paylaşıyor mu? Farkları ne?",
+    "arkadaslar": "Sınıfta kırtasiye malzemesi olmayan bir arkadaşınıza destek olmak için bir kampanya düzenliyorsunuz. Bu davranış hangi kavramla ilişkilidir?"
+   },
+   "recall": [
+    {
+     "id": "LDK2-r1",
+     "skill": "D21",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdakilerden hangisi paylaşma ve yardımlaşmaya örnektir?",
+     "hints": [
+      "Başkasını düşünmek"
+     ],
+     "solution": "Erzak yardımı paylaşmadır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "İhtiyaç sahibi bir aileye erzak götürmek",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Eşyalarını kimseye ödünç vermemek",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Fazla yemeği çöpe atmak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Yalnızca kendi ihtiyacını düşünmek",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "d-zekat",
+    "summary": "Zekât: şartları taşıyan Müslümanın, nisap miktarı malının kırkta birini yılda bir kez Tevbe 60'ta sayılan yerlere vermesi. Sadaka: her türlü iyilik. Fitre: Ramazan bayramından önce verilen sadaka."
+   },
+   "worked": {
+    "problem": "Zekât ile sadaka arasındaki farkı belirleyelim.",
+    "steps": [
+     {
+      "do": "Hüküm: zekât farzdır; sadaka isteğe bağlıdır.",
+      "why": "İlk fark: zorunluluk."
+     },
+     {
+      "do": "Ölçü: zekâtın belirli bir miktarı (kırkta bir) vardır; sadakanın sınırı yoktur.",
+      "why": "İkinci fark: miktar."
+     },
+     {
+      "do": "Zaman: zekât yılda bir kez, sadaka her zaman verilebilir.",
+      "why": "Üçüncü fark: zaman."
+     },
+     {
+      "do": "Biçim: zekât maddidir; sadaka maddi ya da manevi olabilir (gülümsemek bile).",
+      "why": "Dördüncü fark: biçim."
+     }
+    ],
+    "check": "Kontrol: Gülümsemek sadakadır ama zekât yerine geçmez."
+   },
+   "firstStep": [
+    {
+     "id": "LDK2-f1",
+     "skill": "D22",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "'Aşağıdakilerden hangisi zekât verilebilecek yerlerden biri değildir?' <b>İlk adım?</b>",
+     "hints": [
+      "Liste ile karşılaştır"
+     ],
+     "solution": "Liste → karşılaştır → ele.",
+     "type": "firststep",
+     "given": [
+      "Dört kişi ya da grup"
+     ],
+     "asked": "Zekât verilemeyecek olan",
+     "concept": "Tevbe 60'taki yerleri ve verilemeyen yakınları hatırlamak",
+     "options": [
+      {
+       "id": "a",
+       "text": "Zekât verilen sekiz sınıfı ve zekât verilemeyen yakınları (anne, baba, eş, çocuk) hatırlamak",
+       "correct": true,
+       "feedback": "Evet; ardından seçenekler bu listeyle karşılaştırılır."
+      },
+      {
+       "id": "b",
+       "text": "En yoksul görüneni seçmek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "Akraba olan herkesi elemek",
+       "errorType": "kavramsal",
+       "feedback": "Kardeşe, amcaya şartlar uygunsa zekât verilebilir."
+      },
+      {
+       "id": "d",
+       "text": "Soru kökündeki 'değildir'i atlamak",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LDK2-i1",
+     "skill": "D22",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Zekât verecek kişinin sahip olması gereken en az zenginlik ölçüsüne ne ad verilir?",
+     "hints": [
+      "Zenginlik sınırı"
+     ],
+     "solution": "Nisap.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Nisap",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Fitre",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "İnfak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Sadaka",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LDK2-i2",
+     "skill": "D23",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Ramazan ayında, bayramdan önce verilen ve maddi durumu yerinde olan Müslümanların vermesi gereken sadakaya ne ad verilir?",
+     "hints": [
+      "Ramazan bayramı"
+     ],
+     "solution": "Fitre.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Fitre (sadaka-i fıtır)",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Zekât",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Kurban",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Nisap",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LDK2-i3",
+     "skill": "D23",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdakilerden hangisi <b>manevi</b> sadakaya örnektir?",
+     "hints": [
+      "Para ya da eşya gerektirmeyen iyilik"
+     ],
+     "solution": "Yol göstermek manevi sadakadır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Yolu kaybeden birine yol tarif etmek",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Fakire para vermek",
+       "errorType": "kavramsal",
+       "feedback": "Maddi sadaka."
+      },
+      {
+       "id": "c",
+       "text": "Bir aileye yiyecek göndermek",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Okula kitap bağışlamak",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LDK2-i4",
+     "skill": "D22",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdakilerden hangisine zekât <b>verilemez</b>?",
+     "hints": [
+      "Bakmakla yükümlü olduğu kişiler"
+     ],
+     "solution": "Anne, baba, eş ve çocuklara zekât verilmez; onlara bakmak zaten görevdir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Zekât verenin kendi annesine",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Borcunu ödeyemeyen birine",
+       "errorType": "kavramsal",
+       "feedback": "Tevbe 60'ta sayılır."
+      },
+      {
+       "id": "c",
+       "text": "Yolda kalmış bir yolcuya",
+       "errorType": "kavramsal",
+       "feedback": "Tevbe 60'ta sayılır."
+      },
+      {
+       "id": "d",
+       "text": "Fakir bir komşuya",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LDK2-i5",
+     "skill": "D24",
+     "dims": [
+      "gerekce",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Mâûn suresinde, namazında gafil olan, gösteriş yapan ve 'mâûn'u (küçük yardımları) engelleyenler eleştirilir. Bu sureden çıkarılabilecek <b>en kapsamlı</b> sonuç hangisidir?",
+     "hints": [
+      "Surede hangi davranışlar eleştiriliyor?"
+     ],
+     "solution": "Sure, ibadet ile sosyal sorumluluğun birlikte olması gerektiğini vurgular.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "İbadetler, insanlara karşı duyarlılık ve yardımlaşmayla birlikte anlam kazanır.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Yalnızca namaz kılmak yeterlidir.",
+       "errorType": "kavramsal",
+       "feedback": "Surede bunun tersi vurgulanır."
+      },
+      {
+       "id": "c",
+       "text": "Küçük yardımların önemi yoktur.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Gösteriş için yapılan iyilik makbuldür.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LDK2-i6",
+     "skill": "D24",
+     "dims": [
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Zekâtın toplumsal yararları ile ilgili aşağıdakilerden hangisi söylenemez?",
+     "hints": [
+      "'Söylenemez' soruyor."
+     ],
+     "solution": "Zekât zengin ile yoksul arasındaki farkı azaltır, artırmaz.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Toplumda zengin ile yoksul arasındaki farkı artırır.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Yoksulların temel ihtiyaçlarının karşılanmasına katkı sağlar.",
+       "errorType": "kavramsal",
+       "feedback": "Söylenebilir."
+      },
+      {
+       "id": "c",
+       "text": "Toplumda sevgi ve dayanışmayı güçlendirir.",
+       "errorType": "kavramsal",
+       "feedback": "Söylenebilir."
+      },
+      {
+       "id": "d",
+       "text": "Kıskançlık ve düşmanlık duygularını azaltır.",
+       "errorType": "kavramsal",
+       "feedback": "Söylenebilir."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LDK2-d1",
+    "skill": "D22",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin zekât ile ilgili notları. Hata hangi satırda?",
+    "hints": [
+     "Zekât ile sadakanın farkı?"
+    ],
+    "solution": "3. satır.",
+    "type": "detective",
+    "steps": [
+     "Zekât, şartları taşıyan Müslümanlara farzdır.",
+     "Zekât, nisap miktarı malın genellikle kırkta biri olarak verilir.",
+     "Zekât, her gün istenildiği kadar verilen bir sadakadır."
+    ],
+    "wrongStep": 2,
+    "errorType": "kavramsal",
+    "explanation": "Zekât yılda bir kez, belirli bir ölçüde verilen farz bir ibadettir; her gün istenildiği kadar verilen iyilik sadakadır.",
+    "fixed": "Zekât yılda bir kez verilir; sadaka ise her zaman verilebilir."
+   },
+   "transfer": [
+    {
+     "id": "LDK2-x1",
+     "skill": "D23",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "'Allah yolunda harcamak' anlamına gelen ve zekât, sadaka gibi bütün yardımları kapsayan kavram hangisidir?",
+     "hints": [
+      "Genel kavram"
+     ],
+     "solution": "İnfak.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "İnfak",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Nisap",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Fitre",
+       "errorType": "kavramsal",
+       "feedback": "İnfakın bir türüdür."
+      },
+      {
+       "id": "d",
+       "text": "Kaza",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "İki sütun",
+     "body": "İki sütunlu bir tablo çiz: Zekât | Sadaka. Satırlara 'hüküm, miktar, zaman, biçim' yaz ve her birini doldur. Farklar bir bakışta görünür."
+    },
+    {
+     "mode": "analoji",
+     "title": "Köprü ve el",
+     "body": "Zekât, zengin ile yoksul arasındaki sağlam bir köprü; sadaka ise o köprüden geçen herkese uzatılan bir yardım elidir."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Zekât şartları",
+     "body": "Müslüman → akıllı → ergenlik çağında → temel ihtiyaçları dışında nisap miktarı mal → üzerinden bir yıl geçmiş."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Gülümsemek zekât mı?",
+     "body": "Gülümsemek bir sadakadır; ama zekât borcunu ödemez. Zekât belirli şartları, miktarı ve verileceği yerleri olan farz bir ibadettir."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "D2-1",
+   "skill": "D22",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Zekât genellikle malın ne kadarı olarak verilir?",
+   "hints": [
+    "%2,5"
+   ],
+   "solution": "Kırkta bir = %2,5.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kırkta biri",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Onda biri",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Yarısı",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Tamamı",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "D2-2",
+   "skill": "D22",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Zekâtın kimlere verileceği Kur'an-ı Kerim'in hangi suresinde belirtilmiştir?",
+   "hints": [
+    "Sekiz sınıf"
+   ],
+   "solution": "Tevbe suresi 60. ayet.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tevbe suresi (60. ayet)",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Fatiha suresi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Mâûn suresi",
+     "errorType": "kavramsal",
+     "feedback": "Yardımlaşmayı vurgular ama sınıfları saymaz."
+    },
+    {
+     "id": "d",
+     "text": "İhlas suresi",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "D2-3",
+   "skill": "D23",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "'Gülümsemen de sadakadır.' anlamındaki hadis aşağıdakilerden hangisini vurgular?",
+   "hints": [
+    "Manevi iyilik"
+   ],
+   "solution": "Hadis, sadakanın kapsamının genişliğini gösterir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sadakanın yalnızca maddi değil, manevi iyilikleri de kapsadığını",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Sadakanın yalnızca para ile verildiğini",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Sadakanın yılda bir kez verildiğini",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Sadakanın zekâtın yerine geçtiğini",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "D2-4",
+   "skill": "D21",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdakilerden hangisi İslam'da paylaşmanın insana kazandırdıklarından biri <b>değildir</b>?",
+   "hints": [
+    "'Değildir' soruyor."
+   ],
+   "solution": "Paylaşmak bencilliği azaltır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bencilliğin artması",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Merhamet duygusunun gelişmesi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Toplumsal dayanışmanın güçlenmesi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Malın arınması",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "D2-5",
+   "skill": "D24",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Bir okulda öğrenciler, harçlıklarından biriktirdikleri parayla deprem bölgesindeki okullara kitap gönderiyor. Bu davranış aşağıdaki kavramlardan hangisiyle <b>en çok</b> ilişkilendirilebilir?",
+   "hints": [
+    "İsteğe bağlı, miktarı belirsiz yardım"
+   ],
+   "solution": "İsteğe bağlı yardım sadakadır; Allah yolunda harcama olarak infak kapsamındadır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sadaka ve infak",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Zekât",
+     "errorType": "kavramsal",
+     "feedback": "Zekât belirli şartları olan bir ibadettir; öğrencilerin harçlık birikimi bu şartları taşımaz."
+    },
+    {
+     "id": "c",
+     "text": "Fitre",
+     "errorType": "kavramsal",
+     "feedback": "Ramazan bayramıyla ilgilidir."
+    },
+    {
+     "id": "d",
+     "text": "Kurban",
+     "errorType": "kavramsal"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Zekât",
+   "b": "Şartları taşıyanlara farz, kırkta bir"
+  },
+  {
+   "a": "Nisap",
+   "b": "Zekât için gereken zenginlik ölçüsü"
+  },
+  {
+   "a": "Sadaka",
+   "b": "Her türlü maddi ve manevi iyilik"
+  },
+  {
+   "a": "Fitre",
+   "b": "Ramazan bayramından önce verilen sadaka"
+  },
+  {
+   "a": "İnfak",
+   "b": "Allah yolunda harcama"
+  },
+  {
+   "a": "Tevbe suresi 60. ayet",
+   "b": "Zekât verilecek yerler"
+  },
+  {
+   "a": "Mâûn suresi",
+   "b": "Küçük yardımları engellemenin eleştirisi"
+  },
+  {
+   "a": "Manevi sadaka",
+   "b": "Yol göstermek, gülümsemek"
+  }
+ ]
+}

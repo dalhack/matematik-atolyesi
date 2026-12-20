@@ -3,12 +3,14 @@ import { useApp } from '../app';
 import { Page, Bar } from '../components/Layout';
 import { ItemRunner } from '../components/ItemRunner';
 import { Tex, MathBlock } from '../components/Tex';
-import { workshop, detectives, lgsItems, stories, microLessons, errorTypeLabel, skillById, skills, whyById, lessons, allItems, units } from '../content';
+import { workshop, detectives, lgsItems, stories, microLessons, errorTypeLabel, skillById, skills, whyById, lessons, allItems, units, subjects, subjectById, subjectOf } from '../content';
+import type { SubjectId } from '../content/types';
 import { firstStepSupport, recurringErrors, dueReviews, pickReviewItems, scheduleAfterReview, INTERVALS, DAY } from '../engine/adaptive';
 import type { Attempt } from '../engine/store';
 import type { Item, Story } from '../content/types';
 import { WhyCardView, AltPanel, THEMES } from './Lesson';
 import { Scene } from '../components/Scene';
+import { AiStory } from './Cloud';
 
 /** Sıradaki soruyu: henüz denenmemiş ya da en uzun süredir görülmemiş olanı seç */
 function useQueue(pool: Item[]) {
@@ -20,7 +22,7 @@ function useQueue(pool: Item[]) {
   }, [pool]);
 }
 
-function Session({ pool, ctx, intro, support, askConfidence = true, size = 3, hardFirst }: { pool: Item[]; ctx: Attempt['ctx']; intro?: React.ReactNode; support?: 0 | 1 | 2; askConfidence?: boolean; size?: number; hardFirst?: boolean }) {
+export function Session({ pool, ctx, intro, support, askConfidence = true, size = 3, hardFirst }: { pool: Item[]; ctx: Attempt['ctx']; intro?: React.ReactNode; support?: 0 | 1 | 2; askConfidence?: boolean; size?: number; hardFirst?: boolean }) {
   const { addAttempt, go } = useApp();
   const sorted = useQueue(pool);
   const queue = (hardFirst ? [...sorted].sort((a, b) => b.difficulty - a.difficulty) : sorted).slice(0, size);
@@ -93,13 +95,17 @@ function MicroLessonView({ m, onClose }: { m: typeof microLessons[number]; onClo
   );
 }
 
-export function LGSScreen() {
+export function LGSScreen({ subject }: { subject?: SubjectId }) {
+  const { go } = useApp();
   const [plan, setPlan] = useState({ v: '', i: '', s: '' });
   const [level, setLevel] = useState<'zor' | 'hepsi'>('zor');
-  const pool = useMemo(() => (level === 'zor' ? lgsItems.filter((i) => i.difficulty === 3) : lgsItems), [level]);
+  const sid = subject ?? 'mat';
+  const base = useMemo(() => (sid === 'mat' ? lgsItems : allItems().filter((i) => subjectOf(i.skill) === sid && i.difficulty >= 2 && i.type !== 'firststep')), [sid]);
+  const pool = useMemo(() => (level === 'zor' ? base.filter((i) => i.difficulty === 3) : base), [level, base]);
   const [planned, setPlanned] = useState(false);
   return (
-    <Page title="LGS hazırlığı" sub="Özgün, kazanım odaklı yeni nesil sorular">
+    <Page title={`LGS hazırlığı · ${subjectById(sid).short}`} sub="Özgün, kazanım odaklı yeni nesil sorular">
+      <div className="chips">{subjects.map((x) => <button key={x.id} className={`chip ${sid === x.id ? 'on' : ''}`} onClick={() => go({ name: 'lgs', subject: x.id })}>{x.short}</button>)}</div>
       <div className="card soft small">
         <p>Bu sorular MEB'in yayımladığı örnek soruların <b>tarzında</b> özgün olarak yazıldı (okuma-anlama, tablo, çok adım). Gerçek LGS soruları için MEBİ platformundaki resmî örnek kitapçıklara da bak.</p>
         <p>Önce 30 saniyelik bir plan yap: <b>Verilen – İstenen – İlk adım.</b> Plan yazmak zorunlu değil.</p>
@@ -110,7 +116,7 @@ export function LGSScreen() {
           <label className="field">Bu soruda ne verilmiş olabilir? (Soruyu gördükten sonra da doldurabilirsin)<input value={plan.v} onChange={(e) => setPlan({ ...plan, v: e.target.value })} /></label>
           <button className="btn primary" onClick={() => setPlanned(true)}>Soruları aç</button>
         </div>
-      ) : <Session key={level} pool={pool} ctx="lgs" size={4} intro={<details className="card soft"><summary>Plan notum</summary><label className="field">Verilen<input value={plan.v} onChange={(e) => setPlan({ ...plan, v: e.target.value })} /></label><label className="field">İstenen<input value={plan.i} onChange={(e) => setPlan({ ...plan, i: e.target.value })} /></label><label className="field">İlk adım<input value={plan.s} onChange={(e) => setPlan({ ...plan, s: e.target.value })} /></label></details>} />}
+      ) : <Session key={level + sid} pool={pool} ctx="lgs" size={4} intro={<details className="card soft"><summary>Plan notum</summary><label className="field">Verilen<input value={plan.v} onChange={(e) => setPlan({ ...plan, v: e.target.value })} /></label><label className="field">İstenen<input value={plan.i} onChange={(e) => setPlan({ ...plan, i: e.target.value })} /></label><label className="field">İlk adım<input value={plan.s} onChange={(e) => setPlan({ ...plan, s: e.target.value })} /></label></details>} />}
     </Page>
   );
 }
@@ -204,7 +210,7 @@ export function ExplainScreen({ skill }: { skill?: string }) {
     <Page title="Bana farklı şekilde anlat" sub="Aynı açıklamanın kelimeleri değişmiş hâli değil — başka bir yol">
       <label className="field">Konu
         <select value={uid} onChange={(e) => { setUid(e.target.value); const first = skills.find((x) => (x.unit ?? 'karekok') === e.target.value && (x.whyCards?.length || lessons.some((l) => l.skill === x.id))); if (first) setSk(first.id); }}>
-          {units.map((u) => <option key={u.id} value={u.id}>{u.order}. {u.title}</option>)}
+          {subjects.map((sb) => <optgroup key={sb.id} label={sb.short}>{units.filter((u) => (u.subject ?? 'mat') === sb.id).map((u) => <option key={u.id} value={u.id}>{u.title}</option>)}</optgroup>)}
         </select>
       </label>
       <div className="chips">{unitSkills.map((x) => <button key={x.id} className={`chip ${x.id === sk ? 'on' : ''}`} onClick={() => setSk(x.id)}>{x.short}</button>)}</div>
@@ -225,9 +231,10 @@ export function SkillScreen({ id }: { id: string }) {
         <p><b>Kazanım:</b> {s.kazanimText}</p>
         {s.note && <Tex as="p" className="small muted">{s.note}</Tex>}
         {s.requires.length > 0 && <p className="small">Dayandığı konular: {s.requires.map((r) => <button key={r} className="chip" onClick={() => go({ name: 'skill', id: r })}>{skillById(r).short}</button>)}</p>}
-        {lesson ? <button className="btn primary" onClick={() => go({ name: 'lesson', id: lesson.id })}>Mikro derse git</button> : <p className="small muted">Bu konunun tam mikro dersi bir sonraki sürümde. Şimdilik neden kartları ve alıştırmalar hazır.</p>}
+        {lesson && <button className="btn primary" onClick={() => go({ name: 'lesson', id: lesson.id })}>Mikro derse git</button>}
       </div>
       {(s.whyCards ?? []).map((w) => <WhyCardView key={w} card={whyById(w)!} compact />)}
+      <AiStory title={s.title} rule={s.whyCards?.[0] ? whyById(s.whyCards[0])!.rule : s.kazanimText} />
       {pool.length > 0 && <><h3 className="section-title">Alıştırma ({pool.length} soru havuzu)</h3><Session pool={pool} ctx="lesson" size={3} /></>}
     </Page>
   );

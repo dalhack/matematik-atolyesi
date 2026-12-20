@@ -290,3 +290,26 @@ export function ParentHome() {
     </Page>
   );
 }
+
+// ---------------- Yapay zekâ ile hikâyeleştirme ----------------
+export function AiStory({ title, rule }: { title: string; rule: string }) {
+  const { cloud, viewer, state } = useApp();
+  const [reply, setReply] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  if (!cloud.enabled || cloud.status !== 'ready' || !cloud.me || viewer) return null;
+  const theme = { paten: 'paten', binicilik: 'binicilik', manga: 'manga', arkadaslar: 'arkadaşlar', notr: 'okul ve arkadaşlar' }[state.settings.storyTheme];
+  const ask = async () => {
+    setBusy(true);
+    const r = await callAi<{ reply: string }>('story', { title, rule, theme });
+    setBusy(false);
+    setReply(r.data?.reply ? safeAi(r.data.reply) : (r.blocked ? 'Bu ayın yapay zekâ hakkı doldu.' : (r.error ?? 'Şu an hikâye hazırlanamadı.')));
+  };
+  return (
+    <div className="card ai-box">
+      <span className="badge">✦ Bu konuyu bir hikâyeyle anlat</span>
+      <p className="small muted">Tema: {theme} (Manga ve hikâye modundan değiştirebilirsin)</p>
+      <div className="actions"><button className="btn" disabled={busy} onClick={ask}>{busy ? 'Yazılıyor…' : reply ? 'Başka bir hikâye' : 'Hikâyeyi yaz'}</button></div>
+      {reply && <Tex as="div" className="ai-reply">{reply}</Tex>}
+    </div>
+  );
+}

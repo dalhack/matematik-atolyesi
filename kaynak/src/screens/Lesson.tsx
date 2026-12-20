@@ -5,9 +5,9 @@ import { Page } from '../components/Layout';
 import { ItemRunner } from '../components/ItemRunner';
 import { Tex } from '../components/Tex';
 import { Tool, toolNames } from '../components/tools/Tools';
-import { lessonById, whyById, skillById, lessons, lgsItems, units, unitOf } from '../content';
+import { lessonById, whyById, skillById, lessons, lgsItems, units, unitOf, subjectById } from '../content';
 import { nextIndependent, scheduleAfterLesson, shouldOfferAlternative, isUnlocked, masteryLabel, mastery } from '../engine/adaptive';
-import type { Item, Lesson, Theme, WhyCard, AltExplanation } from '../content/types';
+import type { Item, Lesson, Theme, WhyCard, AltExplanation, SubjectId } from '../content/types';
 import type { Attempt } from '../engine/store';
 
 const STEPS = [
@@ -21,11 +21,11 @@ export const THEMES: { id: Theme; label: string }[] = [
   { id: 'notr', label: 'Sade' }, { id: 'paten', label: 'Buz pateni' }, { id: 'binicilik', label: 'Binicilik' }, { id: 'manga', label: 'Manga' }, { id: 'arkadaslar', label: 'Arkadaşlar' },
 ];
 
-export function LessonList() {
+export function LessonList({ subject }: { subject?: SubjectId }) {
   const { state, go } = useApp();
   return (
-    <Page title="Birlikte öğrenelim" sub="Her ders 5–10 dakikalık küçük parçalardan oluşur">
-      {units.map((u) => {
+    <Page title={subject ? `${subjectById(subject).short} · dersler` : 'Birlikte öğrenelim'} sub="Her ders 5–10 dakikalık küçük parçalardan oluşur">
+      {units.filter((u) => !subject || (u.subject ?? 'mat') === subject).map((u) => {
         const ls = lessons.filter((l) => unitOf(l.skill).id === u.id);
         if (!ls.length) return null;
         return (
@@ -172,17 +172,27 @@ function Explore({ lesson, onDone, onNext }: { lesson: Lesson; onDone: (a: Omit<
   );
 }
 
+const WHY_LABELS: Record<string, string[]> = {
+  mat: ['Bu kurala neden ihtiyaç duyuyoruz?', 'Kuralın arkasındaki mantık ne?', 'Görsel olarak nasıl anlarız?', 'Basit sayılarla doğrulayalım', 'Hangi koşullarda geçerli?', 'Ne zaman kullanılamaz?', 'Hangi sorularda kullanacağımı nasıl fark ederim?', 'Yaygın yanlış anlamalar'],
+  fen: ['Bu bilgiye neden ihtiyaç duyuyoruz?', 'Arkasındaki bilimsel mantık ne?', 'Gözünde nasıl canlandırırsın?', 'Bir deney ya da örnekle sınayalım', 'Hangi koşullarda geçerli?', 'Nerede geçerli değil, nerede yanılırız?', 'Soruda bunu nasıl fark ederim?', 'Yaygın yanlış anlamalar'],
+  turkce: ['Bu kurala neden ihtiyaç duyuyoruz?', 'Dilin arkasındaki mantık ne?', 'Nasıl gözünde canlandırırsın?', 'Bir örnekle sınayalım', 'Hangi durumlarda geçerli?', 'Nerede karıştırırız?', 'Soruda bunu nasıl fark ederim?', 'Yaygın yanlış anlamalar'],
+  inkilap: ['Bu gelişmeye neden ihtiyaç duyuldu?', 'Neden–sonuç zinciri', 'Gözünde canlandır', 'Bir kanıtla sınayalım', 'Hangi koşullarda gerçekleşti?', 'Nerede karıştırırız?', 'Soruda bunu nasıl fark ederim?', 'Yaygın yanlış anlamalar'],
+  din: ['Bu kavram neden önemli?', 'Arkasındaki anlam ve gerekçe', 'Günlük hayattan bir sahne', 'Bir örnekle düşünelim', 'Hangi durumlarla ilgili?', 'Nerede karıştırırız?', 'Soruda bunu nasıl fark ederim?', 'Yaygın yanlış anlamalar'],
+  ingilizce: ['Bunu neden kullanırız?', 'Dilin mantığı: nasıl kurulur?', 'Gözünde canlandır', 'Bir örnekle sınayalım', 'Hangi durumlarda kullanılır?', 'Ne zaman kullanılmaz?', 'Soruda nasıl fark ederim?', 'Yaygın hatalar'],
+};
+
 export function WhyCardView({ card, compact }: { card: WhyCard; compact?: boolean }) {
   const [open, setOpen] = useState<number | null>(compact ? null : 1);
+  const L = WHY_LABELS[card.subject ?? 'mat'] ?? WHY_LABELS.mat;
   const qs: [string, React.ReactNode][] = [
-    ['Bu kurala neden ihtiyaç duyuyoruz?', <Tex>{card.need}</Tex>],
-    ['Kuralın arkasındaki mantık ne?', <Tex>{card.logic}</Tex>],
-    ['Görsel olarak nasıl anlarız?', <><Tex as="p">{card.visual}</Tex>{card.tool && <Tool id={card.tool} />}</>],
-    ['Basit sayılarla doğrulayalım', <Tex>{card.check}</Tex>],
-    ['Hangi koşullarda geçerli?', <Tex>{card.when}</Tex>],
-    ['Ne zaman kullanılamaz?', <Tex>{card.whenNot}</Tex>],
-    ['Hangi sorularda kullanacağımı nasıl fark ederim?', <Tex>{card.recognize}</Tex>],
-    ['Yaygın yanlış anlamalar', <ul>{card.misconceptions.map((m, i) => <li key={i}><Tex>{m}</Tex></li>)}</ul>],
+    [L[0], <Tex>{card.need}</Tex>],
+    [L[1], <Tex>{card.logic}</Tex>],
+    [L[2], <><Tex as="p">{card.visual}</Tex>{card.tool && <Tool id={card.tool} />}</>],
+    [L[3], <Tex>{card.check}</Tex>],
+    [L[4], <Tex>{card.when}</Tex>],
+    [L[5], <Tex>{card.whenNot}</Tex>],
+    [L[6], <Tex>{card.recognize}</Tex>],
+    [L[7], <ul>{card.misconceptions.map((m, i) => <li key={i}><Tex>{m}</Tex></li>)}</ul>],
   ];
   return (
     <div className="card why">

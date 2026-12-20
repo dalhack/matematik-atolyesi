@@ -1,0 +1,899 @@
+{
+ "unit": {
+  "id": "dna",
+  "title": "DNA ve Genetik Kod",
+  "short": "DNA ve genetik kod",
+  "code": "F.8.2",
+  "order": 2,
+  "subject": "fen"
+ },
+ "skills": [
+  {
+   "id": "F21",
+   "unit": "dna",
+   "title": "DNA'nın yapısı: nükleotit, gen, kromozom",
+   "short": "DNA ve nükleotit",
+   "kazanim": "F.8.2.1.1",
+   "kazanimText": "Nükleotit, gen, DNA ve kromozom kavramlarını açıklar ve aralarındaki ilişkiyi kurar.",
+   "requires": [],
+   "whyCards": [
+    "f-dna"
+   ]
+  },
+  {
+   "id": "F22",
+   "unit": "dna",
+   "title": "DNA'nın kendini eşlemesi",
+   "short": "DNA eşlenmesi",
+   "kazanim": "F.8.2.1.2",
+   "kazanimText": "DNA'nın kendini nasıl eşlediğini ifade eder; eşleşme kuralını (A–T, G–C) kullanır.",
+   "requires": [
+    "F21"
+   ]
+  },
+  {
+   "id": "F23",
+   "unit": "dna",
+   "title": "Kalıtım ve çaprazlama",
+   "short": "Kalıtım, çaprazlama",
+   "kazanim": "F.8.2.2.1",
+   "kazanimText": "Kalıtımla ilgili kavramları tanımlar; tek karakter çaprazlamalarıyla olası genotip ve fenotipleri bulur.",
+   "requires": [
+    "F21"
+   ],
+   "whyCards": [
+    "f-kalitim"
+   ]
+  },
+  {
+   "id": "F24",
+   "unit": "dna",
+   "title": "Mutasyon ve modifikasyon",
+   "short": "Mutasyon, modifikasyon",
+   "kazanim": "F.8.2.3.1",
+   "kazanimText": "Mutasyon ve modifikasyon arasındaki farkları açıklar.",
+   "requires": [
+    "F21"
+   ]
+  },
+  {
+   "id": "F25",
+   "unit": "dna",
+   "title": "Adaptasyon ve biyoteknoloji",
+   "short": "Adaptasyon, biyoteknoloji",
+   "kazanim": "F.8.2.4.1",
+   "kazanimText": "Adaptasyonu örneklerle açıklar; biyoteknoloji uygulamalarının olası yararlarını ve risklerini tartışır.",
+   "requires": [
+    "F24"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "f-dna",
+   "rule": "Nükleotitler → DNA → (DNA'nın görev birimleri) genler; DNA proteinlerle paketlenince kromozom oluşur. DNA'da A yalnızca T ile, G yalnızca C ile eşleşir.",
+   "title": "DNA: dört harfli bir tarif kitabı",
+   "need": "Canlıların özelliklerinin nasıl kuşaktan kuşağa aktarıldığını ve hücrelerin bölünürken bilgiyi nasıl kopyaladığını anlamak için.",
+   "logic": "Bir nükleotit üç parçadan oluşur: fosfat, şeker (deoksiriboz) ve organik baz (A, T, G, C). Nükleotitler zincir hâlinde dizilir; iki zincir sarmal hâlde karşılıklı bazlarla bağlanır. A'nın karşısına hep T, G'nin karşısına hep C geldiği için bir zinciri bilen diğerini bulabilir: eşlenme bu yüzden kusursuz işler.",
+   "visual": "Bir fermuar düşün: iki yan şerit şeker-fosfat iskeleti, dişler bazlardır. Dişler yalnızca kendi eşine oturur (A–T, G–C). Fermuar açılınca her yarı yeni bir eş yarı ile tamamlanır.",
+   "check": "Örnek: Bir zincir A-T-G-C-C-A ise karşı zincir T-A-C-G-G-T olur. Bu yüzden bir DNA'da A sayısı = T sayısı, G sayısı = C sayısıdır.",
+   "when": "Tüm canlıların DNA'sında aynı dört baz ve aynı eşleşme kuralı geçerlidir.",
+   "whenNot": "A ile G ya da T ile C eşleşmez. Ayrıca 'gen' ile 'kromozom' aynı şey değildir: bir kromozomda çok sayıda gen bulunur.",
+   "recognize": "'Nükleotit dizilimi verilmiş, karşı zinciri bul', 'A sayısı T sayısına eşittir', 'büyükten küçüğe sırala: kromozom, DNA, gen, nükleotit' gibi sorular.",
+   "misconceptions": [
+    "Genin, DNA'dan daha büyük bir yapı olduğunu sanmak.",
+    "Nükleotitlerin sayısının canlının büyüklüğüyle doğru orantılı olduğunu düşünmek.",
+    "A'nın C ile eşleşebileceğini sanmak."
+   ]
+  },
+  {
+   "id": "f-kalitim",
+   "rule": "Her özellik için biri anneden biri babadan gelen iki gen (alel) vardır. Baskın gen tek başına da kendini gösterir; çekinik gen ancak iki tane olduğunda (homozigot) ortaya çıkar.",
+   "title": "Baskın ve çekinik: iki kopyadan hangisi konuşur?",
+   "need": "Anne ve babada görülmeyen bir özelliğin çocukta neden ortaya çıkabildiğini ve olasılıkları hesaplayabilmek için.",
+   "logic": "Genotip genlerin yazılışıdır (AA, Aa, aa), fenotip görünüştür. A baskınsa AA ve Aa aynı görünür; aa farklı görünür. Çaprazlamada her ebeveyn üreme hücresine iki geninden yalnızca birini verir; olası birleşimler bir tabloyla (Punnett karesi) bulunur.",
+   "visual": "Punnett karesi bir çarpım tablosu gibidir: üstte annenin, solda babanın verebileceği genler yazılır; kutular olası çocuklardır.",
+   "check": "Aa × Aa: AA, Aa, Aa, aa → çocukların 3/4'ü baskın, 1/4'ü çekinik özelliktedir. İkisi de baskın görünümlü ebeveynden çekinik görünümlü çocuk olabilir.",
+   "when": "Tek bir karakterin tek gen çiftiyle ve tam baskınlıkla belirlendiği durumlarda (8. sınıf düzeyi).",
+   "whenNot": "Olasılıklar her bir çocuk için ayrıdır: 'ilk üç çocuk baskınsa dördüncü kesin çekiniktir' diye bir şey yoktur.",
+   "recognize": "'Heterozigot', 'saf döl', 'baskın', 'çekinik', 'çaprazlama sonucu oluşabilecek bireyler' ifadeleri.",
+   "misconceptions": [
+    "Baskın özelliğin toplumda her zaman daha yaygın olduğunu sanmak.",
+    "Fenotipi aynı olanların genotipinin de aynı olduğunu düşünmek.",
+    "Oranları kesin sonuç gibi yorumlamak (1/4 → 4 çocuktan tam 1'i)."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LF3",
+   "skill": "F23",
+   "title": "Kalıtım: Punnett karesiyle olasılık",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Annenin ve babanın gözleri kahverengi, ama bebeklerinin gözleri mavi. Bu nasıl mümkün?",
+    "binicilik": "İki doru at yavruladı ve yavru açık renkli doğdu. Çiftlik sahibi şaşırdı. Kalıtım bunu açıklayabilir mi?",
+    "manga": "Manga karakterin Kaito'nun ailesinde kimsenin saçı kıvırcık değil ama kendisi kıvırcık. Yazar bir hata mı yaptı, yoksa genetik mümkün mü?"
+   },
+   "recall": [
+    {
+     "id": "LF3-r1",
+     "skill": "F21",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdakilerden hangisi DNA'daki doğru baz eşleşmesidir?",
+     "hints": [
+      "A–T, G–C"
+     ],
+     "solution": "A yalnızca T ile, G yalnızca C ile eşleşir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Adenin – Timin",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Adenin – Guanin",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "c",
+       "text": "Timin – Sitozin",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "Guanin – Timin",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "f-kalitim",
+    "summary": "Her özellik için iki gen bulunur. Baskın gen (büyük harf) tek başına kendini gösterir; çekinik gen (küçük harf) yalnızca iki tane olduğunda görülür. Çaprazlamada olası çocuklar Punnett karesiyle bulunur."
+   },
+   "worked": {
+    "problem": "Kahverengi göz (K) mavi göze (k) baskındır. Kk × Kk çaprazlamasında mavi gözlü çocuk olma olasılığı nedir?",
+    "steps": [
+     {
+      "do": "Anne K ya da k, baba K ya da k verebilir.",
+      "why": "Her ebeveyn iki geninden yalnızca birini üreme hücresine aktarır."
+     },
+     {
+      "do": "Punnett karesi: KK, Kk, Kk, kk",
+      "why": "Dört eşit olasılıklı birleşim oluşur."
+     },
+     {
+      "do": "Mavi göz yalnızca kk'de görülür: 1/4",
+      "why": "Çekinik özellik için iki çekinik gen gerekir."
+     },
+     {
+      "do": "Sonuç: %25 olasılık",
+      "why": "Bu her doğum için ayrı ayrı geçerlidir."
+     }
+    ],
+    "check": "Kontrol: Baskın görünümlülerin oranı 3/4; 3/4 + 1/4 = 1 ✓"
+   },
+   "firstStep": [
+    {
+     "id": "LF3-f1",
+     "skill": "F23",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "'Ebeveynlerin genotipi Bb ve bb ise çocuğun bb olma olasılığı nedir?' <b>İlk adım?</b>",
+     "hints": [
+      "Ebeveynlerden gelen olasılıklar."
+     ],
+     "solution": "Bb → B veya b; bb → b. Birleşimler: Bb, Bb, bb, bb → 1/2.",
+     "type": "firststep",
+     "given": [
+      "Bb",
+      "bb"
+     ],
+     "asked": "bb olasılığı",
+     "concept": "Her ebeveynin verebileceği genleri listelemek",
+     "options": [
+      {
+       "id": "a",
+       "text": "Her ebeveynin üreme hücresine verebileceği genleri yazmak (B/b ve b/b)",
+       "correct": true,
+       "feedback": "Evet; Punnett karesi buradan kurulur."
+      },
+      {
+       "id": "b",
+       "text": "Bb ve bb'yi çarpmak",
+       "errorType": "kavramsal",
+       "feedback": "Genler çarpılmaz; olası birleşimler listelenir."
+      },
+      {
+       "id": "c",
+       "text": "Cevabı 1/4 kabul etmek",
+       "errorType": "kuralYanlis",
+       "feedback": "1/4 yalnızca Bb × Bb için."
+      },
+      {
+       "id": "d",
+       "text": "Baskın harfin hangisi olduğunu umursamamak",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LF3-i1",
+     "skill": "F23",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Bir canlının dışarıdan görülen özelliklerine ne ad verilir?",
+     "hints": [
+      "Fen-o-tip: 'görünen tip'."
+     ],
+     "solution": "Fenotip görünüş, genotip gen yazılışıdır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Fenotip",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Genotip",
+       "errorType": "kavramsal",
+       "feedback": "Genotip gen yapısıdır (AA, Aa…)."
+      },
+      {
+       "id": "c",
+       "text": "Kromozom",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Nükleotit",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LF3-i2",
+     "skill": "F23",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdaki genotiplerden hangisi <b>heterozigot</b> (melez) bir bireye aittir?",
+     "hints": [
+      "Hetero = farklı."
+     ],
+     "solution": "Aa: iki farklı alel.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Aa",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "AA",
+       "errorType": "kavramsal",
+       "feedback": "İki gen aynı: homozigot baskın."
+      },
+      {
+       "id": "c",
+       "text": "aa",
+       "errorType": "kavramsal",
+       "feedback": "İki gen aynı: homozigot çekinik."
+      },
+      {
+       "id": "d",
+       "text": "A",
+       "errorType": "kavramsal",
+       "feedback": "Her özellik için iki gen bulunur."
+      }
+     ]
+    },
+    {
+     "id": "LF3-i3",
+     "skill": "F23",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Uzun boy (U) kısa boya (u) baskın olan bir bitkide UU × uu çaprazlaması yapılıyor. Oluşan bitkilerin fenotipi nasıl olur?",
+     "hints": [
+      "Her çocuk anneden U, babadan u alır."
+     ],
+     "solution": "Tüm çocuklar Uu → baskın U görünür: hepsi uzun.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Hepsi uzun boylu",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Hepsi kısa boylu",
+       "errorType": "kuralYanlis",
+       "feedback": "Uu'da baskın U kendini gösterir."
+      },
+      {
+       "id": "c",
+       "text": "Yarısı uzun, yarısı kısa",
+       "errorType": "kuralYanlis",
+       "feedback": "Bu Uu × uu'da olur."
+      },
+      {
+       "id": "d",
+       "text": "3/4'ü uzun, 1/4'ü kısa",
+       "errorType": "kuralYanlis",
+       "feedback": "Bu Uu × Uu'da olur."
+      }
+     ]
+    },
+    {
+     "id": "LF3-i4",
+     "skill": "F23",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Siyah tüy (S) beyaz tüye (s) baskındır. Siyah tüylü bir tavşan beyaz tüylü bir tavşanla çiftleşiyor ve yavruların bir kısmı beyaz oluyor. Siyah tavşanın genotipi nedir?",
+     "hints": [
+      "Beyaz yavru ss olmalı.",
+      "Bir s'yi beyaz ebeveynden aldıysa diğerini kimden aldı?"
+     ],
+     "solution": "Beyaz yavru (ss), siyah ebeveynden de bir s almıştır → siyah tavşan Ss.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Ss",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "SS",
+       "errorType": "kuralYanlis",
+       "feedback": "SS × ss'den yalnızca Ss (siyah) yavru olur."
+      },
+      {
+       "id": "c",
+       "text": "ss",
+       "errorType": "kavramsal",
+       "feedback": "ss beyaz görünür."
+      },
+      {
+       "id": "d",
+       "text": "Bilinemez",
+       "errorType": "kavramsal",
+       "feedback": "Beyaz yavru ipucu verir."
+      }
+     ]
+    },
+    {
+     "id": "LF3-i5",
+     "skill": "F23",
+     "dims": [
+      "islem",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Bezelyede sarı tohum (S) yeşil tohuma (s) baskındır. Ss × ss çaprazlamasından 80 tohum elde ediliyor.<br><br>Yeşil tohum sayısının <b>beklenen</b> değeri yaklaşık kaçtır?",
+     "hints": [
+      "Punnett: Ss, Ss, ss, ss",
+      "Yeşil oranı: 2/4"
+     ],
+     "solution": "Ss × ss → 1/2 Ss (sarı), 1/2 ss (yeşil). 80 × 1/2 = 40 (beklenen; gerçek sayı biraz farklı olabilir).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "40",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "20",
+       "errorType": "kuralYanlis",
+       "feedback": "1/4 oranı Ss × Ss için geçerlidir."
+      },
+      {
+       "id": "c",
+       "text": "60",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "0",
+       "errorType": "kuralYanlis",
+       "feedback": "ss'den gelen s ile Ss'den gelen s birleşebilir."
+      }
+     ]
+    },
+    {
+     "id": "LF3-i6",
+     "skill": "F23",
+     "dims": [
+      "gerekce",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir ailede anne ve baba dil yuvarlayabiliyor (baskın özellik), çocuklarından biri yuvarlayamıyor. Bu aile için aşağıdakilerden hangisi <b>kesinlikle doğrudur</b>?",
+     "hints": [
+      "Yuvarlayamayan çocuğun genotipi ne?",
+      "Çekinik genleri nereden aldı?"
+     ],
+     "solution": "Çocuk aa olmalı; bir a anneden, bir a babadan gelir. Ebeveynler yuvarlayabildiğine göre ikisi de Aa'dır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Anne ve babanın ikisi de heterozigottur.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Anne homozigot baskın, baba heterozigottur.",
+       "errorType": "kuralYanlis",
+       "feedback": "O zaman çocuk en az bir baskın gen alırdı."
+      },
+      {
+       "id": "c",
+       "text": "Diğer çocukların hepsi dil yuvarlayabilir.",
+       "errorType": "kavramsal",
+       "feedback": "Her çocuk için olasılık ayrıdır."
+      },
+      {
+       "id": "d",
+       "text": "Yuvarlayamayan çocuk evlatlıktır.",
+       "errorType": "kavramsal",
+       "feedback": "Kalıtım bunu açıklar."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LF3-d1",
+    "skill": "F23",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "'Aa × Aa çaprazlamasında 4 çocuk olursa' diye başlayan açıklama. Hata hangi satırda?",
+    "hints": [
+     "Olasılık ile kesinlik farkı"
+    ],
+    "solution": "3. satır.",
+    "type": "detective",
+    "steps": [
+     "Punnett karesine göre olasılıklar AA: 1/4, Aa: 2/4, aa: 1/4'tür.",
+     "Çekinik özellik görülme olasılığı 1/4'tür.",
+     "Bu yüzden 4 çocuktan tam olarak 1'i kesinlikle çekinik özellik gösterir."
+    ],
+    "wrongStep": 2,
+    "errorType": "kavramsal",
+    "explanation": "Oranlar olasılıktır, kesin sayı değildir. Her çocuk için olasılık ayrı ayrı 1/4'tür; 4 çocuktan hiçbiri ya da birkaçı çekinik olabilir.",
+    "fixed": "Her çocuğun çekinik olma olasılığı 1/4'tür; kesin sayı söylenemez."
+   },
+   "transfer": [
+    {
+     "id": "LF3-x1",
+     "skill": "F23",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir köpek yetiştiricisi, kısa tüylü (baskın, K) bir köpeğin saf döl (KK) olup olmadığını anlamak istiyor. En uygun yöntem hangisidir?",
+     "hints": [
+      "Çekinik bireyle çaprazlama gizli çekinik geni ortaya çıkarır."
+     ],
+     "solution": "kk ile çaprazlanırsa: KK ise tüm yavrular kısa; Kk ise yaklaşık yarısı uzun tüylü olur (kontrol çaprazlaması).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Köpeği uzun tüylü (kk) bir köpekle çiftleştirip yavrulara bakmak",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Köpeği başka bir kısa tüylü köpekle çiftleştirmek",
+       "errorType": "kavramsal",
+       "feedback": "Kk × KK'de de tüm yavrular kısa tüylü olur; ayırt edilemez."
+      },
+      {
+       "id": "c",
+       "text": "Köpeğin tüylerini uzatmaya çalışmak",
+       "errorType": "kavramsal",
+       "feedback": "Fenotipi değiştirmek genotipi değiştirmez."
+      },
+      {
+       "id": "d",
+       "text": "Köpeğin annesinin rengine bakmak",
+       "errorType": "kavramsal",
+       "feedback": "Yetersiz bilgi."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Punnett karesini çiz",
+     "body": "2×2 bir tablo çiz: üst satıra annenin genlerini (K, k), sol sütuna babanın genlerini (K, k) yaz. Her kutuya satır ve sütun harfini birleştir. Dört kutu = dört eşit olası çocuk."
+    },
+    {
+     "mode": "analoji",
+     "title": "İki madeni para",
+     "body": "Her ebeveyn bir madeni para atar gibi iki geninden birini verir. Kk bir ebeveyn %50 K, %50 k verir. İki para birlikte atılınca 'iki tura' gelme olasılığı 1/4'tür: kk gibi."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Dört adım kuralı",
+     "body": "1) Baskın/çekinik harflerini belirle. 2) Ebeveyn genotiplerini yaz. 3) Punnett karesini doldur. 4) Sorulan fenotipi say ve toplam 4'e oranla."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "'Baskın = yaygın' mı?",
+     "body": "Altı parmaklılık baskın bir özelliktir ama toplumda çok nadirdir. Baskın, 'tek gen yeter' demektir; 'herkeste vardır' demek değildir."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "F2-1",
+   "skill": "F21",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Kalıtsal bilginin taşındığı yapılar büyükten küçüğe nasıl sıralanır?",
+   "hints": [
+    "En küçük birim nükleotittir."
+   ],
+   "solution": "Kromozom (DNA + protein) > DNA > gen (DNA parçası) > nükleotit.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kromozom > DNA > gen > nükleotit",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "DNA > kromozom > nükleotit > gen",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Gen > DNA > kromozom > nükleotit",
+     "errorType": "kavramsal",
+     "feedback": "Gen, DNA'nın bir parçasıdır."
+    },
+    {
+     "id": "d",
+     "text": "Nükleotit > gen > DNA > kromozom",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F2-2",
+   "skill": "F22",
+   "dims": [
+    "islem"
+   ],
+   "difficulty": 2,
+   "prompt": "DNA'nın bir zincirindeki baz dizilimi <b>A-T-T-G-C-A</b> şeklindedir. Karşı zincirdeki dizilimi aynı biçimde (tirelerle) yaz.",
+   "hints": [
+    "Her A'nın karşısına T, her G'nin karşısına C gelir."
+   ],
+   "solution": "A→T, T→A, T→A, G→C, C→G, A→T: T-A-A-C-G-T",
+   "type": "input",
+   "answer": "T-A-A-C-G-T",
+   "answerKind": "text",
+   "accept": [
+    "TAACGT",
+    "t a a c g t"
+   ],
+   "traps": [
+    {
+     "answer": "A-T-T-G-C-A",
+     "errorType": "kavramsal",
+     "feedback": "Aynı zinciri yazdın; karşı zincirde eşleri gelir."
+    }
+   ]
+  },
+  {
+   "id": "F2-3",
+   "skill": "F22",
+   "dims": [
+    "islem"
+   ],
+   "difficulty": 2,
+   "prompt": "Bir DNA molekülünde 300 adenin ve 200 guanin bulunuyor. Bu DNA'da kaç timin vardır?",
+   "hints": [
+    "A = T, G = C"
+   ],
+   "solution": "A sayısı T sayısına eşittir: 300.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "300",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "200",
+     "errorType": "kuralYanlis",
+     "feedback": "Timin adeninle eşleşir, guaninle değil."
+    },
+    {
+     "id": "c",
+     "text": "500",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "d",
+     "text": "100",
+     "errorType": "kuralYanlis"
+    }
+   ]
+  },
+  {
+   "id": "F2-4",
+   "skill": "F24",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Aşağıdakilerden hangisi bir <b>modifikasyon</b> örneğidir?",
+   "hints": [
+    "Modifikasyon çevre etkisiyle oluşur ve kalıtsal değildir."
+   ],
+   "solution": "Bronzlaşma çevrenin etkisiyle oluşur, genleri değiştirmez, çocuğa geçmez.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Güneşte uzun süre kalan kişinin teninin bronzlaşması",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Bir koyunun albino (beyaz tüylü) doğması",
+     "errorType": "kavramsal",
+     "feedback": "Bu genetik (mutasyon) kökenli olabilir."
+    },
+    {
+     "id": "c",
+     "text": "Kalıtsal bir hastalığın çocuğa geçmesi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Radyasyon sonucu DNA'nın değişmesi",
+     "errorType": "kavramsal",
+     "feedback": "Bu mutasyondur."
+    }
+   ]
+  },
+  {
+   "id": "F2-5",
+   "skill": "F24",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Mutasyon ve modifikasyonla ilgili aşağıdakilerden hangisi doğrudur?",
+   "hints": [
+    "Hangisi DNA'yı değiştirir?"
+   ],
+   "solution": "Mutasyon DNA'daki değişiklik; modifikasyon genleri değiştirmeyen çevre etkisi.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Üreme hücrelerinde oluşan mutasyonlar sonraki kuşaklara aktarılabilir; modifikasyonlar aktarılmaz.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Mutasyonlar her zaman zararlıdır.",
+     "errorType": "kavramsal",
+     "feedback": "Yararlı ya da etkisiz mutasyonlar da vardır."
+    },
+    {
+     "id": "c",
+     "text": "Modifikasyon genlerin yapısını değiştirir.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "İkisi de yalnızca çevre etkisiyle oluşur ve kalıtsaldır.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F2-6",
+   "skill": "F25",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Kutup ayısının kalın yağ tabakası ve beyaz kürkü aşağıdakilerden hangisine örnektir?",
+   "hints": [
+    "Yaşadığı ortamda hayatta kalmasını sağlayan kalıtsal özellik."
+   ],
+   "solution": "Ortama uyum sağlayan kalıtsal özellikler adaptasyondur.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Adaptasyon",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Modifikasyon",
+     "errorType": "kavramsal",
+     "feedback": "Bu özellikler kalıtsaldır ve türün tüm bireylerinde görülür."
+    },
+    {
+     "id": "c",
+     "text": "Mutasyon",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Klonlama",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F2-7",
+   "skill": "F25",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Bilim insanları bir bakteriye insan insülin genini aktararak bakterinin insülin üretmesini sağlamıştır. Bu uygulama ile ilgili aşağıdakilerden hangisi söylenebilir?",
+   "hints": [
+    "Bir canlıya başka bir canlının geni aktarılıyor."
+   ],
+   "solution": "Gen aktarımı genetik mühendisliğidir; insülin üretimi gibi yararları vardır, etik ve güvenlik boyutları da tartışılır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Genetik mühendisliği (biyoteknoloji) uygulamasıdır ve şeker hastalarının tedavisine katkı sağlar.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Bir modifikasyon örneğidir.",
+     "errorType": "kavramsal",
+     "feedback": "DNA'ya gen aktarılmıştır."
+    },
+    {
+     "id": "c",
+     "text": "Klonlama ile aynı şeydir.",
+     "errorType": "kavramsal",
+     "feedback": "Klonlama genetik olarak aynı birey elde etmektir."
+    },
+    {
+     "id": "d",
+     "text": "Bakterinin adaptasyonudur.",
+     "errorType": "kavramsal",
+     "feedback": "Bu doğal bir uyum değil, insan müdahalesidir."
+    }
+   ]
+  },
+  {
+   "id": "F2-8",
+   "skill": "F21",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki ifadelerden hangisi <b>yanlıştır</b>?",
+   "hints": [
+    "Kromozom uzun bir DNA paketi."
+   ],
+   "solution": "Bir kromozomda binlerce gen bulunabilir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bir kromozomda yalnızca bir gen bulunur.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "DNA'nın yapı birimi nükleotittir.",
+     "errorType": "kavramsal",
+     "feedback": "Bu doğru."
+    },
+    {
+     "id": "c",
+     "text": "Bir nükleotitte fosfat, şeker ve organik baz bulunur.",
+     "errorType": "kavramsal",
+     "feedback": "Bu doğru."
+    },
+    {
+     "id": "d",
+     "text": "Genler DNA'nın belirli bölümleridir.",
+     "errorType": "kavramsal",
+     "feedback": "Bu doğru."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Nükleotit",
+   "b": "Fosfat + şeker + organik baz"
+  },
+  {
+   "a": "Gen",
+   "b": "Bir özelliği belirleyen DNA bölümü"
+  },
+  {
+   "a": "Kromozom",
+   "b": "Proteinlerle paketlenmiş DNA"
+  },
+  {
+   "a": "Adenin",
+   "b": "Timin ile eşleşir"
+  },
+  {
+   "a": "Guanin",
+   "b": "Sitozin ile eşleşir"
+  },
+  {
+   "a": "Fenotip",
+   "b": "Dışarıdan görülen özellik"
+  },
+  {
+   "a": "Genotip",
+   "b": "Gen yapısı (AA, Aa, aa)"
+  },
+  {
+   "a": "Heterozigot",
+   "b": "Farklı iki alel (Aa)"
+  },
+  {
+   "a": "Modifikasyon",
+   "b": "Çevre etkisiyle oluşan, kalıtsal olmayan değişim"
+  },
+  {
+   "a": "Mutasyon",
+   "b": "DNA'da kalıcı değişiklik"
+  },
+  {
+   "a": "Adaptasyon",
+   "b": "Ortama uyum sağlayan kalıtsal özellik"
+  },
+  {
+   "a": "Biyoteknoloji",
+   "b": "Canlıların genetiğini kullanan teknoloji"
+  }
+ ]
+}

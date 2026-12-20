@@ -1,0 +1,783 @@
+{
+ "unit": {
+  "id": "istiklal",
+  "title": "Millî Bir Destan: Ya İstiklal Ya Ölüm",
+  "short": "Ya istiklal ya ölüm",
+  "code": "İTA.8.3",
+  "order": 3,
+  "subject": "inkilap"
+ },
+ "skills": [
+  {
+   "id": "I31",
+   "unit": "istiklal",
+   "title": "TBMM'ye karşı ayaklanmalar ve düzenli ordu",
+   "short": "Ayaklanmalar, düzenli ordu",
+   "kazanim": "İTA.8.3.1",
+   "kazanimText": "TBMM'ye karşı çıkan ayaklanmaları ve düzenli orduya geçişin nedenlerini açıklar.",
+   "requires": []
+  },
+  {
+   "id": "I32",
+   "unit": "istiklal",
+   "title": "Doğu ve Güney cepheleri",
+   "short": "Doğu ve Güney cepheleri",
+   "kazanim": "İTA.8.3.2",
+   "kazanimText": "Doğu ve Güney cephelerindeki mücadeleleri ve sonuçlarını açıklar.",
+   "requires": [
+    "I31"
+   ]
+  },
+  {
+   "id": "I33",
+   "unit": "istiklal",
+   "title": "Batı Cephesi: İnönülerden Sakarya'ya",
+   "short": "Batı Cephesi",
+   "kazanim": "İTA.8.3.3",
+   "kazanimText": "Batı Cephesi'ndeki savaşların sebep ve sonuçlarını analiz eder.",
+   "requires": [
+    "I31"
+   ],
+   "whyCards": [
+    "i-sakarya"
+   ]
+  },
+  {
+   "id": "I34",
+   "unit": "istiklal",
+   "title": "Büyük Taarruz, Mudanya ve Lozan",
+   "short": "Büyük Taarruz ve Lozan",
+   "kazanim": "İTA.8.3.4",
+   "kazanimText": "Büyük Taarruz, Mudanya Ateşkesi ve Lozan Barış Antlaşması'nın önemini açıklar.",
+   "requires": [
+    "I33"
+   ],
+   "whyCards": [
+    "i-lozan"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "i-sakarya",
+   "rule": "Sakarya Meydan Muharebesi (23 Ağustos–13 Eylül 1921) ile Türk ordusunun savunma dönemi sona erdi, taarruz dönemi başladı. 'Hatt-ı müdafaa yoktur, sath-ı müdafaa vardır. O satıh bütün vatandır.' anlayışı savaşın sonucunu belirledi.",
+   "title": "Sakarya: geri çekilmenin bittiği yer",
+   "need": "Millî Mücadele'nin dönüm noktasını ve Kütahya–Eskişehir yenilgisinden sonra nasıl toparlanıldığını anlamak için.",
+   "logic": "Kütahya–Eskişehir Savaşları'ndaki yenilgiden sonra ordu Sakarya'nın doğusuna çekildi. TBMM, Başkomutanlık Kanunu ile Mustafa Kemal'e geniş yetki verdi; Tekâlif-i Millîye emirleriyle halkın elindeki imkânlar orduya aktarıldı. Mustafa Kemal 'savunma hattı değil, savunma yüzeyi' anlayışıyla her karış toprağın savunulmasını istedi. Kazanılan zaferle Yunan ilerleyişi durdu; TBMM Mustafa Kemal'e mareşallik rütbesi ve gazi unvanı verdi.",
+   "visual": "Bir futbol takımını düşün: kaleye doğru sürekli geri çekilen bir savunma, bir noktada 'artık bir adım bile geri yok' der ve maçın kaderi değişir. Sakarya o andır.",
+   "check": "Kanıt: Sakarya'dan sonra Kars Antlaşması (Ekim 1921) ve Ankara Antlaşması (Ekim 1921) imzalandı; yani zafer diplomatik başarıları da getirdi.",
+   "when": "Batı Cephesi'nin 1921 yılı olaylarında.",
+   "whenNot": "Sakarya bir savunma zaferidir; düşman tamamen Anadolu'dan çıkarılmamıştır. Kesin sonuç Büyük Taarruz ile (Ağustos 1922) alınmıştır.",
+   "recognize": "'Hatt-ı müdafaa yoktur', 'Başkomutanlık Kanunu', 'Tekâlif-i Millîye', 'mareşallik ve gazilik', 'savunmadan taarruza' ifadeleri.",
+   "misconceptions": [
+    "Sakarya'yı Büyük Taarruz ile karıştırmak.",
+    "Tekâlif-i Millîye'yi bir antlaşma sanmak.",
+    "Mustafa Kemal'in mareşalliği Büyük Taarruz'dan sonra aldığını düşünmek."
+   ]
+  },
+  {
+   "id": "i-lozan",
+   "rule": "Lozan Barış Antlaşması (24 Temmuz 1923) yeni Türk devletinin bağımsızlığını uluslararası alanda tanıttı; kapitülasyonlar kaldırıldı. Musul ve Boğazlar gibi bazı sorunlar sonraya kaldı.",
+   "title": "Lozan: bağımsızlığın tapusu",
+   "need": "Sevr'in neden geçersiz kaldığını, Türkiye'nin sınırlarının ve bağımsızlığının nasıl tanındığını anlamak için.",
+   "logic": "Askerî zafer (Büyük Taarruz) ve Mudanya Ateşkesi'nden sonra barış görüşmeleri Lozan'da yapıldı. Türk heyetine İsmet Paşa başkanlık etti. Kapitülasyonlar tamamen kaldırıldı, Batı Trakya hariç Misak-ı Millî büyük ölçüde gerçekleşti. Musul sorunu İngiltere ile ikili görüşmelere bırakıldı, Boğazlar uluslararası bir komisyona verildi; bu sorunlar sonraki yıllarda çözüldü.",
+   "visual": "Bir evin sahibi olduğunu kanıtlamak için tapu gerekir. Kurtuluş Savaşı evi geri almaktı; Lozan ise o evin tapusunu dünyaya onaylatmaktı.",
+   "check": "Sevr (1920) Osmanlı'yı küçük bir alana sıkıştırıyordu ama Osmanlı Mebusan Meclisi kapalı olduğu için onaylanmadı, TBMM de onu tanımadı; bu yüzden uygulanmadı. Lozan ise TBMM tarafından onaylandı ve yürürlüğe girdi.",
+   "when": "Millî Mücadele'nin diplomatik sonucu; 1923 sonrası dış politika soruları.",
+   "whenNot": "Lozan bütün sorunları çözmemiştir: Musul, Boğazlar, yabancı okullar, nüfus mübadelesi ve Hatay gibi konular sonraki yıllara kalmıştır.",
+   "recognize": "'Kapitülasyonlar', 'İsmet Paşa', 'Musul', 'Boğazlar', 'Sevr'in geçersizliği' ifadeleri.",
+   "misconceptions": [
+    "Lozan'ın tüm sorunları çözdüğünü sanmak.",
+    "Lozan'ı Mudanya ile karıştırmak.",
+    "Sevr'in yürürlüğe girdiğini düşünmek."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LI3",
+   "skill": "I33",
+   "title": "Batı Cephesi: geri çekilmeden zafere",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Bir ordu art arda kazanıp sonra ağır bir yenilgi alıyor ve 300 km geri çekiliyor. Yine de birkaç hafta sonra kesin bir savunma zaferi kazanıyor. Bu nasıl olabilir?",
+    "binicilik": "Sakarya Savaşı'nda süvari birlikleri, cepheye mühimmat taşıyan kağnılar ve atlar büyük rol oynadı. Bu destek nasıl örgütlendi?"
+   },
+   "recall": [
+    {
+     "id": "LI3-r1",
+     "skill": "I31",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Kuvâ-yı Millîye'den düzenli orduya geçilmesinin temel nedeni nedir?",
+     "hints": [
+      "Düzenli Yunan ordusuna karşı…"
+     ],
+     "solution": "Kuvâ-yı Millîye düşmanı yavaşlattı ama düzenli bir orduya karşı kesin sonuç alamazdı.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Düzensiz birliklerin büyük ve düzenli bir orduya karşı yetersiz kalması",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Kuvâ-yı Millîye'nin işgalleri desteklemesi",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Lozan Antlaşması'nın bunu şart koşması",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Saltanatın kaldırılması",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "i-sakarya",
+    "summary": "I. İnönü (Ocak 1921) → İstiklal Marşı (12 Mart 1921) → II. İnönü (Mart–Nisan 1921) → Kütahya–Eskişehir (Temmuz 1921, geri çekilme) → Başkomutanlık Kanunu (5 Ağustos 1921) ve Tekâlif-i Millîye → Sakarya (23 Ağustos–13 Eylül 1921) → Büyük Taarruz (26 Ağustos 1922) → Başkomutanlık Meydan Muharebesi (30 Ağustos 1922) → Mudanya (11 Ekim 1922) → Lozan (24 Temmuz 1923)."
+   },
+   "worked": {
+    "problem": "Kütahya–Eskişehir yenilgisinden sonra Sakarya zaferine giden yolda hangi adımlar atıldı?",
+    "steps": [
+     {
+      "do": "Ordu Sakarya'nın doğusuna çekildi.",
+      "why": "Mustafa Kemal toparlanmak için zaman ve mesafe kazanmayı seçti."
+     },
+     {
+      "do": "TBMM, Başkomutanlık Kanunu ile Mustafa Kemal'e meclisin yetkilerini üç aylığına verdi.",
+      "why": "Hızlı karar alabilmek için yetki tek elde toplandı."
+     },
+     {
+      "do": "Tekâlif-i Millîye emirleriyle halkın yiyecek, giyecek, taşıt ve silahlarının bir kısmı orduya aktarıldı.",
+      "why": "Savaş bütün milletin işi hâline geldi."
+     },
+     {
+      "do": "'Hatt-ı müdafaa yoktur, sath-ı müdafaa vardır' anlayışıyla Sakarya kazanıldı.",
+      "why": "Savunmadan taarruza geçişin eşiği."
+     }
+    ],
+    "check": "Kontrol: Sakarya'dan sonra Mustafa Kemal'e mareşallik rütbesi ve gazi unvanı verildi."
+   },
+   "firstStep": [
+    {
+     "id": "LI3-f1",
+     "skill": "I33",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir soruda savaşlar karışık verilmiş ve 'Kronolojik sıralama hangisidir?' soruluyor. <b>İlk adım?</b>",
+     "hints": [
+      "Tarih etiketleri"
+     ],
+     "solution": "Etiket → sırala → seçenekle karşılaştır.",
+     "type": "firststep",
+     "given": [
+      "Savaş adları"
+     ],
+     "asked": "Doğru sıralama",
+     "concept": "Her savaşa yıl ve ay etiketi koymak",
+     "options": [
+      {
+       "id": "a",
+       "text": "Her savaşın yanına yılını ve ayını yazıp sıralamak",
+       "correct": true,
+       "feedback": "Evet; sıralama böylece görünür olur."
+      },
+      {
+       "id": "b",
+       "text": "Seçeneklerden en mantıklı görüneni seçmek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "Yalnızca ilk ve son savaşa bakmak",
+       "errorType": "eksik"
+      },
+      {
+       "id": "d",
+       "text": "Savaşları alfabetik dizmek",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LI3-i1",
+     "skill": "I33",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "İstiklal Marşı hangi savaştan sonra kabul edilmiştir?",
+     "hints": [
+      "12 Mart 1921"
+     ],
+     "solution": "I. İnönü zaferinden sonra, 12 Mart 1921'de kabul edildi.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "I. İnönü Savaşı",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Sakarya Meydan Muharebesi",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Büyük Taarruz",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "II. İnönü Savaşı",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LI3-i2",
+     "skill": "I33",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Mustafa Kemal'e mareşallik rütbesi ve gazi unvanı hangi zaferden sonra verilmiştir?",
+     "hints": [
+      "1921, savunmadan taarruza geçiş"
+     ],
+     "solution": "Sakarya zaferinden sonra TBMM tarafından verildi.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Sakarya Meydan Muharebesi",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "I. İnönü Savaşı",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Büyük Taarruz",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Çanakkale Savaşı",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LI3-i3",
+     "skill": "I32",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Doğu Cephesi'nde Ermenilerle imzalanan ve TBMM'nin uluslararası alanda imzaladığı ilk antlaşma hangisidir?",
+     "hints": [
+      "Kâzım Karabekir, 1920"
+     ],
+     "solution": "Gümrü Antlaşması (Aralık 1920), TBMM'nin ilk askerî ve siyasi başarısıdır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Gümrü Antlaşması",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Kars Antlaşması",
+       "errorType": "kavramsal",
+       "feedback": "Daha sonra (1921)."
+      },
+      {
+       "id": "c",
+       "text": "Ankara Antlaşması",
+       "errorType": "kavramsal",
+       "feedback": "Fransa ile."
+      },
+      {
+       "id": "d",
+       "text": "Mudanya Ateşkesi",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LI3-i4",
+     "skill": "I32",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Güney Cephesi'nde Maraş, Antep ve Urfa'da işgalcilere karşı kimler mücadele etmiştir?",
+     "hints": [
+      "Güney'de halk direnişi"
+     ],
+     "solution": "Güney Cephesi'nde mücadeleyi halk ve Kuvâ-yı Millîye yürüttü; bu yüzden Maraş'a 'Kahraman', Antep'e 'Gazi', Urfa'ya 'Şanlı' unvanı verildi.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Düzenli ordu kurulmadan önce Kuvâ-yı Millîye ve yerel halk",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Yalnızca düzenli ordu birlikleri",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "İngiliz birlikleri",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Osmanlı'nın Halife Ordusu",
+       "errorType": "kavramsal",
+       "feedback": "Bu ordu TBMM'ye karşı kurulmuştu."
+      }
+     ]
+    },
+    {
+     "id": "LI3-i5",
+     "skill": "I33",
+     "dims": [
+      "gerekce",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Tekâlif-i Millîye emirleriyle halktan ordu için yiyecek, giyecek, taşıt aracı ve silah istenmesi Millî Mücadele'nin hangi özelliğini gösterir?",
+     "hints": [
+      "Kaynak nereden geliyor?"
+     ],
+     "solution": "Halkın elindeki imkânların orduya aktarılması, savaşın bütün milletin katılımıyla yürütüldüğünü gösterir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Savaşın topyekûn bir millet mücadelesi olarak yürütüldüğünü",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Savaşın yalnızca orduya ait olduğunu",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Halkın savaşa karşı olduğunu",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Osmanlı hükûmetinin orduyu desteklediğini",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LI3-i6",
+     "skill": "I34",
+     "dims": [
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Mudanya Ateşkes Antlaşması'nın (11 Ekim 1922) Türk tarihi açısından önemi nedir?",
+     "hints": [
+      "Askerî zaferden sonraki ilk diplomatik adım"
+     ],
+     "solution": "Mudanya ile Doğu Trakya ve İstanbul savaşsız kurtarıldı; Osmanlı hükûmeti fiilen sona erdi.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Doğu Trakya savaş yapılmadan kurtarılmış ve İstanbul'un yönetimi TBMM'ye bırakılmıştır.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Kapitülasyonlar kaldırılmıştır.",
+       "errorType": "kavramsal",
+       "feedback": "Bu Lozan'da gerçekleşti."
+      },
+      {
+       "id": "c",
+       "text": "Musul sorunu çözülmüştür.",
+       "errorType": "kavramsal",
+       "feedback": "1926 Ankara Antlaşması."
+      },
+      {
+       "id": "d",
+       "text": "Cumhuriyet ilan edilmiştir.",
+       "errorType": "kavramsal",
+       "feedback": "29 Ekim 1923."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LI3-d1",
+    "skill": "I33",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin Batı Cephesi zaman çizgisi. Hata hangi satırda?",
+    "hints": [
+     "Kütahya–Eskişehir zafer mi yenilgi mi?"
+    ],
+    "solution": "2. satır.",
+    "type": "detective",
+    "steps": [
+     "Ocak 1921: I. İnönü Savaşı kazanıldı.",
+     "Temmuz 1921: Kütahya–Eskişehir Savaşları kazanıldı ve ordu ileri harekâta geçti.",
+     "Ağustos–Eylül 1921: Sakarya Meydan Muharebesi kazanıldı."
+    ],
+    "wrongStep": 1,
+    "errorType": "kavramsal",
+    "explanation": "Kütahya–Eskişehir Savaşları kaybedildi; ordu Sakarya'nın doğusuna çekildi.",
+    "fixed": "Temmuz 1921: Kütahya–Eskişehir yenilgisi; ordu Sakarya'nın doğusuna çekildi."
+   },
+   "transfer": [
+    {
+     "id": "LI3-x1",
+     "skill": "I33",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Mustafa Kemal'in Sakarya Savaşı sırasında söylediği 'Hatt-ı müdafaa yoktur, sath-ı müdafaa vardır. O satıh bütün vatandır.' sözünün askerî anlamı nedir?",
+     "hints": [
+      "Hat ↔ yüzey"
+     ],
+     "solution": "Bir hat kaybedilse bile savunma bütün vatan yüzeyinde sürecekti.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Belirli bir hattı korumak yerine vatanın her karışının savunulması",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Ordunun tamamen geri çekilmesi",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Savunmadan vazgeçilip barış istenmesi",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Yalnızca Ankara'nın savunulması",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Cephe haritası",
+     "body": "Batı Anadolu haritasına İnönü, Kütahya, Eskişehir, Sakarya, Afyon (Kocatepe) ve Dumlupınar'ı işaretle. Ok yönleriyle Yunan ilerleyişini ve Türk taarruzunu çiz."
+    },
+    {
+     "mode": "analoji",
+     "title": "Satranç",
+     "body": "Kütahya–Eskişehir'deki geri çekilme, satrançta bir taşı feda edip daha güçlü bir konum kazanmak gibidir. Sakarya bu konumun, Büyük Taarruz da şah matın hamlesidir."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Neden–sonuç zinciri",
+     "body": "Yenilgi → geri çekilme → Başkomutanlık Kanunu → Tekâlif-i Millîye → Sakarya zaferi → diplomatik başarılar (Kars, Ankara antlaşmaları) → Büyük Taarruz → Mudanya → Lozan."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Sakarya kesin zafer mi?",
+     "body": "Sakarya düşmanın ilerleyişini durdurdu ama onu Anadolu'dan çıkarmadı. Kesin sonuç bir yıl sonra Büyük Taarruz ile alındı. 'Sakarya'da savaş bitti' demek yanlıştır."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "I3-1",
+   "skill": "I33",
+   "dims": [
+    "kavram",
+    "gerekce"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki olayları oluş sırasına göre diz.",
+   "hints": [
+    "1921 → 1922 → 1923"
+   ],
+   "solution": "I. İnönü (Ocak 1921) → İstiklal Marşı (Mart 1921) → Kütahya–Eskişehir (Temmuz 1921) → Sakarya (Ağustos–Eylül 1921) → Büyük Taarruz (Ağustos 1922) → Lozan (Temmuz 1923).",
+   "type": "order",
+   "values": [
+    "I. İnönü Savaşı",
+    "İstiklal Marşı'nın kabulü",
+    "Kütahya–Eskişehir Savaşları",
+    "Sakarya Meydan Muharebesi",
+    "Büyük Taarruz",
+    "Lozan Barış Antlaşması"
+   ],
+   "textual": true,
+   "orderLabel": "Yukarıdan aşağıya: en eskiden en yeniye"
+  },
+  {
+   "id": "I3-2",
+   "skill": "I34",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Lozan Barış Antlaşması'nda Türk heyetine kim başkanlık etmiştir?",
+   "hints": [
+    "İnönü savaşlarının komutanı"
+   ],
+   "solution": "İsmet Paşa",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "İsmet Paşa (İnönü)",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kâzım Karabekir",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Fevzi Paşa (Çakmak)",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Rauf Bey (Orbay)",
+     "errorType": "kavramsal",
+     "feedback": "Mondros'u imzalayan heyetin başkanıydı."
+    }
+   ]
+  },
+  {
+   "id": "I3-3",
+   "skill": "I34",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Lozan Barış Antlaşması'nda çözülemeyerek sonraya bırakılan sorun hangisidir?",
+   "hints": [
+    "İngiltere ile ikili görüşmelere bırakıldı."
+   ],
+   "solution": "Musul sorunu Lozan'da çözülemedi; 1926 Ankara Antlaşması ile sonuçlandı.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Musul sorunu",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kapitülasyonlar",
+     "errorType": "kavramsal",
+     "feedback": "Tamamen kaldırıldı."
+    },
+    {
+     "id": "c",
+     "text": "Batı Anadolu'nun işgali",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Savaş tazminatı",
+     "errorType": "kavramsal",
+     "feedback": "Yunanistan'ın Karaağaç'ı vermesiyle çözüldü."
+    }
+   ]
+  },
+  {
+   "id": "I3-4",
+   "skill": "I31",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "TBMM'ye karşı çıkan ayaklanmaları bastırmak için çıkarılan ve İstiklal Mahkemelerinin kurulmasını sağlayan yasa hangisidir?",
+   "hints": [
+    "Vatana ihanet"
+   ],
+   "solution": "Hıyanet-i Vataniye Kanunu ve İstiklal Mahkemeleri ayaklanmalara karşı kuruldu.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hıyanet-i Vataniye Kanunu",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Tekâlif-i Millîye",
+     "errorType": "kavramsal",
+     "feedback": "Halktan ordu için yardım toplama emirleri."
+    },
+    {
+     "id": "c",
+     "text": "Başkomutanlık Kanunu",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Teşkilat-ı Esasiye",
+     "errorType": "kavramsal",
+     "feedback": "1921 Anayasası."
+    }
+   ]
+  },
+  {
+   "id": "I3-5",
+   "skill": "I32",
+   "dims": [
+    "gerekce"
+   ],
+   "difficulty": 3,
+   "prompt": "Fransa ile imzalanan Ankara Antlaşması'nın (1921) önemi aşağıdakilerden hangisidir?",
+   "hints": [
+    "İtilaf Devletleri'nden biri ilk kez TBMM'yi tanıyor."
+   ],
+   "solution": "Ankara Antlaşması ile Fransa Güney Cephesi'nden çekildi; TBMM'yi tanıyan ilk İtilaf devleti oldu.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hatay dışındaki bugünkü Suriye sınırı büyük ölçüde belirlendi ve TBMM bir İtilaf devleti tarafından tanındı.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Doğu sınırı kesinleşti.",
+     "errorType": "kavramsal",
+     "feedback": "Bu Kars Antlaşması."
+    },
+    {
+     "id": "c",
+     "text": "Kapitülasyonlar kaldırıldı.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Saltanat kaldırıldı.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "I3-6",
+   "skill": "I34",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 3,
+   "prompt": "Büyük Taarruz'un son aşaması olan ve 30 Ağustos'ta Zafer Bayramı olarak kutlanan savaş hangisidir?",
+   "hints": [
+    "30 Ağustos 1922"
+   ],
+   "solution": "Dumlupınar'da yapılan Başkomutanlık Meydan Muharebesi.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Başkomutanlık Meydan Muharebesi (Dumlupınar)",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Sakarya Meydan Muharebesi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "II. İnönü Savaşı",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Kütahya–Eskişehir Savaşları",
+     "errorType": "kavramsal"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Gümrü Antlaşması",
+   "b": "TBMM'nin ilk antlaşması (Ermenistan)"
+  },
+  {
+   "a": "12 Mart 1921",
+   "b": "İstiklal Marşı'nın kabulü"
+  },
+  {
+   "a": "Başkomutanlık Kanunu",
+   "b": "Mustafa Kemal'e meclisin yetkileri"
+  },
+  {
+   "a": "Tekâlif-i Millîye",
+   "b": "Halktan ordu için yardım"
+  },
+  {
+   "a": "Sakarya",
+   "b": "Mareşallik ve gazilik unvanı"
+  },
+  {
+   "a": "Kars Antlaşması",
+   "b": "Doğu sınırının kesinleşmesi"
+  },
+  {
+   "a": "Ankara Antlaşması (1921)",
+   "b": "Fransa ile; Güney Cephesi kapandı"
+  },
+  {
+   "a": "30 Ağustos 1922",
+   "b": "Başkomutanlık Meydan Muharebesi"
+  },
+  {
+   "a": "Mudanya Ateşkesi",
+   "b": "Doğu Trakya savaşsız kurtarıldı"
+  },
+  {
+   "a": "24 Temmuz 1923",
+   "b": "Lozan Barış Antlaşması"
+  },
+  {
+   "a": "İsmet Paşa",
+   "b": "Lozan'da Türk heyeti başkanı"
+  }
+ ]
+}

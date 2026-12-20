@@ -1,0 +1,48 @@
+import sys; sys.path.insert(0,'/home/claude/gen')
+from lib import *
+# ================= DİN KÜLTÜRÜ 3: DİN VE HAYAT =================
+u=U("dinhayat","Din ve Hayat","Din ve hayat","DKAB.8.3",3,"din")
+S=[skill("D31","dinhayat","Din, birey ve toplum","Din, birey, toplum","DKAB.8.3.1","Dinin birey ve toplum hayatına etkilerini açıklar.",why=["d-amac"]),
+   skill("D32","dinhayat","Dinin temel amaçları: beş temel değerin korunması","Beş temel değer","DKAB.8.3.2","Dinin canı, aklı, nesli, malı ve dini korumayı amaçladığını örneklerle açıklar.",["D31"]),
+   skill("D33","dinhayat","Din ve kültür; Asr suresi","Din-kültür, Asr suresi","DKAB.8.3.3","Din ile kültür arasındaki etkileşimi fark eder; Asr suresini yorumlar.",["D31"])]
+W_=[why("d-amac","Ders kitabına göre dinin temel amaçlarından biri; canın, aklın, neslin, malın ve dinin korunmasıdır. Dinî emir ve yasakların birçoğu bu beş değeri korumaya yöneliktir.","Beş temel değer: korunması gerekenler",
+ "Dinî emir ve yasakların insan ve toplum için neden önemli görüldüğünü anlamak için.",
+ "Örneğin cana kıymak yasaklanarak can, aklı bozan maddelerin yasaklanmasıyla akıl, aile kurumunun önemsenmesiyle nesil, hırsızlığın yasaklanmasıyla mal, inanç özgürlüğünün korunmasıyla din güvence altına alınır. Bu değerler korunduğunda birey huzurlu, toplum güvenli olur.",
+ "Bir evin beş taşıyıcı sütununu düşün: biri bile zarar görürse ev sarsılır. Beş temel değer de insan hayatının taşıyıcı sütunları gibidir.",
+ "Örnek: Alkol ve uyuşturucunun zararlı görülmesi 'aklın korunması' ile, hırsızlığın yasaklanması 'malın korunması' ile ilişkilendirilir.",
+ "Dinî emir ve yasakların gerekçelerinin tartışıldığı konularda.",
+ "Bir davranış birden fazla değerle ilişkili olabilir; soru 'en çok' ilişkili olanı sorabilir.",
+ "'Canın korunması', 'aklın korunması', 'neslin korunması', 'malın korunması', 'dinin korunması' ifadeleri.",
+ ["Beş temel değeri birbirine karıştırmak (ör. aileyi malın korunmasıyla eşleştirmek).","Dinin yalnızca ibadetlerden ibaret olduğunu sanmak.","Din ile kültürü tamamen aynı şey sanmak."])]
+L=[vlesson("LDK3","D32","Dinin korumayı amaçladığı beş değer",
+ {"notr":"Trafik kurallarına uymak, sağlıklı beslenmek, başkasının eşyasına izinsiz dokunmamak… Bu davranışların dinin temel amaçlarıyla ne ilgisi olabilir?",
+  "arkadaslar":"Arkadaşın sana zararlı bir alışkanlık öneriyor. 'Hayır' demen, ders kitabındaki beş temel değerden hangisini korur?"},
+ [q("LDK3-r1","D31",1,"Aşağıdakilerden hangisi dinin bireye kazandırdıklarından biridir?","Hayatı anlamlandırmasına ve iç huzur bulmasına katkı sağlaması",[("Bencilliği artırması","kavramsal"),("İnsanları birbirinden uzaklaştırması","kavramsal"),("Sorumluluk duygusunu azaltması","kavramsal")],"Birey için olumlu etki","Din, bireyin hayatı anlamlandırmasına katkı sağlar.")],
+ "d-amac","Dinin korumayı amaçladığı beş temel değer: can, akıl, nesil, mal ve din. Emir ve yasaklar çoğunlukla bu değerleri korumaya yöneliktir.",
+ {"problem":"Sigara, alkol ve uyuşturucudan uzak durmak hangi değerleri korur?","steps":[
+   W("Bu maddeler bedene zarar verir → canın korunması.","Sağlık, canın korunmasıyla ilişkilidir."),
+   W("Bu maddeler düşünme ve karar verme yeteneğini bozar → aklın korunması.","Bir davranış birden çok değerle ilişkili olabilir."),
+   W("Bağımlılık aile hayatını ve ekonomiyi de etkiler → nesil ve mal.","Dolaylı etkiler."),
+   W("'En çok' sorulursa: akıl ve can.","Doğrudan etkiyi seç.")],
+  "check":"Kontrol: Soru kökü 'doğrudan' ya da 'en çok' diyorsa en yakın değeri seç."},
+ [q("LDK3-i1","D32",1,"Hırsızlığın yasaklanması öncelikle hangi değerin korunmasına yöneliktir?","Malın korunması",[("Aklın korunması","kavramsal"),("Neslin korunması","kavramsal"),("Canın korunması","kavramsal")],"Mülkiyet","Mal."),
+  q("LDK3-i2","D32",1,"Aklı bozan maddelerin zararlı görülmesi hangi değerin korunmasıyla ilgilidir?","Aklın korunması",[("Malın korunması","kavramsal"),("Dinin korunması","kavramsal"),("Neslin korunması","kavramsal")],"Düşünme yeteneği","Akıl."),
+  q("LDK3-i3","D33",2,"Asr suresinde insanın ziyanda olmaktan kurtulması hangi özelliklere bağlanmıştır?","İman etmek, salih amel işlemek, hakkı ve sabrı tavsiye etmek",[("Zengin olmak ve çok mal biriktirmek","kavramsal"),("Yalnızca uzun yaşamak","kavramsal"),("Herkesten uzak durmak","kavramsal")],"Asra (zamana) yemin edilerek başlar.","Sure, zamanın değerini ve iman–salih amel–hakkı ve sabrı tavsiye etmeyi vurgular."),
+  q("LDK3-i4","D33",2,"Aşağıdakilerden hangisi dinin kültür üzerindeki etkisine örnektir?","Bayramlarda büyüklerin ziyaret edilmesi ve el öpülmesi geleneği",[("Bir şehrin coğrafi konumu","kavramsal"),("İklimin tarıma etkisi","kavramsal"),("Bir ülkenin nüfus sayısı","kavramsal")],"Dinî bayram → gelenek","Dinî bayramlar etrafında oluşan gelenekler din–kültür etkileşimine örnektir."),
+  q("LDK3-i5","D32",3,"Aile kurumuna önem verilmesi, çocukların sevgi ve özenle yetiştirilmesinin teşvik edilmesi beş temel değerden hangisiyle <b>en çok</b> ilişkilidir?","Neslin korunması",[("Malın korunması","kavramsal"),("Aklın korunması","kavramsal"),("Dinin korunması","kavramsal")],["Nesil: kuşaklar, aile"],"Aile ve çocuk yetiştirme neslin korunmasıyla ilişkilidir.",dims=("transfer",)),
+  q("LDK3-i6","D33",3,"Asr suresinde 'zamana' yemin edilmesinden hangi sonuca ulaşılabilir?","Zaman çok değerlidir ve iyi değerlendirilmelidir.",[("Zaman önemsizdir.","kavramsal"),("Yalnızca geçmiş önemlidir.","kavramsal"),("İnsanlar zamanı kontrol edebilir.","kavramsal")],["Bir şeye yemin edilmesi onun önemini gösterir."],"Zamana yemin edilmesi, zamanın değerine dikkat çeker.",dims=("gerekce",))],
+ det("LDK3-d1","D32",2,"Bir öğrencinin beş temel değer eşleştirmesi. Hata hangi satırda?",["Cana kıymanın yasaklanması → canın korunması","Hırsızlığın yasaklanması → malın korunması","Aile kurumunun önemsenmesi → aklın korunması"],2,"kavramsal","Aile kurumunun önemsenmesi neslin korunmasıyla ilişkilidir.","Aile kurumunun önemsenmesi → neslin korunması",["Aile ve kuşaklar hangi değer?"],"3. satır."),
+ [q("LDK3-x1","D31",2,"Dinin toplum hayatına katkılarından biri aşağıdakilerden hangisidir?","Yardımlaşma ve dayanışmayı teşvik ederek toplumsal birliği güçlendirmesi",[("İnsanları birbirinden ayırması","kavramsal"),("Bireyleri sorumluluktan uzaklaştırması","kavramsal"),("Kuralları ortadan kaldırması","kavramsal")],"Toplumsal birlik","Din, yardımlaşma ve dayanışmayı teşvik eder.")],
+ [alt("gorsel","Beş sütunlu ev","Bir ev çiz ve onu taşıyan beş sütuna can, akıl, nesil, mal, din yaz. Her sütunun yanına onu koruyan bir emir ya da yasak örneği ekle."),
+  alt("analoji","Güvenlik kuralları","Bir okuldaki güvenlik kuralları öğrencileri, eşyaları ve okul düzenini korur. Dinî emir ve yasakların da ders kitabında benzer biçimde beş temel değeri korumaya yönelik olduğu anlatılır."),
+  alt("adimAdim","Eşleştirme yöntemi","1) Davranışı yaz. 2) Bu davranış neyi korur ya da neye zarar verir? 3) Beş değerden en yakın olanı seç. 4) Birden çok değer varsa 'en çok' ilişkili olanı seç."),
+  alt("karsiOrnek","Din = kültür mü?","Bayramlarda el öpmek dinî bayramlar etrafında oluşmuş bir gelenektir; ama her gelenek dinin emri değildir. Din kültürü etkiler, kültür de dinin yaşanış biçimini etkiler; ikisi aynı şey değildir.")],
+ [fs("LDK3-f1","D32",2,"'Aşağıdaki davranışlardan hangisi neslin korunmasıyla ilgilidir?' <b>İlk adım?</b>",["Dört davranış"],"Neslin korunmasıyla ilgili davranış","Neslin anlamını belirlemek",
+   [("'Nesil' kavramının aile ve gelecek kuşaklarla ilgili olduğunu hatırlamak",True,"Evet; sonra davranışlar bu ölçütle değerlendirilir."),("En uzun seçeneği seçmek","baslangic"),("Mal ile ilgili davranışı seçmek","kavramsal"),("Rastgele seçmek","baslangic")],"Kavramın anlamı","Nesil = aile, kuşaklar.")])]
+I=[q("D3-1","D32",1,"Ders kitabına göre dinin korumayı amaçladığı beş temel değer hangisinde doğru verilmiştir?","Can, akıl, nesil, mal, din",[("Can, para, ev, araba, iş","kavramsal"),("Akıl, şöhret, güç, mal, din","kavramsal"),("Nesil, makam, can, mal, şöhret","kavramsal")],"Beş temel","Can, akıl, nesil, mal, din."),
+   q("D3-2","D33",2,"Asr suresi hangi kavramın önemini vurgulayarak başlar?","Zaman",[("Mal","kavramsal"),("Güç","kavramsal"),("Şöhret","kavramsal")],"'Asr' kelimesinin anlamı","Asr: zaman, çağ."),
+   q("D3-3","D31",2,"Aşağıdakilerden hangisi dinin bireyde geliştirmeyi amaçladığı özelliklerden biridir?","Sorumluluk bilinci",[("Kibir","kavramsal"),("Bencillik","kavramsal"),("Kıskançlık","kavramsal")],"Olumlu karakter özelliği","Din bireyde sorumluluk bilincini geliştirmeyi amaçlar."),
+   q("D3-4","D32",2,"Trafik kurallarına uymak, yüzme bilmeyen birinin derin suya girmemesi gibi davranışlar beş temel değerden hangisinin korunmasıyla ilgilidir?","Canın korunması",[("Malın korunması","kavramsal"),("Dinin korunması","kavramsal"),("Neslin korunması","kavramsal")],"Hayatı korumak","Can."),
+   q("D3-5","D33",3,"Farklı bölgelerde düğün, bayram ve cenaze geleneklerinin birbirinden biraz farklı olması neyi gösterir?","Dinin yaşanış biçiminin kültürle etkileşim içinde olduğunu",[("Dinin hiç değişmeyen bir gelenekler listesi olduğunu","kavramsal"),("Kültürün dinle hiç ilişkisi olmadığını","kavramsal"),("Geleneklerin dinin temel ilkelerinden daha önemli olduğunu","kavramsal")],"Din–kültür etkileşimi","Temel ilkeler aynı kalırken yaşanış biçimi kültürden etkilenebilir.",dims=("transfer",))]
+PR=P(("Canın korunması","Cana kıymanın yasaklanması"),("Aklın korunması","Aklı bozan maddelerden uzak durmak"),("Neslin korunması","Aile kurumunun önemsenmesi"),("Malın korunması","Hırsızlığın yasaklanması"),("Dinin korunması","İnanç özgürlüğü"),("Asr suresi","Zamanın değeri, iman, salih amel"),("Din–kültür etkileşimi","Bayram gelenekleri"))
+write2(u,S,W_,L,I,PR)

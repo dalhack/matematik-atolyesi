@@ -83,6 +83,16 @@ export function ItemRunner({ item, ctx, onDone, askConfidence = true, allowNotLe
   };
 
   const checkInput = (it: InputItem) => {
+    if (it.answerKind === 'text') {
+      const norm = (x: string) => x.toLocaleLowerCase('tr-TR').replace(/[’'`]/g, "'").replace(/[.,!?;:"]/g, '').replace(/\s+/g, ' ').trim();
+      const v = norm(input);
+      if (!v) { setFb({ kind: 'info', text: 'Bir cevap yaz.' }); return; }
+      if ([it.answer, ...(it.accept ?? [])].some((a) => norm(a) === v)) { setFb({ kind: 'ok', text: praiseFor(it) }); record(true); return; }
+      const trap = it.traps?.find((t) => norm(t.answer) === v);
+      if (trap) { setFb({ kind: 'bad', text: trap.feedback, errorType: trap.errorType }); record(false, trap.errorType); return; }
+      setFb({ kind: 'bad', text: 'Beklenen cevap bu değil. Cümlenin anlamına ve dil bilgisi ipucuna (zaman, kişi, tekil/çoğul) yeniden bak.' });
+      record(false); return;
+    }
     if (it.answerKind === 'alg') {
       const r = checkAlg(input, it.answer, it.form);
       if (!r.ok && r.reason === 'parse') { setFb({ kind: 'info', text: `İfadeyi okuyamadım (${r.message}). Bu deneme sayılmadı. Üs için ^ ya da ² kullanabilirsin: x^2` }); return; }
@@ -126,6 +136,11 @@ export function ItemRunner({ item, ctx, onDone, askConfidence = true, allowNotLe
   const checkOrder = (it: OrderItem) => {
     const ok = order.every((v, i) => v === it.values[i]);
     if (ok) { setFb({ kind: 'ok', text: praiseFor(it) }); record(true); return; }
+    if (it.textual) {
+      const firstWrong = order.findIndex((v, i) => v !== it.values[i]);
+      setFb({ kind: 'bad', text: `Sıralamada en az bir yer karışmış. ${firstWrong >= 0 ? `${firstWrong + 1}. sıradan itibaren tekrar düşün: hangisi diğerinin <b>nedeni</b> ya da <b>ön koşulu</b>?` : ''}`, errorType: 'kavramsal' });
+      record(false, 'kavramsal'); return;
+    }
     const vals = order.map(evalNum); const badIdx = vals.findIndex((v, i) => i > 0 && v < vals[i - 1]);
     setFb({ kind: 'bad', text: `Sıralamada en az bir yer karışmış. ${badIdx > 0 ? `${badIdx}. ve ${badIdx + 1}. sırayı karşılaştır: ikisini de kök içine alırsan hangisi büyük?` : ''}`, errorType: 'kavramsal' });
     record(false, 'kavramsal');
@@ -187,7 +202,7 @@ export function ItemRunner({ item, ctx, onDone, askConfidence = true, allowNotLe
       {/* ---- cevap alanı ---- */}
       {(item.type === 'mc' || item.type === 'firststep') && (
         <div className="options" role="radiogroup">
-          {item.options.map((o) => (
+          {shuffle(item.options, item.id + 'o').map((o) => (
             <button key={o.id} role="radio" aria-checked={picked === o.id} disabled={solved}
               className={`option ${picked === o.id ? 'picked' : ''} ${solved && o.correct ? 'correct' : ''}`}
               onClick={() => { setPicked(o.id); if (fb?.kind === 'bad') setFb(null); }}>
@@ -196,7 +211,12 @@ export function ItemRunner({ item, ctx, onDone, askConfidence = true, allowNotLe
           ))}
         </div>
       )}
-      {item.type === 'input' && <MathInput value={input} onChange={(v) => { setInput(v); }} onEnter={onCheck} disabled={solved} unit={item.unit} alg={item.answerKind === 'alg'} />}
+      {item.type === 'order' && item.orderLabel && <p className="small muted">{item.orderLabel}</p>}
+      {item.type === 'input' && item.answerKind === 'text' && (
+        <input className="text-answer" aria-label="cevabın" autoCapitalize="none" autoCorrect="off" spellCheck={false} value={input} disabled={solved}
+          onChange={(e) => setInput(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && onCheck()} placeholder="Cevabını yaz" />
+      )}
+      {item.type === 'input' && item.answerKind !== 'text' && <MathInput value={input} onChange={(v) => { setInput(v); }} onEnter={onCheck} disabled={solved} unit={item.unit} alg={item.answerKind === 'alg'} />}
       {item.type === 'between' && (
         <div className="between">
           <input aria-label="küçük sayı" inputMode="numeric" value={lo} disabled={solved} onChange={(e) => setLo(e.target.value.replace(/\D/g, ''))} />
@@ -208,7 +228,7 @@ export function ItemRunner({ item, ctx, onDone, askConfidence = true, allowNotLe
         <ol className="order-list">
           {order.map((v, i) => (
             <li key={v}>
-              <Tex>{`$${rawToTex(v)}$`}</Tex>
+              {item.textual ? <Tex>{v}</Tex> : <Tex>{`$${rawToTex(v)}$`}</Tex>}
               <span className="order-btns">
                 <button aria-label="yukarı taşı" disabled={i === 0 || solved} onClick={() => setOrder(move(order, i, i - 1))}>↑</button>
                 <button aria-label="aşağı taşı" disabled={i === order.length - 1 || solved} onClick={() => setOrder(move(order, i, i + 1))}>↓</button>

@@ -1,6 +1,6 @@
 import type { Dim, ErrorType, Theme, NotebookEntry } from '../content/types';
 
-export type Ctx = 'diag' | 'lesson' | 'firststep' | 'detective' | 'review' | 'lgs' | 'story' | 'micro' | 'notebook';
+export type Ctx = 'diag' | 'lesson' | 'firststep' | 'detective' | 'review' | 'lgs' | 'story' | 'micro' | 'notebook' | 'mix' | 'deneme';
 
 export interface Attempt {
   t: number;
@@ -46,6 +46,8 @@ export interface State {
   lastLesson?: { id: string; t: number }; // en son açılan ders (açılışta 'kaldığın yerden devam')
   aiNotebook: NotebookEntry[];       // uygulamadan gönderilen fotoğraflardan yapay zekâ ile üretilen hata defteri kayıtları
   updatedAt: number;                // senkronizasyon için son değişiklik zamanı
+  subjectDiag: string[];            // keşif turu yapılan dersler
+  matchWins: number;                // eşleştirme oyununda tamamlanan turlar (yalnızca kendine; karşılaştırma yok)
   settings: Settings;
 }
 
@@ -53,7 +55,7 @@ const KEY = 'ela-matematik-atolyesi-v1';
 
 export const defaultState = (): State => ({
   version: 1, createdAt: Date.now(), selfRating0: 5, diagnosticDone: false,
-  attempts: [], lessonProgress: {}, review: {}, notes: [], reflections: [], selfBySkill: {}, notebookSeen: [], aiNotebook: [], updatedAt: 0,
+  attempts: [], lessonProgress: {}, review: {}, notes: [], reflections: [], selfBySkill: {}, notebookSeen: [], aiNotebook: [], updatedAt: 0, subjectDiag: [], matchWins: 0,
   settings: { appName: "Ela'nın Matematik Atölyesi", theme: 'auto', reduceMotion: false, fontScale: 1, storyTheme: 'notr', shareReflections: false },
 });
 
@@ -75,7 +77,7 @@ export function storageAvailable(): boolean {
 /** Sunucudan gelen ya da yedekten yüklenen durumu eksik alanlarla tamamlar */
 export function normalize(s: any): State {
   const d = defaultState();
-  return { ...d, ...s, settings: { ...d.settings, ...(s?.settings ?? {}) }, aiNotebook: s?.aiNotebook ?? [], notebookSeen: s?.notebookSeen ?? [], updatedAt: s?.updatedAt ?? 0 };
+  return { ...d, ...s, settings: { ...d.settings, ...(s?.settings ?? {}) }, aiNotebook: s?.aiNotebook ?? [], notebookSeen: s?.notebookSeen ?? [], updatedAt: s?.updatedAt ?? 0, subjectDiag: s?.subjectDiag ?? (s?.diagnosticDone ? ['mat'] : []), matchWins: s?.matchWins ?? 0 };
 }
 
 const uniq = <T,>(xs: T[], key: (x: T) => string) => { const m = new Map<string, T>(); xs.forEach((x) => { if (!m.has(key(x))) m.set(key(x), x); }); return [...m.values()]; };
@@ -91,10 +93,12 @@ export function mergeStates(localIn: State, remoteIn: State): State {
   out.reflections = uniq([...base.reflections, ...other.reflections], (r) => `${r.t}|${r.lessonId}`);
   out.aiNotebook = uniq([...base.aiNotebook, ...other.aiNotebook], (e) => e.id);
   out.notebookSeen = [...new Set([...base.notebookSeen, ...other.notebookSeen])];
+  out.subjectDiag = [...new Set([...base.subjectDiag, ...other.subjectDiag])];
+  out.matchWins = Math.max(base.matchWins, other.matchWins);
+  out.diagnosticResult = { ...(other.diagnosticResult ?? {}), ...(base.diagnosticResult ?? {}) };
   for (const [k, r] of Object.entries(other.review)) { const b = out.review[k]; if (!b || r.history.length > b.history.length) out.review[k] = r; }
   for (const [k, p] of Object.entries(other.lessonProgress)) { const b = out.lessonProgress[k]; if (!b || (p.done && !b.done) || (!b.done && p.step > b.step)) out.lessonProgress[k] = p; }
   out.diagnosticDone = local.diagnosticDone || remote.diagnosticDone;
-  out.diagnosticResult = base.diagnosticResult ?? other.diagnosticResult;
   out.createdAt = Math.min(local.createdAt, remote.createdAt);
   out.updatedAt = Math.max(local.updatedAt, remote.updatedAt);
   return out;

@@ -1,0 +1,737 @@
+{
+ "unit": {
+  "id": "dispolitika",
+  "title": "Demokratikleşme, Dış Politika ve Atatürk Sonrası",
+  "short": "Dış politika ve sonrası",
+  "code": "İTA.8.5–7",
+  "order": 5,
+  "subject": "inkilap"
+ },
+ "skills": [
+  {
+   "id": "I51",
+   "unit": "dispolitika",
+   "title": "Çok partili hayata geçiş denemeleri",
+   "short": "Demokratikleşme",
+   "kazanim": "İTA.8.5.1",
+   "kazanimText": "Çok partili siyasi hayata geçiş denemelerini (Terakkiperver Cumhuriyet Fırkası, Serbest Cumhuriyet Fırkası) ve sonuçlarını açıklar.",
+   "requires": [],
+   "whyCards": [
+    "i-cokparti"
+   ]
+  },
+  {
+   "id": "I52",
+   "unit": "dispolitika",
+   "title": "Atatürk dönemi dış politika",
+   "short": "Atatürk dönemi dış politika",
+   "kazanim": "İTA.8.6.1",
+   "kazanimText": "Lozan'dan kalan sorunların çözümünü ve Atatürk dönemi dış politikanın temel ilkelerini açıklar.",
+   "requires": [],
+   "whyCards": [
+    "i-dispolitika"
+   ]
+  },
+  {
+   "id": "I53",
+   "unit": "dispolitika",
+   "title": "Atatürk'ün ölümü ve sonrası",
+   "short": "Atatürk sonrası",
+   "kazanim": "İTA.8.7.1",
+   "kazanimText": "Atatürk'ün ölümünden sonra Türkiye'nin II. Dünya Savaşı'ndaki tutumunu ve Atatürk'ün manevi mirasını değerlendirir.",
+   "requires": [
+    "I52"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "i-cokparti",
+   "rule": "Çok partili hayata geçiş denemeleri, demokrasinin muhalefetle güçleneceği düşüncesiyle yapıldı; ancak Terakkiperver Cumhuriyet Fırkası (1924) Şeyh Sait İsyanı sonrasında, Serbest Cumhuriyet Fırkası (1930) ise rejim karşıtlarının partiye yönelmesiyle kısa sürede kapandı.",
+   "title": "Demokrasi: muhalefetle olgunlaşan rejim",
+   "need": "Cumhuriyetin ilk yıllarında demokrasiyi kurmanın neden zor olduğunu ve çok partili hayata geçişin kalıcı olarak ancak 1946'da gerçekleştiğini anlamak için.",
+   "logic": "Mustafa Kemal, Cumhuriyet Halk Fırkası'nın tek başına kalmasının denetimsiz bir yönetime yol açabileceğini düşünüyordu. Ancak yeni kurulan rejime karşı olanlar muhalefet partilerini kullanmaya başladı. Şeyh Sait İsyanı (1925) ve Menemen Olayı (1930) gibi gelişmeler, inkılapların korunması gerektiği kaygısını artırdı ve denemeler kısa sürdü.",
+   "visual": "Bir okulda ilk kez seçimli öğrenci meclisi kuruluyor; ama bazı gruplar okulu tamamen kapatmak istiyor. Yöneticiler önce okulun ayakta kalmasını sağlamak zorunda kalır, demokrasi deneyi ertelenir.",
+   "check": "Kanıt: Serbest Cumhuriyet Fırkası, Mustafa Kemal'in teşvikiyle Fethi Bey (Okyar) tarafından kuruldu; parti kısa sürede rejim karşıtlarının toplandığı bir yere dönüşünce kurucuları tarafından kapatıldı.",
+   "when": "1923–1930 arası iç politika.",
+   "whenNot": "Bu denemelerin başarısız olması demokrasinin istenmediği anlamına gelmez; koşullar uygun hâle gelince 1946'da çok partili hayata geçildi.",
+   "recognize": "'Terakkiperver', 'Serbest Cumhuriyet Fırkası', 'Şeyh Sait', 'Menemen', 'muhalefet', 'Takrir-i Sükûn' ifadeleri.",
+   "misconceptions": [
+    "Çok partili hayata 1924'te kalıcı olarak geçildiğini sanmak.",
+    "Serbest Cumhuriyet Fırkası'nı Mustafa Kemal'e karşı kurulmuş bir parti sanmak.",
+    "Terakkiperver ile Serbest Cumhuriyet fırkalarının sırasını karıştırmak."
+   ]
+  },
+  {
+   "id": "i-dispolitika",
+   "rule": "Atatürk dönemi dış politikasının temel ilkesi 'Yurtta sulh, cihanda sulh'tur: tam bağımsızlık, barışçılık, uluslararası antlaşmalara saygı ve sorunların diplomasiyle çözülmesi.",
+   "title": "Yurtta sulh, cihanda sulh",
+   "need": "Lozan'dan kalan sorunların nasıl savaşsız çözüldüğünü ve Türkiye'nin uluslararası konumunu anlamak için.",
+   "logic": "Türkiye savaştan yeni çıkmıştı; kalkınma için barışa ihtiyacı vardı. Bu yüzden Musul (1926 Ankara Antlaşması), Boğazlar (1936 Montrö) ve Hatay (1939) gibi sorunlar savaşla değil, diplomasiyle çözüldü. 1932'de Milletler Cemiyetine girildi; Balkan Antantı (1934) ve Sadabat Paktı (1937) ile bölgesel barış desteklendi.",
+   "visual": "Kavgadan yeni çıkmış bir mahallede evini onaran biri gibi: komşularıyla anlaşmalar yapar, sorunları konuşarak çözer, çünkü önce evini ayağa kaldırmak ister.",
+   "check": "Kanıt: Montrö Boğazlar Sözleşmesi (1936) ile Boğazlar üzerindeki Türk egemenliği savaş yapılmadan sağlandı.",
+   "when": "1923–1938 dış politika.",
+   "whenNot": "Barışçılık, bağımsızlıktan taviz vermek anlamına gelmez; Musul sorununda Türkiye istemediği bir çözümü kabul etmek zorunda kalsa da bağımsızlık ilkesinden vazgeçmedi.",
+   "recognize": "'Yurtta sulh, cihanda sulh', 'Musul', 'Montrö', 'Hatay', 'Balkan Antantı', 'Sadabat Paktı', 'Milletler Cemiyeti' ifadeleri.",
+   "misconceptions": [
+    "Hatay'ın Lozan'da Türkiye'ye katıldığını sanmak (1939).",
+    "Montrö'yü Lozan ile karıştırmak.",
+    "Balkan Antantı ile Sadabat Paktı'nın taraflarını karıştırmak (Balkan: Yunanistan, Romanya, Yugoslavya; Sadabat: İran, Irak, Afganistan)."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LI5",
+   "skill": "I52",
+   "title": "Yurtta sulh, cihanda sulh: Lozan'dan kalan sorunlar",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Lozan'da bazı sorunlar çözülemedi. Yeni Türkiye bunları savaşarak mı yoksa masada mı çözdü?",
+    "arkadaslar": "Bir anlaşmazlığı kavga etmeden çözmek için ne yaparsınız? Atatürk döneminde Musul, Boğazlar ve Hatay sorunları da benzer yollarla ele alındı."
+   },
+   "recall": [
+    {
+     "id": "LI5-r1",
+     "skill": "I52",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Lozan Barış Antlaşması'nda çözülemeyip İngiltere ile ikili görüşmelere bırakılan sorun hangisidir?",
+     "hints": [
+      "Irak sınırı"
+     ],
+     "solution": "Musul sorunu.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Musul",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Kapitülasyonlar",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Batı Trakya",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Savaş tazminatı",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "i-dispolitika",
+    "summary": "Lozan'dan kalan sorunlar ve çözümleri: Musul → 1926 Ankara Antlaşması (Musul Irak'a bırakıldı). Boğazlar → 1936 Montrö (Türk egemenliği). Hatay → 1938 bağımsız devlet, 1939 Türkiye'ye katılım. Nüfus mübadelesi → 1930 Türk-Yunan Dostluk Antlaşması ile çözüm."
+   },
+   "worked": {
+    "problem": "Montrö Boğazlar Sözleşmesi neden Atatürk dönemi dış politikasının bir başarısı sayılır?",
+    "steps": [
+     {
+      "do": "Lozan'da Boğazlar uluslararası bir komisyona bırakılmış, bölge askerden arındırılmıştı.",
+      "why": "Başlangıç durumu: sınırlı egemenlik."
+     },
+     {
+      "do": "1930'larda Avrupa'da savaş tehlikesi arttı; Türkiye Boğazların güvenliğini gündeme getirdi.",
+      "why": "Değişen koşullar."
+     },
+     {
+      "do": "1936'da Montrö'de komisyon kaldırıldı, Boğazların yönetimi ve güvenliği Türkiye'ye verildi.",
+      "why": "Diplomatik çözüm."
+     },
+     {
+      "do": "Sonuç: Savaş yapılmadan egemenlik tamamlandı.",
+      "why": "'Yurtta sulh, cihanda sulh' anlayışının örneği."
+     }
+    ],
+    "check": "Kontrol: Montrö bugün de yürürlüktedir; savaş gemilerinin Boğazlardan geçişini düzenler."
+   },
+   "firstStep": [
+    {
+     "id": "LI5-f1",
+     "skill": "I52",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "'Aşağıdakilerden hangisi Atatürk dönemi dış politika gelişmelerinden biri değildir?' <b>İlk adım?</b>",
+     "hints": [
+      "Tarih aralığı"
+     ],
+     "solution": "Dönem sınırı → yıl kontrolü.",
+     "type": "firststep",
+     "given": [
+      "Dört gelişme",
+      "Olumsuz soru kökü"
+     ],
+     "asked": "Dönem dışı gelişme",
+     "concept": "Atatürk döneminin tarih aralığını belirlemek",
+     "options": [
+      {
+       "id": "a",
+       "text": "Atatürk döneminin 1923–1938 olduğunu hatırlayıp her gelişmenin yılını kontrol etmek",
+       "correct": true,
+       "feedback": "Evet; 1938 sonrası (ör. Hatay'ın katılımı, 1945) dönem dışıdır."
+      },
+      {
+       "id": "b",
+       "text": "En önemli görünen gelişmeyi seçmek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "Yalnızca savaşları elemek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "Soru kökünü atlamak",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LI5-i1",
+     "skill": "I52",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Atatürk dönemi dış politikasının temel ilkesini en iyi ifade eden söz hangisidir?",
+     "hints": [
+      "Barış"
+     ],
+     "solution": "Yurtta sulh, cihanda sulh.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Yurtta sulh, cihanda sulh",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Ya istiklal ya ölüm",
+       "errorType": "kavramsal",
+       "feedback": "Millî Mücadele'nin parolası."
+      },
+      {
+       "id": "c",
+       "text": "Hatt-ı müdafaa yoktur, sath-ı müdafaa vardır",
+       "errorType": "kavramsal",
+       "feedback": "Sakarya Savaşı."
+      },
+      {
+       "id": "d",
+       "text": "Egemenlik kayıtsız şartsız milletindir",
+       "errorType": "kavramsal",
+       "feedback": "Millî egemenlik ilkesi."
+      }
+     ]
+    },
+    {
+     "id": "LI5-i2",
+     "skill": "I52",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Boğazların yönetiminin Türkiye'ye bırakıldığı sözleşme hangisidir?",
+     "hints": [
+      "1936"
+     ],
+     "solution": "Montrö",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Montrö Boğazlar Sözleşmesi (1936)",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Lozan Barış Antlaşması",
+       "errorType": "kavramsal",
+       "feedback": "Boğazları komisyona bırakmıştı."
+      },
+      {
+       "id": "c",
+       "text": "Mudanya Ateşkesi",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Sadabat Paktı",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LI5-i3",
+     "skill": "I52",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Hatay'ın Türkiye'ye katılması hangi yılda gerçekleşmiştir?",
+     "hints": [
+      "Atatürk'ün ölümünden sonra"
+     ],
+     "solution": "Hatay 1938'de bağımsız devlet oldu, 1939'da Türkiye'ye katıldı.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "1939",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "1923",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "1926",
+       "errorType": "kavramsal",
+       "feedback": "Musul sorunu."
+      },
+      {
+       "id": "d",
+       "text": "1936",
+       "errorType": "kavramsal",
+       "feedback": "Montrö."
+      }
+     ]
+    },
+    {
+     "id": "LI5-i4",
+     "skill": "I51",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Serbest Cumhuriyet Fırkası'nın (1930) kurulmasındaki temel amaç nedir?",
+     "hints": [
+      "Mustafa Kemal'in teşvikiyle kuruldu."
+     ],
+     "solution": "Amaç, demokratik bir muhalefetle hükûmetin denetlenmesiydi.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Mecliste denetimi sağlayacak bir muhalefet oluşturmak",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Saltanatı yeniden kurmak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Cumhuriyeti kaldırmak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Dış politikayı belirlemek",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LI5-i5",
+     "skill": "I52",
+     "dims": [
+      "gerekce",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Türkiye'nin Balkan Antantı (1934) ve Sadabat Paktı'na (1937) katılmasının ortak amacı nedir?",
+     "hints": [
+      "İki ittifak da savunma ve barış amaçlı."
+     ],
+     "solution": "İki pakt da batıda ve doğuda komşularla barışı güçlendirmeyi hedefledi.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bölgesel barışı ve güvenliği korumak",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Yeni topraklar kazanmak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Milletler Cemiyetinden ayrılmak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Hatay'ı Fransa'dan savaşla almak",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LI5-i6",
+     "skill": "I53",
+     "dims": [
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Türkiye'nin II. Dünya Savaşı'nın sonlarında (Şubat 1945) Almanya ve Japonya'ya savaş ilan etmesinin temel nedeni nedir?",
+     "hints": [
+      "San Francisco Konferansı'na katılım şartı"
+     ],
+     "solution": "Savaş sonunda kurulacak BM'ye kurucu üye olmak için, belirli bir tarihe kadar Mihver'e savaş ilan etmek gerekiyordu.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Birleşmiş Milletlerin kurucu üyeleri arasında yer alabilmek",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Savaşa fiilen girip toprak kazanmak",
+       "errorType": "kavramsal",
+       "feedback": "Türkiye fiilen savaşmadı."
+      },
+      {
+       "id": "c",
+       "text": "Almanya ile ittifak kurmak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Milletler Cemiyetine girmek",
+       "errorType": "kavramsal",
+       "feedback": "1932'de girmişti."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LI5-d1",
+    "skill": "I52",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin Lozan'dan kalan sorunlarla ilgili notları. Hata hangi satırda?",
+    "hints": [
+     "Hatay'ın katılım yılı?"
+    ],
+    "solution": "3. satır.",
+    "type": "detective",
+    "steps": [
+     "Musul sorunu 1926 Ankara Antlaşması ile sonuçlandı; Musul Irak'a bırakıldı.",
+     "Boğazlar sorunu 1936 Montrö Sözleşmesi ile Türkiye lehine çözüldü.",
+     "Hatay, Lozan Antlaşması ile 1923'te Türkiye'ye katıldı."
+    ],
+    "wrongStep": 2,
+    "errorType": "kavramsal",
+    "explanation": "Hatay Lozan'da Türkiye'ye katılmadı; 1938'de bağımsız devlet oldu, 1939'da Türkiye'ye katıldı.",
+    "fixed": "Hatay 1939'da Türkiye'ye katıldı."
+   },
+   "transfer": [
+    {
+     "id": "LI5-x1",
+     "skill": "I53",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Atatürk'ün ölümünden sonra TBMM tarafından cumhurbaşkanı seçilen kişi kimdir?",
+     "hints": [
+      "'Millî Şef'"
+     ],
+     "solution": "İsmet İnönü 11 Kasım 1938'de cumhurbaşkanı seçildi.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "İsmet İnönü",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Fevzi Çakmak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Celal Bayar",
+       "errorType": "kavramsal",
+       "feedback": "1950'de cumhurbaşkanı oldu."
+      },
+      {
+       "id": "d",
+       "text": "Kâzım Karabekir",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Sorun–çözüm tablosu",
+     "body": "Üç sütunlu bir tablo çiz: Sorun | Çözüm | Yıl. Musul | Ankara Antlaşması | 1926. Boğazlar | Montrö | 1936. Hatay | Katılım | 1939."
+    },
+    {
+     "mode": "analoji",
+     "title": "Yeni taşınılan ev",
+     "body": "Yeni bir eve taşınınca önce komşularla iyi ilişki kurulur, eksikler (kapı, pencere) tek tek tamamlanır. Türkiye de Lozan'dan sonra sorunları kavga etmeden, birer birer çözdü."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Dış politika zinciri",
+     "body": "1926 Musul → 1930 Türk-Yunan dostluğu → 1932 Milletler Cemiyeti → 1934 Balkan Antantı → 1936 Montrö → 1937 Sadabat → 1939 Hatay."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Barışçılık = boyun eğmek mi?",
+     "body": "Türkiye Montrö'de Boğazlar üzerinde egemenliğini kazandı, Hatay'ı da diplomatik yollarla aldı. Barışçı bir politika, hak arama mücadelesinden vazgeçmek değil, onu savaşsız yürütmektir."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "I5-1",
+   "skill": "I52",
+   "dims": [
+    "kavram",
+    "gerekce"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki gelişmeleri oluş sırasına göre diz.",
+   "hints": [
+    "1926 → 1939"
+   ],
+   "solution": "1926 → 1932 → 1934 → 1936 → 1939.",
+   "type": "order",
+   "values": [
+    "Musul sorununun çözümü (Ankara Antlaşması)",
+    "Milletler Cemiyetine giriş",
+    "Balkan Antantı",
+    "Montrö Boğazlar Sözleşmesi",
+    "Hatay'ın Türkiye'ye katılması"
+   ],
+   "textual": true,
+   "orderLabel": "Yukarıdan aşağıya: en eskiden en yeniye"
+  },
+  {
+   "id": "I5-2",
+   "skill": "I51",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Terakkiperver Cumhuriyet Fırkası'nın kapatılmasına yol açan olay hangisidir?",
+   "hints": [
+    "1925"
+   ],
+   "solution": "Şeyh Sait İsyanı'ndan sonra parti kapatıldı.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Şeyh Sait İsyanı (1925)",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Menemen Olayı",
+     "errorType": "kavramsal",
+     "feedback": "1930 sonunda, Serbest Cumhuriyet Fırkası kapandıktan kısa süre sonra yaşandı."
+    },
+    {
+     "id": "c",
+     "text": "İstanbul'un işgali",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Lozan Antlaşması",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "I5-3",
+   "skill": "I52",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Türkiye'nin Milletler Cemiyetine üye olduğu yıl hangisidir?",
+   "hints": [
+    "Davet üzerine"
+   ],
+   "solution": "1932",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "1932",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "1923",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "1936",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "1945",
+     "errorType": "kavramsal",
+     "feedback": "BM kuruluşu."
+    }
+   ]
+  },
+  {
+   "id": "I5-4",
+   "skill": "I53",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 3,
+   "prompt": "II. Dünya Savaşı yıllarında Türkiye'nin izlediği politika aşağıdakilerden hangisidir?",
+   "hints": [
+    "Fiilen savaşmadı."
+   ],
+   "solution": "Türkiye savaş boyunca fiilen savaşa girmedi; sonlarına doğru sembolik olarak savaş ilan etti.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Savaşa girmemeye çalışarak tarafsızlığını korumak",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Savaşın başından itibaren Almanya'nın yanında savaşmak",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Savaşın başından itibaren İngiltere'nin yanında cepheye asker göndermek",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Balkan ülkelerini işgal etmek",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "I5-5",
+   "skill": "I53",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Atatürk hangi tarihte vefat etmiştir?",
+   "hints": [
+    "Saat 09.05"
+   ],
+   "solution": "10 Kasım 1938, Dolmabahçe Sarayı.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "10 Kasım 1938",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "29 Ekim 1938",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "10 Kasım 1939",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "19 Mayıs 1938",
+     "errorType": "kavramsal"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Terakkiperver Cumhuriyet Fırkası",
+   "b": "1924, ilk muhalefet partisi"
+  },
+  {
+   "a": "Serbest Cumhuriyet Fırkası",
+   "b": "1930, Fethi Bey"
+  },
+  {
+   "a": "Şeyh Sait İsyanı",
+   "b": "1925"
+  },
+  {
+   "a": "Menemen Olayı",
+   "b": "1930"
+  },
+  {
+   "a": "1926 Ankara Antlaşması",
+   "b": "Musul sorunu"
+  },
+  {
+   "a": "1932",
+   "b": "Milletler Cemiyetine giriş"
+  },
+  {
+   "a": "Balkan Antantı",
+   "b": "1934"
+  },
+  {
+   "a": "Montrö",
+   "b": "1936, Boğazlar"
+  },
+  {
+   "a": "Sadabat Paktı",
+   "b": "1937, doğu komşuları"
+  },
+  {
+   "a": "Hatay",
+   "b": "1939'da Türkiye'ye katıldı"
+  },
+  {
+   "a": "10 Kasım 1938",
+   "b": "Atatürk'ün ölümü"
+  },
+  {
+   "a": "İsmet İnönü",
+   "b": "İkinci cumhurbaşkanı"
+  }
+ ]
+}

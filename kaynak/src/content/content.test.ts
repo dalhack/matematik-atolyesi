@@ -3,7 +3,7 @@
  * doğrulama ifadesi, içerik yazarından bağımsız olarak motorla yeniden hesaplanır.
  */
 import { describe, it, expect } from 'vitest';
-import { allItems, skills, lessons, whyCards, diagnostic } from './index';
+import { allItems, skills, lessons, whyCards, diagnostic, subjectOf, pairs, units } from './index';
 import { parse, nfEq, isSimplestForm, isPerfectSquare, evalNum, checkAnswer } from '../math/radical';
 import { checkAlg, isFactoredForm, isExpandedForm, evalAlg } from '../math/algebra';
 import type { Item } from './types';
@@ -66,6 +66,7 @@ describe('matematiksel doğruluk', () => {
   });
   it('girdi sorularının cevap anahtarı okunabilir; "en sade" isteyenlerde anahtar en sade', () => {
     for (const it_ of byType('input')) {
+      if (it_.answerKind === 'text') { expect(it_.answer.trim().length, it_.id).toBeGreaterThan(0); continue; }
       if (it_.answerKind === 'alg') {
         expect(() => evalAlg(it_.answer, { x: 2, y: 3, a: 5, b: 7, m: 3, n: 4 }), it_.id).not.toThrow();
         if (it_.form === 'factored') expect(isFactoredForm(it_.answer), `${it_.id} çarpanlarına ayrılmış değil`).toBe(true);
@@ -81,6 +82,7 @@ describe('matematiksel doğruluk', () => {
   });
   it('tuzak cevaplar doğru cevaba eşdeğer değil (eşdeğerse "eksik" türünde)', () => {
     for (const it_ of byType('input')) for (const t of it_.traps ?? []) {
+      if (it_.answerKind === 'text') { expect(t.answer.toLowerCase(), it_.id).not.toBe(it_.answer.toLowerCase()); continue; }
       if (it_.answerKind === 'alg') {
         const ra = checkAlg(t.answer, it_.answer, it_.form);
         if (ra.ok) expect(t.errorType, `${it_.id} tuzak ${t.answer}`).toBe('eksik');
@@ -95,6 +97,7 @@ describe('matematiksel doğruluk', () => {
   it('çoktan seçmelilerde en az bir doğru seçenek var; seçenekler farklı', () => {
     for (const it_ of [...byType('mc'), ...byType('firststep')]) {
       expect(it_.options.some((o) => o.correct), it_.id).toBe(true);
+      if (it_.type === 'mc' && !['mat'].includes(subjectOf(it_.skill))) expect(it_.options.filter((o) => o.correct).length, `${it_.id}: sözel derslerde tek doğru`).toBe(1);
       expect(new Set(it_.options.map((o) => o.text)).size, it_.id).toBe(it_.options.length);
     }
   });
@@ -119,6 +122,7 @@ describe('matematiksel doğruluk', () => {
   });
   it('sıralama soruları gerçekten küçükten büyüğe', () => {
     for (const it_ of byType('order')) {
+      if (it_.textual) { expect(new Set(it_.values).size, it_.id).toBe(it_.values.length); continue; }
       const v = it_.values.map(evalNum);
       for (let i = 1; i < v.length; i++) expect(v[i] > v[i - 1], `${it_.id}: ${it_.values[i - 1]} < ${it_.values[i]}`).toBe(true);
     }
@@ -138,10 +142,28 @@ describe('matematiksel doğruluk', () => {
   });
 });
 
+describe('altı ders', () => {
+  it('her dersin üniteleri, becerileri ve dersleri var', () => {
+    for (const sid of ['turkce', 'mat', 'fen', 'inkilap', 'din', 'ingilizce'] as const) {
+      const us = units.filter((u) => (u.subject ?? 'mat') === sid);
+      expect(us.length, `${sid} ünite`).toBeGreaterThan(0);
+      for (const u of us) {
+        const n = items.filter((i) => skills.find((s) => s.id === i.skill)?.unit === u.id || (u.id === 'karekok' && !skills.find((s) => s.id === i.skill)?.unit)).length;
+        expect(n, `${u.id} soru sayısı`).toBeGreaterThanOrEqual(8);
+      }
+    }
+  });
+  it('eşleştirme çiftleri tekrarsız ve dolu', () => {
+    const keys = pairs.map((p) => p.a + '|' + p.b);
+    expect(new Set(keys).size).toBe(keys.length);
+    for (const p of pairs) { expect(p.a.trim().length).toBeGreaterThan(0); expect(p.b.trim().length).toBeGreaterThan(0); }
+  });
+});
+
 describe('hata defteri ve üniteler', () => {
   it('her ünitenin en az bir mikro dersi ve neden kartı var', async () => {
     const { units, lessons, skills: sk, unitOf } = await import('./index');
-    expect(units.length).toBe(12);
+    expect(units.length).toBeGreaterThanOrEqual(12);
     for (const u of units) {
       expect(lessons.some((l) => unitOf(l.skill).id === u.id), `${u.id} dersi`).toBe(true);
       expect(sk.some((s) => (s.unit ?? 'karekok') === u.id && (s.whyCards?.length ?? 0) > 0), `${u.id} neden kartı`).toBe(true);

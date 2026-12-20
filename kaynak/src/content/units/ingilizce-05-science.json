@@ -1,0 +1,753 @@
+{
+ "unit": {
+  "id": "science",
+  "title": "Science & Natural Forces",
+  "short": "Science, Natural Forces",
+  "code": "E.8.9–10",
+  "order": 5,
+  "subject": "ingilizce"
+ },
+ "skills": [
+  {
+   "id": "E51",
+   "unit": "science",
+   "title": "Science: inventions and the passive",
+   "short": "Inventions, passive",
+   "kazanim": "E8.9.SP1",
+   "kazanimText": "Buluşları ve bilimsel süreçleri anlatır; temel edilgen yapıyı (was invented by) tanır.",
+   "requires": [],
+   "whyCards": [
+    "e-passive"
+   ]
+  },
+  {
+   "id": "E52",
+   "unit": "science",
+   "title": "Science vocabulary and experiments",
+   "short": "Science vocabulary",
+   "kazanim": "E8.9.V1",
+   "kazanimText": "Bilim ve deneyle ilgili kelimeleri (experiment, discover, invent, research) kullanır.",
+   "requires": [
+    "E51"
+   ]
+  },
+  {
+   "id": "E53",
+   "unit": "science",
+   "title": "Natural forces: making predictions",
+   "short": "Predictions (will)",
+   "kazanim": "E8.10.SP1",
+   "kazanimText": "Doğal afetler ve iklim değişikliği hakkında 'will' ile tahminde bulunur.",
+   "requires": [],
+   "whyCards": [
+    "e-will"
+   ]
+  },
+  {
+   "id": "E54",
+   "unit": "science",
+   "title": "Natural disasters: causes, effects and safety",
+   "short": "Natural disasters",
+   "kazanim": "E8.10.R1",
+   "kazanimText": "Doğal afetlerin neden ve sonuçlarını anlatan metinleri anlar; güvenlik önerileri verir.",
+   "requires": [
+    "E53"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "e-passive",
+   "rule": "Edilgen yapı (passive) işi yapandan çok işin kendisini öne çıkarır: 'The telephone was invented by Alexander Graham Bell.' Yapı: was/were + V3 (+ by …).",
+   "title": "Passive: buluş öne, bulan arkaya",
+   "need": "Bilimsel metinlerde ve buluş hikâyelerinde sık geçen edilgen cümleleri anlamak için.",
+   "logic": "Etken cümlede özne işi yapan kişidir: 'Bell invented the telephone.' Edilgen cümlede nesne başa geçer ve fiil 'was/were + V3' olur; işi yapan isterse 'by' ile eklenir. Tekil nesnede 'was', çoğulda 'were' kullanılır.",
+   "visual": "Bir sahne düşün: etken cümlede spot ışığı mucidin üstünde; edilgen cümlede ışık buluşa çevrilir, mucit kenarda durur.",
+   "check": "Penicillin was discovered by Alexander Fleming in 1928. Many new medicines were developed after that.",
+   "when": "Bilim, tarih ve haber metinlerinde; işi yapan bilinmediğinde ya da önemli olmadığında.",
+   "whenNot": "Edilgen yapıda fiil üçüncü hâldedir (V3): invented, discovered, made, built. 'Was invent' ya da 'was invention' yanlıştır.",
+   "recognize": "'was invented by', 'were discovered', 'is made of', 'inventor', 'invention' ifadeleri.",
+   "misconceptions": [
+    "'Was invent' demek (V3 olmalı).",
+    "Çoğul özneyle 'was' kullanmak.",
+    "'Invent' (icat etmek) ile 'discover' (keşfetmek) farkını karıştırmak."
+   ]
+  },
+  {
+   "id": "e-will",
+   "rule": "Gelecek hakkında tahmin yaparken 'will + fiil' kullanılır: 'Sea levels will rise.' Olumsuz: 'won't'. Emin olmadığımızda: 'might / may' ya da 'I think … will'.",
+   "title": "Will: geleceği tahmin et",
+   "need": "İklim değişikliği ve doğal afetlerle ilgili tahmin cümlelerini kurmak ve anlamak için.",
+   "logic": "'Will' kişiye göre değişmez ve ardından fiil yalın gelir: It will rain. Temperatures will increase. Daha az emin olunduğunda 'might' ya da 'may' kullanılır. Tahminin gerekçesi 'because' ile verilir.",
+   "visual": "Bir hava durumu sunucusunu düşün: 'Yarın yağmur yağacak' (will), 'yağabilir' (might).",
+   "check": "If we don't protect forests, more floods will happen. Scientists think the summer will be hotter.",
+   "when": "Tahmin, öngörü ve gelecekle ilgili görüşlerde.",
+   "whenNot": "'Will'den sonra 'to' ve -s kullanılmaz (will to rain ✗, will rains ✗).",
+   "recognize": "'will', 'won't', 'might', 'I think', 'in the future', 'predict' ifadeleri.",
+   "misconceptions": [
+    "'Will to' demek.",
+    "'It will rains' demek.",
+    "Kesinlik ile olasılığı karıştırmak (will vs might)."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LE5",
+   "skill": "E54",
+   "title": "Natural disasters: what should we do?",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Deprem, sel, orman yangını… Bu afetlerden önce ve sırasında ne yapmalıyız? İngilizce bir güvenlik broşürü hazırlıyormuş gibi düşün.",
+    "arkadaslar": "Your class is preparing an English poster about earthquake safety for the school. What advice will you write?"
+   },
+   "recall": [
+    {
+     "id": "LE5-r1",
+     "skill": "E51",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Choose the correct sentence.",
+     "hints": [
+      "was + V3"
+     ],
+     "solution": "was invented",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "The light bulb was invented by Thomas Edison.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "The light bulb was invent by Thomas Edison.",
+       "errorType": "kuralYanlis",
+       "feedback": "was + V3 (invented)"
+      },
+      {
+       "id": "c",
+       "text": "The light bulb invented by Thomas Edison.",
+       "errorType": "kuralYanlis",
+       "feedback": "'was' eksik."
+      },
+      {
+       "id": "d",
+       "text": "The light bulb were invented by Thomas Edison.",
+       "errorType": "kuralYanlis",
+       "feedback": "Tekil → was"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "e-will",
+    "summary": "Natural disasters: before → prepare (emergency kit), during → stay calm and follow safety rules ('Drop, Cover, Hold On' in an earthquake), after → check for injuries and listen to the authorities. Predictions: will / won't / might."
+   },
+   "worked": {
+    "problem": "Write safety advice for an earthquake.",
+    "steps": [
+     {
+      "do": "Before: You should prepare an emergency kit with water, a torch and a first aid kit.",
+      "why": "Hazırlık: should + fiil."
+     },
+     {
+      "do": "During: Drop, cover and hold on. You shouldn't use the lift.",
+      "why": "Sırasında: emir kipi ve shouldn't."
+     },
+     {
+      "do": "After: Check for injuries and stay away from damaged buildings.",
+      "why": "Sonrasında: güvenlik."
+     },
+     {
+      "do": "Prediction: If we prepare well, we will be safer.",
+      "why": "Tahmin: will."
+     }
+    ],
+    "check": "Check: Is each piece of advice in the right stage (before, during, after)?"
+   },
+   "firstStep": [
+    {
+     "id": "LE5-f1",
+     "skill": "E54",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "A text about a natural disaster asks 'What is the cause of …?' <b>First step?</b>",
+     "hints": [
+      "Signal words"
+     ],
+     "solution": "because / as a result → cause or effect.",
+     "type": "firststep",
+     "given": [
+      "Short text"
+     ],
+     "asked": "The cause",
+     "concept": "Find cause–effect signal words",
+     "options": [
+      {
+       "id": "a",
+       "text": "Look for signal words like 'because', 'due to', 'as a result'.",
+       "correct": true,
+       "feedback": "Yes; these words show cause and effect."
+      },
+      {
+       "id": "b",
+       "text": "Choose the first sentence.",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "Translate the title only.",
+       "errorType": "eksik"
+      },
+      {
+       "id": "d",
+       "text": "Choose the longest option.",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LE5-i1",
+     "skill": "E54",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "What should you do <b>during</b> an earthquake?",
+     "hints": [
+      "Drop, Cover, Hold On"
+     ],
+     "solution": "During an earthquake: drop, cover, hold on.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Drop, cover and hold on.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Use the lift to go out quickly.",
+       "errorType": "kavramsal",
+       "feedback": "Never use the lift."
+      },
+      {
+       "id": "c",
+       "text": "Run to the balcony.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Stand next to the windows.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LE5-i2",
+     "skill": "E54",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Which natural disaster is caused by too much rain?",
+     "hints": [
+      "sel"
+     ],
+     "solution": "flood = sel",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "flood",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "drought",
+       "errorType": "kavramsal",
+       "feedback": "kuraklık: too little rain"
+      },
+      {
+       "id": "c",
+       "text": "earthquake",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "avalanche",
+       "errorType": "kavramsal",
+       "feedback": "çığ: snow"
+      }
+     ]
+    },
+    {
+     "id": "LE5-i3",
+     "skill": "E53",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Choose the correct prediction.",
+     "hints": [
+      "will + base verb"
+     ],
+     "solution": "will be",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "If we cut down forests, there will be more floods.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "If we cut down forests, there will are more floods.",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "c",
+       "text": "If we cut down forests, there wills be more floods.",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "If we cut down forests, there will to be more floods.",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    },
+    {
+     "id": "LE5-i4",
+     "skill": "E53",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "Complete with one word: 'Scientists think temperatures ______ rise in the future.'",
+     "hints": [
+      "gelecek tahmini"
+     ],
+     "solution": "temperatures will rise",
+     "type": "input",
+     "answer": "will",
+     "answerKind": "text",
+     "accept": [
+      "might",
+      "may"
+     ],
+     "traps": [
+      {
+       "answer": "rises",
+       "errorType": "kuralYanlis",
+       "feedback": "Yardımcı fiil gerekli: will rise."
+      }
+     ]
+    },
+    {
+     "id": "LE5-i5",
+     "skill": "E54",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Read: 'Global warming is melting the ice at the poles. As a result, sea levels are rising and some coastal cities may be in danger in the future.' What is the <b>result</b> of melting ice according to the text?",
+     "hints": [
+      "'As a result' introduces the result."
+     ],
+     "solution": "Cause: global warming → melting ice. Result: rising sea levels.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Rising sea levels",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Global warming",
+       "errorType": "kavramsal",
+       "feedback": "This is the cause."
+      },
+      {
+       "id": "c",
+       "text": "More ice at the poles",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Fewer coastal cities today",
+       "errorType": "kavramsal",
+       "feedback": "The text says 'may be in danger in the future'."
+      }
+     ]
+    },
+    {
+     "id": "LE5-i6",
+     "skill": "E52",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Read: 'In 1928, Fleming noticed that a mould killed bacteria in his laboratory. He didn't plan this; it happened by chance. This led to the discovery of penicillin.' Which is <b>true</b>?",
+     "hints": [
+      "by chance = tesadüfen"
+     ],
+     "solution": "He didn't plan it → it was discovered by chance.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Penicillin was discovered by chance.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Fleming invented penicillin on purpose.",
+       "errorType": "kavramsal",
+       "feedback": "He didn't plan it."
+      },
+      {
+       "id": "c",
+       "text": "Penicillin was discovered in 2028.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "The mould helped bacteria grow.",
+       "errorType": "kavramsal",
+       "feedback": "It killed bacteria."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LE5-d1",
+    "skill": "E54",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "A student's safety poster. Which line has the wrong advice?",
+    "hints": [
+     "Is the lift safe in an earthquake?"
+    ],
+    "solution": "Line 2.",
+    "type": "detective",
+    "steps": [
+     "Before an earthquake: prepare an emergency bag.",
+     "During an earthquake: take the lift to leave the building quickly.",
+     "After an earthquake: stay away from damaged buildings."
+    ],
+    "wrongStep": 1,
+    "errorType": "kavramsal",
+    "explanation": "You should never use the lift during an earthquake; it can stop or fall. Drop, cover and hold on.",
+    "fixed": "During an earthquake: drop, cover and hold on; don't use the lift."
+   },
+   "transfer": [
+    {
+     "id": "LE5-x1",
+     "skill": "E53",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "A weather report says: 'There might be thunderstorms tomorrow afternoon.' What does 'might' show?",
+     "hints": [
+      "olasılık"
+     ],
+     "solution": "might = belki, olabilir",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "It is possible but not certain.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "It is certain.",
+       "errorType": "kavramsal",
+       "feedback": "That would be 'will'."
+      },
+      {
+       "id": "c",
+       "text": "It happened yesterday.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "It is forbidden.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Before–During–After",
+     "body": "Draw three columns: Before, During, After. Write two safety tips in each column for earthquakes and floods."
+    },
+    {
+     "mode": "analoji",
+     "title": "Yangın tatbikatı",
+     "body": "Okuldaki yangın tatbikatı gibi: önceden plan yapılır, sırasında sakin kalınır, sonrasında toplanma alanında sayım yapılır. Doğal afetlerde de aynı üç aşama vardır."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Cause → effect",
+     "body": "1) Find the cause (heavy rain). 2) Find the effect (flood). 3) Find the advice (move to higher ground). 4) Use 'because' and 'as a result'."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Will or might?",
+     "body": "'It will rain' means you are sure. 'It might rain' means maybe. If a weather report is not sure, it says 'might', not 'will'."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "E5-1",
+   "skill": "E52",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "What does 'experiment' mean?",
+   "hints": [
+    "deney"
+   ],
+   "solution": "experiment = deney",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "a scientific test to find out something",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "a famous scientist",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "a kind of medicine",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "a natural disaster",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "E5-2",
+   "skill": "E51",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Choose the correct passive sentence.",
+   "hints": [
+    "were + V3"
+   ],
+   "solution": "were built",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "The first computers were built in the 1940s.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "The first computers was built in the 1940s.",
+     "errorType": "kuralYanlis",
+     "feedback": "Çoğul → were"
+    },
+    {
+     "id": "c",
+     "text": "The first computers were build in the 1940s.",
+     "errorType": "kuralYanlis",
+     "feedback": "V3: built"
+    },
+    {
+     "id": "d",
+     "text": "The first computers built in the 1940s.",
+     "errorType": "kuralYanlis",
+     "feedback": "'were' eksik"
+    }
+   ]
+  },
+  {
+   "id": "E5-3",
+   "skill": "E52",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "What is the difference between 'invent' and 'discover'?",
+   "hints": [
+    "icat etmek / keşfetmek"
+   ],
+   "solution": "invent = create something new; discover = find something that existed.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "You invent something new; you discover something that already exists.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "They mean exactly the same.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "You discover machines; you invent planets.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Invent is for the past; discover is for the future.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "E5-4",
+   "skill": "E54",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "What should you do <b>before</b> a flood?",
+   "hints": [
+    "hazırlık"
+   ],
+   "solution": "Before a flood: move valuables up, follow warnings.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Move valuable things to a higher place.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Swim in the flood water.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Drive through deep water.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Ignore the weather warnings.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "E5-5",
+   "skill": "E53",
+   "dims": [
+    "gerekce"
+   ],
+   "difficulty": 3,
+   "prompt": "Read: 'Experts say that if people use less plastic, the oceans will be cleaner in 20 years.' Which statement is a <b>prediction</b>?",
+   "hints": [
+    "will = tahmin"
+   ],
+   "solution": "'will be cleaner in 20 years' is a prediction.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "The oceans will be cleaner in 20 years.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "People use plastic.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Experts study the oceans.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Plastic is in the oceans now.",
+     "errorType": "kavramsal"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "invent",
+   "b": "icat etmek"
+  },
+  {
+   "a": "discover",
+   "b": "keşfetmek"
+  },
+  {
+   "a": "experiment",
+   "b": "deney"
+  },
+  {
+   "a": "inventor",
+   "b": "mucit"
+  },
+  {
+   "a": "was invented by",
+   "b": "…tarafından icat edildi"
+  },
+  {
+   "a": "flood",
+   "b": "sel"
+  },
+  {
+   "a": "drought",
+   "b": "kuraklık"
+  },
+  {
+   "a": "earthquake",
+   "b": "deprem"
+  },
+  {
+   "a": "avalanche",
+   "b": "çığ"
+  },
+  {
+   "a": "emergency kit",
+   "b": "acil durum çantası"
+  },
+  {
+   "a": "will",
+   "b": "…acak (kesin tahmin)"
+  },
+  {
+   "a": "might",
+   "b": "…abilir (olasılık)"
+  }
+ ]
+}

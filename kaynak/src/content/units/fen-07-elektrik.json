@@ -1,0 +1,850 @@
+{
+ "unit": {
+  "id": "elektrik",
+  "title": "Elektrik Yükleri ve Elektrik Enerjisi",
+  "short": "Elektrik yükleri ve enerjisi",
+  "code": "F.8.7",
+  "order": 7,
+  "subject": "fen"
+ },
+ "skills": [
+  {
+   "id": "F71",
+   "unit": "elektrik",
+   "title": "Elektrik yükleri",
+   "short": "Elektrik yükleri",
+   "kazanim": "F.8.7.1.1",
+   "kazanimText": "Cisimleri yüklerine göre (pozitif, negatif, nötr) sınıflandırır; aynı yüklerin ittiğini, zıt yüklerin çektiğini açıklar.",
+   "requires": [],
+   "whyCards": [
+    "f-yuk"
+   ]
+  },
+  {
+   "id": "F72",
+   "unit": "elektrik",
+   "title": "Elektriklenme çeşitleri",
+   "short": "Elektriklenme",
+   "kazanim": "F.8.7.1.2",
+   "kazanimText": "Sürtünme, dokunma ve etki ile elektriklenmeyi açıklar.",
+   "requires": [
+    "F71"
+   ]
+  },
+  {
+   "id": "F73",
+   "unit": "elektrik",
+   "title": "Elektroskop ve topraklama",
+   "short": "Elektroskop, topraklama",
+   "kazanim": "F.8.7.1.3",
+   "kazanimText": "Elektroskopun çalışma ilkesini ve topraklamayı açıklar; yıldırımdan korunmayı tartışır.",
+   "requires": [
+    "F72"
+   ]
+  },
+  {
+   "id": "F74",
+   "unit": "elektrik",
+   "title": "Elektrik enerjisinin dönüşümü",
+   "short": "Elektrik enerjisi dönüşümü",
+   "kazanim": "F.8.7.2.1",
+   "kazanimText": "Elektrik enerjisinin ısı, ışık, hareket enerjisine dönüşümünü örneklendirir; santralleri karşılaştırır.",
+   "requires": [],
+   "whyCards": [
+    "f-donusum"
+   ]
+  },
+  {
+   "id": "F75",
+   "unit": "elektrik",
+   "title": "Bilinçli tüketim ve tasarruf",
+   "short": "Elektrik tasarrufu",
+   "kazanim": "F.8.7.2.2",
+   "kazanimText": "Elektrik enerjisinin bilinçli ve tasarruflu kullanımına yönelik çözümler üretir.",
+   "requires": [
+    "F74"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "f-yuk",
+   "rule": "Elektriklenmede yer değiştiren yalnızca elektronlardır (negatif yük). Elektron alan cisim negatif, elektron veren cisim pozitif yüklenir. Aynı yükler iter, zıt yükler çeker.",
+   "title": "Yük hareketi: elektronların yolculuğu",
+   "need": "Saçın tarağa yapışmasını, kapı koluna dokununca çarpılmayı ve yıldırımı açıklamak için.",
+   "logic": "Normalde maddelerde pozitif ve negatif yük sayısı eşittir (nötr). Sürtünme ile bir cisimden diğerine elektron geçer. Elektron kazanan cisimde negatif, kaybeden cisimde pozitif yük fazlası oluşur. Pozitif yükler (protonlar) çekirdekte olduğu için yer değiştirmez.",
+   "visual": "Bir okulun iki sınıfında eşit sayıda kız ve erkek öğrenci olsun. Bazı erkekler diğer sınıfa geçerse bir sınıfta erkek (negatif) fazlası, diğerinde kız (pozitif) fazlası oluşur. Kızlar yerinden hiç kıpırdamadı.",
+   "check": "Yünlü kumaşa sürtülen plastik çubuk kumaştan elektron alır, negatif yüklenir; kumaş pozitif yüklenir. Çubuk küçük kâğıt parçalarını çeker.",
+   "when": "Katı cisimlerin elektriklenmesinde; yük alışverişinde.",
+   "whenNot": "'Pozitif yük aktarıldı' ifadesi yanlıştır; katılarda yalnızca elektronlar hareket eder. Ayrıca nötr cisim yüksüz değil, eşit yüklüdür.",
+   "recognize": "'Sürtünme ile elektriklenme', 'elektron alır/verir', 'iter/çeker', 'nötr', 'elektroskopun yaprakları' ifadeleri.",
+   "misconceptions": [
+    "Pozitif yüklerin bir cisimden diğerine geçtiğini sanmak.",
+    "Nötr cismin hiç yükü olmadığını düşünmek.",
+    "Yüklü bir cismin yalnızca zıt yüklü cismi çekebileceğini sanmak (nötr cisimleri de çeker)."
+   ]
+  },
+  {
+   "id": "f-donusum",
+   "rule": "Elektrik enerjisi kendiliğinden bulunmaz; santrallerde başka enerji türlerinden üretilir ve evlerde ısı, ışık, hareket gibi enerjilere dönüştürülür. Enerji yoktan var edilemez, vardan yok edilemez; yalnızca dönüşür.",
+   "title": "Enerji dönüşür, yok olmaz",
+   "need": "Evdeki cihazların ne yaptığını, santrallerin çevresel etkilerini ve tasarrufun neden önemli olduğunu anlamak için.",
+   "logic": "Hidroelektrik santralinde suyun hareket enerjisi, termik santralde yakıtın kimyasal enerjisi, rüzgâr santralinde rüzgârın hareket enerjisi, güneş panellerinde ışık enerjisi elektriğe dönüşür. Ütü elektriği ısıya, lamba ışığa (ve biraz ısıya), vantilatör hareket enerjisine dönüştürür.",
+   "visual": "Elektriği bir 'enerji taşıyıcısı' gibi düşün: santralde paketlenir, kablolarla taşınır, evde başka bir enerjiye açılır.",
+   "check": "Saç kurutma makinesi elektriği hem ısı (sıcak hava) hem hareket (pervane) hem de ses enerjisine dönüştürür.",
+   "when": "Tüm enerji dönüşümlerinde; ama dönüşümde enerjinin bir kısmı istenmeyen biçimlere (çoğunlukla ısı) gider.",
+   "whenNot": "Yenilenebilir kaynaklar (güneş, rüzgâr, su) tükenmez, fosil yakıtlar tükenir ve çevreyi daha çok kirletir; 'elektrik temiz enerji, kaynağı fark etmez' düşüncesi yanlıştır.",
+   "recognize": "'Hangi enerjiye dönüştürür', 'santral', 'yenilenebilir', 'verimli lamba', 'tasarruf' ifadeleri.",
+   "misconceptions": [
+    "Elektrik enerjisinin doğada hazır bulunduğunu sanmak.",
+    "Bir cihazın elektriği yalnızca tek bir enerjiye dönüştürdüğünü düşünmek.",
+    "Enerjinin kullanılınca yok olduğunu sanmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LF8",
+   "skill": "F72",
+   "title": "Elektriklenme: sürtünme, dokunma, etki",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Kazağını çıkarırken saçların neden havaya kalkar, bazen de çıtırtı duyarsın?",
+    "paten": "Buz pateni pistinde montunun içinde hareket edip korkuluğa dokunduğunda bir anda çarpıldın. Bu elektrik nereden geldi?",
+    "manga": "Manga karakteri Yuki'nin saçları tarağa yapışıyor. Çizer bunu 'sihir' diye çizmiş. Fen açısından nasıl açıklarsın?"
+   },
+   "recall": [
+    {
+     "id": "LF8-r1",
+     "skill": "F71",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdakilerden hangisi doğrudur?",
+     "hints": [
+      "Aynı iter, zıt çeker."
+     ],
+     "solution": "Zıt yükler çeker.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Zıt yüklü cisimler birbirini çeker.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Aynı yüklü cisimler birbirini çeker.",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "c",
+       "text": "Nötr cisimlerde hiç yük yoktur.",
+       "errorType": "kavramsal",
+       "feedback": "Pozitif ve negatif yük sayısı eşittir."
+      },
+      {
+       "id": "d",
+       "text": "Pozitif yükler cisimler arasında yer değiştirir.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "f-yuk",
+    "summary": "Elektriklenme, cisimlerin elektron alıp vermesiyle olur. Sürtünmede cisimler zıt yüklenir; dokunmada aynı tür yükle yüklenir; etkide (yaklaştırmada) yükler cisim içinde yer değiştirir."
+   },
+   "worked": {
+    "problem": "Yünlü kumaşa sürtülen plastik çubuğun küçük kâğıt parçalarını çekmesini açıklayalım.",
+    "steps": [
+     {
+      "do": "Sürtünme ile kumaştan çubuğa elektron geçer: çubuk negatif, kumaş pozitif yüklenir.",
+      "why": "Sürtünmede iki cisim zıt yüklenir."
+     },
+     {
+      "do": "Çubuk nötr kâğıda yaklaştırılır.",
+      "why": "Kâğıt yüksüz değil, nötrdür."
+     },
+     {
+      "do": "Kâğıttaki elektronlar itilir; çubuğa yakın tarafta pozitif yük birikir (etki).",
+      "why": "Yükler cisim içinde yer değiştirir."
+     },
+     {
+      "do": "Yakın taraftaki pozitif yük çubuk tarafından çekilir → kâğıt çubuğa gelir.",
+      "why": "Yüklü cisim nötr cismi çekebilir."
+     }
+    ],
+    "check": "Kontrol: Kâğıt çubuğa yapıştıktan sonra bir süre sonra düşebilir; çünkü dokunma ile aynı yükle yüklenip itilir."
+   },
+   "firstStep": [
+    {
+     "id": "LF8-f1",
+     "skill": "F72",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "İki cismin elektriklenmesiyle ilgili bir soru var: 'Dokunmadan sonra cisimlerin yük türü nedir?' <b>İlk adım?</b>",
+     "hints": [
+      "Hangi elektriklenme türü?"
+     ],
+     "solution": "Dokunma → aynı cins yük.",
+     "type": "firststep",
+     "given": [
+      "Cisimlerin başlangıç yükleri",
+      "Elektriklenme türü: dokunma"
+     ],
+     "asked": "Son yük türleri",
+     "concept": "Elektriklenme türünü belirlemek",
+     "options": [
+      {
+       "id": "a",
+       "text": "Elektriklenmenin dokunma ile olduğunu ve dokunmada aynı cins yük oluştuğunu hatırlamak",
+       "correct": true,
+       "feedback": "Evet; buradan yük türü çıkar."
+      },
+      {
+       "id": "b",
+       "text": "Sürtünme kuralını uygulamak",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "c",
+       "text": "Cisimlerin büyüklüklerini karşılaştırmak",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "Pozitif yükün aktarıldığını varsaymak",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LF8-i1",
+     "skill": "F72",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Sürtünme ile elektriklenen iki cisim için hangisi doğrudur?",
+     "hints": [
+      "Biri elektron verirse diğeri…"
+     ],
+     "solution": "Biri elektron kazanır (–), diğeri kaybeder (+).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Zıt cins yüklerle yüklenirler.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Aynı cins yüklerle yüklenirler.",
+       "errorType": "kuralYanlis",
+       "feedback": "Bu dokunmada olur."
+      },
+      {
+       "id": "c",
+       "text": "İkisi de nötr kalır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Yalnızca biri yüklenir.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LF8-i2",
+     "skill": "F71",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Bir cisim elektron kaybederse nasıl yüklenir?",
+     "hints": [
+      "Elektron = negatif yük"
+     ],
+     "solution": "Negatif yük kaybeden cisimde pozitif yük fazlası olur.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Pozitif",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Negatif",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "c",
+       "text": "Nötr kalır",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Hem pozitif hem negatif",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LF8-i3",
+     "skill": "F72",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Negatif yüklü bir küre, nötr ve yalıtkan bir ayak üzerindeki metal küreye dokunduruluyor. Dokunma sonrası metal küre nasıl yüklenir?",
+     "hints": [
+      "Dokunma → aynı tür yük"
+     ],
+     "solution": "Elektronların bir kısmı metal küreye geçer → negatif.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Negatif",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Pozitif",
+       "errorType": "kuralYanlis",
+       "feedback": "Dokunmada aynı cins yük aktarılır."
+      },
+      {
+       "id": "c",
+       "text": "Nötr kalır",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Bir tarafı pozitif bir tarafı negatif",
+       "errorType": "kavramsal",
+       "feedback": "Bu etki ile elektriklenmede geçici olarak görülür."
+      }
+     ]
+    },
+    {
+     "id": "LF8-i4",
+     "skill": "F73",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Topraklama ile ilgili hangisi doğrudur?",
+     "hints": [
+      "Toprak çok büyük bir 'yük deposu'dur."
+     ],
+     "solution": "Topraklama, cismin yük fazlasını toprağa vererek onu nötr yapar; bu yüzden binalarda paratoner kullanılır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Yüklü bir cismin fazla yükünün toprağa aktarılarak nötrlenmesidir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Cismin yükünü artırmak için yapılır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Yalnızca pozitif yüklü cisimlerde yapılır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Toprağın elektrikle yüklenmesini engeller.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LF8-i5",
+     "skill": "F73",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Nötr bir elektroskopun topuzuna negatif yüklü bir çubuk <b>yaklaştırılıyor</b> (dokundurulmadan). Elektroskopun yaprakları için aşağıdakilerden hangisi doğrudur?",
+     "hints": [
+      "Çubuk topuzdaki elektronları iter.",
+      "Elektronlar nereye gider?"
+     ],
+     "solution": "Elektronlar yapraklara itilir, iki yaprak da negatif yüklenir ve birbirini iter. Çubuk uzaklaşınca elektronlar geri döner; yapraklar kapanır (etki ile elektriklenme geçicidir).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Yapraklar negatif yüklenip açılır; çubuk uzaklaştırılınca kapanır.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Yapraklar pozitif yüklenip açılır ve çubuk uzaklaşsa da açık kalır.",
+       "errorType": "kuralYanlis",
+       "feedback": "Dokunma olmadığı için yük aktarılmaz."
+      },
+      {
+       "id": "c",
+       "text": "Yapraklar hiç hareket etmez.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Yapraklar birbirini çeker ve yapışır.",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    },
+    {
+     "id": "LF8-i6",
+     "skill": "F72",
+     "dims": [
+      "gerekce",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Ayşe yünlü kazağını çıkarırken saçları kazağa doğru kabarıyor ve birbirinden ayrılıyor. Bu iki gözlem hangi açıklamayla birlikte yorumlanabilir?",
+     "hints": [
+      "İki gözlem: saç–kazak çekimi, saç–saç itmesi."
+     ],
+     "solution": "Sürtünmede saç ve kazak zıt yüklenir (çekim). Tüm saç telleri aynı yükle yüklenir (birbirini itme).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Saç telleri ile kazak zıt yüklendiği için saçlar kazağa çekilir; saç telleri aynı yükle yüklendiği için birbirini iter.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Saçlar ve kazak aynı yükle yüklendiği için birbirini çeker.",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "c",
+       "text": "Saçlar nötr kaldığı için kabarır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Kazak elektron kazanır, saçlar da elektron kazanır.",
+       "errorType": "kuralYanlis",
+       "feedback": "Sürtünmede biri kazanır, diğeri kaybeder."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LF8-d1",
+    "skill": "F72",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Cam çubuğun ipek kumaşa sürtülmesiyle ilgili açıklama. Hata hangi satırda?",
+    "hints": [
+     "Hangi tanecikler yer değiştirir?"
+    ],
+    "solution": "2. satır.",
+    "type": "detective",
+    "steps": [
+     "Sürtünme sonucu cam çubuk pozitif yüklenir.",
+     "Bunun nedeni ipekten cama pozitif yük (proton) geçmesidir.",
+     "İpek kumaş ise negatif yüklenir."
+    ],
+    "wrongStep": 1,
+    "errorType": "kavramsal",
+    "explanation": "Katılarda protonlar yer değiştirmez. Cam çubuk elektron kaybettiği (ipeğe elektron verdiği) için pozitif yüklenir.",
+    "fixed": "Camdan ipeğe elektron geçer; cam pozitif, ipek negatif yüklenir."
+   },
+   "transfer": [
+    {
+     "id": "LF8-x1",
+     "skill": "F73",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Yüksek binaların tepesine paratoner (yıldırımsavar) takılmasının amacı nedir?",
+     "hints": [
+      "Topraklamanın büyük ölçekli uygulaması"
+     ],
+     "solution": "Paratoner yükü iletkenle toprağa aktarır (topraklama).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Yıldırımın yükünü güvenli bir yoldan toprağa iletmek",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Bulutlardaki yükü artırmak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Binayı yüklü hâle getirmek",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Yıldırımın oluşmasını tamamen engellemek",
+       "errorType": "kavramsal",
+       "feedback": "Yıldırımı engellemez; zararsız yoldan toprağa iletir."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Yük çizimi",
+     "body": "Bir çubuğa ve kumaşa artı-eksi işaretleri çiz. Sürtünmeden önce her birinde eşit sayıda + ve – var. Sürtünmeden sonra birkaç – işaretini kumaştan çubuğa taşı: çubukta – fazlası, kumaşta + fazlası oluştu."
+    },
+    {
+     "mode": "analoji",
+     "title": "Misket değiş tokuşu",
+     "body": "İki arkadaşın eşit sayıda misketi var. Biri diğerine birkaç misket verirse biri 'fazlalı', diğeri 'eksik' olur. Misketler elektron; yalnızca onlar el değiştirir."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Üç elektriklenme kuralı",
+     "body": "Sürtünme → iki cisim zıt yüklenir. Dokunma → iki cisim aynı tür yükle yüklenir. Etki → cisim içinde yükler ayrışır; dokunma yoksa sonuç geçicidir."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Nötr cisim çekilmez mi?",
+     "body": "'Yüklü cisim yalnızca zıt yüklüyü çeker' dersen, tarağın nötr kâğıt parçalarını çekmesini açıklayamazsın. Nötr cisimler de etki ile kutuplanarak çekilir."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "F7-1",
+   "skill": "F74",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Elektrikli ütü elektrik enerjisini esas olarak hangi enerjiye dönüştürür?",
+   "hints": [
+    "Ütünün amacı ne?"
+   ],
+   "solution": "Ütü elektriği ısıya dönüştürür.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Isı enerjisine",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Işık enerjisine",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "c",
+     "text": "Hareket enerjisine",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "d",
+     "text": "Ses enerjisine",
+     "errorType": "kuralYanlis"
+    }
+   ]
+  },
+  {
+   "id": "F7-2",
+   "skill": "F74",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki santrallerden hangisi <b>yenilenebilir</b> bir enerji kaynağı kullanır?",
+   "hints": [
+    "Tükenmeyen kaynak hangisi?"
+   ],
+   "solution": "Rüzgâr tükenmez; diğerleri fosil yakıttır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rüzgâr santrali",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Doğal gaz santrali",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Kömürle çalışan termik santral",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Fuel-oil santrali",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F7-3",
+   "skill": "F74",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Hidroelektrik santralinde enerji dönüşümü hangi sırayla gerçekleşir?",
+   "hints": [
+    "Barajda tutulan su yüksekte durur."
+   ],
+   "solution": "Yükseklikteki su akar, türbini döndürür, jeneratör elektrik üretir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Suyun potansiyel enerjisi → hareket enerjisi → elektrik enerjisi",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kimyasal enerji → ısı → elektrik",
+     "errorType": "kavramsal",
+     "feedback": "Bu termik santral."
+    },
+    {
+     "id": "c",
+     "text": "Işık enerjisi → elektrik enerjisi",
+     "errorType": "kavramsal",
+     "feedback": "Bu güneş paneli."
+    },
+    {
+     "id": "d",
+     "text": "Elektrik enerjisi → suyun hareket enerjisi",
+     "errorType": "kuralYanlis"
+    }
+   ]
+  },
+  {
+   "id": "F7-4",
+   "skill": "F75",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdakilerden hangisi elektrik tasarrufu sağlamaz?",
+   "hints": [
+    "Hangisi enerjiyi boşa harcar?"
+   ],
+   "solution": "Kapak açık kalınca soğuk hava çıkar, motor daha çok çalışır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Buzdolabının kapağını sık sık ve uzun süre açık tutmak",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Enerji verimliliği yüksek (A sınıfı) cihaz almak",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Akkor ampuller yerine LED ampul kullanmak",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Bekleme modundaki cihazları prizden çekmek",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F7-5",
+   "skill": "F74",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Bir saç kurutma makinesi ile ilgili hangisi <b>en doğru</b> ifadedir?",
+   "hints": [
+    "Makine çalışırken hangi değişimleri hissedersin?"
+   ],
+   "solution": "Sıcak hava (ısı), dönen pervane (hareket), uğultu (ses).",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elektrik enerjisini ısı, hareket ve ses enerjisine dönüştürür.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Elektrik enerjisini yalnızca ısıya dönüştürür.",
+     "errorType": "eksik",
+     "feedback": "Pervane döner (hareket) ve ses çıkar."
+    },
+    {
+     "id": "c",
+     "text": "Isı enerjisini elektrik enerjisine dönüştürür.",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "d",
+     "text": "Elektrik enerjisini kimyasal enerjiye dönüştürür.",
+     "errorType": "kuralYanlis"
+    }
+   ]
+  },
+  {
+   "id": "F7-6",
+   "skill": "F71",
+   "dims": [
+    "gerekce",
+    "islem"
+   ],
+   "difficulty": 2,
+   "prompt": "K, L, M cisimlerinden K ile L birbirini itiyor, L ile M birbirini çekiyor. K negatif yüklü olduğuna göre M'nin yükü için ne söylenebilir?",
+   "hints": [
+    "K ile L iterse L'nin yükü?",
+    "Çekim zıt yükte ya da nötr cisimde olur."
+   ],
+   "solution": "K ile L iter → L negatif. L, M'yi çekiyor → M pozitif ya da nötr.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pozitif yüklü ya da nötr olabilir.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kesinlikle negatiftir.",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "c",
+     "text": "Kesinlikle pozitiftir.",
+     "errorType": "eksik",
+     "feedback": "Nötr cisimler de yüklü cisimlerce çekilir."
+    },
+    {
+     "id": "d",
+     "text": "Kesinlikle nötrdür.",
+     "errorType": "kuralYanlis"
+    }
+   ]
+  },
+  {
+   "id": "F7-7",
+   "skill": "F73",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Bir cismin elektrik yüklü olup olmadığını anlamak için kullanılan araç hangisidir?",
+   "hints": [
+    "Yaprakları açılır."
+   ],
+   "solution": "Elektroskop yük varlığını gösterir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elektroskop",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Termometre",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Dinamometre",
+     "errorType": "kavramsal",
+     "feedback": "Kuvveti ölçer."
+    },
+    {
+     "id": "d",
+     "text": "Barometre",
+     "errorType": "kavramsal",
+     "feedback": "Hava basıncını ölçer."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Elektron",
+   "b": "Yer değiştiren negatif yüklü tanecik"
+  },
+  {
+   "a": "Nötr cisim",
+   "b": "Pozitif ve negatif yük sayısı eşit"
+  },
+  {
+   "a": "Sürtünme ile elektriklenme",
+   "b": "Cisimler zıt yüklenir"
+  },
+  {
+   "a": "Dokunma ile elektriklenme",
+   "b": "Cisimler aynı cins yüklenir"
+  },
+  {
+   "a": "Etki ile elektriklenme",
+   "b": "Yaklaştırınca yükler ayrışır"
+  },
+  {
+   "a": "Elektroskop",
+   "b": "Yük varlığını gösterir"
+  },
+  {
+   "a": "Topraklama",
+   "b": "Fazla yükü toprağa aktarma"
+  },
+  {
+   "a": "Paratoner",
+   "b": "Yıldırım yükünü toprağa iletir"
+  },
+  {
+   "a": "Ütü",
+   "b": "Elektrik → ısı"
+  },
+  {
+   "a": "Vantilatör",
+   "b": "Elektrik → hareket"
+  },
+  {
+   "a": "Hidroelektrik santrali",
+   "b": "Suyun enerjisinden elektrik"
+  },
+  {
+   "a": "Yenilenebilir kaynak",
+   "b": "Güneş, rüzgâr, su"
+  }
+ ]
+}

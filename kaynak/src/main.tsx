@@ -9,6 +9,7 @@ import { FirstStepWorkshop, DetectiveScreen, LGSScreen, ReviewScreen, StoriesScr
 import { MapScreen, ProgressScreen, ParentScreen, NotesScreen, SettingsScreen } from './screens/Progress';
 import { NotebookScreen } from './screens/Notebook';
 import { LoginScreen, AskScreen, ParentHome } from './screens/Cloud';
+import { SubjectScreen, MixScreen, DenemeScreen, SubjectDiag, MatchScreen, CollectionScreen } from './screens/Subjects';
 
 function Router() {
   const { screen, cloud, viewer } = useApp();
@@ -22,16 +23,22 @@ function Router() {
     case 'today': return <Today />;
     case 'diagnostic': return <Diagnostic />;
     case 'diagResult': return <DiagResult />;
-    case 'lessons': return <LessonList />;
+    case 'lessons': return <LessonList key={screen.subject} subject={screen.subject} />;
     case 'lesson': return <LessonPlayer key={screen.id} id={screen.id} />;
     case 'firststep': return <FirstStepWorkshop />;
     case 'detective': return <DetectiveScreen />;
-    case 'lgs': return <LGSScreen />;
+    case 'lgs': return <LGSScreen key={screen.subject} subject={screen.subject} />;
     case 'review': return <ReviewScreen />;
     case 'stories': return <StoriesScreen />;
     case 'explain': return <ExplainScreen skill={screen.skill} />;
     case 'skill': case 'practice': return <SkillScreen key={'id' in screen ? screen.id : screen.skill} id={'id' in screen ? screen.id : screen.skill} />;
-    case 'map': return <MapScreen />;
+    case 'map': return <MapScreen key={screen.subject} subject={screen.subject} />;
+    case 'subject': return <SubjectScreen key={screen.id} id={screen.id} />;
+    case 'subjDiag': return <SubjectDiag key={screen.id} id={screen.id} />;
+    case 'mix': return <MixScreen key={screen.subject ?? 'all'} subject={screen.subject} />;
+    case 'deneme': return <DenemeScreen />;
+    case 'match': return <MatchScreen subject={screen.subject} />;
+    case 'collection': return <CollectionScreen subject={screen.subject} />;
     case 'progress': return <ProgressScreen />;
     case 'parent': return <ParentScreen />;
     case 'notes': return <NotesScreen />;

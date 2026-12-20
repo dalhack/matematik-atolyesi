@@ -10,6 +10,7 @@ def _opts(opts):
         out.append(d)
     return out
 def base(id,skill,dims,d,prompt,hints,sol,qc=None,figure=None):
+    if isinstance(hints,str): hints=[hints]
     assert any(h for h in hints), id
     x={"id":id,"skill":skill,"dims":dims,"difficulty":d,"prompt":prompt,"hints":hints,"solution":sol}
     if qc: x["qc"]=[{"expr":a,"equals":b} for a,b in qc]
@@ -57,3 +58,32 @@ def alt(mode,title,body,tool=None):
     return x
 def write(unit,skills,whys,lessons,items):
     json.dump({"unit":unit,"skills":skills,"whyCards":whys,"lessons":lessons,"items":items},open(f"/home/claude/ela-atolye/src/content/units/{unit['order']:02d}-{unit['id']}.json","w"),ensure_ascii=False,indent=1)
+
+# ---------- sözel dersler için kısa yardımcılar ----------
+def _wr(w):
+    if isinstance(w,str): return (w,"kavramsal")
+    return w
+def q(id,skill,d,prompt,right,wrongs,hint,sol,dims=("kavram",),figure=None,rfb=None):
+    """Tek doğru cevaplı çoktan seçmeli. wrongs: 'metin' ya da (metin, hataTürü, geribildirim)."""
+    opts=[(right,True,rfb)]+[_wr(w) for w in wrongs]
+    hints=hint if isinstance(hint,list) else [hint]
+    return mc(id,skill,list(dims),d,prompt,opts,hints,sol,figure=figure)
+def ordr(id,skill,d,prompt,values,hint,sol,label=None):
+    hints=hint if isinstance(hint,list) else [hint]
+    x=base(id,skill,["kavram","gerekce"],d,prompt,hints,sol); x["type"]="order"; x["values"]=values; x["textual"]=True
+    if label: x["orderLabel"]=label
+    return x
+def txt(id,skill,d,prompt,answer,hint,sol,accept=(),traps=(),dims=("islem",)):
+    hints=hint if isinstance(hint,list) else [hint]
+    x=base(id,skill,list(dims),d,prompt,hints,sol); x["type"]="input"; x["answer"]=answer; x["answerKind"]="text"
+    if accept: x["accept"]=list(accept)
+    if traps: x["traps"]=[{"answer":a,"errorType":e,"feedback":f} for a,e,f in traps]
+    return x
+def U(id,title,short,code,order,subject): return {"id":id,"title":title,"short":short,"code":code,"order":order,"subject":subject}
+def P(*pairs): return [{"a":a,"b":b} for a,b in pairs]
+def vlesson(id,skill_,title,hook,recall,rule_why,summary,worked,independent,detective,transfer,alternatives,firstStep):
+    return lesson(id,skill_,title,hook,recall,rule_why,summary,worked,independent,detective,transfer,alternatives,firstStep,minutes="2–3 parça × 5–10 dk")
+def write2(unit,skills,whys,lessons,items,pairs=()):
+    import os
+    d=f"/home/claude/ela-atolye/src/content/units"
+    json.dump({"unit":unit,"skills":skills,"whyCards":whys,"lessons":lessons,"items":items,"pairs":list(pairs)},open(f"{d}/{unit['subject']}-{unit['order']:02d}-{unit['id']}.json","w"),ensure_ascii=False,indent=1)

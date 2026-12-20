@@ -1,0 +1,814 @@
+{
+ "unit": {
+  "id": "ogeler",
+  "title": "Cümlenin Ögeleri ve Fiilde Çatı",
+  "short": "Ögeler ve çatı",
+  "code": "T.8.4",
+  "order": 4,
+  "subject": "turkce"
+ },
+ "skills": [
+  {
+   "id": "T41",
+   "unit": "ogeler",
+   "title": "Yüklem ve özne",
+   "short": "Yüklem, özne",
+   "kazanim": "T.8.4.2",
+   "kazanimText": "Cümlenin temel ögeleri olan yüklem ve özneyi belirler.",
+   "requires": [],
+   "whyCards": [
+    "t-oge"
+   ]
+  },
+  {
+   "id": "T42",
+   "unit": "ogeler",
+   "title": "Nesne, dolaylı tümleç, zarf tümleci",
+   "short": "Yardımcı ögeler",
+   "kazanim": "T.8.4.2",
+   "kazanimText": "Nesne, dolaylı tümleç ve zarf tümlecini soru sorarak bulur.",
+   "requires": [
+    "T41"
+   ]
+  },
+  {
+   "id": "T43",
+   "unit": "ogeler",
+   "title": "Fiilde çatı: etken–edilgen",
+   "short": "Etken/edilgen",
+   "kazanim": "T.8.4.3",
+   "kazanimText": "Fiilin özneye göre çatısını (etken, edilgen) belirler.",
+   "requires": [
+    "T41"
+   ],
+   "whyCards": [
+    "t-cati"
+   ]
+  },
+  {
+   "id": "T44",
+   "unit": "ogeler",
+   "title": "Fiilde çatı: geçişli–geçişsiz",
+   "short": "Geçişli/geçişsiz",
+   "kazanim": "T.8.4.3",
+   "kazanimText": "Fiilin nesneye göre çatısını (geçişli, geçişsiz) belirler.",
+   "requires": [
+    "T42"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "t-oge",
+   "rule": "Ögeler yükleme soru sorularak bulunur: Yüklem işi/yargıyı bildirir; özne 'kim, ne?' (işi yapan), nesne 'neyi, kimi, ne?' (işten etkilenen), dolaylı tümleç 'nereye, nerede, nereden, kime, kimde, kimden', zarf tümleci 'nasıl, ne zaman, niçin, ne kadar'.",
+   "title": "Ögeler: yükleme sorulan sorular",
+   "need": "Cümleyi doğru anlamak, anlatım bozukluklarını fark etmek ve çatı sorularını çözebilmek için.",
+   "logic": "Cümlenin merkezinde yüklem vardır; diğer bütün ögeler yükleme bağlıdır. Bu yüzden soruları hep yükleme sorarız. Bir söz grubu bölünmez: 'Dün akşam'ki maç' tek bir öge olarak ele alınır. Önce yüklem, sonra özne, ardından diğer ögeler bulunur.",
+   "visual": "Yüklemi bir güneş, ögeleri onun çevresindeki gezegenler gibi düşün. Her gezegen güneşe bağlıdır; birbirlerine değil.",
+   "check": "'Ali dün akşam kütüphanede kitap okudu.' → Yüklem: okudu. Kim okudu? Ali (özne). Ne okudu? kitap (belirtisiz nesne). Nerede? kütüphanede (dolaylı tümleç). Ne zaman? dün akşam (zarf tümleci).",
+   "when": "Basit, birleşik ve sıralı cümlelerin her yükleminde ayrı ayrı.",
+   "whenNot": "'Kimi, neyi' sorusuna cevap veren ve -i hâli eki almış sözcük belirtili nesnedir; aynı sözcük -e/-de/-den aldıysa dolaylı tümleçtir. Edilgen cümlelerde gerçek özne yoktur; 'sözde özne' bulunur.",
+   "recognize": "'Altı çizili söz öbeği hangi ögedir?', 'Bu cümlede hangi öge yoktur?', 'ögelerin sıralanışı' ifadeleri.",
+   "misconceptions": [
+    "Soruyu yükleme değil başka bir sözcüğe sormak.",
+    "Söz öbeğini bölerek iki ayrı öge saymak.",
+    "'Ne?' sorusuyla bulunan her sözcüğü özne sanmak (belirtisiz nesne de 'ne?' sorusuna cevap verir)."
+   ]
+  },
+  {
+   "id": "t-cati",
+   "rule": "Etken fiilde işi yapan (özne) bellidir; edilgen fiilde işi yapan belli değildir, fiil -l- ya da -n- ekiyle edilgen olur. Geçişli fiil nesne alabilir, geçişsiz fiil nesne alamaz.",
+   "title": "Çatı: işi kim yaptı, eylem nesneye geçiyor mu?",
+   "need": "Haber dilini, resmî yazıları ve resmî duyuruları anlamak; LGS'de çatı sorularını çözmek için.",
+   "logic": "Özneye göre çatı: 'Ali camı kırdı' (etken; kıran Ali). 'Cam kırıldı' (edilgen; kıran belli değil, 'cam' sözde özne). Nesneye göre çatı: Fiile 'neyi, kimi?' sorusu sorulabiliyorsa geçişli (kırmak → camı kırmak), sorulamıyorsa geçişsiz (uyumak → neyi uyumak? olmaz).",
+   "visual": "Edilgen cümleyi ışığı kapalı bir sahne gibi düşün: olay oluyor ama yapan karanlıkta, görünmüyor.",
+   "check": "'Mektup yazıldı.' → kim yazdı? Belli değil → edilgen. 'Annem mektup yazdı.' → etken. 'Yazmak' fiili nesne aldığı için geçişli.",
+   "when": "Fiil hâlindeki yüklemlerde; isim cümlelerinde çatı aranmaz.",
+   "whenNot": "-n/-l ekleri her zaman edilgenlik bildirmez: 'yıkandı' (kendi kendini) dönüşlü olabilir; 8. sınıf düzeyinde temel ölçüt 'işi yapan belli mi?' sorusudur. İsim cümlelerinde çatı aranmaz.",
+   "recognize": "'Hangisinin yüklemi edilgendir?', 'nesne alabilen fiil', 'yapanı belli olmayan' ifadeleri.",
+   "misconceptions": [
+    "İsim cümlelerinde çatı aramak.",
+    "Cümlede nesne olmayınca fiili geçişsiz sanmak (geçişli fiil nesnesiz de kullanılabilir: 'Okuyorum.').",
+    "Edilgen cümlede 'kim?' sorusunun cevabını gerçek özne sanmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LT4",
+   "skill": "T41",
+   "title": "Ögeleri soruyla bul",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "'Sabah erkenden okula giden kardeşim, çantasını otobüste unuttu.' Bu uzun cümlede kim, neyi, nerede unuttu?",
+    "arkadaslar": "Grup sohbetinde 'Dün akşam parkta Elif'e hediyeyi verdik' yazdın. Cümlenin her parçası hangi soruya cevap veriyor?"
+   },
+   "recall": [
+    {
+     "id": "LT4-r1",
+     "skill": "T41",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "'Kuşlar ağaçta ötüyor.' cümlesinin yüklemi hangisidir?",
+     "hints": [
+      "İş bildiren, çekimli sözcük"
+     ],
+     "solution": "'ötüyor' → yüklem.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "ötüyor",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Kuşlar",
+       "errorType": "kavramsal",
+       "feedback": "Özne."
+      },
+      {
+       "id": "c",
+       "text": "ağaçta",
+       "errorType": "kavramsal",
+       "feedback": "Dolaylı tümleç."
+      },
+      {
+       "id": "d",
+       "text": "Kuşlar ağaçta",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "t-oge",
+    "summary": "Önce yüklemi bul; diğer bütün soruları yükleme sor: Kim/ne? (özne) → Neyi/kimi/ne? (nesne) → Nereye/nerede/nereden/kime? (dolaylı tümleç) → Nasıl/ne zaman/niçin/ne kadar? (zarf tümleci)."
+   },
+   "worked": {
+    "problem": "'Öğretmenimiz yarın sınav sonuçlarını sınıfta açıklayacak.' cümlesini ögelerine ayıralım.",
+    "steps": [
+     {
+      "do": "Yüklem: açıklayacak",
+      "why": "Çekimli fiil, cümlenin sonunda."
+     },
+     {
+      "do": "Kim açıklayacak? → Öğretmenimiz (özne)",
+      "why": "Öznede işi yapan kişi."
+     },
+     {
+      "do": "Neyi açıklayacak? → sınav sonuçlarını (belirtili nesne)",
+      "why": "Söz öbeği bölünmez: 'sınav sonuçlarını' tek öge."
+     },
+     {
+      "do": "Nerede? → sınıfta (dolaylı tümleç); Ne zaman? → yarın (zarf tümleci)",
+      "why": "Yer bildirenler dolaylı tümleç, zaman bildirenler zarf tümleci."
+     }
+    ],
+    "check": "Kontrol: Her sözcük bir ögeye ait mi? Öğretmenimiz / yarın / sınav sonuçlarını / sınıfta / açıklayacak ✓"
+   },
+   "firstStep": [
+    {
+     "id": "LT4-f1",
+     "skill": "T42",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "'Altı çizili sözcük grubu hangi ögedir?' sorusunda <b>ilk adım</b> ne olmalı?",
+     "hints": [
+      "Merkez: yüklem"
+     ],
+     "solution": "Yüklem → soru → öge.",
+     "type": "firststep",
+     "given": [
+      "Cümle",
+      "Altı çizili söz grubu"
+     ],
+     "asked": "Ögenin adı",
+     "concept": "Yüklemi bulmak",
+     "options": [
+      {
+       "id": "a",
+       "text": "Cümlenin yüklemini bulmak",
+       "correct": true,
+       "feedback": "Evet; sorular yükleme sorulur."
+      },
+      {
+       "id": "b",
+       "text": "Altı çizili sözcüğe soru sormak",
+       "errorType": "kuralYanlis",
+       "feedback": "Soru yükleme sorulmalı."
+      },
+      {
+       "id": "c",
+       "text": "Cümledeki tüm isimleri saymak",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "Altı çizili grubun ilk sözcüğüne bakmak",
+       "errorType": "baslangic",
+       "feedback": "Söz grubu bütün olarak değerlendirilir."
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LT4-i1",
+     "skill": "T41",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "'Kardeşim bahçede top oynuyor.' cümlesinin öznesi hangisidir?",
+     "hints": [
+      "Kim oynuyor?"
+     ],
+     "solution": "Kardeşim → özne.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kardeşim",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "bahçede",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "top",
+       "errorType": "kavramsal",
+       "feedback": "Ne oynuyor? → belirtisiz nesne."
+      },
+      {
+       "id": "d",
+       "text": "oynuyor",
+       "errorType": "kavramsal",
+       "feedback": "Yüklem."
+      }
+     ]
+    },
+    {
+     "id": "LT4-i2",
+     "skill": "T42",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "'Ödevimi dün akşam bitirdim.' cümlesinde 'dün akşam' sözü hangi ögedir?",
+     "hints": [
+      "Ne zaman bitirdim?"
+     ],
+     "solution": "Zaman bildiren söz → zarf tümleci.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Zarf tümleci",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Dolaylı tümleç",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Nesne",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Özne",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LT4-i3",
+     "skill": "T42",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "'Annem bu sabah teyzeme uzun bir mektup gönderdi.' cümlesinde aşağıdaki ögelerden hangisi <b>yoktur</b>?",
+     "hints": [
+      "Ne gönderdi? → 'uzun bir mektup' (-i eki yok)"
+     ],
+     "solution": "'uzun bir mektup' belirtisiz nesnedir; belirtili nesne yoktur.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Belirtili nesne",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Özne",
+       "errorType": "kavramsal",
+       "feedback": "Annem."
+      },
+      {
+       "id": "c",
+       "text": "Dolaylı tümleç",
+       "errorType": "kavramsal",
+       "feedback": "teyzeme."
+      },
+      {
+       "id": "d",
+       "text": "Zarf tümleci",
+       "errorType": "kavramsal",
+       "feedback": "bu sabah."
+      }
+     ]
+    },
+    {
+     "id": "LT4-i4",
+     "skill": "T43",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdaki cümlelerin hangisinin yüklemi <b>edilgendir</b>?",
+     "hints": [
+      "İşi yapan belli mi?"
+     ],
+     "solution": "'Duyuruldu' → kim duyurdu? Belli değil → edilgen.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Toplantı tarihi öğrencilere duyuruldu.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Müdür toplantı tarihini duyurdu.",
+       "errorType": "kavramsal",
+       "feedback": "Etken: işi yapan müdür."
+      },
+      {
+       "id": "c",
+       "text": "Öğrenciler toplantıya katıldı.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Toplantı çok verimli geçti.",
+       "errorType": "kavramsal",
+       "feedback": "İşi yapan özne belli (toplantı geçti)."
+      }
+     ]
+    },
+    {
+     "id": "LT4-i5",
+     "skill": "T42",
+     "dims": [
+      "islem",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "'Geçen yaz dedemlerin köyünde çok güzel günler geçirdik.' cümlesinin ögeleri sırasıyla hangisinde doğru verilmiştir?",
+     "hints": [
+      "Kim geçirdik? → biz (gizli özne)",
+      "Ne geçirdik? → çok güzel günler"
+     ],
+     "solution": "Geçen yaz (ne zaman) / dedemlerin köyünde (nerede) / çok güzel günler (ne) / geçirdik (yüklem).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Zarf tümleci – dolaylı tümleç – belirtisiz nesne – yüklem (özne gizli: biz)",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Özne – dolaylı tümleç – nesne – yüklem",
+       "errorType": "kavramsal",
+       "feedback": "'Geçen yaz' özne değil."
+      },
+      {
+       "id": "c",
+       "text": "Zarf tümleci – özne – nesne – yüklem",
+       "errorType": "kavramsal",
+       "feedback": "'dedemlerin köyünde' yer bildiriyor."
+      },
+      {
+       "id": "d",
+       "text": "Zarf tümleci – dolaylı tümleç – zarf tümleci – yüklem",
+       "errorType": "kavramsal",
+       "feedback": "'çok güzel günler' ne geçirdik? sorusunun cevabı."
+      }
+     ]
+    },
+    {
+     "id": "LT4-i6",
+     "skill": "T44",
+     "dims": [
+      "gerekce",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Aşağıdaki cümlelerin hangisinin yüklemi hem <b>etken</b> hem <b>geçişsizdir</b>?",
+     "hints": [
+      "Etken: işi yapan belli.",
+      "Geçişsiz: 'neyi?' sorusu sorulamaz."
+     ],
+     "solution": "'Uyudu' → kim uyudu? Bebek (etken). Neyi uyudu? sorulamaz (geçişsiz).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bebek beşikte mışıl mışıl uyudu.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Annem yemeği hazırladı.",
+       "errorType": "kavramsal",
+       "feedback": "Geçişli (neyi hazırladı?)."
+      },
+      {
+       "id": "c",
+       "text": "Kapı gürültüyle kapandı.",
+       "errorType": "kavramsal",
+       "feedback": "Kapatan belli değil → edilgen."
+      },
+      {
+       "id": "d",
+       "text": "Kitaplar rafa dizildi.",
+       "errorType": "kavramsal",
+       "feedback": "Edilgen."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LT4-d1",
+    "skill": "T42",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "'Kardeşim parkta arkadaşlarıyla saklambaç oynadı.' cümlesinin çözümü. Hata nerede?",
+    "hints": [
+     "'Kiminle?' hangi ögeyi bulur?"
+    ],
+    "solution": "3. satır.",
+    "type": "detective",
+    "steps": [
+     "Yüklem: oynadı",
+     "Özne: Kardeşim",
+     "'parkta' ve 'arkadaşlarıyla' dolaylı tümleçtir."
+    ],
+    "wrongStep": 2,
+    "errorType": "kuralYanlis",
+    "explanation": "'Parkta' (nerede?) dolaylı tümleçtir ama 'arkadaşlarıyla' (kiminle?) zarf tümlecidir. Dolaylı tümleç -e, -de, -den hâl ekleriyle ilgilidir.",
+    "fixed": "parkta: dolaylı tümleç; arkadaşlarıyla: zarf tümleci; saklambaç: belirtisiz nesne."
+   },
+   "transfer": [
+    {
+     "id": "LT4-x1",
+     "skill": "T43",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir gazete haberi şöyle başlıyor: 'Şehrin girişindeki eski köprü dün gece onarıldı.' Haberde yüklemin edilgen olmasının okura etkisi nedir?",
+     "hints": [
+      "Edilgen: yapan geri planda."
+     ],
+     "solution": "Edilgen yapı, eylemi yapanı değil, eylemi ve sonucunu öne çıkarır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Onarımı kimin yaptığı değil, onarım işinin kendisi öne çıkarılır.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Köprüyü onaranın kim olduğu açıkça vurgulanır.",
+       "errorType": "kavramsal",
+       "feedback": "Edilgende yapan belirtilmez."
+      },
+      {
+       "id": "c",
+       "text": "Cümlede nesne bulunduğu anlaşılır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Haberin geçmişte değil gelecekte olacağı anlaşılır.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Ok çizimi",
+     "body": "Yüklemi bir dairenin içine yaz, diğer ögeleri etrafına diz ve her birinden yükleme bir ok çiz. Okun üstüne sorduğun soruyu yaz (kim? neyi? nerede? ne zaman?)."
+    },
+    {
+     "mode": "analoji",
+     "title": "Röportaj",
+     "body": "Yüklemi röportaj yapılan kişi gibi düşün: muhabir (sen) ona sorular sorar. Her cevap bir ögedir. Sorular başkasına değil, hep yükleme sorulur."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Sıralı yöntem",
+     "body": "1) Yüklemi bul. 2) Kim/ne? → özne. 3) Neyi/kimi? → nesne. 4) -e, -de, -den soruları → dolaylı tümleç. 5) Nasıl/ne zaman/niçin/ne kadar? → zarf tümleci. 6) Her sözcüğün bir ögeye ait olduğunu kontrol et."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "'Ne?' iki ögeyi birden bulabilir",
+     "body": "'Kuş uçtu' cümlesinde 'ne uçtu?' → özne. 'Ali kitap okudu' cümlesinde 'ne okudu?' → belirtisiz nesne. 'Ne?' sorusunun cevabının özne mi nesne mi olduğunu, işi yapan mı etkilenen mi olduğuna bakarak anlarsın."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "T4-1",
+   "skill": "T41",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Aşağıdaki cümlelerin hangisinde özne <b>gizlidir</b> (cümlede söylenmemiştir)?",
+   "hints": [
+    "Kim yattı? Cümlede yazıyor mu?"
+   ],
+   "solution": "'yattık' → biz (yüklemin kişi ekinden anlaşılıyor).",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Akşam erkenden yattık.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Ali akşam erkenden yattı.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Kediler sabaha kadar miyavladı.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Rüzgâr bütün gece esti.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T4-2",
+   "skill": "T42",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "'Çocuklar sınıfın camlarını özenle sildi.' cümlesinde 'sınıfın camlarını' hangi ögedir?",
+   "hints": [
+    "Neyi sildi?"
+   ],
+   "solution": "'Sınıfın camlarını' → -ı ekiyle belirtili nesne.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Belirtili nesne",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Belirtisiz nesne",
+     "errorType": "kavramsal",
+     "feedback": "-ı eki aldığı için belirtili."
+    },
+    {
+     "id": "c",
+     "text": "Dolaylı tümleç",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Özne",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T4-3",
+   "skill": "T42",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki cümlelerin hangisinde <b>dolaylı tümleç</b> vardır?",
+   "hints": [
+    "Nereye?"
+   ],
+   "solution": "'rafa' → nereye? → dolaylı tümleç.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kitapları rafa yerleştirdi.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kitapları özenle yerleştirdi.",
+     "errorType": "kavramsal",
+     "feedback": "'özenle' zarf tümleci."
+    },
+    {
+     "id": "c",
+     "text": "Kitapları dün yerleştirdi.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Kitapları yerleştirdi.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T4-4",
+   "skill": "T44",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki fiillerden hangisi <b>geçişsizdir</b>?",
+   "hints": [
+    "'Neyi/kimi?' sorusunu sor."
+   ],
+   "solution": "'Neyi gülmek?' sorulamaz → geçişsiz.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "gülmek",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "okumak",
+     "errorType": "kavramsal",
+     "feedback": "Neyi okumak? → kitabı."
+    },
+    {
+     "id": "c",
+     "text": "yazmak",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "açmak",
+     "errorType": "kavramsal",
+     "feedback": "Neyi açmak? → kapıyı."
+    }
+   ]
+  },
+  {
+   "id": "T4-5",
+   "skill": "T43",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "'Çalışmalar zamanında tamamlandı.' cümlesindeki 'çalışmalar' sözü için ne söylenebilir?",
+   "hints": [
+    "Kim tamamladı? Belli mi?"
+   ],
+   "solution": "Edilgen cümlede 'ne tamamlandı?' sorusunun cevabı sözde öznedir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sözde öznedir; çünkü işi yapan değil, işten etkilenendir.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Gerçek öznedir.",
+     "errorType": "kavramsal",
+     "feedback": "İşi yapan belli değil."
+    },
+    {
+     "id": "c",
+     "text": "Belirtili nesnedir.",
+     "errorType": "kavramsal",
+     "feedback": "Edilgen cümlede nesne olmaz."
+    },
+    {
+     "id": "d",
+     "text": "Zarf tümlecidir.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T4-6",
+   "skill": "T44",
+   "dims": [
+    "transfer",
+    "gerekce"
+   ],
+   "difficulty": 3,
+   "prompt": "Aşağıdaki cümlelerin hangisinin yüklemi nesne almadığı hâlde <b>geçişlidir</b>?",
+   "hints": [
+    "Fiil nesne alabilir mi? Cümlede almış mı?"
+   ],
+   "solution": "'Yemek' fiili nesne alabilir (neyi yiyelim? → yemeği); cümlede kullanılmamış ama fiil geçişlidir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bu akşam erken yiyelim.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Bebek mışıl mışıl uyudu.",
+     "errorType": "kavramsal",
+     "feedback": "Geçişsiz."
+    },
+    {
+     "id": "c",
+     "text": "Kuşlar güneye göç etti.",
+     "errorType": "kavramsal",
+     "feedback": "Geçişsiz."
+    },
+    {
+     "id": "d",
+     "text": "Misafirler geç geldi.",
+     "errorType": "kavramsal",
+     "feedback": "Geçişsiz."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Yüklem",
+   "b": "İşi ya da yargıyı bildirir"
+  },
+  {
+   "a": "Özne",
+   "b": "Kim? Ne? (işi yapan)"
+  },
+  {
+   "a": "Belirtili nesne",
+   "b": "Neyi? Kimi?"
+  },
+  {
+   "a": "Belirtisiz nesne",
+   "b": "Ne? (işten etkilenen)"
+  },
+  {
+   "a": "Dolaylı tümleç",
+   "b": "Nereye? Nerede? Nereden? Kime?"
+  },
+  {
+   "a": "Zarf tümleci",
+   "b": "Nasıl? Ne zaman? Niçin? Ne kadar?"
+  },
+  {
+   "a": "Etken",
+   "b": "İşi yapan belli"
+  },
+  {
+   "a": "Edilgen",
+   "b": "İşi yapan belli değil"
+  },
+  {
+   "a": "Geçişli",
+   "b": "Nesne alabilir"
+  },
+  {
+   "a": "Geçişsiz",
+   "b": "Nesne alamaz"
+  },
+  {
+   "a": "Sözde özne",
+   "b": "Edilgen cümlede işten etkilenen"
+  }
+ ]
+}

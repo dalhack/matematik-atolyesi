@@ -1,0 +1,698 @@
+{
+ "unit": {
+  "id": "dinhayat",
+  "title": "Din ve Hayat",
+  "short": "Din ve hayat",
+  "code": "DKAB.8.3",
+  "order": 3,
+  "subject": "din"
+ },
+ "skills": [
+  {
+   "id": "D31",
+   "unit": "dinhayat",
+   "title": "Din, birey ve toplum",
+   "short": "Din, birey, toplum",
+   "kazanim": "DKAB.8.3.1",
+   "kazanimText": "Dinin birey ve toplum hayatına etkilerini açıklar.",
+   "requires": [],
+   "whyCards": [
+    "d-amac"
+   ]
+  },
+  {
+   "id": "D32",
+   "unit": "dinhayat",
+   "title": "Dinin temel amaçları: beş temel değerin korunması",
+   "short": "Beş temel değer",
+   "kazanim": "DKAB.8.3.2",
+   "kazanimText": "Dinin canı, aklı, nesli, malı ve dini korumayı amaçladığını örneklerle açıklar.",
+   "requires": [
+    "D31"
+   ]
+  },
+  {
+   "id": "D33",
+   "unit": "dinhayat",
+   "title": "Din ve kültür; Asr suresi",
+   "short": "Din-kültür, Asr suresi",
+   "kazanim": "DKAB.8.3.3",
+   "kazanimText": "Din ile kültür arasındaki etkileşimi fark eder; Asr suresini yorumlar.",
+   "requires": [
+    "D31"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "d-amac",
+   "rule": "Ders kitabına göre dinin temel amaçlarından biri; canın, aklın, neslin, malın ve dinin korunmasıdır. Dinî emir ve yasakların birçoğu bu beş değeri korumaya yöneliktir.",
+   "title": "Beş temel değer: korunması gerekenler",
+   "need": "Dinî emir ve yasakların insan ve toplum için neden önemli görüldüğünü anlamak için.",
+   "logic": "Örneğin cana kıymak yasaklanarak can, aklı bozan maddelerin yasaklanmasıyla akıl, aile kurumunun önemsenmesiyle nesil, hırsızlığın yasaklanmasıyla mal, inanç özgürlüğünün korunmasıyla din güvence altına alınır. Bu değerler korunduğunda birey huzurlu, toplum güvenli olur.",
+   "visual": "Bir evin beş taşıyıcı sütununu düşün: biri bile zarar görürse ev sarsılır. Beş temel değer de insan hayatının taşıyıcı sütunları gibidir.",
+   "check": "Örnek: Alkol ve uyuşturucunun zararlı görülmesi 'aklın korunması' ile, hırsızlığın yasaklanması 'malın korunması' ile ilişkilendirilir.",
+   "when": "Dinî emir ve yasakların gerekçelerinin tartışıldığı konularda.",
+   "whenNot": "Bir davranış birden fazla değerle ilişkili olabilir; soru 'en çok' ilişkili olanı sorabilir.",
+   "recognize": "'Canın korunması', 'aklın korunması', 'neslin korunması', 'malın korunması', 'dinin korunması' ifadeleri.",
+   "misconceptions": [
+    "Beş temel değeri birbirine karıştırmak (ör. aileyi malın korunmasıyla eşleştirmek).",
+    "Dinin yalnızca ibadetlerden ibaret olduğunu sanmak.",
+    "Din ile kültürü tamamen aynı şey sanmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LDK3",
+   "skill": "D32",
+   "title": "Dinin korumayı amaçladığı beş değer",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Trafik kurallarına uymak, sağlıklı beslenmek, başkasının eşyasına izinsiz dokunmamak… Bu davranışların dinin temel amaçlarıyla ne ilgisi olabilir?",
+    "arkadaslar": "Arkadaşın sana zararlı bir alışkanlık öneriyor. 'Hayır' demen, ders kitabındaki beş temel değerden hangisini korur?"
+   },
+   "recall": [
+    {
+     "id": "LDK3-r1",
+     "skill": "D31",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdakilerden hangisi dinin bireye kazandırdıklarından biridir?",
+     "hints": [
+      "Birey için olumlu etki"
+     ],
+     "solution": "Din, bireyin hayatı anlamlandırmasına katkı sağlar.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Hayatı anlamlandırmasına ve iç huzur bulmasına katkı sağlaması",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Bencilliği artırması",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "İnsanları birbirinden uzaklaştırması",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Sorumluluk duygusunu azaltması",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "d-amac",
+    "summary": "Dinin korumayı amaçladığı beş temel değer: can, akıl, nesil, mal ve din. Emir ve yasaklar çoğunlukla bu değerleri korumaya yöneliktir."
+   },
+   "worked": {
+    "problem": "Sigara, alkol ve uyuşturucudan uzak durmak hangi değerleri korur?",
+    "steps": [
+     {
+      "do": "Bu maddeler bedene zarar verir → canın korunması.",
+      "why": "Sağlık, canın korunmasıyla ilişkilidir."
+     },
+     {
+      "do": "Bu maddeler düşünme ve karar verme yeteneğini bozar → aklın korunması.",
+      "why": "Bir davranış birden çok değerle ilişkili olabilir."
+     },
+     {
+      "do": "Bağımlılık aile hayatını ve ekonomiyi de etkiler → nesil ve mal.",
+      "why": "Dolaylı etkiler."
+     },
+     {
+      "do": "'En çok' sorulursa: akıl ve can.",
+      "why": "Doğrudan etkiyi seç."
+     }
+    ],
+    "check": "Kontrol: Soru kökü 'doğrudan' ya da 'en çok' diyorsa en yakın değeri seç."
+   },
+   "firstStep": [
+    {
+     "id": "LDK3-f1",
+     "skill": "D32",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "'Aşağıdaki davranışlardan hangisi neslin korunmasıyla ilgilidir?' <b>İlk adım?</b>",
+     "hints": [
+      "Kavramın anlamı"
+     ],
+     "solution": "Nesil = aile, kuşaklar.",
+     "type": "firststep",
+     "given": [
+      "Dört davranış"
+     ],
+     "asked": "Neslin korunmasıyla ilgili davranış",
+     "concept": "Neslin anlamını belirlemek",
+     "options": [
+      {
+       "id": "a",
+       "text": "'Nesil' kavramının aile ve gelecek kuşaklarla ilgili olduğunu hatırlamak",
+       "correct": true,
+       "feedback": "Evet; sonra davranışlar bu ölçütle değerlendirilir."
+      },
+      {
+       "id": "b",
+       "text": "En uzun seçeneği seçmek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "Mal ile ilgili davranışı seçmek",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Rastgele seçmek",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LDK3-i1",
+     "skill": "D32",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Hırsızlığın yasaklanması öncelikle hangi değerin korunmasına yöneliktir?",
+     "hints": [
+      "Mülkiyet"
+     ],
+     "solution": "Mal.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Malın korunması",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Aklın korunması",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Neslin korunması",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Canın korunması",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LDK3-i2",
+     "skill": "D32",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aklı bozan maddelerin zararlı görülmesi hangi değerin korunmasıyla ilgilidir?",
+     "hints": [
+      "Düşünme yeteneği"
+     ],
+     "solution": "Akıl.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Aklın korunması",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Malın korunması",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Dinin korunması",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Neslin korunması",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LDK3-i3",
+     "skill": "D33",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Asr suresinde insanın ziyanda olmaktan kurtulması hangi özelliklere bağlanmıştır?",
+     "hints": [
+      "Asra (zamana) yemin edilerek başlar."
+     ],
+     "solution": "Sure, zamanın değerini ve iman–salih amel–hakkı ve sabrı tavsiye etmeyi vurgular.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "İman etmek, salih amel işlemek, hakkı ve sabrı tavsiye etmek",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Zengin olmak ve çok mal biriktirmek",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Yalnızca uzun yaşamak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Herkesten uzak durmak",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LDK3-i4",
+     "skill": "D33",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdakilerden hangisi dinin kültür üzerindeki etkisine örnektir?",
+     "hints": [
+      "Dinî bayram → gelenek"
+     ],
+     "solution": "Dinî bayramlar etrafında oluşan gelenekler din–kültür etkileşimine örnektir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bayramlarda büyüklerin ziyaret edilmesi ve el öpülmesi geleneği",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Bir şehrin coğrafi konumu",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "İklimin tarıma etkisi",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Bir ülkenin nüfus sayısı",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LDK3-i5",
+     "skill": "D32",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Aile kurumuna önem verilmesi, çocukların sevgi ve özenle yetiştirilmesinin teşvik edilmesi beş temel değerden hangisiyle <b>en çok</b> ilişkilidir?",
+     "hints": [
+      "Nesil: kuşaklar, aile"
+     ],
+     "solution": "Aile ve çocuk yetiştirme neslin korunmasıyla ilişkilidir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Neslin korunması",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Malın korunması",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Aklın korunması",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Dinin korunması",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LDK3-i6",
+     "skill": "D33",
+     "dims": [
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Asr suresinde 'zamana' yemin edilmesinden hangi sonuca ulaşılabilir?",
+     "hints": [
+      "Bir şeye yemin edilmesi onun önemini gösterir."
+     ],
+     "solution": "Zamana yemin edilmesi, zamanın değerine dikkat çeker.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Zaman çok değerlidir ve iyi değerlendirilmelidir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Zaman önemsizdir.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Yalnızca geçmiş önemlidir.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "İnsanlar zamanı kontrol edebilir.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LDK3-d1",
+    "skill": "D32",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin beş temel değer eşleştirmesi. Hata hangi satırda?",
+    "hints": [
+     "Aile ve kuşaklar hangi değer?"
+    ],
+    "solution": "3. satır.",
+    "type": "detective",
+    "steps": [
+     "Cana kıymanın yasaklanması → canın korunması",
+     "Hırsızlığın yasaklanması → malın korunması",
+     "Aile kurumunun önemsenmesi → aklın korunması"
+    ],
+    "wrongStep": 2,
+    "errorType": "kavramsal",
+    "explanation": "Aile kurumunun önemsenmesi neslin korunmasıyla ilişkilidir.",
+    "fixed": "Aile kurumunun önemsenmesi → neslin korunması"
+   },
+   "transfer": [
+    {
+     "id": "LDK3-x1",
+     "skill": "D31",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Dinin toplum hayatına katkılarından biri aşağıdakilerden hangisidir?",
+     "hints": [
+      "Toplumsal birlik"
+     ],
+     "solution": "Din, yardımlaşma ve dayanışmayı teşvik eder.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Yardımlaşma ve dayanışmayı teşvik ederek toplumsal birliği güçlendirmesi",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "İnsanları birbirinden ayırması",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Bireyleri sorumluluktan uzaklaştırması",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Kuralları ortadan kaldırması",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Beş sütunlu ev",
+     "body": "Bir ev çiz ve onu taşıyan beş sütuna can, akıl, nesil, mal, din yaz. Her sütunun yanına onu koruyan bir emir ya da yasak örneği ekle."
+    },
+    {
+     "mode": "analoji",
+     "title": "Güvenlik kuralları",
+     "body": "Bir okuldaki güvenlik kuralları öğrencileri, eşyaları ve okul düzenini korur. Dinî emir ve yasakların da ders kitabında benzer biçimde beş temel değeri korumaya yönelik olduğu anlatılır."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Eşleştirme yöntemi",
+     "body": "1) Davranışı yaz. 2) Bu davranış neyi korur ya da neye zarar verir? 3) Beş değerden en yakın olanı seç. 4) Birden çok değer varsa 'en çok' ilişkili olanı seç."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Din = kültür mü?",
+     "body": "Bayramlarda el öpmek dinî bayramlar etrafında oluşmuş bir gelenektir; ama her gelenek dinin emri değildir. Din kültürü etkiler, kültür de dinin yaşanış biçimini etkiler; ikisi aynı şey değildir."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "D3-1",
+   "skill": "D32",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Ders kitabına göre dinin korumayı amaçladığı beş temel değer hangisinde doğru verilmiştir?",
+   "hints": [
+    "Beş temel"
+   ],
+   "solution": "Can, akıl, nesil, mal, din.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Can, akıl, nesil, mal, din",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Can, para, ev, araba, iş",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Akıl, şöhret, güç, mal, din",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Nesil, makam, can, mal, şöhret",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "D3-2",
+   "skill": "D33",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Asr suresi hangi kavramın önemini vurgulayarak başlar?",
+   "hints": [
+    "'Asr' kelimesinin anlamı"
+   ],
+   "solution": "Asr: zaman, çağ.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Zaman",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Mal",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Güç",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Şöhret",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "D3-3",
+   "skill": "D31",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdakilerden hangisi dinin bireyde geliştirmeyi amaçladığı özelliklerden biridir?",
+   "hints": [
+    "Olumlu karakter özelliği"
+   ],
+   "solution": "Din bireyde sorumluluk bilincini geliştirmeyi amaçlar.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sorumluluk bilinci",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kibir",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Bencillik",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Kıskançlık",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "D3-4",
+   "skill": "D32",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Trafik kurallarına uymak, yüzme bilmeyen birinin derin suya girmemesi gibi davranışlar beş temel değerden hangisinin korunmasıyla ilgilidir?",
+   "hints": [
+    "Hayatı korumak"
+   ],
+   "solution": "Can.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Canın korunması",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Malın korunması",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Dinin korunması",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Neslin korunması",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "D3-5",
+   "skill": "D33",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Farklı bölgelerde düğün, bayram ve cenaze geleneklerinin birbirinden biraz farklı olması neyi gösterir?",
+   "hints": [
+    "Din–kültür etkileşimi"
+   ],
+   "solution": "Temel ilkeler aynı kalırken yaşanış biçimi kültürden etkilenebilir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dinin yaşanış biçiminin kültürle etkileşim içinde olduğunu",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Dinin hiç değişmeyen bir gelenekler listesi olduğunu",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Kültürün dinle hiç ilişkisi olmadığını",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Geleneklerin dinin temel ilkelerinden daha önemli olduğunu",
+     "errorType": "kavramsal"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Canın korunması",
+   "b": "Cana kıymanın yasaklanması"
+  },
+  {
+   "a": "Aklın korunması",
+   "b": "Aklı bozan maddelerden uzak durmak"
+  },
+  {
+   "a": "Neslin korunması",
+   "b": "Aile kurumunun önemsenmesi"
+  },
+  {
+   "a": "Malın korunması",
+   "b": "Hırsızlığın yasaklanması"
+  },
+  {
+   "a": "Dinin korunması",
+   "b": "İnanç özgürlüğü"
+  },
+  {
+   "a": "Asr suresi",
+   "b": "Zamanın değeri, iman, salih amel"
+  },
+  {
+   "a": "Din–kültür etkileşimi",
+   "b": "Bayram gelenekleri"
+  }
+ ]
+}

@@ -1,0 +1,769 @@
+{
+ "unit": {
+  "id": "kahraman",
+  "title": "Bir Kahraman Doğuyor",
+  "short": "Bir kahraman doğuyor",
+  "code": "İTA.8.1",
+  "order": 1,
+  "subject": "inkilap"
+ },
+ "skills": [
+  {
+   "id": "I11",
+   "unit": "kahraman",
+   "title": "Avrupa'daki gelişmeler ve Osmanlı'ya etkileri",
+   "short": "Avrupa ve Osmanlı",
+   "kazanim": "İTA.8.1.1",
+   "kazanimText": "Avrupa'daki gelişmelerin (Rönesans, Reform, Fransız İhtilali, Sanayi İnkılabı) Osmanlı Devleti'ne etkilerini analiz eder.",
+   "requires": [],
+   "whyCards": [
+    "i-milliyetcilik"
+   ]
+  },
+  {
+   "id": "I12",
+   "unit": "kahraman",
+   "title": "Mustafa Kemal'in çocukluk ve öğrenim hayatı",
+   "short": "Çocukluk ve eğitim",
+   "kazanim": "İTA.8.1.2",
+   "kazanimText": "Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
+   "requires": [],
+   "whyCards": [
+    "i-selanik"
+   ]
+  },
+  {
+   "id": "I13",
+   "unit": "kahraman",
+   "title": "Mustafa Kemal'in askerlik hayatı",
+   "short": "Askerlik hayatı",
+   "kazanim": "İTA.8.1.3",
+   "kazanimText": "Mustafa Kemal'in askerlik hayatından hareketle onun kişilik özelliklerine ilişkin çıkarımlarda bulunur.",
+   "requires": [
+    "I12"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "i-milliyetcilik",
+   "rule": "Fransız İhtilali (1789) ile yayılan milliyetçilik fikri, Osmanlı gibi çok uluslu devletleri parçalanma tehlikesiyle karşı karşıya bıraktı.",
+   "title": "Milliyetçilik: çok uluslu imparatorlukları sarsan fikir",
+   "need": "Osmanlı Devleti'nin 19. ve 20. yüzyılda neden toprak kaybettiğini ve Millî Mücadele'nin hangi koşullarda doğduğunu anlamak için.",
+   "logic": "Fransız İhtilali 'egemenlik halkındır', 'özgürlük, eşitlik' gibi fikirleri yaydı. Milliyetçilik, her milletin kendi devletini kurma isteğini doğurdu. Osmanlı'da farklı milletler yaşadığı için bu fikir önce Sırp ve Yunan isyanlarına, ardından Balkanlarda bağımsız devletlerin kurulmasına yol açtı. Sanayi İnkılabı ise Avrupa'nın hammadde ve pazar arayışını artırdı; Osmanlı ekonomik olarak zayıfladı.",
+   "visual": "Çok renkli boncuklardan dizilmiş bir kolyeyi düşün: milliyetçilik, her rengin kendi kolyesini yapmak istemesidir. İp (devlet) zorlanır ve kopar.",
+   "check": "Kanıt: 1821'de Yunan isyanı başladı ve 1830'da Yunanistan bağımsız oldu. Bu, milliyetçiliğin Osmanlı'dan ayrılan ilk büyük sonuçlarından biridir.",
+   "when": "19. yüzyıl Avrupası ve çok uluslu imparatorluklar (Osmanlı, Avusturya-Macaristan, Rusya).",
+   "whenNot": "Milliyetçilik tek başına her şeyi açıklamaz; Osmanlı'nın ekonomik ve askerî zayıflığı, büyük devletlerin müdahaleleri de çözülmede etkiliydi.",
+   "recognize": "'Fransız İhtilali', 'çok uluslu', 'isyan', 'bağımsızlık', 'Sanayi İnkılabı', 'hammadde ve pazar' ifadeleri.",
+   "misconceptions": [
+    "Milliyetçiliğin yalnızca Türkleri etkilediğini sanmak.",
+    "Sanayi İnkılabının Osmanlı'yı güçlendirdiğini düşünmek.",
+    "Fransız İhtilali ile Sanayi İnkılabını karıştırmak."
+   ]
+  },
+  {
+   "id": "i-selanik",
+   "rule": "Mustafa Kemal 1881'de Selanik'te doğdu. Selanik farklı kültürlerin bir arada yaşadığı, yeni fikirlerin hızla yayıldığı bir liman kentiydi; bu ortam onun açık fikirli ve yeniliklere ilgili bir kişilik geliştirmesine katkı sağladı.",
+   "title": "Selanik: fikirlerin kavşağında bir çocukluk",
+   "need": "Mustafa Kemal'in kişilik özelliklerinin hangi koşullarda oluştuğunu ve sonraki kararlarını anlamak için.",
+   "logic": "Selanik, Avrupa ile bağlantısı güçlü bir liman şehriydi. Gazeteler, kitaplar ve yeni düşünceler buraya kolayca ulaşıyordu. Mustafa Kemal'in annesi Zübeyde Hanım onun mahalle mektebine, babası Ali Rıza Efendi ise modern eğitim veren Şemsi Efendi Okulu'na gitmesini istedi. Askerî Rüştiye'de matematik öğretmeni ona 'Kemal' adını verdi. Manastır Askerî İdadisi'nde edebiyata ve tarihe ilgisi arttı; Harbiye ve Harp Akademisi'nde vatan sorunları üzerine düşündü.",
+   "visual": "Bir pencereden dünyayı izleyen bir çocuk düşün: Selanik'in limanı o pencereydi; gemilerle gelen kitaplar ve fikirler odanın içine kadar giriyordu.",
+   "check": "Örnek: Babasının onu modern eğitim veren bir okula göndermesi, ailesinin yeniliklere açık olduğunu gösterir; Mustafa Kemal'in sonraki eğitim inkılapları bu yaklaşımla ilişkilendirilebilir.",
+   "when": "Mustafa Kemal'in kişiliğine dair çıkarımlarda; çocukluk ve öğrenim hayatıyla ilgili sorularda.",
+   "whenNot": "Bir olaydan aşırı genelleme yapmamalı; kişilik birçok etkenin (aile, okul, çevre, dönem olayları) birleşimiyle oluşur.",
+   "recognize": "'Selanik', 'Şemsi Efendi Okulu', 'Askerî Rüştiye', 'Manastır', 'kişilik özelliği', 'çıkarım' ifadeleri.",
+   "misconceptions": [
+    "'Kemal' adını Harp Akademisi'nde aldığını sanmak (Askerî Rüştiye'de, matematik öğretmeninden).",
+    "Selanik'i küçük, kapalı bir kasaba sanmak.",
+    "Çocukluk dönemindeki her olayı doğrudan sonraki bir inkılapla eşleştirmek."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LI1",
+   "skill": "I12",
+   "title": "Selanik'ten Harbiye'ye: bir kişilik nasıl oluşur?",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Bir insanın büyüdüğü şehir, gittiği okullar ve tanıdığı insanlar onun nasıl biri olacağını etkiler mi? Mustafa Kemal'in çocukluğuna bakalım.",
+    "arkadaslar": "Arkadaş grubunuzda kimin hangi okula gittiğini, hangi kitapları okuduğunu düşün. Bu seçimler sizi nasıl etkiliyor? Mustafa Kemal'in gençliğinde de benzer etkiler vardı."
+   },
+   "recall": [
+    {
+     "id": "LI1-r1",
+     "skill": "I11",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Fransız İhtilali'nin yaydığı ve Osmanlı Devleti'ni en çok etkileyen fikir hangisidir?",
+     "hints": [
+      "Çok uluslu devletleri ne sarstı?"
+     ],
+     "solution": "Milliyetçilik fikri Osmanlı'daki milletlerin isyanına yol açtı.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Milliyetçilik",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Feodalite",
+       "errorType": "kavramsal",
+       "feedback": "Fransız İhtilali feodaliteyi zayıflattı; yaydığı fikir değil."
+      },
+      {
+       "id": "c",
+       "text": "Mutlak monarşi",
+       "errorType": "kavramsal",
+       "feedback": "İhtilal buna karşı çıktı."
+      },
+      {
+       "id": "d",
+       "text": "Merkantilizm",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "i-selanik",
+    "summary": "Mustafa Kemal 1881'de Selanik'te doğdu. Mahalle Mektebi → Şemsi Efendi Okulu → Selanik Askerî Rüştiyesi ('Kemal' adı) → Manastır Askerî İdadisi → Harbiye → Harp Akademisi. Çok kültürlü Selanik ve modern eğitim, onun yeniliğe açık kişiliğini besledi."
+   },
+   "worked": {
+    "problem": "Mustafa Kemal'in öğrenim hayatından onun kişilik özelliklerine dair nasıl çıkarım yaparız?",
+    "steps": [
+     {
+      "do": "Olay: Askerî Rüştiye'de matematik derslerinde çok başarılı oldu; öğretmeni ona 'Kemal' adını verdi.",
+      "why": "Olgu: kayıtlarla doğrulanan bilgi."
+     },
+     {
+      "do": "Çıkarım: Analitik düşünmeye ve disipline yatkındı.",
+      "why": "Olgudan kişilik özelliğine geçiş."
+     },
+     {
+      "do": "Olay: Manastır'da Namık Kemal'in şiirlerini okudu, vatan sevgisi güçlendi.",
+      "why": "İkinci olgu."
+     },
+     {
+      "do": "Çıkarım: Vatanseverlik ve edebiyata ilgi.",
+      "why": "Birden fazla olgu, çıkarımı güçlendirir."
+     }
+    ],
+    "check": "Kontrol: Çıkarım olguyla desteklenmeli; 'çünkü …' diye olguya dayanmalı."
+   },
+   "firstStep": [
+    {
+     "id": "LI1-f1",
+     "skill": "I12",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "'Bu bilgilerden Mustafa Kemal'in hangi kişilik özelliğine ulaşılabilir?' sorusunda <b>ilk adım?</b>",
+     "hints": [
+      "Metne dayan"
+     ],
+     "solution": "Davranış → özellik.",
+     "type": "firststep",
+     "given": [
+      "Bir olay anlatımı"
+     ],
+     "asked": "Kişilik özelliği",
+     "concept": "Olaydaki davranışı belirlemek",
+     "options": [
+      {
+       "id": "a",
+       "text": "Metindeki olayda Mustafa Kemal'in nasıl davrandığını belirlemek",
+       "correct": true,
+       "feedback": "Evet; özellik davranıştan çıkarılır."
+      },
+      {
+       "id": "b",
+       "text": "Bildiğin bütün özellikleri sıralamak",
+       "errorType": "baslangic",
+       "feedback": "Soru metne dayalı."
+      },
+      {
+       "id": "c",
+       "text": "Olayın tarihini ezberlemek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "En uzun seçeneği işaretlemek",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LI1-i1",
+     "skill": "I12",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Mustafa Kemal hangi yılda ve nerede doğmuştur?",
+     "hints": [
+      "Liman şehri"
+     ],
+     "solution": "1881'de Selanik'te doğdu.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "1881, Selanik",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "1881, Manastır",
+       "errorType": "kavramsal",
+       "feedback": "Manastır'da idadiye gitti."
+      },
+      {
+       "id": "c",
+       "text": "1919, Samsun",
+       "errorType": "kavramsal",
+       "feedback": "Samsun'a 1919'da çıktı."
+      },
+      {
+       "id": "d",
+       "text": "1881, İstanbul",
+       "errorType": "kavramsal",
+       "feedback": "Harbiye İstanbul'daydı."
+      }
+     ]
+    },
+    {
+     "id": "LI1-i2",
+     "skill": "I12",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Mustafa Kemal'e 'Kemal' adı hangi okulda verilmiştir?",
+     "hints": [
+      "Matematik öğretmeni"
+     ],
+     "solution": "Askerî Rüştiye'deki matematik öğretmeni Mustafa Efendi ona 'Kemal' adını verdi.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Selanik Askerî Rüştiyesi",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Şemsi Efendi Okulu",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Manastır Askerî İdadisi",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Harp Akademisi",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LI1-i3",
+     "skill": "I11",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Sanayi İnkılabı'nın Osmanlı Devleti'ne etkilerinden biri hangisidir?",
+     "hints": [
+      "Ucuz fabrika malı Osmanlı pazarına girince…"
+     ],
+     "solution": "Avrupa'nın ucuz fabrika ürünleri Osmanlı'daki el tezgâhlarını ve loncaları zor durumda bıraktı.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Avrupa malları karşısında yerli üretimin (loncaların) gerilemesi",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Osmanlı'nın dünyanın en büyük sanayi devleti olması",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Milliyetçilik isyanlarının sona ermesi",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Osmanlı'nın hiç dış borç almaması",
+       "errorType": "kavramsal",
+       "feedback": "Tersine, dış borçlar arttı."
+      }
+     ]
+    },
+    {
+     "id": "LI1-i4",
+     "skill": "I13",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Trablusgarp Savaşı'nda (1911) Mustafa Kemal ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "hints": [
+      "Kuzey Afrika, İtalya'ya karşı"
+     ],
+     "solution": "Gazeteci kimliğiyle gizlice Trablusgarp'a geçti; Tobruk ve Derne'de yerel halkı örgütledi.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Gönüllü olarak gidip Derne ve Tobruk'ta yerel halkı örgütleyerek savaştı.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Anafartalar Grup Komutanıydı.",
+       "errorType": "kavramsal",
+       "feedback": "Bu Çanakkale'dir (1915)."
+      },
+      {
+       "id": "c",
+       "text": "Sakarya Savaşı'nı yönetti.",
+       "errorType": "kavramsal",
+       "feedback": "1921."
+      },
+      {
+       "id": "d",
+       "text": "Savaşa katılmadı.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LI1-i5",
+     "skill": "I12",
+     "dims": [
+      "gerekce",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Mustafa Kemal'in babası Ali Rıza Efendi'nin onu yeni usulde eğitim veren Şemsi Efendi Okulu'na göndermesi, hangi çıkarımı <b>en çok destekler</b>?",
+     "hints": [
+      "Olay ne gösteriyor? Modern bir okul tercihi."
+     ],
+     "solution": "Modern okul tercihi, babanın yeniliklere açık olduğunu gösterir; bu durum Mustafa Kemal'in kişiliğini etkilemiştir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Mustafa Kemal'in ailesinde yeniliklere açık bir anlayış vardı.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Mustafa Kemal'in ailesi askerlikle uğraşıyordu.",
+       "errorType": "kavramsal",
+       "feedback": "Bu olay askerlikle ilgili değil."
+      },
+      {
+       "id": "c",
+       "text": "Mustafa Kemal din eğitimi almamıştır.",
+       "errorType": "kavramsal",
+       "feedback": "Önce mahalle mektebine gitmişti."
+      },
+      {
+       "id": "d",
+       "text": "Selanik'te başka okul yoktu.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LI1-i6",
+     "skill": "I13",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Mustafa Kemal'in Trablusgarp'ta yerel halkı örgütleyerek savaşması ile Millî Mücadele'de Kuvâ-yı Millîye'yi düzenli orduya dönüştürmesi arasında nasıl bir bağlantı kurulabilir?",
+     "hints": [
+      "Deneyim → sonraki kararlar"
+     ],
+     "solution": "Trablusgarp'ta düzensiz güçleri örgütleme deneyimi, sonraki liderliğine katkı sağlamıştır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Halkı örgütleme ve liderlik deneyimi, Millî Mücadele'deki örgütlenmede işine yaramıştır.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "İki olay da aynı cephede yaşanmıştır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "İki olayda da İngilizlere karşı savaşılmıştır.",
+       "errorType": "kavramsal",
+       "feedback": "Trablusgarp'ta İtalya'ya karşı."
+      },
+      {
+       "id": "d",
+       "text": "İki olay arasında hiçbir ilişki yoktur.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LI1-d1",
+    "skill": "I12",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin Mustafa Kemal'in öğrenim hayatıyla ilgili notları. Hata hangi satırda?",
+    "hints": [
+     "Manastır bir şehir adı."
+    ],
+    "solution": "3. satır.",
+    "type": "detective",
+    "steps": [
+     "İlk olarak mahalle mektebine, sonra Şemsi Efendi Okulu'na gitti.",
+     "Selanik Askerî Rüştiyesi'nde matematik öğretmeni ona 'Kemal' adını verdi.",
+     "Daha sonra İstanbul'daki Manastır Askerî İdadisi'ne girdi."
+    ],
+    "wrongStep": 2,
+    "errorType": "kavramsal",
+    "explanation": "Manastır Askerî İdadisi İstanbul'da değil, Manastır şehrindeydi (bugün Kuzey Makedonya'da Bitola).",
+    "fixed": "Daha sonra Manastır'daki Askerî İdadiye girdi; ardından İstanbul'da Harbiye'ye geçti."
+   },
+   "transfer": [
+    {
+     "id": "LI1-x1",
+     "skill": "I12",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "'Selanik, farklı din ve milletten insanların yaşadığı, Avrupa'yla bağlantılı bir liman şehriydi.' Bu bilgi Mustafa Kemal ile ilgili hangi yorumu desteklemek için kullanılabilir?",
+     "hints": [
+      "Çevre → kişilik"
+     ],
+     "solution": "Çok kültürlü ve fikirlere açık bir şehir, kişiliğin oluşumunu etkiler.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Farklı kültürleri ve yeni fikirleri erken yaşta tanıması, onun açık fikirli olmasına katkı sağlamıştır.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Mustafa Kemal denizcilik eğitimi almıştır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Mustafa Kemal yalnızca Avrupa'da yaşamıştır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Selanik'te askerî okul yoktur.",
+       "errorType": "kavramsal",
+       "feedback": "Selanik Askerî Rüştiyesi vardı."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Okul zaman çizgisi",
+     "body": "Bir zaman çizgisi çiz: Mahalle Mektebi → Şemsi Efendi → Selanik Askerî Rüştiye ('Kemal') → Manastır Askerî İdadisi → Harbiye (İstanbul) → Harp Akademisi (1905, Kurmay Yüzbaşı). Her duraktan bir kişilik özelliği çıkar."
+    },
+    {
+     "mode": "analoji",
+     "title": "Bir bitkinin büyümesi",
+     "body": "Toprak (aile), güneş (okul ve öğretmenler), su (okunan kitaplar ve fikirler) bir bitkinin nasıl büyüyeceğini belirler. Mustafa Kemal'in kişiliği de bu etkenlerin birleşimiyle oluştu."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Olgu → çıkarım",
+     "body": "1) Olayı yaz (olgu). 2) Bu olay onun hakkında neyi gösteriyor? (çıkarım). 3) Başka bir olayla destekle. 4) Aşırı genelleme yapma."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Tek olaydan genelleme yapma",
+     "body": "'Matematiği iyiydi, o hâlde edebiyatla ilgilenmezdi' çıkarımı yanlıştır: Manastır'da şiire ve edebiyata ilgi duyduğunu biliyoruz. Bir kişiliği tek bir olaydan değil, birçok kanıttan çıkarırız."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "I1-1",
+   "skill": "I12",
+   "dims": [
+    "kavram",
+    "gerekce"
+   ],
+   "difficulty": 2,
+   "prompt": "Mustafa Kemal'in öğrenim gördüğü okulları sırasıyla diz.",
+   "hints": [
+    "İlkokul → ortaokul → lise → askerî okul"
+   ],
+   "solution": "Mahalle Mektebi → Şemsi Efendi → Askerî Rüştiye → Manastır Askerî İdadisi → Harbiye.",
+   "type": "order",
+   "values": [
+    "Mahalle Mektebi",
+    "Şemsi Efendi Okulu",
+    "Selanik Askerî Rüştiyesi",
+    "Manastır Askerî İdadisi",
+    "Harbiye (Mekteb-i Harbiye)"
+   ],
+   "textual": true,
+   "orderLabel": "Yukarıdan aşağıya: ilk okuldan sonrakine"
+  },
+  {
+   "id": "I1-2",
+   "skill": "I11",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Rönesans ve Reform hareketlerinin ortak sonucu aşağıdakilerden hangisidir?",
+   "hints": [
+    "İki hareket de neyi sorguladı?"
+   ],
+   "solution": "Rönesans ve Reform, kilisenin düşünce ve din üzerindeki baskısını sarstı.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kilisenin otoritesinin sarsılması",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Osmanlı Devleti'nin güçlenmesi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Feodalitenin güçlenmesi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Sanayi İnkılabı'nın başlaması",
+     "errorType": "kavramsal",
+     "feedback": "Daha sonraki bir gelişme."
+    }
+   ]
+  },
+  {
+   "id": "I1-3",
+   "skill": "I13",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Mustafa Kemal'in 'Anafartalar Kahramanı' olarak tanındığı savaş hangisidir?",
+   "hints": [
+    "1915"
+   ],
+   "solution": "Çanakkale'de Anafartalar'da kazandığı başarılarla tanındı.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Çanakkale Savaşı",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Trablusgarp Savaşı",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Balkan Savaşları",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Sakarya Meydan Muharebesi",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "I1-4",
+   "skill": "I13",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Balkan Savaşları'nda Mustafa Kemal'in görev yaptığı ve Edirne'nin geri alınmasında etkili olduğu cephe hangisidir?",
+   "hints": [
+    "Trakya'ya yakın"
+   ],
+   "solution": "Balkan Savaşları'nda Gelibolu ve Bolayır'da görev yaptı.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gelibolu ve Bolayır",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kafkas Cephesi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Kanal Cephesi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Irak Cephesi",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "I1-5",
+   "skill": "I11",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "19. yüzyılda Osmanlı Devleti'nde ilan edilen Tanzimat Fermanı (1839) ve Islahat Fermanı (1856) gibi düzenlemelerin temel amacı nedir?",
+   "hints": [
+    "Milliyetçiliğe karşı bir çözüm arayışı"
+   ],
+   "solution": "Bu fermanlar eşitlik ilkesini öne çıkararak farklı toplulukları devlete bağlamayı amaçladı.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gayrimüslimleri de devlete bağlayarak milliyetçilik isyanlarını önlemek ve devleti çağın koşullarına uydurmak",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Osmanlı'yı Avrupa'ya karşı savaşa hazırlamak",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Saltanatı kaldırmak",
+     "errorType": "kavramsal",
+     "feedback": "Saltanat 1922'de kaldırıldı."
+    },
+    {
+     "id": "d",
+     "text": "Cumhuriyeti ilan etmek",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "I1-6",
+   "skill": "I13",
+   "dims": [
+    "gerekce"
+   ],
+   "difficulty": 3,
+   "prompt": "Mustafa Kemal'in Harp Akademisi'nden sonra Şam'da görevliyken arkadaşlarıyla birlikte Vatan ve Hürriyet Cemiyeti'ni kurmasından hangi sonuca ulaşılabilir?",
+   "hints": [
+    "Cemiyet kurmak ne gösterir?"
+   ],
+   "solution": "Gizli bir cemiyet kurması, vatan sorunlarına çözüm için örgütlenmeye önem verdiğini gösterir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gençlik yıllarından itibaren vatanın geleceği için örgütlü mücadeleye önem vermiştir.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Askerlikten ayrılmak istemiştir.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Yalnızca edebiyatla ilgilenmiştir.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Saray yönetimini desteklemiştir.",
+     "errorType": "kavramsal"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "1881",
+   "b": "Mustafa Kemal'in doğumu, Selanik"
+  },
+  {
+   "a": "Şemsi Efendi Okulu",
+   "b": "Yeni usulde eğitim veren okul"
+  },
+  {
+   "a": "Selanik Askerî Rüştiyesi",
+   "b": "'Kemal' adını aldığı okul"
+  },
+  {
+   "a": "Manastır Askerî İdadisi",
+   "b": "Edebiyata ve tarihe ilgisinin arttığı okul"
+  },
+  {
+   "a": "Trablusgarp (1911)",
+   "b": "Derne ve Tobruk'ta halkı örgütledi"
+  },
+  {
+   "a": "Çanakkale (1915)",
+   "b": "Anafartalar Kahramanı"
+  },
+  {
+   "a": "Fransız İhtilali",
+   "b": "Milliyetçiliği yaydı"
+  },
+  {
+   "a": "Sanayi İnkılabı",
+   "b": "Hammadde ve pazar arayışı"
+  },
+  {
+   "a": "Zübeyde Hanım",
+   "b": "Mustafa Kemal'in annesi"
+  },
+  {
+   "a": "Ali Rıza Efendi",
+   "b": "Mustafa Kemal'in babası"
+  }
+ ]
+}

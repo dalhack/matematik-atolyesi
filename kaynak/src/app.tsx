@@ -1,14 +1,17 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 import { load, save, type State, type Attempt } from './engine/store';
 import { notebook, registerNotebookEntries } from './content';
+import type { SubjectId } from './content/types';
 import { useCloud, type Cloud } from './cloud/useCloud';
 
 export type Screen =
   | { name: 'home' } | { name: 'welcome' } | { name: 'diagnostic' } | { name: 'diagResult' }
-  | { name: 'today' } | { name: 'map' } | { name: 'skill'; id: string }
-  | { name: 'lessons' } | { name: 'lesson'; id: string }
+  | { name: 'today' } | { name: 'map'; subject?: SubjectId } | { name: 'skill'; id: string }
+  | { name: 'lessons'; subject?: SubjectId } | { name: 'lesson'; id: string }
+  | { name: 'subject'; id: SubjectId } | { name: 'subjDiag'; id: SubjectId } | { name: 'mix'; subject?: SubjectId } | { name: 'deneme' }
+  | { name: 'match'; subject?: SubjectId } | { name: 'collection'; subject?: SubjectId }
   | { name: 'firststep' } | { name: 'detective' } | { name: 'explain'; skill?: string }
-  | { name: 'stories' } | { name: 'review' } | { name: 'lgs' } | { name: 'progress' }
+  | { name: 'stories' } | { name: 'review' } | { name: 'lgs'; subject?: SubjectId } | { name: 'progress' }
   | { name: 'notes' } | { name: 'parent' } | { name: 'settings' } | { name: 'practice'; skill: string } | { name: 'notebook' } | { name: 'ask' } | { name: 'account' };
 
 interface AppCtx {
@@ -32,7 +35,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const cloud = useCloud(state, replaceState);
   const viewer = cloud.me?.role === 'parent';
   const [saved, setSaved] = useState(true);
-  const [stack, setStack] = useState<Screen[]>(() => [state.diagnosticDone || state.attempts.length ? { name: 'home' } : { name: 'welcome' }]);
+  const [stack, setStack] = useState<Screen[]>(() => [state.diagnosticDone || state.attempts.length || state.updatedAt > 0 ? { name: 'home' } : { name: 'welcome' }]);
   const first = useRef(true);
   // Yeni hata defteri kayıtlarını bir kez tekrar planına ekle (ilk tekrar hemen)
   useEffect(() => {

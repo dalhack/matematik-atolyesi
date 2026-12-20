@@ -1,0 +1,729 @@
+{
+ "unit": {
+  "id": "internet",
+  "title": "The Internet & Adventures",
+  "short": "Internet, Adventures",
+  "code": "E.8.5–6",
+  "order": 3,
+  "subject": "ingilizce"
+ },
+ "skills": [
+  {
+   "id": "E31",
+   "unit": "internet",
+   "title": "Internet habits and safety",
+   "short": "Internet",
+   "kazanim": "E8.5.R1",
+   "kazanimText": "İnternet alışkanlıkları ve güvenli kullanımıyla ilgili metinleri anlar; öneride bulunur (should / shouldn't).",
+   "requires": [],
+   "whyCards": [
+    "e-should"
+   ]
+  },
+  {
+   "id": "E32",
+   "unit": "internet",
+   "title": "Giving opinions, agreeing and disagreeing",
+   "short": "Opinions",
+   "kazanim": "E8.5.SP1",
+   "kazanimText": "Görüş bildirir, katılır ya da katılmaz (I think…, I agree, I don't agree because…).",
+   "requires": [
+    "E31"
+   ]
+  },
+  {
+   "id": "E33",
+   "unit": "internet",
+   "title": "Comparing adventures",
+   "short": "Comparatives",
+   "kazanim": "E8.6.SP1",
+   "kazanimText": "Macera sporlarını karşılaştırır (more exciting than, the most dangerous).",
+   "requires": [],
+   "whyCards": [
+    "e-compare"
+   ]
+  },
+  {
+   "id": "E34",
+   "unit": "internet",
+   "title": "Adventure stories and preferences",
+   "short": "Adventures",
+   "kazanim": "E8.6.R1",
+   "kazanimText": "Macera deneyimleriyle ilgili metinleri anlar; tercih ve gerekçe bildirir.",
+   "requires": [
+    "E33"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "e-should",
+   "rule": "Tavsiye vermek için 'should + fiil' kullanılır: 'You should use a strong password.' Olumsuz: 'You shouldn't share your password.'",
+   "title": "Should: tavsiye ver",
+   "need": "İnternet güvenliği gibi konularda öneri verip almayı ve LGS'deki tavsiye cümlelerini anlamak için.",
+   "logic": "'Should' bir zorunluluk değil, tavsiye bildirir. Ardından fiil yalın hâliyle gelir (should use, should not share). Kişiye göre değişmez: I/you/he/she should…",
+   "visual": "Bir rehberin yol tabelası gibi: 'Bu yoldan gitmelisin' der ama seni zorlamaz.",
+   "check": "You should log out after using a public computer. You shouldn't click on links from strangers.",
+   "when": "Öneri, tavsiye ve kural benzeri yönlendirmelerde.",
+   "whenNot": "'Should'dan sonra 'to' gelmez (should to use ✗) ve fiil -s almaz (he should uses ✗). Kesin zorunluluk için 'must' ya da 'have to' kullanılır.",
+   "recognize": "'should', 'shouldn't', 'it's a good idea to…', 'never', 'safe', 'password', 'personal information' ifadeleri.",
+   "misconceptions": [
+    "'Should'dan sonra 'to' kullanmak.",
+    "'He should goes' gibi fiile -s eklemek.",
+    "'Should' ile 'must'ı aynı güçte sanmak."
+   ]
+  },
+  {
+   "id": "e-compare",
+   "rule": "Kısa sıfatlarda: -er than / the -est (fast → faster than → the fastest). Uzun sıfatlarda: more … than / the most … (exciting → more exciting than → the most exciting). Düzensizler: good → better → the best, bad → worse → the worst.",
+   "title": "Karşılaştırma: -er/more, -est/most",
+   "need": "Macera sporlarını, yerleri, deneyimleri karşılaştırmak ve LGS'deki tablolu soruları yorumlamak için.",
+   "logic": "İki şey karşılaştırılırken 'than', üç veya daha fazla şey içinden en üstün olan seçilirken 'the … -est / the most' kullanılır. Sıfatın uzunluğu kuralı belirler: tek heceliler -er/-est, iki ve daha çok heceliler çoğunlukla more/most alır.",
+   "visual": "Bir podyum düşün: iki kişiyi karşılaştırırken 'faster than', podyumun en üstündekini söylerken 'the fastest'.",
+   "check": "Rafting is more dangerous than cycling. Skydiving is the most dangerous of all.",
+   "when": "İki ya da daha fazla şeyin özelliklerini karşılaştırırken.",
+   "whenNot": "'More' ile -er birlikte kullanılmaz (more faster ✗). 'Good' ve 'bad' düzensizdir (gooder ✗).",
+   "recognize": "'than', 'the most', 'the -est', 'better', 'worse', 'as … as' ifadeleri; tablolar.",
+   "misconceptions": [
+    "'More faster' gibi çift karşılaştırma yapmak.",
+    "'The most good' demek.",
+    "İki şey için 'the most' kullanmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LE3",
+   "skill": "E33",
+   "title": "Comparing adventures",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Rafting, yamaç paraşütü ve kaya tırmanışı… Hangisi daha heyecanlı, hangisi en tehlikeli? Bunu İngilizce nasıl söylersin?",
+    "paten": "Ice skating, skiing or snowboarding: which one is more difficult? Which one is the most exciting for you?",
+    "binicilik": "Horse riding, hiking or canoeing: which one is the most relaxing? Which one is more challenging than the others?"
+   },
+   "recall": [
+    {
+     "id": "LE3-r1",
+     "skill": "E31",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Which advice is about internet <b>safety</b>?",
+     "hints": [
+      "password"
+     ],
+     "solution": "Şifreni paylaşmamak internet güvenliğidir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "You shouldn't share your password with anyone.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "You should eat more vegetables.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "You should sleep early.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "You shouldn't drink cold water.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "e-compare",
+    "summary": "Short adjectives: -er than / the -est. Long adjectives: more … than / the most … Irregular: good → better → best; bad → worse → worst."
+   },
+   "worked": {
+    "problem": "Compare: bungee jumping (very dangerous), hiking (not dangerous), rafting (dangerous).",
+    "steps": [
+     {
+      "do": "'Dangerous' is a long adjective → more/most.",
+      "why": "Hece sayısına bak: dan-ge-rous (3 hece)."
+     },
+     {
+      "do": "Two things: Rafting is more dangerous than hiking.",
+      "why": "İki şey → 'more … than'."
+     },
+     {
+      "do": "Three or more: Bungee jumping is the most dangerous.",
+      "why": "En üstün → 'the most'."
+     },
+     {
+      "do": "Opposite: Hiking is the least dangerous.",
+      "why": "Tersi: 'the least'."
+     }
+    ],
+    "check": "Check: Never say 'more dangerouser' or 'the most dangerousest'."
+   },
+   "firstStep": [
+    {
+     "id": "LE3-f1",
+     "skill": "E33",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "A table shows the prices of three adventure tours and asks 'Which is the cheapest?' <b>First step?</b>",
+     "hints": [
+      "Superlative = extreme value"
+     ],
+     "solution": "Smallest price → cheapest.",
+     "type": "firststep",
+     "given": [
+      "Table with three prices"
+     ],
+     "asked": "The cheapest tour",
+     "concept": "Compare the numbers",
+     "options": [
+      {
+       "id": "a",
+       "text": "Find the smallest price in the table.",
+       "correct": true,
+       "feedback": "Yes; cheapest = lowest price."
+      },
+      {
+       "id": "b",
+       "text": "Find the biggest price.",
+       "errorType": "kavramsal",
+       "feedback": "That's the most expensive."
+      },
+      {
+       "id": "c",
+       "text": "Read only the first row.",
+       "errorType": "eksik"
+      },
+      {
+       "id": "d",
+       "text": "Translate the tour names.",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LE3-i1",
+     "skill": "E33",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Choose the correct comparative: 'Skydiving is ______ than swimming.'",
+     "hints": [
+      "Long adjective"
+     ],
+     "solution": "more exciting than",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "more exciting",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "excitinger",
+       "errorType": "kuralYanlis",
+       "feedback": "Long adjective → more."
+      },
+      {
+       "id": "c",
+       "text": "most exciting",
+       "errorType": "kuralYanlis",
+       "feedback": "Two things → comparative."
+      },
+      {
+       "id": "d",
+       "text": "more excitinger",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    },
+    {
+     "id": "LE3-i2",
+     "skill": "E33",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Choose the correct superlative: 'Mount Everest is ______ mountain in the world.'",
+     "hints": [
+      "Short adjective, superlative"
+     ],
+     "solution": "the highest",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "the highest",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "the most high",
+       "errorType": "kuralYanlis",
+       "feedback": "Short adjective → -est."
+      },
+      {
+       "id": "c",
+       "text": "higher",
+       "errorType": "kuralYanlis",
+       "feedback": "Comparative, not superlative."
+      },
+      {
+       "id": "d",
+       "text": "the higher",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    },
+    {
+     "id": "LE3-i3",
+     "skill": "E33",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "Complete: 'My score was bad, but your score was ______ than mine.' (one word)",
+     "hints": [
+      "bad → ? → worst"
+     ],
+     "solution": "bad → worse → the worst",
+     "type": "input",
+     "answer": "worse",
+     "answerKind": "text",
+     "traps": [
+      {
+       "answer": "badder",
+       "errorType": "kuralYanlis",
+       "feedback": "'bad' düzensizdir."
+      }
+     ]
+    },
+    {
+     "id": "LE3-i4",
+     "skill": "E32",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Which sentence <b>disagrees</b> politely?",
+     "hints": [
+      "'but I don't think'"
+     ],
+     "solution": "Polite disagreement: 'I see your point, but…'",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "I see your point, but I don't think online games are always harmful.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "I totally agree with you.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "You're right.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "That's exactly what I think.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LE3-i5",
+     "skill": "E34",
+     "dims": [
+      "islem",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Look at the survey (out of 10 students): Rafting: 7 liked it. Camping: 9 liked it. Rock climbing: 4 liked it.<br><br>Which sentence is <b>true</b>?",
+     "hints": [
+      "Compare the numbers: 9 > 7 > 4"
+     ],
+     "solution": "Camping (9) is the most popular; rock climbing (4) is the least popular.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Camping is the most popular activity.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Rock climbing is more popular than rafting.",
+       "errorType": "kavramsal",
+       "feedback": "4 < 7"
+      },
+      {
+       "id": "c",
+       "text": "Rafting is the most popular activity.",
+       "errorType": "kavramsal",
+       "feedback": "Camping has 9."
+      },
+      {
+       "id": "d",
+       "text": "Rock climbing is the most popular activity.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LE3-i6",
+     "skill": "E31",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Read: 'Cyberbullying is sending hurtful messages to someone online. If you see it, don't reply. Save the messages and tell an adult you trust.' What should you do if someone sends you hurtful messages?",
+     "hints": [
+      "Find the three actions in the text."
+     ],
+     "solution": "don't reply + save the messages + tell an adult you trust",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Not answer them, keep the messages and talk to a trusted adult",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Send hurtful messages back",
+       "errorType": "kavramsal",
+       "feedback": "The text says 'don't reply'."
+      },
+      {
+       "id": "c",
+       "text": "Delete everything and tell no one",
+       "errorType": "kavramsal",
+       "feedback": "The text says 'save the messages'."
+      },
+      {
+       "id": "d",
+       "text": "Share them on social media",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LE3-d1",
+    "skill": "E33",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "A student's sentences. Which line has the mistake?",
+    "hints": [
+     "more + -er?"
+    ],
+    "solution": "Line 3.",
+    "type": "detective",
+    "steps": [
+     "Canoeing is safer than rafting.",
+     "Paragliding is the most exciting sport for me.",
+     "Bungee jumping is more scarier than skydiving."
+    ],
+    "wrongStep": 2,
+    "errorType": "kuralYanlis",
+    "explanation": "'Scary' is a short adjective (scary → scarier); 'more' and '-er' can't be used together.",
+    "fixed": "Bungee jumping is scarier than skydiving."
+   },
+   "transfer": [
+    {
+     "id": "LE3-x1",
+     "skill": "E34",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Elif says: 'I'd rather go camping than go rafting because I don't like getting wet.' Which is <b>true</b>?",
+     "hints": [
+      "would rather A than B"
+     ],
+     "solution": "She prefers camping (A) to rafting (B).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Elif prefers camping to rafting.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Elif loves rafting.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Elif likes getting wet.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Elif doesn't like camping.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Podium",
+     "body": "Draw a podium: two people on the ground → 'faster than'. The winner at the top → 'the fastest'."
+    },
+    {
+     "mode": "analoji",
+     "title": "Merdiven basamakları",
+     "body": "fast → faster → the fastest: üç basamaklı bir merdiven. Uzun sıfatlarda basamaklar 'more' ve 'the most' ile çıkılır."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Three questions",
+     "body": "1) How many things? (2 → comparative, 3+ → superlative) 2) Short or long adjective? 3) Irregular? (good/bad)"
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "More faster?",
+     "body": "'More faster' is wrong because 'faster' already means 'more fast'. Using both is like saying 'more more fast'."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "E3-1",
+   "skill": "E31",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "What does 'download' mean?",
+   "hints": [
+    "indirmek"
+   ],
+   "solution": "download = indirmek",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "to copy a file from the internet to your device",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "to send a file to the internet",
+     "errorType": "kavramsal",
+     "feedback": "That's 'upload'."
+    },
+    {
+     "id": "c",
+     "text": "to delete a file",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "to print a file",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "E3-2",
+   "skill": "E31",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Which is a <b>safe</b> internet habit?",
+   "hints": [
+    "güvenli"
+   ],
+   "solution": "Strong, different passwords keep your accounts safe.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Using different and strong passwords",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Sharing your home address on social media",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Accepting friend requests from strangers",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Clicking on every link in your emails",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "E3-3",
+   "skill": "E31",
+   "dims": [
+    "islem"
+   ],
+   "difficulty": 2,
+   "prompt": "Complete with one word: 'You ______ not talk to strangers online.'",
+   "hints": [
+    "tavsiye bildiren yardımcı fiil"
+   ],
+   "solution": "You should not (shouldn't) talk to strangers online. ('must not' de doğru olur; daha güçlü bir yasak bildirir.)",
+   "type": "input",
+   "answer": "should",
+   "answerKind": "text",
+   "accept": [
+    "must"
+   ]
+  },
+  {
+   "id": "E3-4",
+   "skill": "E32",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Which sentence gives an <b>opinion</b>?",
+   "hints": [
+    "görüş"
+   ],
+   "solution": "'In my opinion…' introduces an opinion.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "In my opinion, online lessons are very useful.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "There are 30 students in my class.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "The internet was invented in the 20th century.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "I use my tablet every day.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "E3-5",
+   "skill": "E33",
+   "dims": [
+    "gerekce"
+   ],
+   "difficulty": 3,
+   "prompt": "Choose the correct sentence.",
+   "hints": [
+    "good → better → best"
+   ],
+   "solution": "good is irregular: the best",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "This is the best adventure book I have ever read.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "This is the goodest adventure book I have ever read.",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "c",
+     "text": "This is the most good adventure book I have ever read.",
+     "errorType": "kuralYanlis"
+    },
+    {
+     "id": "d",
+     "text": "This is better adventure book I have ever read.",
+     "errorType": "kuralYanlis"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "download",
+   "b": "indirmek"
+  },
+  {
+   "a": "upload",
+   "b": "yüklemek"
+  },
+  {
+   "a": "password",
+   "b": "şifre"
+  },
+  {
+   "a": "cyberbullying",
+   "b": "siber zorbalık"
+  },
+  {
+   "a": "You should…",
+   "b": "…malısın (tavsiye)"
+  },
+  {
+   "a": "I agree.",
+   "b": "Katılıyorum."
+  },
+  {
+   "a": "I disagree.",
+   "b": "Katılmıyorum."
+  },
+  {
+   "a": "more exciting than",
+   "b": "…den daha heyecanlı"
+  },
+  {
+   "a": "the most dangerous",
+   "b": "en tehlikeli"
+  },
+  {
+   "a": "good → better → best",
+   "b": "iyi → daha iyi → en iyi"
+  },
+  {
+   "a": "rafting",
+   "b": "rafting (botla nehirde iniş)"
+  },
+  {
+   "a": "paragliding",
+   "b": "yamaç paraşütü"
+  }
+ ]
+}

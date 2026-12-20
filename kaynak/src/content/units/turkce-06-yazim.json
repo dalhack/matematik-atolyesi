@@ -1,0 +1,812 @@
+{
+ "unit": {
+  "id": "yazim",
+  "title": "Yazım, Noktalama, Söz Sanatları ve Metin Türleri",
+  "short": "Yazım ve noktalama",
+  "code": "T.8.4",
+  "order": 6,
+  "subject": "turkce"
+ },
+ "skills": [
+  {
+   "id": "T61",
+   "unit": "yazim",
+   "title": "Yazım kuralları",
+   "short": "Yazım kuralları",
+   "kazanim": "T.8.4.6",
+   "kazanimText": "Büyük harflerin, 'de/da', 'ki', 'mi' ve sayıların yazımını doğru uygular.",
+   "requires": [],
+   "whyCards": [
+    "t-yazim"
+   ]
+  },
+  {
+   "id": "T62",
+   "unit": "yazim",
+   "title": "Noktalama işaretleri",
+   "short": "Noktalama",
+   "kazanim": "T.8.4.7",
+   "kazanimText": "Nokta, virgül, noktalı virgül, iki nokta, tırnak, kesme ve soru işaretinin işlevlerini kavrar.",
+   "requires": [
+    "T61"
+   ]
+  },
+  {
+   "id": "T63",
+   "unit": "yazim",
+   "title": "Söz sanatları",
+   "short": "Söz sanatları",
+   "kazanim": "T.8.3.30",
+   "kazanimText": "Kişileştirme, konuşturma, benzetme ve abartma sanatlarını belirler.",
+   "requires": [],
+   "whyCards": [
+    "t-sanat"
+   ]
+  },
+  {
+   "id": "T64",
+   "unit": "yazim",
+   "title": "Metin türleri",
+   "short": "Metin türleri",
+   "kazanim": "T.8.3.31",
+   "kazanimText": "Makale, deneme, fıkra, hikâye, roman, biyografi, otobiyografi, anı gibi metin türlerinin özelliklerini ayırt eder.",
+   "requires": [
+    "T63"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "t-yazim",
+   "rule": "Bağlaç olan 'de/da', 'ki' ve soru eki 'mi' ayrı yazılır; hâl eki '-de/-da', ilgi eki '-ki' bitişik yazılır. Ayırmak için: cümleden çıkarınca anlam bozulmuyorsa bağlaçtır.",
+   "title": "Ayrı mı bitişik mi? Çıkar ve dene",
+   "need": "Yazdıklarımızın doğru anlaşılmasını sağlamak; LGS'de çok sık sorulan yazım sorularını çözmek için.",
+   "logic": "Bağlaç 'de', bir sözcüğe 'de (bile, dahi)' anlamı ekler ve cümleden çıkarıldığında cümle bozulmaz: 'Ben de geldim' → 'Ben geldim'. Hâl eki '-de' ise yer bildirir; çıkarılırsa cümle bozulur: 'Evde kaldım' → 'Ev kaldım' (bozuk). Bağlaç 'de' asla 'te/ta' olmaz; hâl eki sert ünsüzden sonra '-te/-ta' olur (sokakta).",
+   "visual": "Bağlaç 'de'yi cümleye sonradan takılmış bir çıkartma gibi düşün: sökersen cümle zarar görmez. Hâl eki '-de' ise cümlenin tuğlasıdır: sökersen duvar yıkılır.",
+   "check": "'Sen de gel.' (bağlaç, ayrı) – 'Okulda buluşalım.' (hâl eki, bitişik) – 'Kitap da defter de burada.' (bağlaç).",
+   "when": "Yazılı bütün metinlerde.",
+   "whenNot": "'Ki' bazı kalıplaşmış sözcüklerde bitişik yazılır: belki, çünkü, sanki, oysaki, halbuki, mademki. Soru eki 'mi' ayrı yazılır ama kendisinden sonraki ekler ona bitişir: 'Geliyor musun?'",
+   "recognize": "'Hangisinde yazım yanlışı vardır?', 'de/da'nın yazımı, 'ki'nin yazımı ifadeleri.",
+   "misconceptions": [
+    "Bağlaç 'de'yi bitişik yazmak (bende geldim).",
+    "Hâl ekini ayrı yazmak (ev de kaldım).",
+    "Bağlaç 'de'yi sert ünsüzden sonra 'te' yazmak (Ahmet te geldi)."
+   ]
+  },
+  {
+   "id": "t-sanat",
+   "rule": "Kişileştirme: insan dışındaki varlıklara insan özelliği vermek. Konuşturma: onları konuşturmak. Benzetme: bir şeyi bir yönüyle daha güçlü bir şeye benzetmek (… gibi). Abartma: bir durumu olduğundan çok büyük ya da küçük göstermek.",
+   "title": "Söz sanatları: anlatımı güçlendiren araçlar",
+   "need": "Şiir ve hikâyeleri derinlemesine anlamak, yazarın etki yaratma yollarını görmek için.",
+   "logic": "Yazar duyguyu daha etkili aktarmak için sözcükleri gerçek anlamlarının ötesine taşır. 'Ağaçlar rüzgârda dans ediyordu' → ağaçlara insan eylemi verildi (kişileştirme). 'Gözleri yıldız gibi parlıyordu' → göz yıldıza benzetildi. 'Bir bardak suda fırtına kopardı' → küçük olay çok büyük gösterildi (abartma).",
+   "visual": "Söz sanatlarını bir fotoğrafçının filtreleri gibi düşün: aynı manzara, farklı filtrelerle daha canlı, daha duygulu görünür.",
+   "check": "'Rüzgâr kapıyı tıklatıp \"İçeri girebilir miyim?\" diye sordu.' → hem kişileştirme (tıklatma) hem konuşturma (soru sorma).",
+   "when": "Edebî metinlerde, şiirlerde, masallarda, reklamlarda.",
+   "whenNot": "Her 'gibi' benzetme değildir: 'Senin gibi çalışkan biri' karşılaştırma da olabilir. Konuşturma varsa genellikle kişileştirme de vardır; ama kişileştirmede konuşturma olmayabilir.",
+   "recognize": "'Hangisinde kişileştirme yapılmıştır?', 'altı çizili sözlerde hangi söz sanatı vardır?' ifadeleri.",
+   "misconceptions": [
+    "Her mecaz anlamı söz sanatı sanmak.",
+    "Konuşturma ile kişileştirmeyi tamamen aynı şey sanmak.",
+    "Abartmayı yalan söylemekle karıştırmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LT6",
+   "skill": "T61",
+   "title": "Bağlaç de/da mı, ek -de/-da mı?",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Arkadaşın mesaj yazmış: 'Bende geliyorum, sinema da buluşalım.' İki 'de'nin ikisi de yanlış yazılmış. Neden?",
+    "arkadaslar": "Doğum günü davetiyesine 'Senin de gelmeni çok isteriz, bahçe de olacağız' yazılmış. Hangi 'de' doğru, hangisi yanlış?"
+   },
+   "recall": [
+    {
+     "id": "LT6-r1",
+     "skill": "T62",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Özel adlara getirilen ekleri ayırmak için hangi noktalama işareti kullanılır?",
+     "hints": [
+      "Ankara'da, Ela'nın…"
+     ],
+     "solution": "Özel adlara gelen ekler kesme işaretiyle ayrılır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kesme işareti (')",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Virgül",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Noktalı virgül",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "İki nokta",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "t-yazim",
+    "summary": "Bağlaç 'de/da' ayrı yazılır, çıkarıldığında cümle bozulmaz, hiçbir zaman 'te/ta' olmaz. Hâl eki '-de/-da/-te/-ta' bitişik yazılır, yer-zaman bildirir; çıkarılınca cümle bozulur."
+   },
+   "worked": {
+    "problem": "'Kardeşim de parkta oynuyor.' cümlesindeki iki 'de'yi inceleyelim.",
+    "steps": [
+     {
+      "do": "'Kardeşim de': 'de' çıkarılırsa → 'Kardeşim parkta oynuyor.' Cümle bozulmadı.",
+      "why": "Bağlaç; ayrı yazılır, 'de (dahi)' anlamı katar."
+     },
+     {
+      "do": "'parkta': '-ta' çıkarılırsa → 'Kardeşim park oynuyor.' Cümle bozuldu.",
+      "why": "Hâl eki; bitişik yazılır."
+     },
+     {
+      "do": "'parkta' neden '-ta'? 'k' sert ünsüz olduğu için ek sertleşti.",
+      "why": "Hâl eki ünsüz benzeşmesine uyar; bağlaç uymaz."
+     },
+     {
+      "do": "Sonuç: Kardeşim de (ayrı, bağlaç) / parkta (bitişik, hâl eki).",
+      "why": "İki farklı görev."
+     }
+    ],
+    "check": "Kontrol: Bağlaç 'de' ile 'te' yazılamaz: 'Mehmet te geldi' yanlış, 'Mehmet de geldi' doğru."
+   },
+   "firstStep": [
+    {
+     "id": "LT6-f1",
+     "skill": "T61",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "'Hangisinde yazım yanlışı vardır?' sorusunda dört cümlede de 'de/da' geçiyor. <b>İlk adım?</b>",
+     "hints": [
+      "Çıkarma testi"
+     ],
+     "solution": "Çıkar → bozuluyor mu? → yazım kararı.",
+     "type": "firststep",
+     "given": [
+      "Dört cümle",
+      "Her birinde de/da"
+     ],
+     "asked": "Yanlış yazılan cümle",
+     "concept": "Her 'de'yi çıkarma testiyle sınamak",
+     "options": [
+      {
+       "id": "a",
+       "text": "Her cümledeki 'de/da'yı çıkarıp cümlenin bozulup bozulmadığına bakmak",
+       "correct": true,
+       "feedback": "Evet; buradan bağlaç mı ek mi olduğu anlaşılır."
+      },
+      {
+       "id": "b",
+       "text": "En uzun cümleyi seçmek",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "c",
+       "text": "Bitişik yazılan her 'de'yi yanlış saymak",
+       "errorType": "kavramsal",
+       "feedback": "Hâl eki bitişik yazılır; doğrudur."
+      },
+      {
+       "id": "d",
+       "text": "Yalnızca virgüllere bakmak",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LT6-i1",
+     "skill": "T61",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdaki cümlelerin hangisinde 'de' bağlacı <b>doğru</b> yazılmıştır?",
+     "hints": [
+      "Çıkar ve dene."
+     ],
+     "solution": "'Ben de' → bağlaç, ayrı yazılır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Ben de sizinle geleceğim.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Bende sizinle geleceğim.",
+       "errorType": "kuralYanlis",
+       "feedback": "Bağlaç ayrı yazılır."
+      },
+      {
+       "id": "c",
+       "text": "Bende sizinle gelebilirim.",
+       "errorType": "kuralYanlis",
+       "feedback": "Bağlaç ayrı yazılır."
+      },
+      {
+       "id": "d",
+       "text": "Bente sizinle geleceğim.",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    },
+    {
+     "id": "LT6-i2",
+     "skill": "T61",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdaki cümlelerin hangisinde soru eki 'mi' <b>yanlış</b> yazılmıştır?",
+     "hints": [
+      "Soru eki ayrı yazılır."
+     ],
+     "solution": "'gelecek misin' olmalı; 'mi' ayrı, kişi eki 'mi'ye bitişik.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Yarın okula gelecekmisin?",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Yarın okula gelecek misin?",
+       "errorType": "kavramsal",
+       "feedback": "Doğru."
+      },
+      {
+       "id": "c",
+       "text": "Bu kitap senin mi?",
+       "errorType": "kavramsal",
+       "feedback": "Doğru."
+      },
+      {
+       "id": "d",
+       "text": "Ödevini bitirdin mi?",
+       "errorType": "kavramsal",
+       "feedback": "Doğru."
+      }
+     ]
+    },
+    {
+     "id": "LT6-i3",
+     "skill": "T62",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "'Pazardan elma, armut, portakal aldık.' cümlesinde virgül hangi amaçla kullanılmıştır?",
+     "hints": [
+      "Elma, armut, portakal aynı görevde."
+     ],
+     "solution": "Virgül, aynı görevdeki (eş görevli) sözcükleri ayırır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Eş görevli sözcükleri ayırmak için",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Cümleleri birbirinden ayırmak için",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Alıntı yapmak için",
+       "errorType": "kavramsal",
+       "feedback": "Tırnak işareti kullanılır."
+      },
+      {
+       "id": "d",
+       "text": "Bir açıklamaya geçmek için",
+       "errorType": "kavramsal",
+       "feedback": "İki nokta kullanılır."
+      }
+     ]
+    },
+    {
+     "id": "LT6-i4",
+     "skill": "T63",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "'Güneş, bulutların arkasından utangaç utangaç bakıyordu.' cümlesinde hangi söz sanatı kullanılmıştır?",
+     "hints": [
+      "Utanmak kime özgü bir davranış?"
+     ],
+     "solution": "Güneşe insana ait 'utangaç bakma' özelliği verilmiş → kişileştirme.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kişileştirme",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Abartma",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Benzetme",
+       "errorType": "kavramsal",
+       "feedback": "'Gibi' ile bir benzetme yok."
+      },
+      {
+       "id": "d",
+       "text": "Konuşturma",
+       "errorType": "kavramsal",
+       "feedback": "Güneş konuşmuyor."
+      }
+     ]
+    },
+    {
+     "id": "LT6-i5",
+     "skill": "T61",
+     "dims": [
+      "kavram",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Aşağıdaki cümlelerin hangisinde 'ki'nin yazımıyla ilgili bir <b>yanlışlık vardır</b>?",
+     "hints": [
+      "Bağlaç 'ki' ayrı, ilgi eki '-ki' bitişik yazılır.",
+      "'Biliyorumki'deki 'ki' cümleleri bağlıyor mu?"
+     ],
+     "solution": "'Biliyorum ki' olmalı; burada 'ki' iki yargıyı bağlayan bağlaçtır, ayrı yazılır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Biliyorumki bu sınavı kazanacaksın.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Bahçedeki çiçekler açmış.",
+       "errorType": "kavramsal",
+       "feedback": "-ki ilgi eki bitişik."
+      },
+      {
+       "id": "c",
+       "text": "Belki yarın gelir.",
+       "errorType": "kavramsal",
+       "feedback": "Kalıplaşmış; bitişik."
+      },
+      {
+       "id": "d",
+       "text": "Duydum ki taşınıyormuşsunuz.",
+       "errorType": "kavramsal",
+       "feedback": "Bağlaç ki ayrı."
+      }
+     ]
+    },
+    {
+     "id": "LT6-i6",
+     "skill": "T63",
+     "dims": [
+      "kavram",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Aşağıdaki dizelerin hangisinde <b>abartma</b> sanatı vardır?",
+     "hints": [
+      "Gerçekleşmesi mümkün olmayan bir büyütme var mı?"
+     ],
+     "solution": "İç çekmenin dağları eritmesi imkânsız bir büyütme → abartma.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bir ah çeksem dağı taşı eritir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Çiçekler gülümsüyor bahçede.",
+       "errorType": "kavramsal",
+       "feedback": "Kişileştirme."
+      },
+      {
+       "id": "c",
+       "text": "Senin sesin bülbül gibi.",
+       "errorType": "kavramsal",
+       "feedback": "Benzetme."
+      },
+      {
+       "id": "d",
+       "text": "Dedi ki rüzgâr: 'Yolun açık olsun.'",
+       "errorType": "kavramsal",
+       "feedback": "Konuşturma."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LT6-d1",
+    "skill": "T61",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin 'Ahmet te sinemaya gelecek.' cümlesini düzeltmesi. Hata nerede?",
+    "hints": [
+     "Bağlaç sertleşir mi?"
+    ],
+    "solution": "3. satır.",
+    "type": "detective",
+    "steps": [
+     "'te' sözcüğü cümleden çıkarılınca anlam bozulmuyor, bu bir bağlaç.",
+     "Bağlaç ayrı yazılır.",
+     "'t' sert ünsüzünden sonra geldiği için 'te' yazılması doğrudur."
+    ],
+    "wrongStep": 2,
+    "errorType": "kuralYanlis",
+    "explanation": "Bağlaç 'de/da' ünsüz benzeşmesine uymaz; hiçbir zaman 'te/ta' biçiminde yazılmaz.",
+    "fixed": "Doğrusu: 'Ahmet de sinemaya gelecek.'"
+   },
+   "transfer": [
+    {
+     "id": "LT6-x1",
+     "skill": "T62",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir öğrenci okul panosuna şu duyuruyu yazıyor: 'Kermese getirilecekler( ) kek, kurabiye, börek.' Parantezle gösterilen yere hangi noktalama işareti gelmelidir?",
+     "hints": [
+      "Ardından bir açıklama/sıralama geliyor."
+     ],
+     "solution": "Açıklama ve örnek sıralanmadan önce iki nokta kullanılır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "İki nokta (:)",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Virgül (,)",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Noktalı virgül (;)",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Nokta (.)",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Çıkartma testi",
+     "body": "Cümleyi yaz, şüpheli 'de'nin üstünü parmağınla kapat. Cümle hâlâ anlamlıysa 'de' bağlaçtır, ayrı yazılır. Anlam bozulduysa ektir, bitişik yazılır."
+    },
+    {
+     "mode": "analoji",
+     "title": "Misafir ve ev sahibi",
+     "body": "Bağlaç 'de' cümleye gelen bir misafirdir: kapıda durur (ayrı yazılır), giderse ev yine ev olarak kalır. Hâl eki ise evin duvarıdır: sözcüğe yapışıktır."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Üç adımda karar",
+     "body": "1) 'De' çıkarılınca cümle bozuluyor mu? 2) 'De' yerine 'dahi/bile' koyabiliyor muyum? 3) 'Nerede?' sorusuna cevap mı veriyor? → Evet ise hâl eki, bitişik."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "'Te' yazılabilir mi?",
+     "body": "'Kitapta' doğru, çünkü hâl eki sertleşir. Ama 'Kitap ta okudum' yanlış; bağlaç asla sertleşmez: 'Kitap da okudum.'"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "T6-1",
+   "skill": "T64",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Bir kişinin kendi hayatını anlattığı metin türü hangisidir?",
+   "hints": [
+    "Oto = kendi"
+   ],
+   "solution": "Otobiyografi, kişinin kendi hayat hikâyesidir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Otobiyografi",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Biyografi",
+     "errorType": "kavramsal",
+     "feedback": "Başkasının hayatını anlatır."
+    },
+    {
+     "id": "c",
+     "text": "Makale",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Fıkra",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T6-2",
+   "skill": "T64",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Bir düşünceyi kanıtlamak amacıyla bilimsel ve nesnel bir dille yazılan, kanıtlara dayanan yazı türü hangisidir?",
+   "hints": [
+    "Kanıt, nesnellik"
+   ],
+   "solution": "Makale düşünceyi kanıtlamaya çalışır; deneme ise kişisel ve samimidir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Makale",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Deneme",
+     "errorType": "kavramsal",
+     "feedback": "Deneme kanıtlama amacı gütmez, samimidir."
+    },
+    {
+     "id": "c",
+     "text": "Anı",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Hikâye",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T6-3",
+   "skill": "T64",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Yazarın yaşadığı ya da tanık olduğu olayları, üzerinden zaman geçtikten sonra anlattığı metin türü hangisidir?",
+   "hints": [
+    "Yaşanmış, tanık olunmuş"
+   ],
+   "solution": "Anı, yaşanmış olayların sonradan anlatılmasıdır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Anı (hatıra)",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Roman",
+     "errorType": "kavramsal",
+     "feedback": "Kurmaca olabilir."
+    },
+    {
+     "id": "c",
+     "text": "Biyografi",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Söyleşi",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T6-4",
+   "skill": "T62",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki cümlelerin hangisinde kesme işareti <b>yanlış</b> kullanılmıştır?",
+   "hints": [
+    "Kesme işareti özel adlarla kullanılır."
+   ],
+   "solution": "'Okul' özel ad değildir: 'Okula erken geldim.'",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Okul'a erken geldim.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Ankara'ya gidiyoruz.",
+     "errorType": "kavramsal",
+     "feedback": "Özel ad: doğru."
+    },
+    {
+     "id": "c",
+     "text": "Ela'nın kitabı burada.",
+     "errorType": "kavramsal",
+     "feedback": "Doğru."
+    },
+    {
+     "id": "d",
+     "text": "Atatürk'ün sözleri…",
+     "errorType": "kavramsal",
+     "feedback": "Doğru."
+    }
+   ]
+  },
+  {
+   "id": "T6-5",
+   "skill": "T63",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "'Annemin elleri pamuk gibi yumuşaktı.' cümlesinde hangi söz sanatı vardır?",
+   "hints": [
+    "'Gibi' ile iki şey bir yönüyle karşılaştırılıyor."
+   ],
+   "solution": "Eller yumuşaklık yönüyle pamuğa benzetilmiş.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Benzetme",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kişileştirme",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Abartma",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Konuşturma",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "T6-6",
+   "skill": "T61",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 3,
+   "prompt": "Aşağıdaki cümlelerin hangisinde büyük harflerin yazımıyla ilgili bir yanlışlık vardır?",
+   "hints": [
+    "Yer adları büyük harfle başlar."
+   ],
+   "solution": "'Karadeniz' özel addır: 'Karadeniz'e' olmalı.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Geçen yaz karadeniz'e gittik.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Türkçe dersini çok seviyorum.",
+     "errorType": "kavramsal",
+     "feedback": "Doğru."
+    },
+    {
+     "id": "c",
+     "text": "Van Gölü'nün kıyısında yürüdük.",
+     "errorType": "kavramsal",
+     "feedback": "Doğru."
+    },
+    {
+     "id": "d",
+     "text": "Cumhuriyet 29 Ekim 1923'te ilan edildi.",
+     "errorType": "kavramsal",
+     "feedback": "Doğru."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Bağlaç de/da",
+   "b": "Ayrı yazılır, çıkarılınca cümle bozulmaz"
+  },
+  {
+   "a": "Hâl eki -de/-da",
+   "b": "Bitişik yazılır, yer bildirir"
+  },
+  {
+   "a": "Soru eki mi",
+   "b": "Ayrı yazılır"
+  },
+  {
+   "a": "Kesme işareti",
+   "b": "Özel adlara gelen ekleri ayırır"
+  },
+  {
+   "a": "İki nokta",
+   "b": "Açıklama ve sıralamadan önce"
+  },
+  {
+   "a": "Kişileştirme",
+   "b": "İnsan dışı varlığa insan özelliği"
+  },
+  {
+   "a": "Benzetme",
+   "b": "… gibi"
+  },
+  {
+   "a": "Abartma",
+   "b": "Olduğundan çok büyük gösterme"
+  },
+  {
+   "a": "Makale",
+   "b": "Kanıtlayıcı, nesnel yazı"
+  },
+  {
+   "a": "Deneme",
+   "b": "Samimi, kişisel düşünce yazısı"
+  },
+  {
+   "a": "Biyografi",
+   "b": "Başkasının hayatı"
+  },
+  {
+   "a": "Otobiyografi",
+   "b": "Kişinin kendi hayatı"
+  }
+ ]
+}

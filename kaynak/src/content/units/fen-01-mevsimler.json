@@ -1,0 +1,1244 @@
+{
+ "unit": {
+  "id": "mevsimler",
+  "title": "Mevsimler ve İklim",
+  "short": "Mevsimler ve iklim",
+  "code": "F.8.1",
+  "order": 1,
+  "subject": "fen"
+ },
+ "skills": [
+  {
+   "id": "F11",
+   "unit": "mevsimler",
+   "title": "Mevsimlerin oluşumu",
+   "short": "Mevsimlerin oluşumu",
+   "kazanim": "F.8.1.1.1",
+   "kazanimText": "Mevsimlerin oluşumuna ilişkin tahminlerde bulunur; eksen eğikliği ve Dünya'nın Güneş etrafındaki dolanımıyla açıklar.",
+   "requires": [],
+   "whyCards": [
+    "f-mevsim"
+   ]
+  },
+  {
+   "id": "F12",
+   "unit": "mevsimler",
+   "title": "Güneş ışınlarının geliş açısı ve gece-gündüz süresi",
+   "short": "Işık açısı, gün süresi",
+   "kazanim": "F.8.1.1.1",
+   "kazanimText": "Güneş ışınlarının düşme açısının ve gün uzunluğunun birim alana düşen enerjiyi nasıl etkilediğini açıklar.",
+   "requires": [
+    "F11"
+   ]
+  },
+  {
+   "id": "F13",
+   "unit": "mevsimler",
+   "title": "Önemli tarihler: 21 Haziran, 21 Aralık, 21 Mart, 23 Eylül",
+   "short": "Gündönümü ve ekinoks",
+   "kazanim": "F.8.1.1.1",
+   "kazanimText": "Gündönümü ve ekinoks tarihlerinde iki yarım kürede yaşananları karşılaştırır.",
+   "requires": [
+    "F12"
+   ]
+  },
+  {
+   "id": "F14",
+   "unit": "mevsimler",
+   "title": "İklim ve hava olayları",
+   "short": "İklim ve hava durumu",
+   "kazanim": "F.8.1.2.1",
+   "kazanimText": "İklim ve hava olayları arasındaki farkı açıklar; klimatoloji ve meteorolojiyi ayırt eder.",
+   "requires": [],
+   "whyCards": [
+    "f-iklim"
+   ]
+  },
+  {
+   "id": "F15",
+   "unit": "mevsimler",
+   "title": "Rüzgârın oluşumu",
+   "short": "Rüzgârın oluşumu",
+   "kazanim": "F.8.1.2.2",
+   "kazanimText": "Rüzgârın oluşumunu, sıcaklık ve basınç farkıyla açıklar.",
+   "requires": [
+    "F14"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "f-mevsim",
+   "rule": "Mevsimler, Dünya'nın dönme ekseninin yaklaşık 23,5° eğik olması ve Güneş etrafında dolanması sonucu oluşur — Güneş'e uzaklık değil.",
+   "title": "Mevsimleri uzaklık değil, eğiklik yapar",
+   "need": "Yılın bir döneminde neden sıcak, bir döneminde neden soğuk olduğunu açıklamak; ayrıca iki yarım kürede aynı anda zıt mevsimler yaşanmasını anlamak için.",
+   "logic": "Eksen eğik olduğu için Dünya dolanırken bir yarım küre Güneş'e doğru, diğeri ters yöne eğik kalır. Güneş'e doğru eğik olan yarım kürede ışınlar daha dik gelir ve gündüzler daha uzun sürer; birim alana düşen enerji artar → yaz. Diğer yarım kürede ışınlar eğik gelir, gündüzler kısalır → kış. Altı ay sonra durum tersine döner.",
+   "visual": "El fenerini masaya dik tut: küçük, parlak bir daire oluşur. Eğik tut: aynı ışık daha büyük, soluk bir alana yayılır. Dik gelen ışık = aynı enerji daha küçük alana = daha fazla ısınma.",
+   "check": "Kanıt: Dünya Güneş'e en yakın konumuna (günberi) Ocak başında gelir; o sırada Kuzey Yarım Küre'de kış yaşanır. Uzaklık mevsimin nedeni olsaydı iki yarım kürede aynı anda aynı mevsim olurdu, ama Türkiye'de kışken Avustralya'da yazdır.",
+   "when": "Eksen eğikliği olan ve Güneş etrafında dolanan bir gezegende; Dünya'da kutuplar ve orta kuşakta belirgin.",
+   "whenNot": "Ekvator çevresinde ışınlar yıl boyu dike yakın geldiği için dört mevsim belirgin değildir. Eksen eğik olmasaydı mevsimler oluşmazdı.",
+   "recognize": "'Eksen eğikliği', 'ışınların geliş açısı', 'gece-gündüz süresi', 'iki yarım kürede zıt mevsim', '21 Haziran' gibi ifadeler.",
+   "misconceptions": [
+    "Mevsimlerin Dünya'nın Güneş'e yaklaşıp uzaklaşmasıyla oluştuğunu sanmak.",
+    "Dünya'nın kendi etrafında dönmesinin mevsimleri oluşturduğunu düşünmek (bu gece-gündüzü oluşturur).",
+    "Yazın Güneş'in daha büyük ya da daha sıcak olduğunu sanmak."
+   ]
+  },
+  {
+   "id": "f-iklim",
+   "rule": "Hava durumu kısa sürede, dar bir alandaki atmosfer olaylarıdır; iklim ise geniş bir bölgede uzun yıllar boyunca (en az 30-35 yıl) gözlenen hava olaylarının ortalamasıdır.",
+   "title": "Hava durumu bugünü, iklim uzun yılları anlatır",
+   "need": "Bugün yağmur yağmasıyla bir bölgenin 'yağışlı iklim' olmasını karıştırmamak; tarım, giyim ve yerleşim kararlarını doğru verebilmek için.",
+   "logic": "Hava durumu kısa sürede değişebilir (sabah güneşli, öğleden sonra yağmurlu). İklim, uzun yıllara ait verilerin ortalaması olduğu için kolay değişmez. Hava durumunu meteoroloji, iklimi klimatoloji inceler; iklim bilimcilere klimatolog denir.",
+   "visual": "Hava durumu bir fotoğraf karesi, iklim ise yıllarca çekilmiş fotoğrafların albümü gibidir: tek bir fotoğraf albümün genel havasını değiştirmez.",
+   "check": "Örnek: 'Antalya'da yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır' cümlesi iklimdir. 'Yarın Ankara'da kar bekleniyor' cümlesi hava durumudur.",
+   "when": "Uzun süre ve geniş alan söz konusuysa iklim; kısa süre ve belirli bir yer/zaman söz konusuysa hava durumu.",
+   "whenNot": "Tek bir sıcak gün, iklimin değiştiği anlamına gelmez; iklim değişikliği uzun yıllık ortalamalardaki değişimle anlaşılır.",
+   "recognize": "'Uzun yıllar', 'ortalama', 'genellikle' → iklim; 'bugün', 'yarın', 'hafta sonu', 'beklenmektedir' → hava durumu.",
+   "misconceptions": [
+    "Meteoroloji ile klimatolojiyi karıştırmak.",
+    "Bir günlük ani değişimi iklim değişikliği sanmak.",
+    "İklimin yalnızca sıcaklıkla ilgili olduğunu düşünmek (yağış, nem, rüzgâr da iklimi belirler)."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LF1",
+   "skill": "F11",
+   "title": "Mevsimler neden oluşur?",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Türkiye'de yılbaşını karla kutlarken Avustralya'daki bir arkadaşın plajda olduğunu söylüyor. Aynı Güneş, aynı Dünya… Nasıl olur?",
+    "paten": "Buz pateni takımı Aralık'ta Erzurum'da açık havada antrenman yaparken Yeni Zelanda'daki bir sporcu aynı gün yazın tadını çıkarıyor. Neden?",
+    "arkadaslar": "Arkadaşınla görüntülü konuşuyorsun: sen montla, Brezilya'daki arkadaşın şortla. Aynı tarih, zıt mevsim. Neden?"
+   },
+   "recall": [
+    {
+     "id": "LF1-r1",
+     "skill": "F11",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Dünya'nın kendi ekseni etrafında dönmesinin sonucu aşağıdakilerden hangisidir?",
+     "hints": [
+      "Dönme ≠ dolanma."
+     ],
+     "solution": "Dönme (kendi ekseni etrafında, ≈24 saat) gece-gündüzü oluşturur.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Gece ile gündüzün oluşması",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Mevsimlerin oluşması",
+       "errorType": "kavramsal",
+       "feedback": "Mevsimler dolanım + eksen eğikliğiyle oluşur."
+      },
+      {
+       "id": "c",
+       "text": "Yılın 365 gün sürmesi",
+       "errorType": "kavramsal",
+       "feedback": "Bu, Güneş etrafındaki dolanım süresi."
+      },
+      {
+       "id": "d",
+       "text": "Ay'ın evreleri",
+       "errorType": "kavramsal",
+       "feedback": "Ay evreleri Ay'ın Dünya etrafındaki dolanımıyla ilgilidir."
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "f-mevsim",
+    "summary": "Mevsimlerin nedeni, eksen eğikliği ve dolanımdır. Güneş'e doğru eğik yarım kürede ışınlar daha dik gelir, gündüzler uzar, birim alana daha çok enerji düşer: yaz. Diğer yarım kürede kış yaşanır."
+   },
+   "worked": {
+    "problem": "21 Haziran'da Kuzey Yarım Küre'de neden yaz yaşanır?",
+    "steps": [
+     {
+      "do": "Kuzey Yarım Küre bu tarihte Güneş'e doğru eğiktir.",
+      "why": "Eksen eğikliği sabit kalır; dolanım sırasında bu tarihte kuzey yarım küre Güneş'e yönelir."
+     },
+     {
+      "do": "Işınlar Yengeç Dönencesi'ne (23,5° K) dik gelir; Türkiye'ye de yıl içindeki en dik açıyla gelir.",
+      "why": "Dik gelen ışın, enerjisini küçük bir alana toplar."
+     },
+     {
+      "do": "Kuzey Yarım Küre'de en uzun gündüz yaşanır.",
+      "why": "Gündüz uzayınca ısınma süresi de artar."
+     },
+     {
+      "do": "Sonuç: Kuzey'de yaz başlar, Güney'de kış.",
+      "why": "İki yarım küre zıt yönde eğik olduğu için mevsimler zıttır."
+     }
+    ],
+    "check": "Kontrol: Aynı gün Güney Yarım Küre'de en kısa gündüz yaşanır; uzaklık açıklaması bu zıtlığı açıklayamaz."
+   },
+   "firstStep": [
+    {
+     "id": "LF1-f1",
+     "skill": "F12",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "'Kışın neden gündüzler kısadır ve hava soğuktur?' sorusunu cevaplamak için <b>ilk adım</b> ne olmalı?",
+     "hints": [
+      "Nedeni zincirin başından kur."
+     ],
+     "solution": "Kuzey Yarım Küre kışın Güneş'ten ters yöne eğiktir → ışın eğik, gündüz kısa.",
+     "type": "firststep",
+     "given": [
+      "Kuzey Yarım Küre",
+      "Kış mevsimi"
+     ],
+     "asked": "Kısa gündüz ve soğuk havanın nedeni",
+     "concept": "Eksen eğikliği → yarım kürenin Güneş'e göre konumu",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kışın Kuzey Yarım Küre'nin Güneş'e göre nasıl eğik olduğunu belirlemek",
+       "correct": true,
+       "feedback": "Evet; sonuçların hepsi bu konumdan türer."
+      },
+      {
+       "id": "b",
+       "text": "Dünya'nın Güneş'e uzaklığını hesaplamak",
+       "errorType": "kavramsal",
+       "feedback": "Uzaklık mevsimlerin nedeni değil."
+      },
+      {
+       "id": "c",
+       "text": "Dünya'nın dönme hızını bulmak",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "Bulutların miktarını düşünmek",
+       "errorType": "baslangic",
+       "feedback": "Bu hava durumuyla ilgili; mevsim açıklaması değil."
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LF1-i1",
+     "skill": "F11",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Mevsimlerin oluşmasının temel nedeni aşağıdakilerden hangisidir?",
+     "hints": [
+      "Hangi hareket + hangi özellik?"
+     ],
+     "solution": "Eksen eğikliği + dolanım.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Dünya'nın eksen eğikliği ve Güneş etrafında dolanması",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Dünya'nın Güneş'e uzaklığının değişmesi",
+       "errorType": "kavramsal",
+       "feedback": "Günberi Ocak'tadır; o zaman Kuzey'de kıştır."
+      },
+      {
+       "id": "c",
+       "text": "Dünya'nın kendi ekseni etrafında dönmesi",
+       "errorType": "kavramsal",
+       "feedback": "Bu gece-gündüzü oluşturur."
+      },
+      {
+       "id": "d",
+       "text": "Güneş'in yıl içinde büyüyüp küçülmesi",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LF1-i2",
+     "skill": "F12",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Güneş ışınlarının bir yere daha <b>dik</b> açıyla gelmesinin sonucu nedir?",
+     "hints": [
+      "El feneri deneyini hatırla."
+     ],
+     "solution": "Dik ışın enerjiyi küçük alana toplar → daha fazla ısınma.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Birim alana düşen enerji miktarı artar.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Işınlar daha geniş bir alana yayılır.",
+       "errorType": "kavramsal",
+       "feedback": "Bu eğik gelişte olur."
+      },
+      {
+       "id": "c",
+       "text": "O yerde gündüz süresi kısalır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "O yer Güneş'e yaklaşır.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LF1-i3",
+     "skill": "F13",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "21 Aralık tarihi için aşağıdakilerden hangisi <b>yanlıştır</b>?",
+     "hints": [
+      "'Yanlış olanı' soruyor.",
+      "21 Aralık'ta Kuzey Yarım Küre Güneş'ten ters yöne eğik."
+     ],
+     "solution": "21 Aralık'ta Kuzey'de en kısa gündüz (en uzun gece) yaşanır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kuzey Yarım Küre'de en uzun gündüz yaşanır.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Güneş ışınları Oğlak Dönencesi'ne dik gelir.",
+       "errorType": "kavramsal",
+       "feedback": "Bu doğru bir bilgi."
+      },
+      {
+       "id": "c",
+       "text": "Güney Yarım Küre'de yaz mevsimi başlar.",
+       "errorType": "kavramsal",
+       "feedback": "Bu doğru."
+      },
+      {
+       "id": "d",
+       "text": "Kuzey Yarım Küre'de en uzun gece yaşanır.",
+       "errorType": "kavramsal",
+       "feedback": "Bu doğru."
+      }
+     ]
+    },
+    {
+     "id": "LF1-i4",
+     "skill": "F13",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "21 Mart ve 23 Eylül tarihlerinin ortak özelliği hangisidir?",
+     "hints": [
+      "Bu tarihlere ekinoks (gece-gündüz eşitliği) denir."
+     ],
+     "solution": "Işınlar Ekvator'a dik gelir; her yerde gece = gündüz ≈ 12 saat.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tüm dünyada gece ve gündüz süreleri eşittir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Kuzey Yarım Küre'de yaz başlar.",
+       "errorType": "kavramsal",
+       "feedback": "21 Mart'ta ilkbahar, 23 Eylül'de sonbahar başlar."
+      },
+      {
+       "id": "c",
+       "text": "Güneş ışınları dönencelere dik gelir.",
+       "errorType": "kavramsal",
+       "feedback": "Ekinokslarda ışınlar Ekvator'a dik gelir."
+      },
+      {
+       "id": "d",
+       "text": "Dünya Güneş'e en yakın konumdadır.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LF1-i5",
+     "skill": "F12",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir öğrenci aynı güçteki iki el fenerini masaya tutuyor: A fenerini dik, B fenerini eğik. Masaya düşen ışık alanlarına termometre koyuyor ve 10 dakika bekliyor.<br><br>Bu deney Dünya'daki hangi durumu <b>modeller</b> ve sonuç ne olur?",
+     "hints": [
+      "Deneyde değiştirilen tek şey ne?",
+      "Aynı enerji küçük mü büyük mü alana düşüyor?"
+     ],
+     "solution": "Değiştirilen değişken açı. Dik ışık (A) enerjiyi küçük alana toplar → daha çok ısınma.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Işınların geliş açısının ısınmaya etkisini; A altındaki termometre daha yüksek sıcaklık gösterir.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Dünya'nın Güneş'e uzaklığını; B daha sıcak olur.",
+       "errorType": "kavramsal",
+       "feedback": "Fenerlerin masaya uzaklığı değişmiyor; değişen açı."
+      },
+      {
+       "id": "c",
+       "text": "Gece-gündüz oluşumunu; ikisi aynı sıcaklığı gösterir.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Işınların geliş açısının ısınmaya etkisini; B daha sıcak olur çünkü daha geniş alanı ısıtır.",
+       "errorType": "kuralYanlis",
+       "feedback": "Geniş alan = enerji yayılır, birim alan daha az ısınır."
+      }
+     ]
+    },
+    {
+     "id": "LF1-i6",
+     "skill": "F11",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Dünya'nın ekseni eğik olmasaydı aşağıdakilerden hangisi gerçekleşirdi?",
+     "hints": [
+      "Eğikliğin sonuçlarını say: açı değişimi, gün süresi değişimi."
+     ],
+     "solution": "Eksen dik olsaydı ışınlar hep Ekvator'a dik gelir, gece-gündüz hep eşit olur, mevsimler oluşmazdı.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Yıl boyunca her yerde gece ve gündüz süreleri eşit olur, belirgin mevsimler oluşmazdı.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Gece ve gündüz oluşmazdı.",
+       "errorType": "kavramsal",
+       "feedback": "Gece-gündüz dönmeyle oluşur; dönme devam ederdi."
+      },
+      {
+       "id": "c",
+       "text": "Bir yıl daha kısa sürerdi.",
+       "errorType": "kavramsal",
+       "feedback": "Dolanım süresi eğiklikle ilgili değil."
+      },
+      {
+       "id": "d",
+       "text": "Her yerde sürekli yaz yaşanırdı.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LF1-d1",
+    "skill": "F11",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin 'Türkiye'de neden yazın sıcak olur?' açıklaması. Hata hangi satırda başlıyor?",
+    "hints": [
+     "Günberi hangi ayda?"
+    ],
+    "solution": "2. satır: uzaklık açıklaması yanlış.",
+    "type": "detective",
+    "steps": [
+     "Dünya'nın ekseni yaklaşık 23,5° eğiktir.",
+     "Haziran'da Dünya Güneş'e en yakın konumuna gelir.",
+     "Bu yüzden Kuzey Yarım Küre daha çok ısınır ve yaz yaşanır."
+    ],
+    "wrongStep": 1,
+    "errorType": "kavramsal",
+    "explanation": "Dünya Güneş'e en yakın konuma Ocak başında gelir. Yazın nedeni uzaklık değil; Kuzey Yarım Küre'nin Güneş'e doğru eğik olması, ışınların daha dik gelmesi ve gündüzlerin uzamasıdır.",
+    "fixed": "Haziran'da Kuzey Yarım Küre Güneş'e doğru eğiktir; ışınlar daha dik gelir, gündüzler uzar."
+   },
+   "transfer": [
+    {
+     "id": "LF1-x1",
+     "skill": "F13",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Ankara'da yaşayan Elif, bir yıl boyunca her ayın 21'inde öğle vakti bayrak direğinin gölge boyunu ölçüyor. Gölgenin en <b>kısa</b> olduğu ölçüm hangi tarihte yapılmıştır?",
+     "hints": [
+      "Işın ne kadar dik gelirse gölge o kadar kısa olur."
+     ],
+     "solution": "Kuzey Yarım Küre'de ışınlar en dik 21 Haziran'da gelir → gölge en kısa.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "21 Haziran",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "21 Aralık",
+       "errorType": "kavramsal",
+       "feedback": "Işınlar en eğik bu tarihte gelir: gölge en uzun."
+      },
+      {
+       "id": "c",
+       "text": "21 Mart",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "23 Eylül",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "El feneri deneyi",
+     "body": "Fenerin ışığını dik ve eğik tutunca ışık alanının nasıl büyüyüp soluklaştığını hayal et. Aynı ışık daha büyük alana yayılınca her noktaya daha az enerji düşer. Kışın ışık 'eğik fener' gibidir."
+    },
+    {
+     "mode": "analoji",
+     "title": "Kamp ateşine dönük yüz",
+     "body": "Kamp ateşinin yanında yüzün ateşe dönükse yüzün ısınır, sırtın üşür; bir süre sonra döndüğünde tersi olur. Dünya da yarım kürelerinden birini 6 ay Güneş'e 'dönük' tutar."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Neden → sonuç zinciri",
+     "body": "Eksen eğik → bir yarım küre Güneş'e yönelik → ışınlar daha dik + gündüz daha uzun → birim alana daha çok enerji → yaz. Diğer yarım kürede her halka tersine → kış."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Uzaklık olsaydı?",
+     "body": "Mevsimler uzaklıktan olsaydı, Dünya Güneş'e yaklaştığında iki yarım kürede birden yaz olurdu. Oysa Ocak'ta Güneş'e en yakınken Türkiye'de kış, Avustralya'da yazdır. Bu karşı örnek uzaklık fikrini çürütür."
+    }
+   ]
+  },
+  {
+   "id": "LF2",
+   "skill": "F15",
+   "title": "Rüzgâr nasıl oluşur?",
+   "minutes": "2–3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Deniz kenarında gündüz rüzgâr denizden karaya, gece karadan denize eser. Rüzgâr neden yön değiştirir?",
+    "binicilik": "Sahilde binicilik yaparken öğlen yüzüne denizden serin bir rüzgâr vuruyor; akşam ise rüzgâr arkandan, karadan esiyor. Neden?"
+   },
+   "recall": [
+    {
+     "id": "LF2-r1",
+     "skill": "F14",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdakilerden hangisi bir <b>hava durumu</b> bilgisidir?",
+     "hints": [
+      "Kısa süre mi, uzun yıllar mı?"
+     ],
+     "solution": "'Yarın' → kısa süre → hava durumu.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Yarın İzmir'de sağanak yağış bekleniyor.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Akdeniz kıyılarında yazlar sıcak ve kuraktır.",
+       "errorType": "kavramsal",
+       "feedback": "Uzun yıllar ortalaması → iklim."
+      },
+      {
+       "id": "c",
+       "text": "Karadeniz kıyıları her mevsim yağışlıdır.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "İç Anadolu'da kışlar soğuk ve kar yağışlıdır.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "f-iklim",
+    "summary": "Rüzgâr, yüksek basınç alanından alçak basınç alanına doğru yatay hava hareketidir. Basınç farkını sıcaklık farkı oluşturur: ısınan hava genleşip yükselir (alçak basınç), soğuyan hava alçalır (yüksek basınç). Fark büyüdükçe rüzgâr hızlanır."
+   },
+   "worked": {
+    "problem": "Gündüz deniz kıyısında rüzgâr neden denizden karaya eser?",
+    "steps": [
+     {
+      "do": "Gündüz kara, denizden daha çabuk ısınır.",
+      "why": "Karanın ısınması için gereken enerji daha azdır (suyun öz ısısı büyüktür)."
+     },
+     {
+      "do": "Kara üzerindeki hava ısınır, genleşir ve yükselir → karada alçak basınç oluşur.",
+      "why": "Isınan havanın yoğunluğu azalır."
+     },
+     {
+      "do": "Deniz üzerinde hava daha serindir → yüksek basınç.",
+      "why": "Soğuk hava daha yoğundur ve alçalır."
+     },
+     {
+      "do": "Hava yüksek basınçtan (deniz) alçak basınca (kara) akar: deniz meltemi.",
+      "why": "Rüzgâr her zaman yüksek basınçtan alçak basınca doğru eser."
+     }
+    ],
+    "check": "Kontrol: Gece kara daha çabuk soğur; basınçlar yer değiştirir ve rüzgâr karadan denize eser (kara meltemi)."
+   },
+   "firstStep": [
+    {
+     "id": "LF2-f1",
+     "skill": "F15",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir haritada iki şehrin basınç değerleri verilmiş ve 'rüzgâr hangi yöne eser?' soruluyor. <b>İlk adım?</b>",
+     "hints": [
+      "Verilen bilgiyi doğrudan kullan."
+     ],
+     "solution": "Yüksek basınçlı şehirden alçak basınçlıya doğru.",
+     "type": "firststep",
+     "given": [
+      "İki şehrin basınç değerleri"
+     ],
+     "asked": "Rüzgârın yönü",
+     "concept": "Rüzgâr yüksek basınçtan alçak basınca eser",
+     "options": [
+      {
+       "id": "a",
+       "text": "Hangi şehrin basıncının daha yüksek olduğunu belirlemek",
+       "correct": true,
+       "feedback": "Evet; yön buradan çıkar."
+      },
+      {
+       "id": "b",
+       "text": "Hangi şehrin daha sıcak olduğunu tahmin etmek",
+       "errorType": "baslangic",
+       "feedback": "Basınç zaten verilmiş; doğrudan onu kullan."
+      },
+      {
+       "id": "c",
+       "text": "Şehirler arasındaki mesafeyi ölçmek",
+       "errorType": "baslangic",
+       "feedback": "Mesafe hız için önemli olabilir ama yönü belirlemez."
+      },
+      {
+       "id": "d",
+       "text": "Dünya'nın dönme yönünü bulmak",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LF2-i1",
+     "skill": "F15",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Rüzgârın oluşmasının temel nedeni nedir?",
+     "hints": [
+      "Hava nereden nereye akar?"
+     ],
+     "solution": "Basınç farkı → hava yüksekten alçak basınca akar.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "İki bölge arasındaki hava basıncı farkı",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Dünya'nın Güneş'e uzaklığı",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "Ay'ın çekim etkisi",
+       "errorType": "kavramsal",
+       "feedback": "Bu gel-git ile ilgilidir."
+      },
+      {
+       "id": "d",
+       "text": "Yağmur yağması",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LF2-i2",
+     "skill": "F15",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Rüzgâr hangi yöne doğru eser?",
+     "hints": [
+      "Kalabalık bir odadan boş odaya geçiş gibi düşün."
+     ],
+     "solution": "Yüksek → alçak basınç.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Yüksek basınç alanından alçak basınç alanına",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Alçak basınç alanından yüksek basınç alanına",
+       "errorType": "kuralYanlis",
+       "feedback": "Su yokuş yukarı akmaz; hava da 'kalabalık'tan 'boşluğa' akar."
+      },
+      {
+       "id": "c",
+       "text": "Her zaman kuzeyden güneye",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Sıcak bölgeden soğuk bölgeye",
+       "errorType": "kuralYanlis",
+       "feedback": "Yüzeyde rüzgâr soğuk (yüksek basınç) bölgeden sıcak (alçak basınç) bölgeye eser."
+      }
+     ]
+    },
+    {
+     "id": "LF2-i3",
+     "skill": "F14",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdakilerden hangisi <b>klimatolojinin</b> çalışma alanına girer?",
+     "hints": [
+      "Klimatoloji = iklim bilimi."
+     ],
+     "solution": "Uzun yıllık ortalamalar iklimi, dolayısıyla klimatolojiyi ilgilendirir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bir bölgenin son 40 yıllık sıcaklık ve yağış ortalamalarını incelemek",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Yarınki hava tahminini yapmak",
+       "errorType": "kavramsal",
+       "feedback": "Bu meteorolojidir."
+      },
+      {
+       "id": "c",
+       "text": "Bir fırtınanın anlık hızını ölçüp duyurmak",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Hafta sonu için don uyarısı yapmak",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LF2-i4",
+     "skill": "F15",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir bölgede hava ısınırsa aşağıdakilerden hangisi gerçekleşir?",
+     "hints": [
+      "Isınan havanın yoğunluğu ne olur?"
+     ],
+     "solution": "Isınan hava hafifler, yükselir → alçak basınç.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Hava genleşip yükselir ve o bölgede alçak basınç oluşur.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Hava sıkışıp alçalır ve yüksek basınç oluşur.",
+       "errorType": "kuralYanlis",
+       "feedback": "Bu, soğuyan havada olur."
+      },
+      {
+       "id": "c",
+       "text": "Basınç değişmez, yalnızca nem artar.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Hava yükselir ve yüksek basınç oluşur.",
+       "errorType": "kuralYanlis",
+       "feedback": "Yükselen hava yere daha az baskı yapar → alçak basınç."
+      }
+     ]
+    },
+    {
+     "id": "LF2-i5",
+     "skill": "F15",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir öğrenci kapalı bir odada sıcak bir radyatörün yanına mum yaklaştırıyor; alevin radyatörün üstünde yukarı, odanın soğuk penceresi önünde ise aşağı doğru eğildiğini görüyor.<br><br>Bu gözlem rüzgârın oluşumuyla ilgili hangi fikri <b>destekler</b>?",
+     "hints": [
+      "Alev, havanın hareket yönünü gösteren bir 'ok' gibidir."
+     ],
+     "solution": "Sıcaklık farkı → yoğunluk farkı → yükselen ve alçalan hava → dolaşım (rüzgârın küçük modeli).",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Isınan hava yükselir, soğuyan hava alçalır; bu dolaşım hava hareketini oluşturur.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Rüzgârı yalnızca Dünya'nın dönmesi oluşturur.",
+       "errorType": "kavramsal",
+       "feedback": "Oda içinde Dünya'nın dönmesinin etkisi yok."
+      },
+      {
+       "id": "c",
+       "text": "Soğuk hava her zaman yükselir.",
+       "errorType": "kuralYanlis"
+      },
+      {
+       "id": "d",
+       "text": "Hava hareketi sıcaklıktan bağımsızdır.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LF2-i6",
+     "skill": "F15",
+     "dims": [
+      "transfer",
+      "islem"
+     ],
+     "difficulty": 3,
+     "prompt": "Tabloda aynı anda ölçülen basınç değerleri verilmiştir: K: 1020 hPa, L: 1005 hPa, M: 1012 hPa, N: 1018 hPa.<br><br>Bölgeler arasındaki uzaklıklar eşit kabul edilirse, en şiddetli rüzgâr hangi iki bölge arasında beklenir ve rüzgâr hangi yöne eser?",
+     "hints": [
+      "Rüzgârın hızını basınç farkının büyüklüğü belirler.",
+      "En büyük fark: 1020 − 1005"
+     ],
+     "solution": "En büyük basınç farkı K (1020) ile L (1005) arasında: 15 hPa. Rüzgâr yüksekten alçağa → K'dan L'ye.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "K ile L arasında; K'dan L'ye doğru",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "K ile L arasında; L'den K'ya doğru",
+       "errorType": "kuralYanlis",
+       "feedback": "Rüzgâr yüksek basınçtan alçağa eser."
+      },
+      {
+       "id": "c",
+       "text": "M ile N arasında; N'den M'ye doğru",
+       "errorType": "kavramsal",
+       "feedback": "Fark yalnızca 6 hPa; en büyük fark değil."
+      },
+      {
+       "id": "d",
+       "text": "L ile M arasında; L'den M'ye doğru",
+       "errorType": "kuralYanlis"
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LF2-d1",
+    "skill": "F15",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 2,
+    "prompt": "Kara meltemiyle ilgili açıklama. Hata hangi satırda?",
+    "hints": [
+     "Yüksek basınç nerede?"
+    ],
+    "solution": "3. satır: yön ters.",
+    "type": "detective",
+    "steps": [
+     "Gece kara, denizden daha çabuk soğur.",
+     "Kara üzerinde soğuyan hava alçalır; karada yüksek basınç oluşur.",
+     "Bu yüzden rüzgâr denizden karaya doğru eser."
+    ],
+    "wrongStep": 2,
+    "errorType": "kuralYanlis",
+    "explanation": "Karada yüksek, denizde alçak basınç varsa rüzgâr karadan denize eser. Yön, basınca göre belirlenir.",
+    "fixed": "Rüzgâr karadan (yüksek basınç) denize (alçak basınç) eser."
+   },
+   "transfer": [
+    {
+     "id": "LF2-x1",
+     "skill": "F14",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdaki bilgilerden hangisi iklim için söylenebilir?",
+     "hints": [
+      "İklim = uzun yıllar, geniş alan."
+     ],
+     "solution": "İklim uzun yıllık ortalamadır; kolay değişmez.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Uzun yılların ortalamasına dayandığı için kısa sürede değişmez.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Gün içinde birkaç kez değişebilir.",
+       "errorType": "kavramsal",
+       "feedback": "Bu hava durumunun özelliği."
+      },
+      {
+       "id": "c",
+       "text": "Dar bir alanda ve kısa sürede etkilidir.",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Meteoroloji uzmanlarınca tahmin edilip duyurulur.",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Sıcak hava balonu",
+     "body": "Sıcak hava balonu, ısınan hava hafiflediği için yükselir. Isınan bir kara parçasının üstündeki hava da balonun içindeki gibi yükselir; yerinde 'boşluk' (alçak basınç) kalır ve çevreden hava oraya akar."
+    },
+    {
+     "mode": "analoji",
+     "title": "Kalabalık koridor",
+     "body": "Teneffüste kalabalık bir koridordan boş bir sınıfa doğru herkes akar. Kalabalık = yüksek basınç, boş sınıf = alçak basınç. Fark ne kadar büyükse akış o kadar hızlıdır."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Dört halkalı zincir",
+     "body": "Sıcaklık farkı → yoğunluk farkı → basınç farkı → hava akışı (rüzgâr). Bir halkayı atlarsan açıklama eksik kalır."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Sıcaktan soğuğa mı?",
+     "body": "'Rüzgâr sıcak yerden soğuğa eser' dersen deniz meltemini açıklayamazsın: gündüz serin denizden sıcak karaya eser. Doğru ölçüt sıcaklık değil, basınçtır."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "F1-1",
+   "skill": "F13",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki tarihlerden hangisinde Güney Yarım Küre'de en uzun gündüz yaşanır?",
+   "hints": [
+    "Güney Yarım Küre hangi tarihte Güneş'e doğru eğik?"
+   ],
+   "solution": "21 Aralık'ta ışınlar Oğlak Dönencesi'ne dik gelir; Güney'de yaz başlar, en uzun gündüz yaşanır.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "21 Aralık",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "21 Haziran",
+     "errorType": "kavramsal",
+     "feedback": "Bu tarihte Güney'de en kısa gündüz yaşanır."
+    },
+    {
+     "id": "c",
+     "text": "21 Mart",
+     "errorType": "kavramsal",
+     "feedback": "Ekinoks: her yerde eşit."
+    },
+    {
+     "id": "d",
+     "text": "23 Eylül",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F1-2",
+   "skill": "F12",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aynı enlemde bulunan iki şehirden birinde gölgeler öğle vakti daha kısaysa bunun nedeni hangisi olabilir?",
+   "hints": [
+    "Gölge boyu neye bağlı?"
+   ],
+   "solution": "Gölge, ışın açısıyla ilgilidir: dik ışın → kısa gölge. (Aynı enlemde farklı tarihlerde ölçüm yapılırsa açı değişir.)",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "O tarihte ışınların daha dik açıyla gelmesi",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Şehrin Güneş'e daha yakın olması",
+     "errorType": "kavramsal",
+     "feedback": "Aynı enlemdeki şehirlerin Güneş'e uzaklık farkı ihmal edilebilir."
+    },
+    {
+     "id": "c",
+     "text": "Şehrin daha kalabalık olması",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Şehirde rüzgârın daha hızlı esmesi",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F1-3",
+   "skill": "F13",
+   "dims": [
+    "kavram",
+    "gerekce"
+   ],
+   "difficulty": 2,
+   "prompt": "Kuzey Yarım Küre için mevsimlerin <b>başlangıç tarihlerini</b> yılın başından sonuna doğru sırala.",
+   "hints": [
+    "Takvim sırasını izle."
+   ],
+   "solution": "21 Mart → 21 Haziran → 23 Eylül → 21 Aralık.",
+   "type": "order",
+   "values": [
+    "21 Mart: ilkbahar",
+    "21 Haziran: yaz",
+    "23 Eylül: sonbahar",
+    "21 Aralık: kış"
+   ],
+   "textual": true,
+   "orderLabel": "Yukarıdan aşağıya: yılın başından sonuna"
+  },
+  {
+   "id": "F1-4",
+   "skill": "F14",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Hava olaylarını inceleyen ve hava tahmini yapan bilim dalı hangisidir?",
+   "hints": [
+    "Hava durumu kısa süreli olayları anlatır."
+   ],
+   "solution": "Meteoroloji hava olaylarını inceler.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Meteoroloji",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Klimatoloji",
+     "errorType": "kavramsal",
+     "feedback": "Klimatoloji iklimi inceler."
+    },
+    {
+     "id": "c",
+     "text": "Jeoloji",
+     "errorType": "kavramsal",
+     "feedback": "Jeoloji yer kabuğunu inceler."
+    },
+    {
+     "id": "d",
+     "text": "Astronomi",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "F1-5",
+   "skill": "F15",
+   "dims": [
+    "transfer",
+    "gerekce"
+   ],
+   "difficulty": 3,
+   "prompt": "Bir dağ yamacında gündüz rüzgâr vadiden dağa doğru (yukarı), gece ise dağdan vadiye doğru (aşağı) eser. Bu durumun nedeni aşağıdakilerden hangisidir?",
+   "hints": [
+    "Deniz-kara meltemine benzer bir durum.",
+    "Isınan yerde alçak basınç oluşur."
+   ],
+   "solution": "Gündüz ısınan yamaçta alçak basınç → hava vadiden yukarı akar. Gece yamaç çabuk soğur → yüksek basınç → hava aşağı akar.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gündüz yamaçlar daha çok ısınıp alçak basınç oluşur; gece yamaçlar daha çabuk soğuyup yüksek basınç oluşur.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Gece Dünya'nın dönme yönü değiştiği için",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Gündüz bulut oluştuğu için hava aşağı iner",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Rüzgâr her zaman soğuk bölgeye doğru eser",
+     "errorType": "kuralYanlis"
+    }
+   ]
+  },
+  {
+   "id": "F1-6",
+   "skill": "F11",
+   "dims": [
+    "gerekce",
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Bir öğrenci 'Mevsimleri Dünya'nın Güneş'e olan uzaklığı belirler' iddiasını çürütmek istiyor. Aşağıdaki bilgilerden hangisi bu iddiaya karşı <b>en güçlü kanıttır</b>?",
+   "hints": [
+    "Uzaklık her iki yarım küre için aynıdır.",
+    "Aynı uzaklıkta zıt mevsim nasıl olur?"
+   ],
+   "solution": "Uzaklık iki yarım küre için aynıyken zıt mevsimlerin yaşanması, nedenin uzaklık olamayacağını gösterir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aynı tarihte Kuzey ve Güney yarım kürelerde zıt mevsimler yaşanır.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Dünya Güneş etrafında yaklaşık 365 günde dolanır.",
+     "errorType": "kavramsal",
+     "feedback": "Bu bilgi iddiayla ilgili değil."
+    },
+    {
+     "id": "c",
+     "text": "Dünya'nın yörüngesi tam bir çember değildir.",
+     "errorType": "kavramsal",
+     "feedback": "Bu, iddiayı destekler gibi görünür."
+    },
+    {
+     "id": "d",
+     "text": "Kışın gündüzler kısalır.",
+     "errorType": "kavramsal",
+     "feedback": "Bu doğru ama uzaklık fikrini doğrudan çürütmez."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Eksen eğikliği",
+   "b": "Yaklaşık 23,5°"
+  },
+  {
+   "a": "21 Haziran",
+   "b": "Kuzey'de en uzun gündüz"
+  },
+  {
+   "a": "21 Aralık",
+   "b": "Kuzey'de en uzun gece"
+  },
+  {
+   "a": "21 Mart / 23 Eylül",
+   "b": "Gece-gündüz eşitliği (ekinoks)"
+  },
+  {
+   "a": "Meteoroloji",
+   "b": "Hava olaylarını inceler"
+  },
+  {
+   "a": "Klimatoloji",
+   "b": "İklimi inceler"
+  },
+  {
+   "a": "Rüzgâr",
+   "b": "Yüksek basınçtan alçak basınca hava akışı"
+  },
+  {
+   "a": "Deniz meltemi",
+   "b": "Gündüz denizden karaya esen rüzgâr"
+  },
+  {
+   "a": "Kara meltemi",
+   "b": "Gece karadan denize esen rüzgâr"
+  },
+  {
+   "a": "Dik gelen ışın",
+   "b": "Birim alana daha çok enerji"
+  }
+ ]
+}
