@@ -30,6 +30,13 @@ export function Home() {
   const resume = last && lastProg && !lastProg.done ? last : undefined;
   return (
     <Page title={state.settings.appName} sub="8. sınıf LGS matematiği · 12 konu">
+      {!cloud.enabled && /claude/.test(location.hostname) && (
+        <div className="card highlight">
+          <h3>Atölye taşındı: matematik.korhanturgut.com</h3>
+          <p className="small">Yeni adreste soruların fotoğrafını gönderebilir, yapay zekâ öğretmene sorabilirsin; ilerlemen de her cihazda kalır. Safari'de <b>matematik.korhanturgut.com</b> adresini aç, Paylaş → <b>Ana Ekrana Ekle</b> de. Kullanıcı adın: <b>ela</b>.</p>
+          <p className="small muted">Buradaki ilerlemeni taşımak için: Ayarlar → Dışa aktar → Kopyala; yeni adreste Ayarlar → yedek metnini yapıştır.</p>
+        </div>
+      )}
       {resume && (
         <button className="card highlight clickable resume" onClick={() => go({ name: 'lesson', id: resume.id })}>
           <span className="small muted">Kaldığın yerden devam · {unitOf(resume.skill).short}</span>
