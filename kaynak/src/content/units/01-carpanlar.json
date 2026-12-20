@@ -1,0 +1,777 @@
+{
+ "unit": {
+  "id": "carpanlar",
+  "title": "Çarpanlar ve Katlar",
+  "short": "Çarpanlar ve katlar",
+  "code": "M.8.1.1",
+  "order": 1
+ },
+ "skills": [
+  {
+   "id": "C2",
+   "unit": "carpanlar",
+   "title": "EBOB ve EKOK",
+   "short": "EBOB ve EKOK",
+   "kazanim": "M.8.1.1.2",
+   "kazanimText": "İki doğal sayının EBOB ve EKOK'unu hesaplar, ilgili problemleri çözer.",
+   "requires": [
+    "S0"
+   ],
+   "whyCards": [
+    "ebob-ekok"
+   ]
+  },
+  {
+   "id": "C3",
+   "unit": "carpanlar",
+   "title": "Aralarında asal sayılar",
+   "short": "Aralarında asal",
+   "kazanim": "M.8.1.1.3",
+   "kazanimText": "Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
+   "requires": [
+    "S0"
+   ]
+  },
+  {
+   "id": "C4",
+   "unit": "carpanlar",
+   "title": "EBOB–EKOK problemleri",
+   "short": "EBOB-EKOK problemleri",
+   "kazanim": "M.8.1.1.2 (uygulama)",
+   "kazanimText": "Günlük yaşam durumlarında EBOB veya EKOK gerektiğini fark eder ve problemi çözer.",
+   "requires": [
+    "C2"
+   ],
+   "note": "Programa göre bu kazanımda alan ve hacim içeren problemlere girilmez."
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "ebob-ekok",
+   "rule": "$\\text{EBOB}(a,b)\\cdot\\text{EKOK}(a,b) = a\\cdot b$",
+   "title": "EBOB ortak olanı, EKOK hepsini kapsar",
+   "need": "Bir şeyi hiç artmadan eşit parçalara bölmek (EBOB) ya da iki tekrarın ilk kez çakıştığı anı bulmak (EKOK) günlük hayatta sık karşımıza çıkar.",
+   "logic": "EBOB iki sayıyı da tam bölmeli; bu yüzden yalnızca <b>ortak</b> asal çarpanları, ikisinde de bulunan kadar (küçük üsle) alır. EKOK ikisinin de katı olmalı; bu yüzden her asal çarpanı, hangisinde daha çoksa o kadar (büyük üsle) alır. İkisi birlikte her asal çarpanı tam bir kez 'küçük + büyük' kadar kullanır; bu da $a\\cdot b$'deki toplam üsse eşittir.",
+   "visual": "24 = $2^3\\cdot3$ ve 36 = $2^2\\cdot3^2$. Bir tabloya yaz: 2'den 3 ve 2 tane, 3'ten 1 ve 2 tane var. Her sütunda küçük olan EBOB'a, büyük olan EKOK'a gider: EBOB = $2^2\\cdot3 = 12$, EKOK = $2^3\\cdot3^2 = 72$.",
+   "check": "$12 \\cdot 72 = 864 = 24 \\cdot 36$ ✓. Küçük örnek: EBOB(4, 6) = 2, EKOK(4, 6) = 12 ve $2 \\cdot 12 = 24 = 4 \\cdot 6$ ✓.",
+   "when": "İki pozitif doğal sayı için.",
+   "whenNot": "Üç sayıda bu eşitlik genellikle bozulur. Ayrıca 'EKOK = iki sayının çarpımı' her zaman doğru değildir: yalnızca sayılar aralarında asalsa (EBOB = 1) öyledir. 4 ve 6'nın çarpımı 24, ama EKOK 12.",
+   "recognize": "'Hiç artmayacak şekilde en büyük/en fazla eşit parça' → EBOB. 'İlk kez birlikte/aynı anda tekrar', 'en az kaç' → EKOK.",
+   "misconceptions": [
+    "EKOK'u iki sayının çarpımı sanmak.",
+    "EBOB'u bulurken ortak olmayan çarpanları da almak.",
+    "Problemde parça uzunluğu (EBOB) ile parça sayısını karıştırmak."
+   ],
+   "tool": "ebobEkok"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LC",
+   "skill": "C2",
+   "title": "EBOB ve EKOK: ortak olan ve hepsini kapsayan",
+   "minutes": "3 parça × 5–10 dk",
+   "hook": {
+    "notr": "24 kırmızı ve 36 mavi boncuğu, her pakette aynı sayıda kırmızı ve aynı sayıda mavi olacak, hiç boncuk artmayacak şekilde paketlemek istiyorsun. En çok kaç paket yapabilirsin?",
+    "paten": "İki patenci aynı anda başlangıç çizgisinden çıkıyor: biri bir turu 24 saniyede, diğeri 36 saniyede tamamlıyor. Başlangıç çizgisinde ilk kez ne zaman yine birlikte olurlar?",
+    "binicilik": "Ahırdaki iki atın biri 6 günde bir, diğeri 8 günde bir nalbanta götürülüyor. Bugün ikisi birlikte gitti. Bir sonraki ortak gün kaç gün sonra?",
+    "manga": "Takip ettiğin iki manga serisinden biri 12 günde bir, diğeri 18 günde bir yeni bölüm yayınlıyor. Bugün ikisi aynı gün çıktı. Bir sonraki ortak gün ne zaman?",
+    "arkadaslar": "Bir doğum günü için 48 kurabiye ve 60 kek, her tabakta aynı sayıda kurabiye ve aynı sayıda kek olacak şekilde, hiç artmadan dağıtılacak. En çok kaç tabak hazırlanır?"
+   },
+   "recall": [
+    {
+     "id": "LC-r1",
+     "skill": "S0",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "60 sayısının asal çarpanlarına ayrılmış hâli hangisidir?",
+     "hints": [
+      "Asal sayılarla bölmeye başla.",
+      "60 → 30 → 15 → 5 → 1",
+      "2'ye kaç kez böldün?",
+      "$60 = 2\\cdot2\\cdot3\\cdot5$"
+     ],
+     "solution": "$60 = 2^2\\cdot3\\cdot5$",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$2^2\\cdot3\\cdot5$",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "$4\\cdot15$",
+       "errorType": "eksik",
+       "feedback": "4 ve 15 asal değil."
+      },
+      {
+       "id": "c",
+       "text": "$2\\cdot3\\cdot10$",
+       "errorType": "eksik",
+       "feedback": "10 asal değil."
+      },
+      {
+       "id": "d",
+       "text": "$2\\cdot3^2\\cdot5$",
+       "errorType": "islem",
+       "feedback": "$2\\cdot9\\cdot5 = 90$; kontrol et."
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "ebob-ekok",
+    "summary": "EBOB: ortak asal çarpanların küçük üslüleri; iki sayıyı da tam böler. EKOK: tüm asal çarpanların büyük üslüleri; ikisinin de katıdır. EBOB · EKOK = iki sayının çarpımı."
+   },
+   "worked": {
+    "problem": "24 ve 36'nın EBOB ve EKOK'unu bulalım.",
+    "steps": [
+     {
+      "do": "$24 = 2^3\\cdot3$ ve $36 = 2^2\\cdot3^2$",
+      "why": "Asal çarpanlar, sayıların 'yapı taşları'dır; ortak olanı görmek için önce onları açarız."
+     },
+     {
+      "do": "EBOB: ortak çarpanlar 2 ve 3; küçük üsler $2^2$ ve $3^1$ → $2^2\\cdot3 = 12$",
+      "why": "12, ikisini de tam böler ve bunu yapan en büyük sayıdır; daha büyük bir 2 ya da 3 kuvveti alsaydık 24'ü ya da 36'yı bölemezdi."
+     },
+     {
+      "do": "EKOK: tüm çarpanlar; büyük üsler $2^3$ ve $3^2$ → $8\\cdot9 = 72$",
+      "why": "72 ikisinin de katıdır: $72 = 24\\cdot3 = 36\\cdot2$. Daha küçük bir üs alsaydık birinin katı olmazdı."
+     }
+    ],
+    "check": "Kontrol: $12 \\cdot 72 = 864$ ve $24 \\cdot 36 = 864$ ✓"
+   },
+   "firstStep": [
+    {
+     "id": "LC-f1",
+     "skill": "C4",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "Bir bahçıvan 84 lale ve 60 gülü, her sırada tek tür çiçek ve tüm sıralarda eşit sayıda çiçek olacak şekilde dikecek. Her sırada en çok kaç çiçek olabilir? <b>İlk adım?</b>",
+     "hints": [
+      "'Eşit ve en çok' kelimeleri neyi işaret ediyor?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "EBOB(84, 60) = 12 çiçek.",
+     "type": "firststep",
+     "given": [
+      "84 lale",
+      "60 gül"
+     ],
+     "asked": "Bir sıradaki en çok çiçek",
+     "concept": "İkisini de tam bölen en büyük sayı",
+     "options": [
+      {
+       "id": "a",
+       "text": "EBOB(84, 60)'ı bul",
+       "correct": true,
+       "feedback": "Evet; sıra uzunluğu iki sayıyı da tam bölmeli ve en büyük olmalı."
+      },
+      {
+       "id": "b",
+       "text": "EKOK(84, 60)'ı bul",
+       "errorType": "kavramsal",
+       "feedback": "EKOK, iki sayının katı; sıradaki çiçek sayısı 84'ten büyük olamaz."
+      },
+      {
+       "id": "c",
+       "text": "84 + 60'ı topla",
+       "errorType": "baslangic",
+       "feedback": "Toplam, sıra uzunluğunu söylemez."
+      },
+      {
+       "id": "d",
+       "text": "84 − 60'ı hesapla",
+       "errorType": "baslangic",
+       "feedback": "Fark burada bir anlam taşımaz."
+      }
+     ]
+    },
+    {
+     "id": "LC-f2",
+     "skill": "C4",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "Ela ve arkadaşı bir parkurda aynı anda aynı noktadan koşuya başlıyor. Ela bir turu 6 dakikada, arkadaşı 8 dakikada koşuyor. Başlangıç noktasında ilk kez ne zaman birlikte olurlar? <b>İlk adım?</b>",
+     "hints": [
+      "'İlk kez birlikte' neyi işaret ediyor?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "EKOK(6, 8) = 24 dakika.",
+     "type": "firststep",
+     "given": [
+      "6 dk",
+      "8 dk"
+     ],
+     "asked": "İlk ortak an",
+     "concept": "İkisinin de katı olan en küçük sayı",
+     "options": [
+      {
+       "id": "a",
+       "text": "EKOK(6, 8)'i bul",
+       "correct": true,
+       "feedback": "Evet; ikisinin de tam tur attığı ilk an = EKOK = 24 dk."
+      },
+      {
+       "id": "b",
+       "text": "EBOB(6, 8)'i bul",
+       "errorType": "kavramsal",
+       "feedback": "EBOB 2 dakika; 2. dakikada ikisi de turu bitirmemiş olur."
+      },
+      {
+       "id": "c",
+       "text": "6 · 8 = 48 hesapla",
+       "errorType": "kontrolYok",
+       "feedback": "48'de de buluşurlar ama ilk buluşma daha önce."
+      },
+      {
+       "id": "d",
+       "text": "8 − 6 = 2 hesapla",
+       "errorType": "baslangic",
+       "feedback": "Fark buluşma anını vermez."
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LC-i1",
+     "skill": "C2",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "EBOB(12, 30) = ?",
+     "hints": [
+      "İkisini de tam bölen en büyük sayı.",
+      "$12 = 2^2\\cdot3$, $30 = 2\\cdot3\\cdot5$",
+      "Ortak: 2 ve 3",
+      ""
+     ],
+     "solution": "EBOB = $2\\cdot3 = 6$",
+     "qc": [
+      {
+       "expr": "6",
+       "equals": "6"
+      }
+     ],
+     "type": "input",
+     "answer": "6"
+    },
+    {
+     "id": "LC-i2",
+     "skill": "C2",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "EKOK(4, 6) = ?",
+     "hints": [
+      "İkisinin de katı olan en küçük sayı.",
+      "4'ün katları: 4, 8, 12, …",
+      "6'nın katları: 6, 12, …",
+      ""
+     ],
+     "solution": "EKOK = 12",
+     "type": "input",
+     "answer": "12",
+     "traps": [
+      {
+       "answer": "24",
+       "errorType": "kavramsal",
+       "feedback": "24 de ortak bir kat, ama en küçüğü mü? 4 ile 6'nın ortak çarpanı 2 olduğu için daha küçük bir ortak kat var."
+      }
+     ]
+    },
+    {
+     "id": "LC-i3",
+     "skill": "C2",
+     "dims": [
+      "kavram",
+      "gerekce"
+     ],
+     "difficulty": 2,
+     "prompt": "İki sayının EBOB'u 6, EKOK'u 72'dir. Sayılardan biri 18 ise diğeri kaçtır?",
+     "hints": [
+      "EBOB · EKOK = sayıların çarpımı",
+      "$6 \\cdot 72 = 18 \\cdot b$",
+      "$432 = 18b$",
+      ""
+     ],
+     "solution": "$b = 432 \\div 18 = 24$. Kontrol: EBOB(18, 24) = 6, EKOK = 72 ✓",
+     "qc": [
+      {
+       "expr": "6*72/18",
+       "equals": "24"
+      }
+     ],
+     "type": "input",
+     "answer": "24",
+     "traps": [
+      {
+       "answer": "4",
+       "errorType": "kavramsal",
+       "feedback": "72'yi 18'e böldün; EBOB'u da hesaba kat: EBOB · EKOK = a · b."
+      }
+     ]
+    },
+    {
+     "id": "LC-i4",
+     "skill": "S0",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdakilerden hangisi $2^3\\cdot3^2\\cdot5$ sayısının bir çarpanı <b>değildir</b>?",
+     "hints": [
+      "Her seçeneği asal çarpanlarına ayır.",
+      "Bir sayının çarpanı, onun asal çarpanlarından daha fazlasını kullanamaz.",
+      "$54 = 2\\cdot3^3$",
+      ""
+     ],
+     "solution": "$54 = 2\\cdot3^3$; ama sayıda yalnızca $3^2$ var. 54 çarpan değildir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$24$",
+       "errorType": "kontrolYok",
+       "feedback": "$24 = 2^3\\cdot3$; üsler yetiyor."
+      },
+      {
+       "id": "b",
+       "text": "$45$",
+       "errorType": "kontrolYok",
+       "feedback": "$45 = 3^2\\cdot5$; çarpan."
+      },
+      {
+       "id": "c",
+       "text": "$36$",
+       "errorType": "kontrolYok",
+       "feedback": "$36 = 2^2\\cdot3^2$; çarpan."
+      },
+      {
+       "id": "d",
+       "text": "$54$",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "LC-i5",
+     "skill": "C4",
+     "dims": [
+      "transfer",
+      "kontrol"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir duraktan A hattı otobüsleri 15 dakikada bir, B hattı otobüsleri 20 dakikada bir kalkıyor. İki otobüs 08.00'de birlikte kalktı.<br><br>Saat 12.00'ye kadar (12.00 dahil) <b>kaç kez daha</b> birlikte kalkarlar?",
+     "hints": [
+      "İlk kez ne zaman birlikte kalkarlar?",
+      "EKOK(15, 20) = 60 dakika",
+      "09.00, 10.00, 11.00, 12.00",
+      ""
+     ],
+     "solution": "EKOK = 60 dk → 09.00, 10.00, 11.00 ve 12.00: 4 kez daha.",
+     "type": "input",
+     "answer": "4",
+     "traps": [
+      {
+       "answer": "5",
+       "errorType": "okuma",
+       "feedback": "08.00'i de saydın; soru 'kaç kez daha' diyor."
+      },
+      {
+       "answer": "3",
+       "errorType": "okuma",
+       "feedback": "12.00 dahil."
+      }
+     ]
+    },
+    {
+     "id": "LC-i6",
+     "skill": "C4",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "120 cm ve 168 cm uzunluğundaki iki kurdele, hiç artmayacak şekilde, eşit uzunlukta ve mümkün olan en uzun parçalara kesilecektir.<br><br>Toplam kaç parça elde edilir?",
+     "hints": [
+      "'Hiç artmadan eşit ve en uzun parça' → hangisi?",
+      "EBOB(120, 168)",
+      "$120 = 2^3\\cdot3\\cdot5$, $168 = 2^3\\cdot3\\cdot7$ → EBOB = 24",
+      "$120 \\div 24 + 168 \\div 24$"
+     ],
+     "solution": "Parça uzunluğu EBOB = 24 cm; parça sayısı $5 + 7 = 12$.",
+     "qc": [
+      {
+       "expr": "120/24+168/24",
+       "equals": "12"
+      }
+     ],
+     "type": "input",
+     "answer": "12",
+     "traps": [
+      {
+       "answer": "24",
+       "errorType": "okuma",
+       "feedback": "Bu parça uzunluğu; soru parça sayısını soruyor."
+      },
+      {
+       "answer": "2",
+       "errorType": "kavramsal",
+       "feedback": "Kurdeleleri hiç kesmedin."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LC-d1",
+    "skill": "C2",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 1,
+    "prompt": "Bir öğrenci EKOK(8, 12)'yi şöyle bulmuş. Hata nerede?",
+    "hints": [
+     "Sonuç 8'in katı mı?",
+     "EBOB ile EKOK'un kuralını karşılaştır.",
+     "2. satır",
+     ""
+    ],
+    "solution": "2. satır: EKOK = 24.",
+    "type": "detective",
+    "steps": [
+     "$8 = 2^3$, $12 = 2^2\\cdot3$",
+     "EKOK için ortak çarpanların küçük üslüsünü al: $2^2$",
+     "EKOK = 4"
+    ],
+    "wrongStep": 1,
+    "errorType": "kuralYanlis",
+    "explanation": "Bu, EBOB'un yöntemi. EKOK'ta tüm çarpanlar büyük üsleriyle alınır. Ayrıca 4, 8'in katı bile değil: akıl kontrolü bunu hemen gösterir.",
+    "fixed": "EKOK = $2^3\\cdot3 = 24$"
+   },
+   "transfer": [
+    {
+     "id": "LC-x1",
+     "skill": "C3",
+     "dims": [
+      "transfer",
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdaki sayı ikililerinden hangisi aralarında asaldır?",
+     "hints": [
+      "Aralarında asal: 1'den başka ortak böleni yok.",
+      "Sayıların kendisinin asal olması gerekmez.",
+      "$9 = 3^2$, $16 = 2^4$",
+      ""
+     ],
+     "solution": "9 ve 16'nın ortak asal çarpanı yok; EBOB = 1. İkisi de asal değil ama aralarında asal.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "12 ve 18",
+       "errorType": "kavramsal",
+       "feedback": "İkisi de 6'ya bölünür."
+      },
+      {
+       "id": "b",
+       "text": "9 ve 16",
+       "correct": true
+      },
+      {
+       "id": "c",
+       "text": "14 ve 21",
+       "errorType": "kavramsal",
+       "feedback": "İkisi de 7'ye bölünür."
+      },
+      {
+       "id": "d",
+       "text": "15 ve 25",
+       "errorType": "kavramsal",
+       "feedback": "İkisi de 5'e bölünür."
+      }
+     ]
+    },
+    {
+     "id": "LC-x2",
+     "skill": "C4",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir sınıftaki öğrenciler 6'şarlı ve 8'erli gruplara ayrıldığında her seferinde 1 öğrenci açıkta kalıyor. Sınıf mevcudu 40 ile 60 arasında olduğuna göre sınıfta kaç öğrenci vardır?",
+     "hints": [
+      "Açıkta kalan 1 kişiyi çıkarınca kalan sayı hangilerine tam bölünür?",
+      "Hem 6'nın hem 8'in katı → EKOK(6, 8) = 24'ün katı",
+      "24k + 1: 25, 49, 73…",
+      ""
+     ],
+     "solution": "Mevcut − 1, 24'ün katı: 24k + 1 → 40 ile 60 arasında yalnızca 49.",
+     "type": "input",
+     "answer": "49",
+     "traps": [
+      {
+       "answer": "48",
+       "errorType": "eksik",
+       "feedback": "48 hem 6'ya hem 8'e tam bölünür; açıkta kalan 1 öğrenciyi ekle."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Tabloyla gör",
+     "body": "Asal çarpanları iki satırlık bir tabloya yaz. Her sütunda küçük olan EBOB'a, büyük olan EKOK'a gider. Aracı kullanarak farklı sayı ikilileri dene.",
+     "tool": "ebobEkok"
+    },
+    {
+     "mode": "analoji",
+     "title": "Cetvel ve merdiven",
+     "body": "EBOB, iki kurdeleyi de hiç artık bırakmadan ölçebilen en uzun cetveldir. EKOK ise biri 4'er, biri 6'şar basamak çıkan iki kişinin ilk kez aynı basamakta buluştuğu yükseklik: 12. basamak."
+    },
+    {
+     "mode": "basitSayi",
+     "title": "Katları listele",
+     "body": "4'ün katları: 4, 8, <b>12</b>, 16, 20, <b>24</b>… 6'nın katları: 6, <b>12</b>, 18, <b>24</b>… Ortak katlar 12, 24, 36…; en küçüğü 12 = EKOK. Bölenler için de aynı: 12'nin bölenleri ile 18'in bölenlerinin ortak en büyüğü 6 = EBOB."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "'EKOK = çarpım' tuzağı",
+     "body": "4 · 6 = 24 ortak bir kattır ama en küçüğü değildir; çünkü 4 ile 6'nın içinde ortak bir 2 var ve çarpımda iki kez sayılıyor. Çarpım ancak sayılar aralarında asalsa EKOK'a eşittir: EKOK(4, 9) = 36."
+    }
+   ],
+   "explore": {
+    "intro": "İki sayı seç; asal çarpanlarının tablosunda EBOB ve EKOK'un nasıl oluştuğunu izle.",
+    "tool": "ebobEkok",
+    "tasks": [
+     "24 ve 36'yı dene. EBOB'a hangi üsler gitti?",
+     "8 ve 15'i dene. EBOB kaç çıktı? Bu ikiliye ne denir?",
+     "EBOB × EKOK ile iki sayının çarpımını karşılaştır."
+    ],
+    "check": {
+     "id": "LC-e1",
+     "skill": "C2",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "EBOB(18, 24) = ?",
+     "hints": [
+      "$18 = 2\\cdot3^2$, $24 = 2^3\\cdot3$",
+      "Ortak çarpanların küçük üsleri",
+      "$2\\cdot3$",
+      ""
+     ],
+     "solution": "EBOB = 6",
+     "type": "input",
+     "answer": "6"
+    }
+   },
+   "together": {
+    "problem": "12 ve 18'in EKOK'unu ve EBOB'unu birlikte bulalım.",
+    "steps": [
+     {
+      "do": "$12 = 2^2\\cdot3$, $18 = 2\\cdot3^2$",
+      "why": "Önce yapı taşları."
+     },
+     {
+      "blank": {
+       "id": "LC-t1",
+       "skill": "C2",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 1,
+       "prompt": "EKOK = $2^2\\cdot3^2$ = ?",
+       "hints": [
+        "$4\\cdot9$",
+        "",
+        "",
+        ""
+       ],
+       "solution": "36",
+       "type": "input",
+       "answer": "36"
+      }
+     },
+     {
+      "blank": {
+       "id": "LC-t2",
+       "skill": "C2",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 1,
+       "prompt": "EBOB = $2\\cdot3$ = ? ",
+       "hints": [
+        "Ortak çarpanların küçük üsleri",
+        "",
+        "",
+        ""
+       ],
+       "solution": "6",
+       "qc": [
+        {
+         "expr": "12*18/36",
+         "equals": "6"
+        }
+       ],
+       "type": "input",
+       "answer": "6"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "C-x1",
+   "skill": "S0",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "72 sayısının kaç tane pozitif tam sayı çarpanı (böleni) vardır?",
+   "hints": [
+    "Çarpanları ikili olarak yaz: 1·72, 2·36, …",
+    "1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72",
+    "Ya da $72 = 2^3\\cdot3^2$: üslere 1 ekleyip çarp.",
+    ""
+   ],
+   "solution": "$72 = 2^3\\cdot3^2$ → $(3+1)(2+1) = 12$ çarpan: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72.",
+   "type": "input",
+   "answer": "12",
+   "traps": [
+    {
+     "answer": "6",
+     "errorType": "eksik",
+     "feedback": "İkilileri saydın ama her ikilide iki çarpan var."
+    }
+   ]
+  },
+  {
+   "id": "C-x2",
+   "skill": "C3",
+   "dims": [
+    "kavram",
+    "transfer"
+   ],
+   "difficulty": 2,
+   "prompt": "$10 < a < 20$ olan ve 15 ile aralarında asal olan kaç tane $a$ doğal sayısı vardır?",
+   "hints": [
+    "$15 = 3\\cdot5$",
+    "a, 3'e de 5'e de bölünmemeli.",
+    "11, 12, …, 19'u tek tek kontrol et.",
+    ""
+   ],
+   "solution": "11, 13, 14, 16, 17, 19 → 6 sayı.",
+   "type": "input",
+   "answer": "6",
+   "traps": [
+    {
+     "answer": "4",
+     "errorType": "kavramsal",
+     "feedback": "Yalnızca asal sayıları saydın; 14 ve 16 da 15 ile aralarında asal."
+    }
+   ]
+  },
+  {
+   "id": "C-x3",
+   "skill": "C4",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Bir kırtasiyeci 90 kalem ve 126 silgiyi, her pakette eşit sayıda kalem ve eşit sayıda silgi olacak şekilde, hiç artmadan, mümkün olan <b>en çok</b> sayıda pakete koyacaktır.<br><br>Bir pakette toplam kaç ürün olur?",
+   "hints": [
+    "Paket sayısı iki sayıyı da tam bölmeli ve en büyük olmalı.",
+    "EBOB(90, 126) = 18 paket",
+    "Bir pakette $90 \\div 18$ kalem, $126 \\div 18$ silgi",
+    ""
+   ],
+   "solution": "18 paket; her pakette 5 kalem + 7 silgi = 12 ürün.",
+   "qc": [
+    {
+     "expr": "90/18+126/18",
+     "equals": "12"
+    }
+   ],
+   "type": "input",
+   "answer": "12",
+   "traps": [
+    {
+     "answer": "18",
+     "errorType": "okuma",
+     "feedback": "Bu paket sayısı; soru bir paketteki ürün sayısını soruyor."
+    }
+   ]
+  },
+  {
+   "id": "C-x4",
+   "skill": "C4",
+   "dims": [
+    "transfer",
+    "kontrol"
+   ],
+   "difficulty": 3,
+   "prompt": "İki deniz feneri birlikte yandıktan sonra biri 12 saniyede bir, diğeri 16 saniyede bir yanıyor. 5 dakika içinde <b>kaç kez daha</b> birlikte yanarlar?",
+   "hints": [
+    "5 dakika = 300 saniye",
+    "EKOK(12, 16) = 48",
+    "$300 \\div 48 = 6{,}25$",
+    ""
+   ],
+   "solution": "Her 48 saniyede bir birlikte yanarlar; 300 saniyede 6 kez (48, 96, …, 288).",
+   "type": "input",
+   "answer": "6",
+   "traps": [
+    {
+     "answer": "7",
+     "errorType": "okuma",
+     "feedback": "İlk birlikte yanmayı da saydın."
+    }
+   ]
+  },
+  {
+   "id": "C-x5",
+   "skill": "C2",
+   "dims": [
+    "kavram",
+    "gerekce"
+   ],
+   "difficulty": 3,
+   "prompt": "EBOB(x, 24) = 8 ve EKOK(x, 24) = 48 ise x kaçtır?",
+   "hints": [
+    "EBOB · EKOK = x · 24",
+    "$8 \\cdot 48 = 24x$",
+    ""
+   ],
+   "solution": "$x = 384 \\div 24 = 16$. Kontrol: EBOB(16, 24) = 8, EKOK = 48 ✓",
+   "qc": [
+    {
+     "expr": "8*48/24",
+     "equals": "16"
+    }
+   ],
+   "type": "input",
+   "answer": "16"
+  }
+ ]
+}

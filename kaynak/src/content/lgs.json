@@ -1,0 +1,782 @@
+[
+ {
+  "id": "G1",
+  "type": "input",
+  "skill": "K10",
+  "dims": [
+   "transfer",
+   "islem"
+  ],
+  "difficulty": 3,
+  "prompt": "Kare biçimli bir buz pistinin alanı $512\\,\\text{m}^2$'dir. Pistin bir kenarı boyunca, kenarın başlangıç ve bitiş noktalarına da gelecek şekilde, aralarında $4\\sqrt2$ m mesafe olan ışık direkleri dikilecektir.<br><br>Bu kenara <b>kaç direk</b> dikilir?",
+  "answer": "5",
+  "traps": [
+   {
+    "answer": "4",
+    "errorType": "eksik",
+    "feedback": "4, aralık sayısı. Direkler hem başa hem sona dikiliyor; bir çit direği çizimi yap."
+   },
+   {
+    "answer": "128",
+    "errorType": "kavramsal",
+    "feedback": "Alanı 4'e böldün; önce kenar uzunluğunu bul."
+   }
+  ],
+  "hints": [
+   "Önce kenar uzunluğunu bul.",
+   "$\\sqrt{512} = \\sqrt{256 \\cdot 2}$",
+   "Kenar $16\\sqrt2$; aralık sayısı $= \\frac{16\\sqrt2}{4\\sqrt2}$",
+   "4 aralık var. Direk sayısı aralık sayısından 1 fazladır."
+  ],
+  "solution": "Kenar $= \\sqrt{512} = 16\\sqrt2$ m. Aralık sayısı $= \\frac{16\\sqrt2}{4\\sqrt2} = 4$. Uçlara da direk dikildiği için $4 + 1 = 5$ direk.",
+  "qc": [
+   {
+    "expr": "√512/(4√2)",
+    "equals": "4"
+   }
+  ]
+ },
+ {
+  "id": "G2",
+  "type": "input",
+  "skill": "K10",
+  "dims": [
+   "transfer"
+  ],
+  "difficulty": 2,
+  "requireSimplest": true,
+  "prompt": "Bir manga sayfasının üst kısmında, aralarında boşluk olmadan yan yana dizilmiş 3 eş kare panelden oluşan bir şerit vardır. Her panelin alanı $24\\,\\text{cm}^2$'dir.<br><br>Şeridin uzun kenarı kaç cm'dir? (En sade biçimde)",
+  "answer": "6√6",
+  "traps": [
+   {
+    "answer": "√72",
+    "errorType": "kuralYanlis",
+    "feedback": "Alanları toplayıp kök aldın. Şerit kare değil; uzun kenar 3 panel kenarının toplamı."
+   },
+   {
+    "answer": "6√2",
+    "errorType": "kuralYanlis",
+    "feedback": "$\\sqrt{72} = 6\\sqrt2$; ama şerit kare değil, toplam alanın kökü uzun kenarı vermez."
+   },
+   {
+    "answer": "72",
+    "errorType": "kavramsal",
+    "feedback": "Bu toplam alan."
+   }
+  ],
+  "hints": [
+   "Şekli çiz: üç kare yan yana.",
+   "Bir panelin kenarı $\\sqrt{24}$.",
+   "$\\sqrt{24} = 2\\sqrt6$",
+   "Uzun kenar $= 3 \\cdot 2\\sqrt6$"
+  ],
+  "solution": "Panel kenarı $\\sqrt{24} = 2\\sqrt6$; uzun kenar $3 \\cdot 2\\sqrt6 = 6\\sqrt6$ cm.",
+  "qc": [
+   {
+    "expr": "3√24",
+    "equals": "6√6"
+   }
+  ]
+ },
+ {
+  "id": "G3",
+  "type": "input",
+  "skill": "K10",
+  "dims": [
+   "transfer"
+  ],
+  "difficulty": 3,
+  "requireSimplest": true,
+  "prompt": "Bir binicilik tesisindeki kare manejin alanı $245\\,\\text{m}^2$'dir. Manejin bir köşesine, kenarı $3\\sqrt5$ m olan kare bir ısınma alanı ayrılıyor.<br><br>Manejin kenarı, ısınma alanının kenarından kaç metre uzundur?",
+  "answer": "4√5",
+  "traps": [
+   {
+    "answer": "√200",
+    "errorType": "kuralYanlis",
+    "feedback": "Alanlar farkının karekökü, kenarlar farkı değildir."
+   },
+   {
+    "answer": "10√2",
+    "errorType": "kuralYanlis",
+    "feedback": "$\\sqrt{245 - 45}$ hesapladın; kenarları ayrı ayrı bulup çıkar."
+   },
+   {
+    "answer": "200",
+    "errorType": "okuma",
+    "feedback": "Bu kalan alan; soru kenar farkını soruyor."
+   }
+  ],
+  "hints": [
+   "İstenen: iki kenarın farkı.",
+   "Manej kenarı $\\sqrt{245}$.",
+   "$245 = 49 \\cdot 5$",
+   "$7\\sqrt5 - 3\\sqrt5$"
+  ],
+  "solution": "Manej kenarı $\\sqrt{245} = 7\\sqrt5$; fark $7\\sqrt5 - 3\\sqrt5 = 4\\sqrt5$ m.",
+  "qc": [
+   {
+    "expr": "√245-3√5",
+    "equals": "4√5"
+   }
+  ]
+ },
+ {
+  "id": "G4",
+  "type": "input",
+  "skill": "K10",
+  "dims": [
+   "transfer",
+   "islem"
+  ],
+  "difficulty": 2,
+  "requireSimplest": true,
+  "prompt": "Dört arkadaş kare biçimli odalarının alanlarını ölçüp bir tabloya yazmıştır:<br><table class='mini'><tr><th>Ada</th><th>Bora</th><th>Can</th><th>Defne</th></tr><tr><td>18 m²</td><td>32 m²</td><td>50 m²</td><td>72 m²</td></tr></table>Dört odanın birer kenar uzunluklarının toplamı kaç metredir?",
+  "answer": "18√2",
+  "traps": [
+   {
+    "answer": "√172",
+    "errorType": "kuralYanlis",
+    "feedback": "Alanları toplayıp kök aldın. Kenarları ayrı ayrı bul."
+   }
+  ],
+  "hints": [
+   "Her odanın kenarı, alanının karekökü.",
+   "Hepsinde ortak bir çarpan var mı?",
+   "$18 = 9\\cdot2$, $32 = 16\\cdot2$, …",
+   "$3\\sqrt2 + 4\\sqrt2 + 5\\sqrt2 + 6\\sqrt2$"
+  ],
+  "solution": "$3\\sqrt2 + 4\\sqrt2 + 5\\sqrt2 + 6\\sqrt2 = 18\\sqrt2$ m.",
+  "qc": [
+   {
+    "expr": "√18+√32+√50+√72",
+    "equals": "18√2"
+   }
+  ]
+ },
+ {
+  "id": "G5",
+  "type": "input",
+  "skill": "K10",
+  "dims": [
+   "transfer",
+   "gerekce"
+  ],
+  "difficulty": 3,
+  "prompt": "Altı kartın üzerinde $\\sqrt2,\\ \\sqrt8,\\ \\sqrt{18},\\ \\sqrt5,\\ \\sqrt{20},\\ \\sqrt{45}$ yazmaktadır. İki farklı kart seçilip üzerlerindeki sayılar çarpılıyor.<br><br>Çarpımı bir <b>doğal sayı</b> olan kaç farklı kart ikilisi vardır?",
+  "answer": "6",
+  "traps": [
+   {
+    "answer": "3",
+    "errorType": "eksik",
+    "feedback": "Bir aileyi buldun; diğer aileye de bak ($\\sqrt5$'liler)."
+   },
+   {
+    "answer": "15",
+    "errorType": "okuma",
+    "feedback": "Bu, tüm ikililerin sayısı."
+   }
+  ],
+  "hints": [
+   "Her kartı $a\\sqrt b$ biçimine çevir.",
+   "$\\sqrt2$ ailesi ve $\\sqrt5$ ailesi.",
+   "Aynı aileden iki kart → kök içi tam kare.",
+   "Her aileden 3 ikili."
+  ],
+  "solution": "$\\sqrt2 = \\sqrt2$, $\\sqrt8 = 2\\sqrt2$, $\\sqrt{18} = 3\\sqrt2$; $\\sqrt5$, $\\sqrt{20} = 2\\sqrt5$, $\\sqrt{45} = 3\\sqrt5$. Aynı aileden seçilen ikililer doğal sayı verir: her aileden 3, toplam 6. Farklı aileden seçilince $\\sqrt{10}$ çarpanı kalır.",
+  "qc": [
+   {
+    "expr": "√2*√8",
+    "equals": "4"
+   },
+   {
+    "expr": "√8*√18",
+    "equals": "12"
+   },
+   {
+    "expr": "√20*√45",
+    "equals": "30"
+   },
+   {
+    "expr": "√5*√45",
+    "equals": "15"
+   }
+  ]
+ },
+ {
+  "id": "G6",
+  "type": "mc",
+  "skill": "K10",
+  "dims": [
+   "transfer",
+   "kavram"
+  ],
+  "difficulty": 2,
+  "prompt": "Bir halı mağazası kare halıları kenar uzunluğuna göre fiyatlandırıyor:<br><table class='mini'><tr><th>Tarife</th><th>Kenar uzunluğu</th></tr><tr><td>A</td><td>5 m'ye kadar (5 dahil)</td></tr><tr><td>B</td><td>5 m'den uzun, 6 m'den kısa</td></tr><tr><td>C</td><td>6 m ve üzeri</td></tr></table>Alanları sırasıyla $24\\,\\text{m}^2$, $30\\,\\text{m}^2$ ve $36\\,\\text{m}^2$ olan üç halının tarifeleri hangisidir?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A, B, C",
+    "correct": true
+   },
+   {
+    "id": "b",
+    "text": "B, B, C",
+    "errorType": "kontrolYok",
+    "feedback": "$\\sqrt{24}$, 5'ten büyük mü? $5^2 = 25$."
+   },
+   {
+    "id": "c",
+    "text": "A, B, B",
+    "errorType": "okuma",
+    "feedback": "$\\sqrt{36} = 6$; C tarifesi '6 ve üzeri'."
+   },
+   {
+    "id": "d",
+    "text": "B, C, C",
+    "errorType": "kavramsal",
+    "feedback": "Kenarları komşu tam karelerle kontrol et."
+   }
+  ],
+  "hints": [
+   "Her halının kenarı = alanın karekökü.",
+   "5 m'nin karesi 25, 6 m'nin karesi 36.",
+   "24 < 25 → kenar 5'ten kısa.",
+   "36 tam kare: kenar tam 6."
+  ],
+  "solution": "$\\sqrt{24} < 5$ → A; $5 < \\sqrt{30} < 6$ → B; $\\sqrt{36} = 6$ → C."
+ },
+ {
+  "id": "G7",
+  "type": "mc",
+  "skill": "K9",
+  "dims": [
+   "transfer",
+   "islem"
+  ],
+  "prompt": "Alanları $18\\,\\text{cm}^2$, $50\\,\\text{cm}^2$ ve $98\\,\\text{cm}^2$ olan üç kare kartonun birer kenarı kesilip çıkarılıyor. Bu üç çubuk, uçları birleştirilerek bir üçgen oluşturuyor.<br><br>Üçgenin çevresi kaç cm'dir?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$\\sqrt{166}$",
+    "errorType": "kuralYanlis",
+    "feedback": "Alanları toplayıp kök aldın. Çevre, üç <b>kenarın</b> toplamı: önce her kenarı ayrı bul."
+   },
+   {
+    "id": "b",
+    "text": "$\\sqrt{450}$",
+    "correct": true
+   },
+   {
+    "id": "c",
+    "text": "$\\sqrt{900}$",
+    "errorType": "islem",
+    "feedback": "$15\\sqrt2$'yi kök içine alırken 15'in karesi 225; içeri girecek sayı $225 \\cdot 2$."
+   },
+   {
+    "id": "d",
+    "text": "$\\sqrt{225}$",
+    "errorType": "eksik",
+    "feedback": "$\\sqrt2$ çarpanı nereye gitti?"
+   }
+  ],
+  "hints": [
+   "Her karenin kenarı alanının karekökü.",
+   "$\\sqrt{18}, \\sqrt{50}, \\sqrt{98}$'i $a\\sqrt2$ biçimine getir.",
+   "$3\\sqrt2 + 5\\sqrt2 + 7\\sqrt2$",
+   "$15\\sqrt2$'yi tek kök içine al."
+  ],
+  "solution": "Kenarlar $3\\sqrt2$, $5\\sqrt2$, $7\\sqrt2$; çevre $15\\sqrt2 = \\sqrt{225 \\cdot 2} = \\sqrt{450}$ cm. (Üçgen kurulabilir: $3+5 > 7$.)",
+  "qc": [
+   {
+    "expr": "√18+√50+√98",
+    "equals": "√450"
+   }
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "G8",
+  "type": "input",
+  "skill": "K10",
+  "dims": [
+   "transfer",
+   "kontrol"
+  ],
+  "prompt": "Kenar uzunlukları santimetre cinsinden doğal sayı olan dikdörtgen bir çerçevenin içine, alanı $27\\,\\text{cm}^2$ olan dört kare fotoğraf <b>yan yana</b>, aralarında boşluk kalmadan ve kenarları çerçevenin kenarlarına paralel olacak şekilde yerleştirilecektir.<br><br>Bu çerçevenin alanı <b>en az</b> kaç $\\text{cm}^2$'dir?",
+  "answer": "126",
+  "traps": [
+   {
+    "answer": "108",
+    "errorType": "kavramsal",
+    "feedback": "Fotoğrafların alanları toplamı 108; ama çerçevenin kenarları doğal sayı olmak zorunda. $3\\sqrt3$ bir doğal sayı mı?"
+   },
+   {
+    "answer": "120",
+    "errorType": "kontrolYok",
+    "feedback": "Uzun kenarı aşağı yuvarladın: 20 cm'lik kenara $12\\sqrt3 \\approx 20{,}8$ cm'lik sıra sığar mı?"
+   },
+   {
+    "answer": "105",
+    "errorType": "kontrolYok",
+    "feedback": "Kısa kenarı aşağı yuvarladın: 5 cm'ye $3\\sqrt3 \\approx 5{,}2$ cm sığar mı?"
+   },
+   {
+    "answer": "100",
+    "errorType": "kontrolYok",
+    "feedback": "İki kenarı da aşağı yuvarladın; fotoğraflar sığmaz."
+   }
+  ],
+  "hints": [
+   "Bir fotoğrafın kenarı $\\sqrt{27} = 3\\sqrt3$.",
+   "Dört fotoğraf yan yana: uzun kenar $12\\sqrt3$, kısa kenar $3\\sqrt3$.",
+   "Her uzunluğun hangi iki doğal sayı arasında olduğunu bul: $12\\sqrt3 = \\sqrt{432}$.",
+   "Sığması için her kenarı bir üst doğal sayıya yuvarla: $\\sqrt{27} \\to 6$, $\\sqrt{432} \\to 21$."
+  ],
+  "solution": "$3\\sqrt3 = \\sqrt{27}$, $5 < \\sqrt{27} < 6$ → kısa kenar en az 6. $12\\sqrt3 = \\sqrt{432}$, $20^2 = 400 < 432 < 441 = 21^2$ → uzun kenar en az 21. Alan $6 \\cdot 21 = 126\\,\\text{cm}^2$.",
+  "qc": [
+   {
+    "expr": "12√3",
+    "equals": "√432"
+   },
+   {
+    "expr": "6*21",
+    "equals": "126"
+   }
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "G9",
+  "type": "input",
+  "skill": "K2",
+  "dims": [
+   "kavram",
+   "transfer"
+  ],
+  "prompt": "$7 < \\sqrt{n} < 9$ eşitsizliğini sağlayan $n$ doğal sayılarından kaç tanesi için $\\sqrt n$ bir <b>irrasyonel</b> sayıdır?",
+  "answer": "30",
+  "traps": [
+   {
+    "answer": "31",
+    "errorType": "eksik",
+    "feedback": "Aralıktaki tüm sayıları saydın. Aralarında karekökü doğal sayı olan (tam kare) bir sayı var mı?"
+   },
+   {
+    "answer": "1",
+    "errorType": "okuma",
+    "feedback": "Bu, tam kare olanların sayısı. Soru irrasyonel olanları soruyor."
+   },
+   {
+    "answer": "32",
+    "errorType": "okuma",
+    "feedback": "Uçlar (49 ve 81) dahil değil."
+   }
+  ],
+  "hints": [
+   "Karesini al: $49 < n < 81$.",
+   "50'den 80'e kadar kaç sayı var?",
+   "Bunların arasında tam kare olan hangisi?",
+   "$64 = 8^2$; geri kalanların kökü irrasyonel."
+  ],
+  "solution": "$49 < n < 81$ → 50, 51, …, 80: 31 sayı. Bunlardan yalnızca 64 tam kare ($\\sqrt{64} = 8$). İrrasyonel olanlar: $31 - 1 = 30$.",
+  "difficulty": 3
+ },
+ {
+  "id": "G10",
+  "type": "input",
+  "skill": "K6",
+  "dims": [
+   "kavram",
+   "gerekce"
+  ],
+  "prompt": "$\\sqrt{12 \\cdot n}$ ifadesini doğal sayı yapan, 100'den küçük kaç tane <b>pozitif</b> $n$ tam sayısı vardır?",
+  "answer": "5",
+  "traps": [
+   {
+    "answer": "1",
+    "errorType": "eksik",
+    "feedback": "$n = 3$ işe yarıyor, ama tek değer o değil. $3 \\cdot 4$, $3 \\cdot 9$ de dene."
+   },
+   {
+    "answer": "6",
+    "errorType": "kontrolYok",
+    "feedback": "Son değeri kontrol et: $3 \\cdot 36 = 108$, 100'den büyük."
+   },
+   {
+    "answer": "4",
+    "errorType": "eksik",
+    "feedback": "Bir değeri atlamış olabilirsin: $n = 3k^2$ için $k = 1, 2, 3, 4, 5$."
+   }
+  ],
+  "hints": [
+   "$12 = 2^2 \\cdot 3$",
+   "Kök içinde eşsiz kalan çarpan 3. $n$, 3'ü eşlemeli.",
+   "$n = 3$, $3 \\cdot 4$, $3 \\cdot 9$, … yani $n = 3k^2$.",
+   "$3k^2 < 100$ olan $k$ değerlerini say."
+  ],
+  "solution": "$12n = 4 \\cdot 3n$; $3n$ tam kare olmalı → $n = 3k^2$: 3, 12, 27, 48, 75. Toplam 5 değer ($3 \\cdot 36 = 108$ dışarıda).",
+  "qc": [
+   {
+    "expr": "√(12*75)",
+    "equals": "30"
+   },
+   {
+    "expr": "√(12*48)",
+    "equals": "24"
+   }
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "G11",
+  "type": "input",
+  "skill": "K7",
+  "dims": [
+   "islem"
+  ],
+  "difficulty": 2,
+  "prompt": "$\\sqrt{1{,}44} - \\sqrt{0{,}36} + \\sqrt{0{,}09}$ işleminin sonucu kaçtır?",
+  "answer": "0,9",
+  "traps": [
+   {
+    "answer": "1,17",
+    "errorType": "kuralYanlis",
+    "feedback": "$\\sqrt{1{,}44 - 0{,}36 + 0{,}09}$ hesapladın; kökler ayrı ayrı alınmalı."
+   },
+   {
+    "answer": "0,09",
+    "errorType": "islem",
+    "feedback": "Virgülün yerini kontrol et: $\\sqrt{0{,}09} = 0{,}3$, çünkü $0{,}3^2 = 0{,}09$."
+   }
+  ],
+  "hints": [
+   "Her ondalığı kesir yap.",
+   "$1{,}44 = \\frac{144}{100}$",
+   "$1{,}2 - 0{,}6 + 0{,}3$",
+   ""
+  ],
+  "solution": "$1{,}2 - 0{,}6 + 0{,}3 = 0{,}9$",
+  "qc": [
+   {
+    "expr": "√1,44-√0,36+√0,09",
+    "equals": "0,9"
+   }
+  ]
+ },
+ {
+  "id": "G12",
+  "type": "mc",
+  "skill": "K2",
+  "dims": [
+   "kavram",
+   "kontrol"
+  ],
+  "prompt": "Sayı doğrusunda 5 ile 6 arası dört eş parçaya bölünerek $5$; $5{,}25$; $5{,}5$; $5{,}75$; $6$ noktaları işaretlenmiştir.<br><br>$\\sqrt{30}$ hangi iki ardışık nokta arasındadır?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$5$ ile $5{,}25$",
+    "errorType": "kontrolYok",
+    "feedback": "$5{,}25^2$'yi hesapla: 30'dan küçük mü büyük mü?"
+   },
+   {
+    "id": "b",
+    "text": "$5{,}25$ ile $5{,}5$",
+    "correct": true
+   },
+   {
+    "id": "c",
+    "text": "$5{,}5$ ile $5{,}75$",
+    "errorType": "kontrolYok",
+    "feedback": "$5{,}5^2 = 30{,}25$; 30'dan büyük."
+   },
+   {
+    "id": "d",
+    "text": "$5{,}75$ ile $6$",
+    "errorType": "kavramsal",
+    "feedback": "30, 25'ten 36'ya olan yolun ortasını geçti mi?"
+   }
+  ],
+  "hints": [
+   "Noktaların karelerini hesapla.",
+   "$5{,}5^2 = 30{,}25$",
+   "$5{,}25^2 = 27{,}5625$",
+   "$27{,}56 < 30 < 30{,}25$"
+  ],
+  "solution": "$5{,}25^2 = 27{,}5625 < 30 < 30{,}25 = 5{,}5^2$; $\\sqrt{30}$, 5,25 ile 5,5 arasında (≈ 5,48).",
+  "difficulty": 3
+ },
+ {
+  "id": "G13",
+  "type": "order",
+  "skill": "K3",
+  "dims": [
+   "kavram",
+   "transfer"
+  ],
+  "prompt": "$a = 2\\sqrt7$, $b = 3\\sqrt3$, $c = \\sqrt{26}$, $d = 5$ sayılarını <b>küçükten büyüğe</b> sırala.",
+  "values": [
+   "5",
+   "√26",
+   "3√3",
+   "2√7"
+  ],
+  "hints": [
+   "Hepsini tek kök içine al.",
+   "$2\\sqrt7 = \\sqrt{28}$, $3\\sqrt3 = \\sqrt{27}$, $5 = \\sqrt{25}$",
+   "Kök içleri: 28, 27, 26, 25.",
+   ""
+  ],
+  "solution": "$\\sqrt{25} < \\sqrt{26} < \\sqrt{27} < \\sqrt{28}$, yani $d < c < b < a$.",
+  "difficulty": 3
+ },
+ {
+  "id": "G14",
+  "type": "input",
+  "skill": "K4",
+  "dims": [
+   "islem",
+   "transfer"
+  ],
+  "requireSimplest": true,
+  "prompt": "Dikdörtgen biçimindeki bir manga posterinin alanı $12\\sqrt6\\,\\text{dm}^2$, kısa kenarı $2\\sqrt3$ dm'dir.<br><br>Posterin uzun kenarı kaç dm'dir? (En sade biçimde)",
+  "answer": "6√2",
+  "traps": [
+   {
+    "answer": "6√3",
+    "errorType": "islem",
+    "feedback": "Dışarılar dışarıyla ($12 \\div 2$), içeriler içeriyle ($\\sqrt6 \\div \\sqrt3$) bölünür."
+   },
+   {
+    "answer": "10√3",
+    "errorType": "kavramsal",
+    "feedback": "Alandan kısa kenarı çıkardın; alan = uzun × kısa, yani bölme gerekir."
+   }
+  ],
+  "hints": [
+   "Alan = uzun kenar × kısa kenar.",
+   "Uzun kenar $= \\frac{12\\sqrt6}{2\\sqrt3}$",
+   "$\\frac{12}{2} \\cdot \\frac{\\sqrt6}{\\sqrt3}$",
+   "$6 \\cdot \\sqrt2$"
+  ],
+  "solution": "$\\frac{12\\sqrt6}{2\\sqrt3} = 6\\sqrt{2}$ dm. Kontrol: $6\\sqrt2 \\cdot 2\\sqrt3 = 12\\sqrt6$ ✓",
+  "qc": [
+   {
+    "expr": "12√6/(2√3)",
+    "equals": "6√2"
+   }
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "G15",
+  "type": "input",
+  "skill": "K5",
+  "dims": [
+   "islem",
+   "gerekce"
+  ],
+  "prompt": "$\\sqrt{x} + \\sqrt{4x} + \\sqrt{9x} = 12\\sqrt2$ olduğuna göre $x$ kaçtır?",
+  "answer": "8",
+  "traps": [
+   {
+    "answer": "2",
+    "errorType": "eksik",
+    "feedback": "$\\sqrt x = 2\\sqrt2$ bulduysan son adım kaldı: $x = (2\\sqrt2)^2$."
+   },
+   {
+    "answer": "√8",
+    "errorType": "eksik",
+    "feedback": "Bu $\\sqrt x$'in değeri; soru $x$'i istiyor."
+   },
+   {
+    "answer": "32",
+    "errorType": "islem",
+    "feedback": "$\\sqrt{4x} = 2\\sqrt x$, $\\sqrt{9x} = 3\\sqrt x$; toplam $6\\sqrt x$."
+   }
+  ],
+  "hints": [
+   "$\\sqrt{4x}$'i sadeleştir.",
+   "$\\sqrt{4x} = 2\\sqrt x$, $\\sqrt{9x} = 3\\sqrt x$",
+   "$6\\sqrt x = 12\\sqrt2$",
+   "$\\sqrt x = 2\\sqrt2 = \\sqrt8$"
+  ],
+  "solution": "$\\sqrt x + 2\\sqrt x + 3\\sqrt x = 6\\sqrt x = 12\\sqrt2 \\Rightarrow \\sqrt x = 2\\sqrt2 = \\sqrt8 \\Rightarrow x = 8$.",
+  "qc": [
+   {
+    "expr": "√8+√32+√72",
+    "equals": "12√2"
+   }
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "G16",
+  "type": "mc",
+  "skill": "K8",
+  "dims": [
+   "kavram",
+   "gerekce"
+  ],
+  "difficulty": 2,
+  "prompt": "Aşağıdakilerden hangisi bir <b>rasyonel</b> sayıdır?",
+  "options": [
+   {
+    "id": "a",
+    "text": "$\\sqrt{0{,}4}$",
+    "errorType": "kavramsal",
+    "feedback": "$0{,}4 = \\frac{4}{10}$; payda 10 tam kare değil. $0{,}4$ ile $0{,}04$'ü karıştırma."
+   },
+   {
+    "id": "b",
+    "text": "$\\sqrt{1{,}6}$",
+    "errorType": "kavramsal",
+    "feedback": "$1{,}6 = \\frac{16}{10}$; 10 tam kare değil."
+   },
+   {
+    "id": "c",
+    "text": "$\\sqrt{0{,}09}$",
+    "correct": true
+   },
+   {
+    "id": "d",
+    "text": "$\\sqrt2 \\cdot \\sqrt3$",
+    "errorType": "kavramsal",
+    "feedback": "$\\sqrt6$; 6 tam kare değil."
+   }
+  ],
+  "hints": [
+   "Ondalıkları kesre çevir.",
+   "Pay ve payda tam kare mi?",
+   "$0{,}09 = \\frac{9}{100}$",
+   ""
+  ],
+  "solution": "$\\sqrt{0{,}09} = \\frac{3}{10} = 0{,}3$ rasyoneldir. Diğerleri: $\\sqrt{0{,}4}$, $\\sqrt{1{,}6}$, $\\sqrt6$ irrasyonel."
+ },
+ {
+  "id": "G17",
+  "type": "input",
+  "skill": "K9",
+  "dims": [
+   "transfer",
+   "kontrol"
+  ],
+  "difficulty": 2,
+  "prompt": "Kare biçimindeki bir masa örtüsünün alanı $2{,}25\\,\\text{m}^2$'dir. Örtünün kenarlarına, köşelerden birinden başlanarak ve köşelere de gelecek şekilde, aralarında 50 cm olacak biçimde düğme dikilecektir.<br><br>Kaç düğme gerekir?",
+  "answer": "12",
+  "traps": [
+   {
+    "answer": "13",
+    "errorType": "okuma",
+    "feedback": "Kapalı bir şeklin çevresinde başlangıç ve bitiş aynı noktadır; son düğme ilk düğmenin üstüne gelir."
+   },
+   {
+    "answer": "16",
+    "errorType": "eksik",
+    "feedback": "Köşeleri iki kez saydın: her köşe iki kenarın ortak noktası."
+   },
+   {
+    "answer": "3",
+    "errorType": "eksik",
+    "feedback": "Bu, bir kenardaki aralık sayısı."
+   }
+  ],
+  "hints": [
+   "Kenar $= \\sqrt{2{,}25}$ m.",
+   "$1{,}5$ m = 150 cm; çevre 600 cm.",
+   "Kapalı çevrede düğme sayısı = aralık sayısı.",
+   "$600 \\div 50$"
+  ],
+  "solution": "Kenar $\\sqrt{2{,}25} = 1{,}5$ m; çevre 6 m = 600 cm. Kapalı bir çizgide düğme sayısı aralık sayısına eşittir: $600 \\div 50 = 12$.",
+  "qc": [
+   {
+    "expr": "√2,25",
+    "equals": "1,5"
+   }
+  ]
+ },
+ {
+  "id": "G18",
+  "type": "input",
+  "skill": "K9",
+  "dims": [
+   "transfer",
+   "kontrol"
+  ],
+  "prompt": "Alanları $12\\,\\text{m}^2$, $27\\,\\text{m}^2$ ve $75\\,\\text{m}^2$ olan üç kare parselin her birinin <b>bir kenarına</b> ayrı ayrı çit çekilecektir. Çit 1 metrelik parçalar hâlinde satılmakta ve bir parça iki parsel arasında paylaştırılamamaktadır.<br><br>En az kaç parça çit alınmalıdır?",
+  "answer": "19",
+  "traps": [
+   {
+    "answer": "18",
+    "errorType": "okuma",
+    "feedback": "Kenarları toplayıp ($10\\sqrt3 \\approx 17{,}3$) tek seferde yuvarladın. Parça paylaşılamadığı için her kenarı ayrı yuvarlamalısın."
+   },
+   {
+    "answer": "16",
+    "errorType": "kontrolYok",
+    "feedback": "Aşağı yuvarladın; 3 metrelik çit $2\\sqrt3 \\approx 3{,}46$ metrelik kenara yetmez."
+   },
+   {
+    "answer": "17",
+    "errorType": "kontrolYok",
+    "feedback": "Bazı kenarları aşağı yuvarlamış olabilirsin; her biri için bir üst doğal sayı gerekir."
+   }
+  ],
+  "hints": [
+   "Kenarlar: $\\sqrt{12}, \\sqrt{27}, \\sqrt{75}$.",
+   "$2\\sqrt3, 3\\sqrt3, 5\\sqrt3$ ya da hangi iki doğal sayı arasında olduklarına bak.",
+   "$3 < \\sqrt{12} < 4$, $5 < \\sqrt{27} < 6$, $8 < \\sqrt{75} < 9$",
+   "Her biri için üst sayı: $4 + 6 + 9$"
+  ],
+  "solution": "$\\sqrt{12} \\to 4$, $\\sqrt{27} \\to 6$, $\\sqrt{75} \\to 9$ parça; toplam 19. (Toplam uzunluk $10\\sqrt3 \\approx 17{,}3$ m olsa da parçalar paylaşılamadığından 18 yetmez.)",
+  "qc": [
+   {
+    "expr": "√12+√27+√75",
+    "equals": "10√3"
+   }
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "G19",
+  "type": "input",
+  "skill": "K6",
+  "dims": [
+   "kavram",
+   "gerekce"
+  ],
+  "prompt": "$a$ ve $b$ pozitif tam sayılardır. $\\sqrt{18a} = b$ olduğuna göre $a + b$ toplamının alabileceği <b>en küçük</b> değer kaçtır?",
+  "answer": "8",
+  "traps": [
+   {
+    "answer": "6",
+    "errorType": "eksik",
+    "feedback": "Bu $b$'nin değeri; $a$'yı da ekle."
+   },
+   {
+    "answer": "36",
+    "errorType": "kontrolYok",
+    "feedback": "$a = 18$ işe yarar ama en küçük değil. 18'in asal çarpanlarında eşsiz kalan hangisi?"
+   },
+   {
+    "answer": "20",
+    "errorType": "kontrolYok",
+    "feedback": "$a = 8$ çalışır ama daha küçük bir $a$ var."
+   }
+  ],
+  "hints": [
+   "$18 = 2 \\cdot 3^2$",
+   "Kök içinde eşsiz kalan 2.",
+   "En küçük $a = 2$",
+   "$\\sqrt{36} = 6$"
+  ],
+  "solution": "$18a = 2 \\cdot 3^2 \\cdot a$; tam kare olması için en küçük $a = 2$ → $\\sqrt{36} = 6 = b$. $a + b = 8$.",
+  "qc": [
+   {
+    "expr": "√(18*2)",
+    "equals": "6"
+   }
+  ],
+  "difficulty": 3
+ }
+]

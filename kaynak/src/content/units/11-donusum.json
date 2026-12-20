@@ -1,0 +1,912 @@
+{
+ "unit": {
+  "id": "donusum",
+  "title": "Dönüşüm Geometrisi",
+  "short": "Dönüşüm geometrisi",
+  "code": "M.8.3.3",
+  "order": 11
+ },
+ "skills": [
+  {
+   "id": "R1",
+   "unit": "donusum",
+   "title": "Öteleme",
+   "short": "Öteleme",
+   "kazanim": "M.8.3.3.1",
+   "kazanimText": "Nokta, doğru parçası ve diğer şekillerin öteleme altındaki görüntülerini belirler, çizer.",
+   "requires": [
+    "D2"
+   ]
+  },
+  {
+   "id": "R2",
+   "unit": "donusum",
+   "title": "Yansıma",
+   "short": "Yansıma",
+   "kazanim": "M.8.3.3.2",
+   "kazanimText": "Nokta, doğru parçası ve diğer şekillerin eksenlere göre yansıma altındaki görüntülerini belirler, çizer.",
+   "requires": [
+    "D2"
+   ]
+  },
+  {
+   "id": "R3",
+   "unit": "donusum",
+   "title": "Ardışık öteleme ve yansıma",
+   "short": "Ardışık dönüşümler",
+   "kazanim": "M.8.3.3.3",
+   "kazanimText": "Şekillerin ardışık öteleme ve yansıma sonucunda ortaya çıkan görüntüsünü oluşturur.",
+   "requires": [
+    "R1",
+    "R2"
+   ],
+   "whyCards": [
+    "oteleme-yansima"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "oteleme-yansima",
+   "rule": "$\\text{öteleme: } (x, y) \\to (x + a,\\, y + b) \\quad \\text{x eksenine göre yansıma: } (x, y) \\to (x, -y)$",
+   "title": "Öteleme kaydırır, yansıma ters çevirir",
+   "need": "Desenler, logolar, oyunlardaki hareketler ve simetri: hepsi şekilleri kaydırmak ya da aynada çevirmek üzerine kuruludur.",
+   "logic": "Ötelemede her nokta aynı yönde aynı miktarda kayar: x'e yatay, y'ye dikey kayma eklenir. x eksenine göre yansımada nokta eksenin öbür yanına, eksene aynı uzaklıkta geçer: x aynı kalır, y'nin işareti değişir. y eksenine göre yansımada ise y aynı kalır, x'in işareti değişir. İkisinde de şeklin boyutu ve açıları değişmez; yalnızca konumu (yansımada yönü de) değişir.",
+   "visual": "Yansımayı kâğıt katlama gibi düşün: eksen boyunca katla, mürekkep diğer tarafa aynı uzaklıkta geçer. Ötelemeyi ise bir satranç taşını kaldırmadan kaydırmak gibi.",
+   "check": "A(2, 3): 4 birim sağa, 2 birim aşağı → (6, 1). Sonra x eksenine göre yansıma → (6, −1). Kontrol: (6, 1) ile (6, −1) x eksenine eşit uzaklıkta ✓",
+   "when": "Koordinat düzleminde her nokta ve şekil için.",
+   "whenNot": "Ardışık dönüşümlerde sıra önemlidir: önce yansıtıp sonra ötelemek ile önce öteleyip sonra yansıtmak farklı sonuç verebilir. x eksenine göre yansımada x'in işaretini değiştirmek en sık hatadır.",
+   "recognize": "'… birim sağa/sola/yukarı/aşağı', '… eksenine göre yansıma', 'görüntüsü', 'ardışık'.",
+   "misconceptions": [
+    "x eksenine göre yansımada x koordinatının işaretini değiştirmek.",
+    "Sola ötelemede x'e eklemek.",
+    "Ardışık dönüşümleri sırasız uygulamak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LR",
+   "skill": "R3",
+   "title": "Öteleme ve yansıma: kaydır, çevir, sırayı koru",
+   "minutes": "3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Bir oyunda karakterin koordinatları (2, 3). Önce 4 birim sağa, 2 birim aşağı gidiyor; sonra bir aynaya (x eksenine) yansıyor. Karakter nerede görünür?",
+    "manga": "Bir manga sahnesinde karakter (2, 3) noktasında duruyor. Çizer onu 4 birim sağa, 2 birim aşağı kaydırıp, sonra yatay bir su yüzeyinde (x ekseni) yansımasını çiziyor. Yansıma nerede olmalı?",
+    "paten": "Buz pistinde bir patenci (2, 3) noktasında. Önce 4 birim sağa, 2 birim aşağı kayıyor. Buzdaki yansıması (x eksenine göre) nerede görünür?"
+   },
+   "recall": [
+    {
+     "id": "LR-r1",
+     "skill": "D2",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "$A(2, -3)$ noktasının ordinatı (y koordinatı) kaçtır?",
+     "hints": [
+      "Sıralı ikilide önce x, sonra y.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "y = −3",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$-3$",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "$2$",
+       "errorType": "kavramsal",
+       "feedback": "2 apsis (x)."
+      },
+      {
+       "id": "c",
+       "text": "$3$",
+       "errorType": "isaret"
+      },
+      {
+       "id": "d",
+       "text": "$-2$",
+       "errorType": "isaret"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "oteleme-yansima",
+    "summary": "Öteleme: (x, y) → (x + a, y + b). x eksenine göre yansıma: (x, y) → (x, −y). y eksenine göre yansıma: (x, y) → (−x, y). Ardışık dönüşümlerde verilen sırayla uygula."
+   },
+   "worked": {
+    "problem": "A(2, 3) noktası önce 4 birim sağa ve 2 birim aşağı ötelenip sonra x eksenine göre yansıtılıyor.",
+    "steps": [
+     {
+      "do": "Öteleme: $(2 + 4,\\; 3 - 2) = (6, 1)$",
+      "why": "Sağa: x artar. Aşağı: y azalır."
+     },
+     {
+      "do": "x eksenine göre yansıma: $(6, 1) \\to (6, -1)$",
+      "why": "Nokta eksenin öbür tarafına aynı uzaklıkta geçer; x değişmez."
+     }
+    ],
+    "check": "Kontrol: (6, 1) eksenin 1 birim üstünde, (6, −1) 1 birim altında ✓"
+   },
+   "firstStep": [
+    {
+     "id": "LR-f1",
+     "skill": "R3",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "Bir üçgen önce x eksenine göre yansıtılıp sonra 2 birim yukarı ötelenmiştir. Görüntüyü bulmak için <b>ilk adım</b>?",
+     "hints": [
+      "Sıra önemli mi?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "Yansıma, sonra öteleme.",
+     "type": "firststep",
+     "given": [
+      "Üçgenin köşeleri",
+      "Önce yansıma, sonra öteleme"
+     ],
+     "asked": "Görüntü üçgen",
+     "concept": "Dönüşümleri sırasıyla uygulamak",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bir köşe seçip önce yansımayı uygula",
+       "correct": true,
+       "feedback": "Evet; sonra ötelemeyi aynı noktaya uygula ve diğer köşelerle tekrarla."
+      },
+      {
+       "id": "b",
+       "text": "Önce ötelemeyi uygula",
+       "errorType": "kuralYanlis",
+       "feedback": "Sıra verildiği gibi olmalı; değişirse sonuç farklı olabilir."
+      },
+      {
+       "id": "c",
+       "text": "Üçgenin alanını hesapla",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "Tüm koordinatları topla",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LR-f2",
+     "skill": "R1",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "Şekildeki mavi üçgen hangi dönüşümle sarı üçgene taşınmıştır? <b>İlk adım?</b>",
+     "hints": [
+      "Bir köşeyi izle.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "3 birim sağa, 2 birim aşağı öteleme.",
+     "figure": {
+      "kind": "coord",
+      "range": [
+       -1,
+       7,
+       -3,
+       5
+      ],
+      "polygons": [
+       {
+        "pts": [
+         [
+          1,
+          1
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          1,
+          4
+         ]
+        ]
+       },
+       {
+        "pts": [
+         [
+          4,
+          -1
+         ],
+         [
+          6,
+          -1
+         ],
+         [
+          4,
+          2
+         ]
+        ],
+        "tone": "b",
+        "dashed": true
+       }
+      ]
+     },
+     "type": "firststep",
+     "given": [
+      "İki üçgen"
+     ],
+     "asked": "Dönüşüm",
+     "concept": "Karşılık gelen bir köşenin yer değişimi",
+     "options": [
+      {
+       "id": "a",
+       "text": "Karşılık gelen bir köşeyi bul ve nasıl yer değiştirdiğine bak",
+       "correct": true,
+       "feedback": "Evet: (1, 1) → (4, −1): 3 sağa, 2 aşağı."
+      },
+      {
+       "id": "b",
+       "text": "Üçgenlerin alanlarını karşılaştır",
+       "errorType": "baslangic",
+       "feedback": "Alanlar eşit; dönüşümü söylemez."
+      },
+      {
+       "id": "c",
+       "text": "Kenar uzunluklarını ölç",
+       "errorType": "baslangic",
+       "feedback": "Uzunluklar zaten korunuyor."
+      },
+      {
+       "id": "d",
+       "text": "Rastgele bir dönüşüm seç",
+       "errorType": "kontrolYok"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LR-i1",
+     "skill": "R1",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "$P(3, -2)$ noktası 4 birim sola ötelenirse görüntüsünün x koordinatı kaç olur?",
+     "hints": [
+      "Sola: x azalır.",
+      "$3 - 4$",
+      "",
+      ""
+     ],
+     "solution": "$x = -1$ → (−1, −2)",
+     "qc": [
+      {
+       "expr": "3-4",
+       "equals": "-1"
+      }
+     ],
+     "type": "input",
+     "answer": "-1",
+     "traps": [
+      {
+       "answer": "7",
+       "errorType": "isaret",
+       "feedback": "Sola ötelemede çıkarılır."
+      }
+     ]
+    },
+    {
+     "id": "LR-i2",
+     "skill": "R2",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "$K(5, 2)$ noktasının x eksenine göre yansımasının koordinatları nedir?",
+     "hints": [
+      "x eksenine göre: hangi koordinat değişir?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "(5, −2)",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$(5, -2)$",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "$(-5, 2)$",
+       "errorType": "kavramsal",
+       "feedback": "Bu, y eksenine göre yansıma."
+      },
+      {
+       "id": "c",
+       "text": "$(-5, -2)$",
+       "errorType": "kavramsal",
+       "feedback": "Yalnızca bir koordinat değişir."
+      },
+      {
+       "id": "d",
+       "text": "$(2, 5)$",
+       "errorType": "kavramsal",
+       "feedback": "Koordinatlar yer değiştirmez."
+      }
+     ]
+    },
+    {
+     "id": "LR-i3",
+     "skill": "R2",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Şekildeki mavi üçgenin görüntüsü sarı üçgendir. Hangi dönüşüm uygulanmıştır?",
+     "hints": [
+      "Karşılık gelen bir köşenin koordinatlarını karşılaştır.",
+      "(3, 1) → (−3, 1)",
+      "",
+      ""
+     ],
+     "solution": "x'in işareti değişmiş, y aynı → y eksenine göre yansıma.",
+     "figure": {
+      "kind": "coord",
+      "range": [
+       -5,
+       5,
+       -1,
+       5
+      ],
+      "polygons": [
+       {
+        "pts": [
+         [
+          1,
+          1
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          1,
+          4
+         ]
+        ]
+       },
+       {
+        "pts": [
+         [
+          -1,
+          1
+         ],
+         [
+          -3,
+          1
+         ],
+         [
+          -1,
+          4
+         ]
+        ],
+        "tone": "b",
+        "dashed": true
+       }
+      ]
+     },
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "y eksenine göre yansıma",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "x eksenine göre yansıma",
+       "errorType": "kavramsal",
+       "feedback": "Görüntü eksenin altında olurdu."
+      },
+      {
+       "id": "c",
+       "text": "4 birim sola öteleme",
+       "errorType": "kavramsal",
+       "feedback": "Ötelemede şekil ters dönmez; dik kenarın yeri değişmezdi."
+      },
+      {
+       "id": "d",
+       "text": "Orijin etrafında döndürme",
+       "errorType": "kavramsal",
+       "feedback": "Programda yok; burada y ekseni simetri ekseni."
+      }
+     ]
+    },
+    {
+     "id": "LR-i4",
+     "skill": "R1",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "$A(-2, 3)$ noktası önce 5 birim sağa, sonra 4 birim aşağı ötelenirse görüntüsü hangisidir?",
+     "hints": [
+      "x: −2 + 5",
+      "y: 3 − 4",
+      "",
+      ""
+     ],
+     "solution": "(3, −1)",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$(3, -1)$",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "$(-7, -1)$",
+       "errorType": "isaret",
+       "feedback": "Sağa: x'e eklenir."
+      },
+      {
+       "id": "c",
+       "text": "$(3, 7)$",
+       "errorType": "isaret",
+       "feedback": "Aşağı: y'den çıkarılır."
+      },
+      {
+       "id": "d",
+       "text": "$(-1, 3)$",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LR-i5",
+     "skill": "R3",
+     "dims": [
+      "islem",
+      "kavram"
+     ],
+     "difficulty": 3,
+     "prompt": "$M(4, 1)$ noktası önce y eksenine göre yansıtılıp sonra 3 birim yukarı ötelenirse görüntüsü hangisidir?",
+     "hints": [
+      "Önce yansıma: (−4, 1)",
+      "Sonra öteleme: y + 3",
+      "",
+      ""
+     ],
+     "solution": "(−4, 1) → (−4, 4)",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$(-4, 4)$",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "$(4, 4)$",
+       "errorType": "eksik",
+       "feedback": "Yansımayı unuttun."
+      },
+      {
+       "id": "c",
+       "text": "$(-4, -2)$",
+       "errorType": "isaret",
+       "feedback": "Yukarı: y'ye eklenir."
+      },
+      {
+       "id": "d",
+       "text": "$(4, -4)$",
+       "errorType": "kavramsal",
+       "feedback": "y eksenine göre yansımada x değişir."
+      }
+     ]
+    },
+    {
+     "id": "LR-i6",
+     "skill": "R3",
+     "dims": [
+      "kavram",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir noktanın önce x eksenine göre yansıması alınıyor, sonra bu görüntü 6 birim yukarı öteleniyor ve $(2, 1)$ noktası elde ediliyor. Başlangıç noktasının y koordinatı kaçtır?",
+     "hints": [
+      "Geriye doğru çalış.",
+      "Ötelemeyi geri al: (2, 1 − 6) = (2, −5)",
+      "Yansımayı geri al: (2, 5)",
+      ""
+     ],
+     "solution": "Başlangıç (2, 5).",
+     "type": "input",
+     "answer": "5",
+     "traps": [
+      {
+       "answer": "-5",
+       "errorType": "eksik",
+       "feedback": "Bu, yansımadan sonraki nokta; yansımayı da geri al."
+      },
+      {
+       "answer": "-7",
+       "errorType": "kuralYanlis",
+       "feedback": "Sıra önemli: önce ötelemeyi, sonra yansımayı geri al."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LR-d1",
+    "skill": "R2",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 1,
+    "prompt": "$B(-3, 2)$ noktasının y eksenine göre yansıması bulunuyor. Hata nerede?",
+    "hints": [
+     "y ekseni dikeydir; nokta hangi yöne geçer?",
+     "",
+     "1. satır",
+     ""
+    ],
+    "solution": "1. satır: x'in işareti değişir.",
+    "type": "detective",
+    "steps": [
+     "y eksenine göre yansımada y koordinatının işareti değişir",
+     "$B' = (-3, -2)$"
+    ],
+    "wrongStep": 0,
+    "errorType": "kavramsal",
+    "explanation": "y eksenine göre yansımada nokta eksenin sağına/soluna geçer; y aynı kalır, x'in işareti değişir. (−3, −2), x eksenine göre yansımadır.",
+    "fixed": "$B' = (3, 2)$"
+   },
+   "transfer": [
+    {
+     "id": "LR-x1",
+     "skill": "R2",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdaki büyük harflerden hangisi <b>dikey</b> bir eksene göre yansıtıldığında kendisiyle aynı görünür?",
+     "hints": [
+      "Harfin ortasından dikey bir çizgi çek: iki yarı aynı mı?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "A, dikey eksene göre simetriktir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "A",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "F",
+       "errorType": "kavramsal",
+       "feedback": "F'nin çıkıntıları sağa bakıyor; yansıması sola bakar."
+      },
+      {
+       "id": "c",
+       "text": "G",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "L",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LR-x2",
+     "skill": "R1",
+     "dims": [
+      "transfer",
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir şekil ötelendiğinde aşağıdakilerden hangisi <b>değişir</b>?",
+     "hints": [
+      "Öteleme yalnızca kaydırır.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "Yalnızca konum değişir.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Konumu",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Boyutu",
+       "errorType": "kavramsal",
+       "feedback": "Öteleme boyutu korur."
+      },
+      {
+       "id": "c",
+       "text": "Açıları",
+       "errorType": "kavramsal",
+       "feedback": "Açılar korunur."
+      },
+      {
+       "id": "d",
+       "text": "Kenar uzunlukları",
+       "errorType": "kavramsal",
+       "feedback": "Uzunluklar korunur."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Kâğıt katlama",
+     "body": "Bir kareli kâğıda şekil çiz, x ekseni boyunca katla ve ıslak mürekkeple bastır. Görüntünün her noktası eksene aynı uzaklıkta, karşı tarafta olur."
+    },
+    {
+     "mode": "analoji",
+     "title": "Ayna ve satranç",
+     "body": "Yansıma aynadaki görüntündür: sağ elin aynada sol el gibi görünür. Öteleme ise satranç taşını kaldırmadan kaydırmaktır: taş dönmez, yalnızca yer değiştirir."
+    },
+    {
+     "mode": "basitSayi",
+     "title": "Kurallar tablosu",
+     "body": "x eksenine göre: (x, y) → (x, −y). y eksenine göre: (x, y) → (−x, y). a sağa, b yukarı öteleme: (x, y) → (x + a, y + b). Sola ve aşağı ötelemede a ve b negatiftir."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Ardışık dönüşüm",
+     "body": "1) Bir köşe seç (örneğin A). 2) Birinci dönüşümü uygula, sonucu yaz. 3) İkinci dönüşümü bu yeni noktaya uygula. 4) Diğer köşeler için tekrarla. Geriye doğru sorularda dönüşümleri ters sırayla geri al."
+    }
+   ],
+   "together": {
+    "problem": "A(−1, 4) noktasını önce 3 birim sağa öteleyip sonra y eksenine göre yansıtalım.",
+    "steps": [
+     {
+      "blank": {
+       "id": "LR-t1",
+       "skill": "R1",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 1,
+       "prompt": "Ötelemeden sonra x = ?",
+       "hints": [
+        "$-1 + 3$",
+        "",
+        "",
+        ""
+       ],
+       "solution": "2 → (2, 4)",
+       "qc": [
+        {
+         "expr": "-1+3",
+         "equals": "2"
+        }
+       ],
+       "type": "input",
+       "answer": "2"
+      }
+     },
+     {
+      "blank": {
+       "id": "LR-t2",
+       "skill": "R2",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 1,
+       "prompt": "y eksenine göre yansımadan sonra x = ?",
+       "hints": [
+        "y eksenine göre: x'in işareti değişir.",
+        "",
+        "",
+        ""
+       ],
+       "solution": "−2 → (−2, 4)",
+       "qc": [
+        {
+         "expr": "-2",
+         "equals": "-2"
+        }
+       ],
+       "type": "input",
+       "answer": "-2"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "R-x1",
+   "skill": "R1",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Şekilde mavi dörtgen, sarı dörtgene hangi ötelemeyle taşınmıştır?",
+   "hints": [
+    "Bir köşeyi izle: (2, 0) → (−2, 1)",
+    "",
+    "",
+    ""
+   ],
+   "solution": "(2, 0) → (−2, 1): 4 sola, 1 yukarı.",
+   "figure": {
+    "kind": "coord",
+    "range": [
+     -4,
+     5,
+     -1,
+     4
+    ],
+    "polygons": [
+     {
+      "pts": [
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        2,
+        2
+       ]
+      ]
+     },
+     {
+      "pts": [
+       [
+        -2,
+        1
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        -2,
+        3
+       ]
+      ],
+      "tone": "b",
+      "dashed": true
+     }
+    ]
+   },
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "4 birim sola, 1 birim yukarı",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "4 birim sağa, 1 birim yukarı",
+     "errorType": "isaret",
+     "feedback": "x azalmış: sola."
+    },
+    {
+     "id": "c",
+     "text": "1 birim sola, 4 birim yukarı",
+     "errorType": "kavramsal",
+     "feedback": "Yatay ve dikey kaymaları karıştırdın."
+    },
+    {
+     "id": "d",
+     "text": "4 birim sola, 1 birim aşağı",
+     "errorType": "isaret",
+     "feedback": "y artmış: yukarı."
+    }
+   ]
+  },
+  {
+   "id": "R-x2",
+   "skill": "R3",
+   "dims": [
+    "transfer",
+    "islem"
+   ],
+   "difficulty": 3,
+   "prompt": "Köşeleri $A(1, 1)$, $B(3, 1)$, $C(3, 3)$, $D(1, 3)$ olan kare önce x eksenine göre yansıtılıp sonra 4 birim sola ötelenirse C köşesinin görüntüsü hangisidir?",
+   "hints": [
+    "Yansıma: (3, −3)",
+    "Öteleme: x − 4",
+    "",
+    ""
+   ],
+   "solution": "(3, 3) → (3, −3) → (−1, −3)",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "$(-1, -3)$",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "$(-1, 3)$",
+     "errorType": "eksik",
+     "feedback": "Yansımayı unuttun."
+    },
+    {
+     "id": "c",
+     "text": "$(7, -3)$",
+     "errorType": "isaret",
+     "feedback": "Sola: x'ten çıkar."
+    },
+    {
+     "id": "d",
+     "text": "$(3, -7)$",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "R-x3",
+   "skill": "R2",
+   "dims": [
+    "kavram",
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "$A(a, 4)$ noktasının y eksenine göre yansıması $(-6, b)$ noktasıdır. $a + b$ kaçtır?",
+   "hints": [
+    "y eksenine göre: (x, y) → (−x, y)",
+    "−a = −6 → a = 6; b = 4",
+    "",
+    ""
+   ],
+   "solution": "a = 6, b = 4 → 10.",
+   "type": "input",
+   "answer": "10",
+   "traps": [
+    {
+     "answer": "-2",
+     "errorType": "kavramsal",
+     "feedback": "y eksenine göre yansımada y değişmez: b = 4."
+    }
+   ]
+  }
+ ]
+}

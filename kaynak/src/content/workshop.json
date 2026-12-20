@@ -1,0 +1,102 @@
+[
+  { "id": "W1", "type": "firststep", "skill": "K4", "dims": ["ilkAdim"], "difficulty": 1,
+    "prompt": "$\\sqrt6 \\cdot \\sqrt{15}$ işleminin sonucunu en sade biçimde bul.",
+    "given": ["$\\sqrt6$", "$\\sqrt{15}$", "işlem: çarpma"], "asked": "En sade sonuç", "concept": "$\\sqrt a \\cdot \\sqrt b = \\sqrt{ab}$",
+    "options": [
+      { "id": "a", "text": "Tek kök altında çarp: $\\sqrt{90}$, sonra sadeleştir", "correct": true, "feedback": "Evet; $\\sqrt{90} = 3\\sqrt{10}$." },
+      { "id": "b", "text": "Önce $\\sqrt6$ ve $\\sqrt{15}$'i ayrı ayrı sadeleştir", "errorType": "baslangic", "feedback": "İkisinin de içinde tam kare çarpan yok; sadeleşmezler. Birleştirince ortaya tam kare çıkıyor ($6\\cdot15 = 9\\cdot10$)." },
+      { "id": "c", "text": "$\\sqrt{6 + 15}$ yaz", "errorType": "kuralYanlis", "feedback": "Çarpmada içler çarpılır, toplanmaz." },
+      { "id": "d", "text": "Yaklaşık değerleri çarp", "errorType": "baslangic", "feedback": "Kesin sonuç istendiği için yaklaşık değer yeterli değil; kontrol için kullanılabilir." }
+    ],
+    "hints": ["İşlem çarpma.", "Çarpma kuralı: $\\sqrt a \\sqrt b = \\sqrt{ab}$", "Önce birleştir.", "$\\sqrt{90}$"], "solution": "$\\sqrt{90} = \\sqrt{9\\cdot10} = 3\\sqrt{10}$" },
+  { "id": "W2", "type": "firststep", "skill": "K5", "dims": ["ilkAdim"], "difficulty": 2,
+    "prompt": "Kenar uzunlukları $\\sqrt{12}$ cm, $\\sqrt{27}$ cm ve $\\sqrt{48}$ cm olan bir üçgenin çevresi kaç cm'dir?",
+    "given": ["Üç kenar: $\\sqrt{12}, \\sqrt{27}, \\sqrt{48}$"], "asked": "Çevre (kenarların toplamı)", "concept": "Aynı köke çevirip toplama",
+    "options": [
+      { "id": "a", "text": "Her kenarı $a\\sqrt3$ biçimine çevir", "correct": true, "feedback": "Evet; $2\\sqrt3 + 3\\sqrt3 + 4\\sqrt3$." },
+      { "id": "b", "text": "$12 + 27 + 48$'i toplayıp kökünü al", "errorType": "kuralYanlis", "feedback": "$\\sqrt a + \\sqrt b \\ne \\sqrt{a+b}$." },
+      { "id": "c", "text": "Üçgenin alanını bul", "errorType": "okuma", "feedback": "Soru çevreyi soruyor." },
+      { "id": "d", "text": "Kenarları çarp", "errorType": "kavramsal", "feedback": "Çevre toplam uzunluktur." }
+    ],
+    "hints": ["Çevre = kenarlar toplamı.", "Farklı kökler doğrudan toplanmaz.", "Tam kare çarpanları ara.", "$12 = 4\\cdot3$, $27 = 9\\cdot3$, $48 = 16\\cdot3$"], "solution": "$2\\sqrt3 + 3\\sqrt3 + 4\\sqrt3 = 9\\sqrt3$ cm" },
+  { "id": "W3", "type": "firststep", "skill": "K6", "dims": ["ilkAdim"], "difficulty": 2,
+    "prompt": "$\\sqrt{18}$ hangi <b>en küçük</b> doğal sayının karekökü ile çarpılırsa sonuç bir doğal sayı olur?",
+    "given": ["$\\sqrt{18}$"], "asked": "En küçük çarpan", "concept": "Eşsiz kalan asal çarpan",
+    "options": [
+      { "id": "a", "text": "18'i asal çarpanlarına ayır, eşsiz kalan çarpanı bul", "correct": true, "feedback": "$18 = 3^2 \\cdot 2$; eşsiz kalan 2. $\\sqrt{18}\\cdot\\sqrt2 = 6$." },
+      { "id": "b", "text": "$\\sqrt{18}$ ile çarp", "errorType": "baslangic", "feedback": "Doğal sayı verir (18) ama en küçük değil." },
+      { "id": "c", "text": "$\\sqrt{18}$'i 2'ye böl", "errorType": "kavramsal", "feedback": "Soru çarpma istiyor." },
+      { "id": "d", "text": "$\\sqrt9$ ile çarp", "errorType": "kavramsal", "feedback": "$\\sqrt{18}\\cdot\\sqrt9 = \\sqrt{162} = 9\\sqrt2$; doğal sayı değil." }
+    ],
+    "hints": ["'En küçük' kelimesine dikkat.", "Doğal sayı olması için kök içi tam kare olmalı.", "18'in asal çarpanlarına bak.", "$18 = 2 \\cdot 3 \\cdot 3$"], "solution": "$\\sqrt{18}\\cdot\\sqrt2 = \\sqrt{36} = 6$; en küçük çarpan $\\sqrt2$." },
+  { "id": "W4", "type": "firststep", "skill": "K7", "dims": ["ilkAdim"], "difficulty": 1,
+    "prompt": "$\\sqrt{0{,}81}$ kaçtır?",
+    "given": ["$0{,}81$"], "asked": "Karekök", "concept": "Ondalık → kesir",
+    "options": [
+      { "id": "a", "text": "$0{,}81 = \\frac{81}{100}$ yaz", "correct": true, "feedback": "Evet; pay ve payda tam kare: $\\frac{9}{10}$." },
+      { "id": "b", "text": "0,81'i 2'ye böl", "errorType": "kavramsal", "feedback": "Karekök yarıya bölmek değil." },
+      { "id": "c", "text": "$\\sqrt{81} = 9$ deyip virgülü koy: 0,09", "errorType": "islem", "feedback": "$0{,}09 \\cdot 0{,}09 = 0{,}0081$. Basamaklara dikkat." },
+      { "id": "d", "text": "0,81'in karesini al", "errorType": "baslangic", "feedback": "Tersini istiyoruz." }
+    ],
+    "hints": ["Ondalığı kesir olarak yaz.", "Kaç basamak var? Payda 100.", "$\\sqrt{\\frac{81}{100}}$", "$\\frac{9}{10}$"], "solution": "$\\sqrt{0{,}81} = \\frac{9}{10} = 0{,}9$" },
+  { "id": "W5", "type": "firststep", "skill": "K8", "dims": ["ilkAdim"], "difficulty": 2,
+    "prompt": "$\\sqrt{16},\\ \\sqrt{20},\\ 0{,}25,\\ \\pi$ sayılarından hangileri irrasyoneldir? <b>İlk adım?</b>",
+    "given": ["Dört sayı"], "asked": "İrrasyonel olanlar", "concept": "Rasyonel: iki tam sayının oranı",
+    "options": [
+      { "id": "a", "text": "Kökleri tam kare mi diye kontrol et; diğerlerinin kesir olarak yazılıp yazılamayacağına bak", "correct": true, "feedback": "Evet: $\\sqrt{16} = 4$ rasyonel; $\\sqrt{20}$ değil; $0{,}25 = \\frac14$; $\\pi$ irrasyonel." },
+      { "id": "b", "text": "Kök işareti olan her sayıyı irrasyonel say", "errorType": "kavramsal", "feedback": "$\\sqrt{16} = 4$, rasyonel." },
+      { "id": "c", "text": "Ondalıklı her sayıyı irrasyonel say", "errorType": "kavramsal", "feedback": "$0{,}25 = \\frac14$, rasyonel." },
+      { "id": "d", "text": "Negatif olanları ara", "errorType": "okuma", "feedback": "İrrasyonellik işaretle ilgili değil." }
+    ],
+    "hints": ["Rasyonelin tanımı?", "Kesir olarak yazılabilir mi?", "Kökleri hesapla.", "$\\sqrt{16} = 4$"], "solution": "İrrasyonel: $\\sqrt{20}$ ve $\\pi$." },
+  { "id": "W6", "type": "firststep", "skill": "K9", "dims": ["ilkAdim"], "difficulty": 2,
+    "prompt": "Kare biçimli bir far paletinin alanı $48\\,\\text{cm}^2$'dir. Palette 12 göz var ve fiyatı 300 TL'dir. Paletin çevresi kaç cm'dir?",
+    "given": ["Kare", "Alan 48 cm²"], "noise": ["12 göz", "300 TL"], "asked": "Çevre", "concept": "Alan → kenar → çevre",
+    "options": [
+      { "id": "a", "text": "Kenarı bul: $\\sqrt{48} = 4\\sqrt3$", "correct": true, "feedback": "Evet; göz sayısı ve fiyat bu soruda gereksiz bilgi." },
+      { "id": "b", "text": "48'i 12'ye böl", "errorType": "okuma", "feedback": "Göz sayısı çevreyle ilgili değil; gereksiz bilgi." },
+      { "id": "c", "text": "300'ü 48'e böl", "errorType": "okuma", "feedback": "Fiyat gereksiz bilgi." },
+      { "id": "d", "text": "$48 \\cdot 4$ yap", "errorType": "kavramsal", "feedback": "48 bir alan; 4 ile çarpmak kenar için anlamlı." }
+    ],
+    "hints": ["Hangi bilgiler soruyla ilgili?", "Gereksizleri çiz.", "Alandan kenara.", "$\\sqrt{48}$"], "solution": "Kenar $4\\sqrt3$, çevre $16\\sqrt3$ cm." },
+  { "id": "W7", "type": "firststep", "skill": "K10", "dims": ["ilkAdim"], "difficulty": 3,
+    "prompt": "Alanları $50\\,\\text{m}^2$ ve $98\\,\\text{m}^2$ olan iki kare manej, alt kenarları aynı doğru üzerinde olacak ve küçük manejin sağ kenarı büyük manejin sol kenarına yapışık olacak biçimde yan yana yerleştirilmiştir. Oluşan şeklin dış çevresi kaç metredir?",
+    "given": ["Kare 1: 50 m²", "Kare 2: 98 m²", "yan yana, bitişik"], "asked": "Birleşik şeklin dış çevresi", "concept": "Kenarlar: $5\\sqrt2$, $7\\sqrt2$; ortak kısım bir kez çıkar",
+    "options": [
+      { "id": "a", "text": "Her manejin kenarını bul ve bir şekil çiz", "correct": true, "feedback": "Evet: $5\\sqrt2$ ve $7\\sqrt2$. Çizim, ortak kenarı fark etmeni sağlar." },
+      { "id": "b", "text": "Alanları topla, 148'in karekökünü al", "errorType": "kuralYanlis", "feedback": "Birleşik şekil kare değil; ayrıca kökler toplamaya dağılmaz." },
+      { "id": "c", "text": "İki karenin çevrelerini bulup topla", "errorType": "eksik", "feedback": "Ortak kısım iki kez sayılır; dış çevreye ait değil." },
+      { "id": "d", "text": "$(50 + 98) \\cdot 4$", "errorType": "kavramsal", "feedback": "Alanlarla çevre karıştı." }
+    ],
+    "hints": ["Şekil çiz.", "Kenarları bul.", "Küçük karenin sağ kenarı büyük karenin sol kenarına yapışıyor.", "Dış çevre = iki çevre − 2 × küçük kenar"], "solution": "Kenarlar $5\\sqrt2$ ve $7\\sqrt2$. Dış çevre $= 20\\sqrt2 + 28\\sqrt2 - 2 \\cdot 5\\sqrt2 = 38\\sqrt2$ m." },
+  { "id": "W8", "type": "firststep", "skill": "K4", "dims": ["ilkAdim"], "difficulty": 1,
+    "prompt": "$\\dfrac{\\sqrt{72}}{\\sqrt2}$ kaçtır? (Birden fazla doğru başlangıç var; birini seç.)",
+    "given": ["$\\sqrt{72}$ bölü $\\sqrt2$"], "asked": "Sonuç", "concept": "$\\frac{\\sqrt a}{\\sqrt b} = \\sqrt{\\frac ab}$",
+    "options": [
+      { "id": "a", "text": "Tek kök altında böl: $\\sqrt{36}$", "correct": true, "feedback": "En kısa yol: $\\sqrt{36} = 6$." },
+      { "id": "b", "text": "Payı sadeleştir: $\\frac{6\\sqrt2}{\\sqrt2}$", "correct": true, "feedback": "Bu da doğru: $\\sqrt2$'ler sadeleşir, 6 kalır." },
+      { "id": "c", "text": "$72 \\div 2 = 36$ yaz ve bitir", "errorType": "eksik", "feedback": "Kökü unutma: sonuç $\\sqrt{36}$." },
+      { "id": "d", "text": "$\\sqrt{72} - \\sqrt2$", "errorType": "kavramsal", "feedback": "Bölme, çıkarma değil." }
+    ],
+    "hints": ["Pay ve paydada kök var.", "Bölme kuralı.", "$\\sqrt{72/2}$", "$\\sqrt{36}$"], "solution": "$\\sqrt{36} = 6$" },
+  { "id": "W9", "type": "firststep", "skill": "K5", "dims": ["ilkAdim"], "difficulty": 2,
+    "prompt": "$2\\sqrt3 + \\sqrt{12} - \\sqrt{27}$ işleminin sonucu kaçtır?",
+    "given": ["$2\\sqrt3$", "$\\sqrt{12}$", "$\\sqrt{27}$"], "asked": "Sonuç", "concept": "Hepsini aynı köke çevirme",
+    "options": [
+      { "id": "a", "text": "Hepsini $\\sqrt3$ cinsinden yaz", "correct": true, "feedback": "$2\\sqrt3 + 2\\sqrt3 - 3\\sqrt3 = \\sqrt3$." },
+      { "id": "b", "text": "İçerileri sırayla topla-çıkar: $\\sqrt{3 + 12 - 27}$", "errorType": "kuralYanlis", "feedback": "Ayrıca $\\sqrt{-12}$ tanımsız olurdu!" },
+      { "id": "c", "text": "$2\\sqrt3 + \\sqrt{12} = 3\\sqrt{15}$ ile başla", "errorType": "kuralYanlis", "feedback": "Farklı kökler doğrudan birleşmez." },
+      { "id": "d", "text": "Yaklaşık değerlerle hesapla", "errorType": "baslangic", "feedback": "Kontrol için iyi, kesin cevap için değil." }
+    ],
+    "hints": ["Kök içleri farklı.", "Sadeleştir.", "$\\sqrt{12} = 2\\sqrt3$", "$\\sqrt{27} = 3\\sqrt3$"], "solution": "$2\\sqrt3 + 2\\sqrt3 - 3\\sqrt3 = \\sqrt3$" },
+  { "id": "W10", "type": "firststep", "skill": "K2", "dims": ["ilkAdim"], "difficulty": 2,
+    "prompt": "Bir okulun kare biçimli bahçesinin alanı $200\\,\\text{m}^2$'dir. Bahçenin bir köşesinden komşu köşesine yürüyen bir öğrenci 14 m'den fazla mı yürür?",
+    "given": ["Kare bahçe", "Alan 200 m²"], "asked": "Bir kenar 14 m'den uzun mu?", "concept": "Kenar = √alan; komşu tam kareler",
+    "options": [
+      { "id": "a", "text": "$14^2$'yi 200 ile karşılaştır", "correct": true, "feedback": "$196 < 200$, yani kenar 14 m'den biraz uzun." },
+      { "id": "b", "text": "200'ü 4'e böl", "errorType": "kavramsal", "feedback": "200 alan, çevre değil." },
+      { "id": "c", "text": "Köşegeni hesapla", "errorType": "okuma", "feedback": "'Komşu köşe' bir kenar boyunca yürümek demek." },
+      { "id": "d", "text": "$\\sqrt{200}$'ün hangi iki doğal sayı arasında olduğunu bul", "correct": true, "feedback": "Bu da doğru: $14 < \\sqrt{200} < 15$." }
+    ],
+    "hints": ["'Komşu köşe' ne demek?", "Bir kenar boyunca yürüyor.", "Kenar $= \\sqrt{200}$", "$14^2 = 196$"], "solution": "$196 < 200 < 225 \\Rightarrow 14 < \\sqrt{200} < 15$; evet, 14 m'den fazla." }
+]

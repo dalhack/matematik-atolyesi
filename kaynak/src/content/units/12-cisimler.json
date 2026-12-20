@@ -1,0 +1,883 @@
+{
+ "unit": {
+  "id": "cisimler",
+  "title": "Geometrik Cisimler",
+  "short": "Geometrik cisimler",
+  "code": "M.8.3.4",
+  "order": 12
+ },
+ "skills": [
+  {
+   "id": "GC1",
+   "unit": "cisimler",
+   "title": "Dik prizmalar",
+   "short": "Dik prizma",
+   "kazanim": "M.8.3.4.1",
+   "kazanimText": "Dik prizmaları tanır, temel elemanlarını belirler, inşa eder ve açınımını çizer.",
+   "requires": []
+  },
+  {
+   "id": "GC2",
+   "unit": "cisimler",
+   "title": "Dik dairesel silindir ve açınımı",
+   "short": "Silindir",
+   "kazanim": "M.8.3.4.2",
+   "kazanimText": "Dik dairesel silindirin temel elemanlarını belirler, inşa eder ve açınımını çizer.",
+   "requires": [
+    "GC1"
+   ]
+  },
+  {
+   "id": "GC3",
+   "unit": "cisimler",
+   "title": "Silindirin yüzey alanı",
+   "short": "Silindir yüzey alanı",
+   "kazanim": "M.8.3.4.3",
+   "kazanimText": "Dik dairesel silindirin yüzey alanı bağıntısını oluşturur, ilgili problemleri çözer.",
+   "requires": [
+    "GC2"
+   ],
+   "whyCards": [
+    "silindir-hacim"
+   ]
+  },
+  {
+   "id": "GC4",
+   "unit": "cisimler",
+   "title": "Silindirin hacmi",
+   "short": "Silindir hacmi",
+   "kazanim": "M.8.3.4.4",
+   "kazanimText": "Dik dairesel silindirin hacim bağıntısını oluşturur, ilgili problemleri çözer.",
+   "requires": [
+    "GC2"
+   ],
+   "whyCards": [
+    "silindir-hacim"
+   ]
+  },
+  {
+   "id": "GC5",
+   "unit": "cisimler",
+   "title": "Dik piramit",
+   "short": "Piramit",
+   "kazanim": "M.8.3.4.5",
+   "kazanimText": "Dik piramidi tanır, temel elemanlarını belirler, inşa eder ve açınımını çizer.",
+   "requires": [
+    "GC1"
+   ],
+   "note": "Piramidin hacmi ve yüzey alanı hesabı bu sınıf düzeyinde yoktur."
+  },
+  {
+   "id": "GC6",
+   "unit": "cisimler",
+   "title": "Dik koni",
+   "short": "Koni",
+   "kazanim": "M.8.3.4.6",
+   "kazanimText": "Dik koniyi tanır, temel elemanlarını belirler, inşa eder ve açınımını çizer.",
+   "requires": [
+    "GC2"
+   ],
+   "note": "Koninin hacmi ve yüzey alanı hesabı bu sınıf düzeyinde yoktur."
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "silindir-hacim",
+   "rule": "$V = \\pi r^2 h, \\quad A_{\\text{yüzey}} = 2\\pi r^2 + 2\\pi r h$",
+   "title": "Silindir: üst üste dizilmiş daireler",
+   "need": "Bir bardağa, kutuya ya da depoya ne kadar sıvı sığacağını (hacim) ve onu kaplamak için ne kadar malzeme gerektiğini (yüzey alanı) bulmak için.",
+   "logic": "Silindiri, aynı daireden h tane üst üste dizilmiş ince katman gibi düşün. Her katmanın alanı taban alanı $\\pi r^2$; h katman → $\\pi r^2 h$. Prizmada olduğu gibi: hacim = taban alanı × yükseklik. Yüzey alanı için silindiri aç: iki daire ($2\\pi r^2$) ve bir dikdörtgen. Dikdörtgenin bir kenarı yükseklik h, diğeri tabanın çevresi $2\\pi r$ (yan yüz tabanın etrafına sarılır).",
+   "visual": "Madeni para destesi bir silindirdir: tek bir paranın alanı × destenin yüksekliği. Konserve etiketini yırtıp açınca bir dikdörtgen olur; uzun kenarı kutunun çevresidir.",
+   "check": "r = 2, h = 5, π = 3: $V = 3 \\cdot 4 \\cdot 5 = 60$. Yüzey: $2\\cdot3\\cdot4 + 2\\cdot3\\cdot2\\cdot5 = 24 + 60 = 84$.",
+   "when": "Dik dairesel silindirlerde.",
+   "whenNot": "Çap verilmişse önce yarıya böl: yarıçapla çalışılır. r'nin karesi alınır; yükseklik değil. Hacim birimi küp (cm³), alan birimi kare (cm²). Koni ve piramidin hacmi bu sınıf düzeyinde yoktur.",
+   "recognize": "Bardak, kutu, depo, boru, rulo; 'kaç bardak dolar', 'etiket alanı', 'açınım'.",
+   "misconceptions": [
+    "$V = \\pi r h$ yazmak (r'nin karesini unutmak).",
+    "Çapı yarıçap gibi kullanmak.",
+    "Yan yüz dikdörtgeninin kenarını çap sanmak (doğrusu çevre: $2\\pi r$)."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LG",
+   "skill": "GC4",
+   "title": "Silindirin hacmi: üst üste daireler",
+   "minutes": "3 parça × 5–10 dk",
+   "hook": {
+    "notr": "İki bardak var: biri geniş ve kısa (yarıçap 4 cm, yükseklik 5 cm), diğeri dar ve uzun (yarıçap 2 cm, yükseklik 20 cm). Hangisine daha çok su sığar? Tahmin et!",
+    "arkadaslar": "Arkadaşlarla limonata yapıyorsunuz. Biri geniş-kısa (r = 4 cm, h = 5 cm), diğeri dar-uzun (r = 2 cm, h = 20 cm) iki bardak var. Kimin bardağına daha çok limonata sığar?",
+    "binicilik": "Atlar için iki su kovası var: biri geniş-alçak (r = 40 cm, h = 50 cm), diğeri dar-uzun (r = 20 cm, h = 200 cm). Hangisi daha çok su alır?"
+   },
+   "recall": [
+    {
+     "id": "LG-r1",
+     "skill": "GC2",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "Yarıçapı 5 cm olan bir dairenin alanı kaç $\\text{cm}^2$'dir? (π = 3 alınız)",
+     "hints": [
+      "Daire alanı: $\\pi r^2$",
+      "$3 \\cdot 25$",
+      "",
+      ""
+     ],
+     "solution": "75 cm²",
+     "qc": [
+      {
+       "expr": "3*5^2",
+       "equals": "75"
+      }
+     ],
+     "type": "input",
+     "answer": "75",
+     "traps": [
+      {
+       "answer": "30",
+       "errorType": "kavramsal",
+       "feedback": "Bu çevre: $2\\pi r$."
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "silindir-hacim",
+    "summary": "Silindirin hacmi = taban alanı × yükseklik = $\\pi r^2 h$. Yüzey alanı = iki taban + yan yüz = $2\\pi r^2 + 2\\pi r h$. Çap verilirse önce yarıçapı bul."
+   },
+   "worked": {
+    "problem": "Yarıçapı 3 cm, yüksekliği 10 cm olan silindirin hacmini bulalım (π = 3).",
+    "steps": [
+     {
+      "do": "Taban alanı: $\\pi r^2 = 3 \\cdot 9 = 27\\,\\text{cm}^2$",
+      "why": "Silindir, bu daireden 10 cm yüksekliğinde bir 'deste'."
+     },
+     {
+      "do": "Hacim: $27 \\cdot 10 = 270\\,\\text{cm}^3$",
+      "why": "Taban alanı × yükseklik."
+     }
+    ],
+    "check": "Akıl kontrolü: Birim cm³ (uzunluk × uzunluk × uzunluk) ✓"
+   },
+   "firstStep": [
+    {
+     "id": "LG-f1",
+     "skill": "GC4",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "Silindir biçimli bir su deposunun taban çevresi 36 m, yüksekliği 5 m'dir (π = 3). Hacmini bulmak için <b>ilk adım</b>?",
+     "hints": [
+      "Hacim formülünde hangi bilgi eksik?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "r = 6, V = 540 m³",
+     "type": "firststep",
+     "given": [
+      "Taban çevresi 36 m",
+      "h = 5 m"
+     ],
+     "asked": "Hacim",
+     "concept": "Çevreden yarıçapı bulmak",
+     "options": [
+      {
+       "id": "a",
+       "text": "Çevreden yarıçapı bul: $2\\pi r = 36$",
+       "correct": true,
+       "feedback": "Evet: r = 6 m; sonra $\\pi r^2 h$."
+      },
+      {
+       "id": "b",
+       "text": "36 ile 5'i çarp",
+       "errorType": "kavramsal",
+       "feedback": "Çevre ile yüksekliğin çarpımı yan yüz alanıdır, hacim değil."
+      },
+      {
+       "id": "c",
+       "text": "36'nın karesini al",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "36'yı 2'ye böl ve r = 18 al",
+       "errorType": "islem",
+       "feedback": "Çevre $2\\pi r$; π'yi unutma."
+      }
+     ]
+    },
+    {
+     "id": "LG-f2",
+     "skill": "GC3",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "Bir silindirin açınımında yan yüz, kenarları 30 cm ve 12 cm olan bir dikdörtgendir. Silindirin yüksekliği 12 cm'dir. Taban yarıçapını bulmak için <b>ilk adım</b>? (π = 3)",
+     "hints": [
+      "Yan yüz tabanın etrafına sarılınca hangi kenar neye dönüşür?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "r = 5 cm",
+     "type": "firststep",
+     "given": [
+      "Dikdörtgen 30 × 12",
+      "h = 12"
+     ],
+     "asked": "r",
+     "concept": "Dikdörtgenin diğer kenarı tabanın çevresidir",
+     "options": [
+      {
+       "id": "a",
+       "text": "30 cm'nin taban çevresi olduğunu gör: $2\\pi r = 30$",
+       "correct": true,
+       "feedback": "Evet: $6r = 30$ → r = 5 cm."
+      },
+      {
+       "id": "b",
+       "text": "30'u çap kabul et",
+       "errorType": "kavramsal",
+       "feedback": "Yan yüz tabanın etrafına sarılır; kenarı çevredir."
+      },
+      {
+       "id": "c",
+       "text": "30 · 12 hesapla",
+       "errorType": "baslangic",
+       "feedback": "Bu yan yüz alanı; r'yi doğrudan vermez."
+      },
+      {
+       "id": "d",
+       "text": "30'u 2'ye böl: r = 15",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LG-i1",
+     "skill": "GC4",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "Yarıçapı 2 cm, yüksekliği 10 cm olan silindirin hacmi kaç $\\text{cm}^3$'tür? (π = 3)",
+     "hints": [
+      "$\\pi r^2 h$",
+      "$3 \\cdot 4 \\cdot 10$",
+      "",
+      ""
+     ],
+     "solution": "120 cm³",
+     "qc": [
+      {
+       "expr": "3*2^2*10",
+       "equals": "120"
+      }
+     ],
+     "type": "input",
+     "answer": "120",
+     "traps": [
+      {
+       "answer": "60",
+       "errorType": "kavramsal",
+       "feedback": "r'nin karesini al: $2^2 = 4$."
+      }
+     ]
+    },
+    {
+     "id": "LG-i2",
+     "skill": "GC1",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Bir dik üçgen prizmanın kaç yüzü vardır?",
+     "hints": [
+      "2 taban + yan yüzler",
+      "Taban üçgen → 3 yan yüz",
+      "",
+      ""
+     ],
+     "solution": "2 üçgen taban + 3 dikdörtgen yan yüz = 5.",
+     "figure": {
+      "kind": "solid",
+      "shape": "triprism"
+     },
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "5",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "6",
+       "errorType": "kavramsal",
+       "feedback": "Bu, dikdörtgenler prizması."
+      },
+      {
+       "id": "c",
+       "text": "9",
+       "errorType": "kavramsal",
+       "feedback": "9, ayrıt sayısı."
+      },
+      {
+       "id": "d",
+       "text": "3",
+       "errorType": "eksik",
+       "feedback": "Tabanları da say: 2 üçgen + 3 dikdörtgen."
+      }
+     ]
+    },
+    {
+     "id": "LG-i3",
+     "skill": "GC3",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "Yarıçapı 5 cm, yüksekliği 8 cm olan silindirin <b>yanal</b> alanı (yan yüzünün alanı) kaç $\\text{cm}^2$'dir? (π = 3)",
+     "hints": [
+      "Yan yüz bir dikdörtgen: kenarları $2\\pi r$ ve h.",
+      "$2 \\cdot 3 \\cdot 5 \\cdot 8$",
+      "",
+      ""
+     ],
+     "solution": "240 cm²",
+     "qc": [
+      {
+       "expr": "2*3*5*8",
+       "equals": "240"
+      }
+     ],
+     "figure": {
+      "kind": "solid",
+      "shape": "cylinder",
+      "labels": {
+       "r": "5",
+       "h": "8"
+      }
+     },
+     "type": "input",
+     "answer": "240",
+     "traps": [
+      {
+       "answer": "390",
+       "errorType": "okuma",
+       "feedback": "Tabanları da ekledin; soru yalnızca yan yüzü soruyor."
+      },
+      {
+       "answer": "600",
+       "errorType": "kavramsal",
+       "feedback": "Yanal alanda r'nin karesi yok."
+      }
+     ]
+    },
+    {
+     "id": "LG-i4",
+     "skill": "GC3",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "Yarıçapı 3 cm, yüksekliği 7 cm olan silindirin yüzey alanı kaç $\\text{cm}^2$'dir? (π = 3)",
+     "hints": [
+      "İki taban: $2\\pi r^2 = 54$",
+      "Yan yüz: $2\\pi r h = 126$",
+      "",
+      ""
+     ],
+     "solution": "$54 + 126 = 180$ cm²",
+     "qc": [
+      {
+       "expr": "2*3*9+2*3*3*7",
+       "equals": "180"
+      }
+     ],
+     "type": "input",
+     "answer": "180",
+     "traps": [
+      {
+       "answer": "153",
+       "errorType": "eksik",
+       "feedback": "İki taban var: $2\\pi r^2$."
+      },
+      {
+       "answer": "126",
+       "errorType": "eksik",
+       "feedback": "Tabanları unuttun."
+      }
+     ]
+    },
+    {
+     "id": "LG-i5",
+     "skill": "GC4",
+     "dims": [
+      "transfer",
+      "islem"
+     ],
+     "difficulty": 3,
+     "prompt": "Silindir biçimli bir su deposunun taban çevresi 36 m, yüksekliği 5 m'dir. Deponun hacmi kaç $\\text{m}^3$'tür? (π = 3)",
+     "hints": [
+      "Çevreden yarıçap: $2\\pi r = 36$",
+      "$6r = 36$ → r = 6",
+      "$3 \\cdot 36 \\cdot 5$",
+      ""
+     ],
+     "solution": "r = 6 m; $V = 3 \\cdot 36 \\cdot 5 = 540\\,\\text{m}^3$",
+     "qc": [
+      {
+       "expr": "3*6^2*5",
+       "equals": "540"
+      }
+     ],
+     "type": "input",
+     "answer": "540",
+     "traps": [
+      {
+       "answer": "180",
+       "errorType": "kavramsal",
+       "feedback": "Çevre ile taban alanını karıştırdın: önce r'yi bul."
+      }
+     ]
+    },
+    {
+     "id": "LG-i6",
+     "skill": "GC4",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Yarıçapı 6 cm, yüksekliği 10 cm olan silindir biçimli bir sürahi tamamen suyla doludur. Bu su, yarıçapı 3 cm olan silindir biçimli bardaklara her bardakta 8 cm yüksekliğe kadar dolduruluyor. Kaç bardak dolar?",
+     "hints": [
+      "Sürahi: $\\pi \\cdot 36 \\cdot 10 = 360\\pi$",
+      "Bardak: $\\pi \\cdot 9 \\cdot 8 = 72\\pi$",
+      "π'ler sadeleşir.",
+      ""
+     ],
+     "solution": "$\\frac{360\\pi}{72\\pi} = 5$ bardak",
+     "qc": [
+      {
+       "expr": "36*10/(9*8)",
+       "equals": "5"
+      }
+     ],
+     "type": "input",
+     "answer": "5",
+     "traps": [
+      {
+       "answer": "2,5",
+       "errorType": "kavramsal",
+       "feedback": "Yarıçap 2 katı ise taban alanı 4 katıdır; r'nin karesini al."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LG-d1",
+    "skill": "GC4",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 1,
+    "prompt": "Yarıçapı 4 cm, yüksekliği 5 cm olan silindirin hacmi (π = 3) şöyle hesaplanmış. Hata nerede?",
+    "hints": [
+     "Taban bir daire; alanı nasıl hesaplanır?",
+     "",
+     "1. satır",
+     ""
+    ],
+    "solution": "1. satır: $\\pi r^2 h$.",
+    "type": "detective",
+    "steps": [
+     "$V = \\pi \\cdot r \\cdot h$",
+     "$= 3 \\cdot 4 \\cdot 5$",
+     "$= 60\\,\\text{cm}^3$"
+    ],
+    "wrongStep": 0,
+    "errorType": "kavramsal",
+    "explanation": "Taban alanı $\\pi r^2$ olduğu için r'nin karesi alınmalı. Hacim taban <b>alanı</b> × yüksekliktir.",
+    "fixed": "$3 \\cdot 16 \\cdot 5 = 240\\,\\text{cm}^3$"
+   },
+   "transfer": [
+    {
+     "id": "LG-x1",
+     "skill": "GC4",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 2,
+     "prompt": "A bardağının yarıçapı 4 cm, yüksekliği 5 cm; B bardağının yarıçapı 2 cm, yüksekliği 20 cm'dir. Hangisine daha çok su sığar?",
+     "hints": [
+      "$\\pi r^2 h$'yi ikisi için hesapla.",
+      "A: $\\pi \\cdot 16 \\cdot 5$",
+      "B: $\\pi \\cdot 4 \\cdot 20$",
+      ""
+     ],
+     "solution": "İkisi de $80\\pi\\,\\text{cm}^3$. Yarıçap yarıya inince taban alanı dörtte birine iner; yükseklik 4 katı olunca hacim aynı kalır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "İkisine eşit miktarda su sığar.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "A'ya, çünkü daha geniş.",
+       "errorType": "kontrolYok",
+       "feedback": "Hesapla: $16 \\cdot 5 = 80$."
+      },
+      {
+       "id": "c",
+       "text": "B'ye, çünkü daha uzun.",
+       "errorType": "kontrolYok",
+       "feedback": "Hesapla: $4 \\cdot 20 = 80$."
+      },
+      {
+       "id": "d",
+       "text": "Karşılaştırılamaz.",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LG-x2",
+     "skill": "GC5",
+     "dims": [
+      "transfer",
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Tabanı kare olan bir dik piramidin kaç ayrıtı vardır?",
+     "hints": [
+      "Tabanda 4 ayrıt.",
+      "Tepeden tabanın köşelerine 4 ayrıt.",
+      "",
+      ""
+     ],
+     "solution": "4 taban ayrıtı + 4 yan ayrıt = 8.",
+     "figure": {
+      "kind": "solid",
+      "shape": "pyramid"
+     },
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "8",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "5",
+       "errorType": "kavramsal",
+       "feedback": "5, köşe ya da yüz sayısı."
+      },
+      {
+       "id": "c",
+       "text": "6",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "12",
+       "errorType": "kavramsal",
+       "feedback": "12, küpün ayrıt sayısı."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Madeni para destesi",
+     "body": "Bir madeni paranın alanını bul, sonra desteyi yüksekliği kadar tekrarla: hacim = tek katmanın alanı × kat sayısı (yükseklik)."
+    },
+    {
+     "mode": "analoji",
+     "title": "Prizma ile aynı kural",
+     "body": "Dikdörtgenler prizmasında hacim = taban alanı × yükseklik. Silindir de bir 'prizma'dır; yalnızca tabanı dairedir. Formül değişmez: taban alanı × yükseklik."
+    },
+    {
+     "mode": "basitSayi",
+     "title": "Yarıçapı değiştir",
+     "body": "r = 1 → taban 3 (π = 3). r = 2 → 12. r = 4 → 48. Yarıçap 2 katına çıkınca taban alanı (ve hacim) 4 katına çıkar. Bu yüzden geniş bardaklar sandığından çok su alır."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Çap tuzağı",
+     "body": "Çapı 8 cm olan bir kutuda r yerine 8 kullanırsan hacmi $3\\cdot64\\cdot h$ bulursun; doğrusu $3\\cdot16\\cdot h$. Çap kullanmak hacmi 4 kat büyütür!"
+    }
+   ],
+   "together": {
+    "problem": "Yarıçapı 4 cm, yüksekliği 6 cm olan silindirin hacmini bulalım (π = 3).",
+    "steps": [
+     {
+      "blank": {
+       "id": "LG-t1",
+       "skill": "GC4",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 1,
+       "prompt": "Taban alanı $\\pi r^2$ = ? ($\\text{cm}^2$)",
+       "hints": [
+        "$3 \\cdot 16$",
+        "",
+        "",
+        ""
+       ],
+       "solution": "48",
+       "qc": [
+        {
+         "expr": "3*16",
+         "equals": "48"
+        }
+       ],
+       "type": "input",
+       "answer": "48"
+      }
+     },
+     {
+      "blank": {
+       "id": "LG-t2",
+       "skill": "GC4",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 1,
+       "prompt": "Hacim = $48 \\cdot 6$ = ? ($\\text{cm}^3$)",
+       "hints": [
+        "Taban alanı × yükseklik",
+        "",
+        "",
+        ""
+       ],
+       "solution": "288",
+       "qc": [
+        {
+         "expr": "48*6",
+         "equals": "288"
+        }
+       ],
+       "type": "input",
+       "answer": "288"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "G-x1",
+   "skill": "GC2",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Dik dairesel silindirin açınımı hangi şekillerden oluşur?",
+   "hints": [
+    "Kaç tabanı var? Yan yüz açılınca ne olur?",
+    "",
+    "",
+    ""
+   ],
+   "solution": "2 taban (daire) + yan yüz (dikdörtgen).",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "2 daire ve 1 dikdörtgen",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "2 daire ve 2 dikdörtgen",
+     "errorType": "kavramsal",
+     "feedback": "Yan yüz tek parçadır."
+    },
+    {
+     "id": "c",
+     "text": "1 daire ve 1 dikdörtgen",
+     "errorType": "eksik",
+     "feedback": "Silindirin iki tabanı var."
+    },
+    {
+     "id": "d",
+     "text": "2 daire ve 1 üçgen",
+     "errorType": "kavramsal",
+     "feedback": "Üçgen, piramit ve prizmalarda."
+    }
+   ]
+  },
+  {
+   "id": "G-x2",
+   "skill": "GC5",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Dik piramidin yan yüzleri hangi şekildedir?",
+   "hints": [
+    "Yan yüzler tepe noktasında birleşir.",
+    "",
+    "",
+    ""
+   ],
+   "solution": "Üçgen.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Üçgen",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Dikdörtgen",
+     "errorType": "kavramsal",
+     "feedback": "Prizmanın yan yüzleri dikdörtgendir."
+    },
+    {
+     "id": "c",
+     "text": "Kare",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Daire",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "G-x3",
+   "skill": "GC6",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Dik koni ile ilgili hangisi <b>yanlıştır</b>?",
+   "hints": [
+    "Koninin kaç tabanı var?",
+    "",
+    "",
+    ""
+   ],
+   "solution": "Koninin tek tabanı vardır.",
+   "figure": {
+    "kind": "solid",
+    "shape": "cone",
+    "labels": {
+     "r": "r",
+     "h": "h"
+    }
+   },
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "İki tabanı vardır.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Tabanı bir dairedir.",
+     "errorType": "kavramsal",
+     "feedback": "Doğru."
+    },
+    {
+     "id": "c",
+     "text": "Bir tepe noktası vardır.",
+     "errorType": "kavramsal",
+     "feedback": "Doğru."
+    },
+    {
+     "id": "d",
+     "text": "Yüksekliği tepe noktasından tabana dik inen uzunluktur.",
+     "errorType": "kavramsal",
+     "feedback": "Doğru."
+    }
+   ]
+  },
+  {
+   "id": "G-x4",
+   "skill": "GC3",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Silindir biçimli bir konserve kutusunun etiketi, kutunun yan yüzünün tamamını kaplamaktadır. Kutunun yarıçapı 4 cm, yüksekliği 10 cm'dir. Etiketin alanı kaç $\\text{cm}^2$'dir? (π = 3)",
+   "hints": [
+    "Etiket = yan yüz",
+    "$2\\pi r h$",
+    "",
+    ""
+   ],
+   "solution": "$2 \\cdot 3 \\cdot 4 \\cdot 10 = 240$ cm²",
+   "qc": [
+    {
+     "expr": "2*3*4*10",
+     "equals": "240"
+    }
+   ],
+   "type": "input",
+   "answer": "240",
+   "traps": [
+    {
+     "answer": "336",
+     "errorType": "okuma",
+     "feedback": "Etiket tabanları kaplamıyor."
+    },
+    {
+     "answer": "480",
+     "errorType": "kavramsal",
+     "feedback": "Yanal alanda r'nin karesi yok."
+    }
+   ]
+  },
+  {
+   "id": "G-x5",
+   "skill": "GC4",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Yüksekliği 12 cm, taban yarıçapı 5 cm olan silindir biçimli bir bardağın %80'i suyla doludur. Bardakta kaç $\\text{cm}^3$ su vardır? (π = 3)",
+   "hints": [
+    "Bardağın hacmi: $3 \\cdot 25 \\cdot 12 = 900$",
+    "%80'i",
+    "",
+    ""
+   ],
+   "solution": "$900 \\cdot 0{,}8 = 720$ cm³",
+   "qc": [
+    {
+     "expr": "3*25*12*0,8",
+     "equals": "720"
+    }
+   ],
+   "type": "input",
+   "answer": "720",
+   "traps": [
+    {
+     "answer": "900",
+     "errorType": "eksik",
+     "feedback": "Bardak tamamen dolu değil."
+    }
+   ]
+  }
+ ]
+}

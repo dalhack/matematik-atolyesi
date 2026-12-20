@@ -1,0 +1,96 @@
+[
+  {
+    "id": "kok-kare", "rule": "$\\sqrt{a^2} = a \\quad (a \\ge 0)$", "title": "Karekök, kare almayı geri alır",
+    "need": "Bir karenin alanını biliyoruz ama kenarını bilmiyoruz. 'Hangi sayının karesi bu alanı verir?' sorusunu kısaca sormak için bir işarete ihtiyacımız var: $\\sqrt{\\;}$.",
+    "logic": "$\\sqrt{49}$ demek 'karesi 49 olan, negatif olmayan sayı' demektir. $7 \\cdot 7 = 49$ olduğu için $\\sqrt{49} = 7$. Önce kare alıp sonra karekök almak bizi başladığımız yere geri götürür; tıpkı bir kapıyı açıp kapatmak gibi.",
+    "visual": "Alanı 49 birimkare olan bir kare çiz: 7 sıra, her sırada 7 kare. Kenarı 7'dir. Kare kökün 'kök' kelimesi buradan gelir: alanın 'kökündeki' kenar.",
+    "check": "$5^2 = 25$ ve $\\sqrt{25} = 5$. $12^2 = 144$ ve $\\sqrt{144} = 12$. Ters yönden: $\\sqrt{81} = 9$ çünkü $9^2 = 81$.",
+    "when": "$a$ sıfır ya da pozitif olduğunda.",
+    "whenNot": "$\\sqrt{(-3)^2}$ ifadesi $-3$ değildir: $(-3)^2 = 9$ ve $\\sqrt{9} = 3$. Karekök sembolü her zaman negatif olmayan sonucu verir. Ayrıca $\\sqrt{-9}$ gerçek sayılarda tanımlı değildir; çünkü hiçbir gerçek sayının karesi negatif olmaz.",
+    "recognize": "Soruda 'alanı ... olan kare', 'karesi ... olan sayı' ya da kök içinde tam kare bir sayı görüyorsan.",
+    "misconceptions": [
+      "$\\sqrt{16} = 8$ sanmak (karekökü 2'ye bölmekle karıştırmak). Kontrol: $8 \\cdot 8 = 64$, 16 değil.",
+      "$\\sqrt{9} = \\pm 3$ yazmak. $x^2 = 9$ denkleminin iki çözümü vardır ($3$ ve $-3$), ama $\\sqrt{9}$ işareti yalnızca $3$'tür.",
+      "Kenar ile çevreyi karıştırmak: alanı 36 olan karenin kenarı 6, çevresi 24'tür."
+    ],
+    "tool": "squareArea"
+  },
+  {
+    "id": "arasinda", "rule": "$m^2 < n < (m+1)^2 \\Rightarrow m < \\sqrt{n} < m+1$", "title": "Karekök, iki komşu tam kare arasında kalır",
+    "need": "Alanı 40 olan bir karenin kenarı bir doğal sayı değil. Yine de kenarın yaklaşık ne kadar olduğunu bilmek isteriz: kumaş mı alacağız, çit mi çekeceğiz?",
+    "logic": "Kare büyüdükçe alanı da büyür. 36 < 40 < 49 olduğuna göre alanı 40 olan kare, alanı 36 olan kareden büyük, 49 olandan küçüktür. Kenarları da aynı sırada: $6 < \\sqrt{40} < 7$.",
+    "visual": "Kenarı 6 ve 7 olan iki kareyi iç içe çiz. Alanı 40 olan kare bu ikisinin arasına sığar. Sayı doğrusunda da $\\sqrt{40}$, 6 ile 7 arasındadır.",
+    "check": "$6{,}3^2 = 39{,}69$ ve $6{,}4^2 = 40{,}96$. Demek ki $\\sqrt{40}$ yaklaşık 6,3 ile 6,4 arasında.",
+    "when": "$n$ pozitif ve tam kare olmayan bir sayı olduğunda (tam kareyse karekök tam olarak bir doğal sayıdır).",
+    "whenNot": "Bu yöntem karekökün hangi iki doğal sayı arasında olduğunu kesin söyler, ama ondalık kısmı yalnızca tahmin ettirir. 40, 36'dan 49'a giden yolun yaklaşık $\\tfrac{4}{13}$'ündedir; buradan $\\sqrt{40} \\approx 6{,}3$ tahmini çıkar. Tahmini her zaman karesini alarak doğrula: $6{,}3^2 = 39{,}69$.",
+    "recognize": "'Hangi iki ardışık doğal sayı arasında', 'yaklaşık değeri', 'sayı doğrusunda hangi nokta' gibi ifadeler.",
+    "misconceptions": [
+      "$\\sqrt{40}$'ı 40'ın yarısı ya da 4,0 sanmak.",
+      "Tam kareler yerine 40'a yakın 'yuvarlak' sayılara bakmak (ör. 30 ve 50).",
+      "Aradaki sayıları karekök değil, karekökün içi gibi okumak: 6 ve 7 değil 36 ve 49 yazmak."
+    ],
+    "tool": "numberLine"
+  },
+  {
+    "id": "carpim", "rule": "$\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b} \\quad (a, b \\ge 0)$", "title": "Çarpımın karekökü, kareköklerin çarpımıdır",
+    "need": "$\\sqrt{48}$ gibi büyük bir kökü daha küçük ve anlaşılır parçalara ayırmak, kökleri çarpmak ve karşılaştırmak isteriz.",
+    "logic": "$\\sqrt{a}\\cdot\\sqrt{b}$ sayısının karesini alalım: $(\\sqrt{a}\\cdot\\sqrt{b})^2 = \\sqrt{a}\\cdot\\sqrt{b}\\cdot\\sqrt{a}\\cdot\\sqrt{b} = (\\sqrt{a})^2 \\cdot (\\sqrt{b})^2 = a \\cdot b$. Karesi $a \\cdot b$ olan, negatif olmayan sayı tam olarak $\\sqrt{a \\cdot b}$'dir. Yani ikisi aynı sayıdır.",
+    "visual": "Alanı $4 \\cdot 9 = 36$ olan kareyi düşün. Kenarı 6'dır; bu da $2 \\cdot 3$, yani $\\sqrt{4}\\cdot\\sqrt{9}$. Kenarları çarpıldığında alanlar da çarpılır.",
+    "check": "$\\sqrt{4 \\cdot 9} = \\sqrt{36} = 6$ ve $\\sqrt{4}\\cdot\\sqrt{9} = 2 \\cdot 3 = 6$. ✓  $\\sqrt{2}\\cdot\\sqrt{8} = \\sqrt{16} = 4$. ✓",
+    "when": "$a$ ve $b$ sıfır ya da pozitif olduğunda.",
+    "whenNot": "Toplamada çalışmaz! $\\sqrt{9 + 16} = \\sqrt{25} = 5$, ama $\\sqrt{9} + \\sqrt{16} = 3 + 4 = 7$. Ayrıca negatif sayılarda kullanılmaz: $\\sqrt{(-4)(-9)} = 6$ olsa da $\\sqrt{-4}$ gerçek sayı değildir.",
+    "recognize": "Kök içinde tam kare bir çarpan saklanıyorsa (48 = 16·3) ya da iki kök çarpılıyorsa.",
+    "misconceptions": [
+      "Kuralı toplamaya da uygulamak: $\\sqrt{a+b} = \\sqrt{a} + \\sqrt{b}$ YANLIŞ.",
+      "$\\sqrt{2}\\cdot\\sqrt{3} = \\sqrt{5}$ yazmak (içeriler çarpılır, toplanmaz).",
+      "$\\sqrt{3}\\cdot\\sqrt{3} = 9$ sanmak: doğrusu $\\sqrt{9} = 3$."
+    ],
+    "tool": "counterexample"
+  },
+  {
+    "id": "katsayi", "rule": "$a\\sqrt{b} = \\sqrt{a^2 \\cdot b} \\quad (a, b \\ge 0)$", "title": "Kök dışındaki sayı içeri karesiyle girer",
+    "need": "$3\\sqrt{5}$ mi büyük, $2\\sqrt{11}$ mi? Farklı biçimdeki kökleri karşılaştırmak için hepsini tek kök içinde yazmak işimizi kolaylaştırır.",
+    "logic": "$a = \\sqrt{a^2}$ (çünkü $a \\ge 0$). O hâlde $a\\sqrt{b} = \\sqrt{a^2}\\cdot\\sqrt{b} = \\sqrt{a^2 \\cdot b}$. Dışarı çıkarmanın tam tersidir: içeride her 'eş çift' dışarıya tek bir sayı olarak çıkar; dışarıdaki her sayı içeriye 'eş çift' olarak girer.",
+    "visual": "Kök içini bir oda gibi düşün: kapıdan dışarı çıkmak için iki eş birlikte gelmeli (3·3 → 3). Dışarıdaki 3 içeri girerken eşini de yanına alır (3 → 3·3 = 9).",
+    "check": "$3\\sqrt{5} = \\sqrt{9 \\cdot 5} = \\sqrt{45}$. Kontrol: $3\\sqrt{5} \\approx 3 \\cdot 2{,}236 = 6{,}708$ ve $\\sqrt{45} \\approx 6{,}708$. ✓",
+    "when": "Dışarıdaki sayı pozitif olduğunda doğrudan uygulanır.",
+    "whenNot": "Negatif katsayıda işaret dışarıda kalır: $-3\\sqrt{5} = -\\sqrt{45}$ (içeri $9$ girer, eksi girmez). $\\sqrt{45}$ yazıp $-3\\sqrt5$'e eşit demek yanlıştır.",
+    "recognize": "Kökleri sıralama/karşılaştırma, 'hangisi büyük', 'kaç tane doğal sayı arasında' sorularında.",
+    "misconceptions": [
+      "$3\\sqrt{5} = \\sqrt{15}$ yazmak (katsayıyı karesini almadan içeri sokmak).",
+      "$3\\sqrt{5} = \\sqrt{3 \\cdot 3 \\cdot 3 \\cdot 5}$ gibi fazla çarpan eklemek.",
+      "Dışarı çıkarırken çift olmayan çarpanı da çıkarmak: $\\sqrt{12} = 2\\sqrt{3}$ doğru ama $\\sqrt{12} = 3\\sqrt{2}$ yanlış."
+    ],
+    "tool": "coefInside"
+  },
+  {
+    "id": "bolme", "rule": "$\\dfrac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\dfrac{a}{b}} \\quad (a \\ge 0,\\ b > 0)$", "title": "Bölümün karekökü, kareköklerin bölümüdür",
+    "need": "$\\dfrac{\\sqrt{72}}{\\sqrt{2}}$ gibi ifadeleri büyük sayılarla uğraşmadan sadeleştirmek isteriz.",
+    "logic": "$\\left(\\dfrac{\\sqrt a}{\\sqrt b}\\right)^2 = \\dfrac{a}{b}$. Karesi $\\dfrac ab$ olan negatif olmayan sayı $\\sqrt{\\dfrac ab}$ olduğuna göre ikisi eşittir. Çarpma kuralının 'geri alınmış' hâlidir.",
+    "visual": "Alanı 72 olan kare ile alanı 2 olan kareyi karşılaştır. Alanlar oranı $72 \\div 2 = 36$. Kenarları 6 katına çıkan bir karenin alanı $6 \\cdot 6 = 36$ katına çıkar; demek ki kenarlar oranı $\\sqrt{36} = 6$.",
+    "check": "$\\dfrac{\\sqrt{72}}{\\sqrt{2}} = \\sqrt{36} = 6$. Kontrol: $6 \\cdot \\sqrt{2} = \\sqrt{36}\\cdot\\sqrt2 = \\sqrt{72}$. ✓",
+    "when": "Pay negatif değil, payda pozitif olduğunda.",
+    "whenNot": "Payda sıfır olamaz. Toplamlarda bölmeyi içeri dağıtamazsın: $\\dfrac{\\sqrt{9}+\\sqrt{16}}{\\sqrt{1}}$ ile $\\sqrt{\\dfrac{25}{1}}$ aynı değildir. Programda paydasında birden fazla terim olan ifadelere girilmez.",
+    "recognize": "Pay ve paydada kök varsa ve içleri birbirine bölünebiliyorsa.",
+    "misconceptions": [
+      "$\\dfrac{\\sqrt{12}}{\\sqrt{3}} = \\sqrt{9}$ yazmak (içeriler çıkarılmış). Doğrusu $\\sqrt{4} = 2$.",
+      "Kök dışındaki sayıları köklerin içiyle bölmek: $\\dfrac{6\\sqrt{10}}{2\\sqrt{5}} = 3\\sqrt{2}$ doğru; dışarılar dışarıyla, içeriler içeriyle bölünür."
+    ]
+  },
+  {
+    "id": "toplama", "rule": "$a\\sqrt{c} + b\\sqrt{c} = (a+b)\\sqrt{c}$", "title": "Yalnızca aynı kökler toplanır",
+    "need": "Çevre hesaplarken kenarları toplamamız gerekir; kenarlar kareköklü olabilir.",
+    "logic": "$\\sqrt{3}$'ü bir 'birim' gibi düşün: 2 tane $\\sqrt{3}$ ile 5 tane $\\sqrt{3}$ toplanınca 7 tane $\\sqrt{3}$ olur. $\\sqrt{2}$ ile $\\sqrt{3}$ farklı birimlerdir; tıpkı 2 elma ile 3 armudun '5 elarmut' olmaması gibi.",
+    "visual": "Uzunluğu $\\sqrt{3}$ olan çubukları uç uca diz: 2 çubuk + 5 çubuk = 7 çubuk = $7\\sqrt{3}$.",
+    "check": "$2\\sqrt3 + 5\\sqrt3 \\approx 3{,}46 + 8{,}66 = 12{,}12$ ve $7\\sqrt3 \\approx 12{,}12$. ✓  Ama $\\sqrt{9} + \\sqrt{16} = 7 \\ne \\sqrt{25} = 5$.",
+    "when": "Kök içleri aynı olduğunda; değilse önce sadeleştir: $\\sqrt{12} + \\sqrt{27} = 2\\sqrt3 + 3\\sqrt3 = 5\\sqrt3$.",
+    "whenNot": "$\\sqrt{a} + \\sqrt{b} \\ne \\sqrt{a+b}$. Sadeleştirince bile içleri farklı kalıyorsa ($\\sqrt2 + \\sqrt3$) toplam olduğu gibi bırakılır.",
+    "recognize": "Çevre, toplam uzunluk, 'kaç birim daha uzun' gibi toplama/çıkarma gerektiren sorular.",
+    "misconceptions": [
+      "$\\sqrt2 + \\sqrt3 = \\sqrt5$ yazmak.",
+      "$2\\sqrt3 + 5\\sqrt3 = 7\\sqrt6$ yazmak (kök içlerini de toplamak).",
+      "Sadeleştirmeden 'farklı kök' deyip bırakmak: $\\sqrt{8} + \\sqrt{2} = 3\\sqrt2$ olur."
+    ],
+    "tool": "counterexample"
+  }
+]

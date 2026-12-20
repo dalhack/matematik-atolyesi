@@ -1,0 +1,49 @@
+from lib import *
+U={"id":"esitsizlik","title":"Eşitsizlikler","short":"Eşitsizlikler","code":"M.8.2.3","order":8}
+S=[skill("N1","esitsizlik","Günlük durumları eşitsizlikle yazma","Eşitsizlik yazma","M.8.2.3.1","Birinci dereceden bir bilinmeyenli eşitsizlik içeren günlük hayat durumlarına uygun matematik cümleleri yazar."),
+   skill("N2","esitsizlik","Eşitsizlikleri sayı doğrusunda gösterme","Sayı doğrusu","M.8.2.3.2","Birinci dereceden bir bilinmeyenli eşitsizlikleri sayı doğrusunda gösterir.",["N1"]),
+   skill("N3","esitsizlik","Eşitsizlik çözme","Eşitsizlik çözme","M.8.2.3.3","Birinci dereceden bir bilinmeyenli eşitsizlikleri çözer.",["N2","D1"],note="En fazla iki işlem gerektiren eşitsizlikler; negatif sayıyla çarpma/bölmede yön değişir.",why=["esitsizlik-yon"])]
+WH=[why("esitsizlik-yon",r"$a < b \;\Rightarrow\; -a > -b$","Negatifle çarpınca eşitsizlik döner",
+ "'En az', 'en fazla', 'aşmamalı' gibi sınırları olan durumlarda (bütçe, kapasite, yaş sınırı) hangi değerlerin uygun olduğunu bulmak için.",
+ r"Eşitsizliğin iki tarafına aynı sayıyı eklemek/çıkarmak ya da pozitif bir sayıyla çarpmak/bölmek sıralamayı korur. Ama negatif bir sayıyla çarpmak sayıları sayı doğrusunda sıfıra göre yansıtır: büyük olan küçük olur. Bu yüzden yön döner: $2 < 5$ ama $-2 > -5$.",
+ "Sayı doğrusunda 2 ve 5'i işaretle; −1 ile çarpınca −2 ve −5'e gidiyorlar ve yer değiştiriyorlar: artık −2 sağda, yani daha büyük.",
+ r"$-2x > 6$: −2'ye böl, yön değişir → $x < -3$. Test: x = −4 → $8 > 6$ ✓; x = 0 → $0 > 6$ ✗. Çözüm kümesi doğru.",
+ "Birinci dereceden eşitsizliklerde; yön değişikliği yalnızca negatif sayıyla çarpma veya bölmede.",
+ "Pozitif sayıyla bölerken yön değişmez. Bir terimi karşıya geçirmek (ekleme/çıkarma) yönü değiştirmez. Sayı doğrusunda < ve > için boş nokta, ≤ ve ≥ için dolu nokta kullanılır.",
+ "'En az' (≥), 'en fazla' (≤), 'den fazla' (>), 'den az' (<) ifadeleri; çözüm kümesi, en büyük/en küçük tam sayı soruları.",
+ ["Negatif sayıya bölerken yönü değiştirmemek.","Terim karşıya geçince de yönü değiştirmek.","'En az' ile 'en fazla'yı karıştırmak; ≤ ile < arasındaki uç nokta farkını gözden kaçırmak."])]
+L=[lesson("LN","N3","Eşitsizlik çözme: yön ne zaman döner?",
+ {"notr":"Bir lunaparkta bir oyuncağa binmek için boyun en az 140 cm olması gerekiyor. 'En az' ifadesini matematik diliyle nasıl yazarız? Boyu 140 cm olan biri binebilir mi?",
+  "paten":"Buz pateni yarışmasında finale kalmak için puanın en az 85 olmalı. Puanın p ise bunu nasıl yazarsın? 85 alan finale kalır mı?",
+  "binicilik":"Binicilik okulunda bir parkura girmek için atın yaşının en az 5 olması gerekiyor. Bunu bir eşitsizlikle yaz.",
+  "arkadaslar":"Arkadaşlarla gidilecek bir konsere en fazla 600 TL harcayabilirsin. Harcamanı h ile gösterirsek ne yazarız?"},
+ [mc("LN-r1","N1",["kavram"],1,"'x en az 4'tür' ifadesi hangisiyle gösterilir?",[("$x \\ge 4$",True),("$x > 4$","okuma","'En az 4' → 4 de olabilir."),("$x \\le 4$","kavramsal","Bu 'en fazla 4'."),("$x < 4$","kavramsal")],["'En az' = bu değer ya da daha büyüğü.","","",""],"$x \\ge 4$")],
+ "esitsizlik-yon","Eşitsizlik denklem gibi çözülür; tek fark: iki taraf negatif bir sayıyla çarpılır ya da bölünürse eşitsizliğin yönü değişir. Çözümü bir sayıyla test et.",
+ {"problem":"$-2x + 5 > 11$ eşitsizliğini çözelim.","steps":[
+   W("İki taraftan 5 çıkar: $-2x > 6$","Ekleme/çıkarma yönü değiştirmez."),
+   W("İki tarafı −2'ye böl ve yönü çevir: $x < -3$","Negatif sayıyla bölünce sıralama tersine döner.")],
+  "check":"Test: x = −4 → $8 + 5 = 13 > 11$ ✓; x = 0 → $5 > 11$ ✗"},
+ [mc("LN-i1","N3",["islem"],1,"$x - 3 > 4$ eşitsizliğinin çözümü hangisidir?",[("$x > 7$",True),("$x > 1$","isaret","3'ü karşıya ekleyerek geçir."),("$x < 7$","kuralYanlis","Ekleme yönü değiştirmez."),("$x \\ge 7$","okuma","> işareti uç noktayı dahil etmez.")],["İki tarafa 3 ekle.","","",""],"$x > 7$"),
+  mc("LN-i2","N1",["kavram"],1,"'Bir otoparka en fazla 80 araç sığar.' Araç sayısını a ile gösterirsek hangisi doğrudur?",[("$a \\le 80$",True),("$a < 80$","okuma","80 araç da sığar."),("$a \\ge 80$","kavramsal","Bu 'en az 80'."),("$a > 80$","kavramsal")],["'En fazla 80' → 80 ya da daha az.","","",""],"$a \\le 80$"),
+  mc("LN-i3","N3",["islem","kavram"],2,"$-2x \\le 10$ eşitsizliğinin çözümü hangisidir?",[("$x \\ge -5$",True),("$x \\le -5$","kuralYanlis","−2'ye bölünce yön değişir."),("$x \\ge 5$","isaret","$10 \\div (-2) = -5$."),("$x \\le 5$","isaret","İki hata birden: işaret ve yön.")],["Negatif sayıya bölüyoruz.","Yön değişir.","",""],"$x \\ge -5$"),
+  inp("LN-i4","N3",["islem","kavram"],2,"$3x - 7 < 11$ eşitsizliğini sağlayan en büyük tam sayı kaçtır?","5",["$3x < 18$","$x < 6$","< işareti 6'yı dahil etmez.",""],"$x < 6$ → en büyük tam sayı 5.",traps=[("6","okuma","x 6'dan küçük olmalı; 6 dahil değil.")]),
+  inp("LN-i5","N3",["islem","transfer"],3,"$-5 < 2x + 1 \\le 9$ eşitsizliğini sağlayan kaç tane x tam sayısı vardır?","7",["Her taraftan 1 çıkar: $-6 < 2x \\le 8$","2'ye böl: $-3 < x \\le 4$","−2, −1, 0, 1, 2, 3, 4",""],"$-3 < x \\le 4$ → 7 tam sayı.",traps=[("8","okuma","−3 dahil değil."),("6","okuma","4 dahil (≤).")]),
+  inp("LN-i6","N1",["transfer"],3,"Ela'nın 500 TL'si var. 80 TL'lik bir müze bileti ve tanesi 35 TL olan kartpostallardan alacak. En çok kaç kartpostal alabilir?","12",["$80 + 35k \\le 500$","$35k \\le 420$","",""],"$k \\le 12$ → en çok 12 kartpostal.",traps=[("14","eksik","Bileti unutma: önce 80 TL'yi çıkar.")])],
+ det("LN-d1","N3",1,"$-4x > 12$ eşitsizliğinin çözümü. Hata nerede?",["$-4x > 12$","$x > \\frac{12}{-4}$","$x > -3$"],1,"kuralYanlis","Negatif sayıya bölerken yön değişmeliydi. Test: x = 0 için $0 > 12$ yanlış; ama '$x > -3$' 0'ı çözüm sayıyor.","$x < -3$",["Bir sayıyla test et: x = 0 çözüm mü?","","2. satır",""],"2. satır: yön değişmeli."),
+ [mc("LN-x1","N2",["transfer","kavram"],2,"Sayı doğrusunda −2'de <b>boş</b> bir nokta ve bu noktadan <b>sağa</b> doğru bir ok çizilmiştir. Bu gösterim hangi eşitsizliğe aittir?",[("$x > -2$",True),("$x \\ge -2$","okuma","Boş nokta, −2'nin dahil olmadığını gösterir."),("$x < -2$","kavramsal","Sağa ok: büyük değerler."),("$x \\le -2$","kavramsal")],["Boş nokta: dahil değil.","Sağa doğru: daha büyük.","",""],"$x > -2$"),
+  inp("LN-x2","N1",["transfer"],2,"Bir asansör en fazla 600 kg taşıyabilmektedir. 75 kg'lık bir görevli asansördeyken, tanesi 25 kg olan kolilerden en çok kaç tane yüklenebilir?","21",["$75 + 25k \\le 600$","$25k \\le 525$","",""],"$k \\le 21$",traps=[("24","eksik","Görevlinin ağırlığını çıkar.")])],
+ [alt("analoji","Terazinin ağır tarafı","Eşitsizlik, dengede olmayan bir terazidir: bir taraf ağır basıyor. Her iki kefeye aynı ağırlığı eklemek hangi tarafın ağır bastığını değiştirmez. Ama terazinin kefelerini 'ters çevirmek' (negatifle çarpmak) ağır olanı yukarı taşır."),
+  alt("basitSayi","Sayılarla dene","$3 < 5$. İkisine 2 ekle: $5 < 7$ ✓. İkisini 2 ile çarp: $6 < 10$ ✓. İkisini −1 ile çarp: $-3$ ve $-5$… hangisi büyük? −3. Yani $-3 > -5$: yön döndü."),
+  alt("karsiOrnek","Yön dönmeseydi?","$-x > 2$ için yönü değiştirmeden $x > -2$ yazsaydık, x = 0 çözüm olurdu. Ama $-0 > 2$ yanlış. Bu karşı örnek, yönün dönmesi gerektiğini gösterir: $x < -2$."),
+  alt("adimAdim","Çöz ve test et","1) Denklem gibi çöz. 2) Negatif sayıyla çarptıysan ya da böldüysen yönü çevir. 3) Çözüm kümesinden bir sayı ve dışından bir sayı seçip yerine koy. Biri sağlamalı, diğeri sağlamamalı.")],
+ [fs("LN-f1","N3",1,"$-3x + 2 \\ge 14$ eşitsizliğini çözmek için <b>ilk adım</b> ne olmalı?",["$-3x + 2 \\ge 14$"],"x'in alabileceği değerler","Denklem gibi; negatife bölmede yön döner",
+   [("İki taraftan 2 çıkar: $-3x \\ge 12$",True,"Evet; sonra −3'e bölerken yönü çevireceksin: $x \\le -4$."),("Her iki tarafı −3'e böl, yönü koru","kuralYanlis","Negatif sayıya bölmede yön değişir; ayrıca önce sabit terimi taşımak daha kolay."),("2'yi karşıya geçirirken yönü çevir","kuralYanlis","Çıkarma yönü değiştirmez."),("x = 0 dene","baslangic","Test sonunda yararlı, başlangıçta değil.")],["Önce bilinmeyenli terimi yalnız bırak.","","",""],"$-3x \\ge 12$ → $x \\le -4$"),
+  fs("LN-f2","N1",1,"Ela'nın 450 TL'si var. 60 TL'lik bir bilet ve tanesi 45 TL olan kitaplardan alacak. En çok kaç kitap alabileceğini bulmak için <b>ilk adım</b>?",["450 TL","60 TL bilet","kitap 45 TL"],"En çok kitap sayısı","Harcama ≤ bütçe",
+   [("$60 + 45k \\le 450$ yaz",True,"Evet; 'en çok' bir üst sınırdır."),("$60 + 45k \\ge 450$ yaz","kavramsal","Harcama bütçeyi aşamaz."),("$450 \\div 45$ hesapla","eksik","Bilet parasını unuttun."),("$450 - 60 - 45$ hesapla","kavramsal","Kitap sayısı bilinmiyor.")],["Harcama ile bütçe arasındaki ilişki?","","",""],"$k \\le 8{,}67$ → 8 kitap")],
+ together={"problem":"$3x - 4 \\le 11$ eşitsizliğini birlikte çözelim.","steps":[
+   {"blank":inp("LN-t1","N3",["islem"],1,"İki tarafa 4 ekle: $3x \\le$ ?","15",["$11 + 4$","","",""],"15",qc=[("11+4","15")])},
+   {"blank":inp("LN-t2","N3",["islem"],1,"3'e böl (pozitif, yön değişmez): $x \\le$ ?","5",["","$15 \\div 3$","",""],"5",qc=[("15/3","5")])},
+   W("Test: x = 5 → $11 \\le 11$ ✓; x = 6 → $14 \\le 11$ ✗","Sınır değeri dahil (≤).")]})]
+I=[mc("N-x1","N2",["kavram"],1,"$x \\le 3$ eşitsizliği sayı doğrusunda nasıl gösterilir?",[("3'te dolu nokta, sola doğru ok",True),("3'te boş nokta, sola doğru ok","okuma","≤ işaretinde 3 dahildir: dolu nokta."),("3'te dolu nokta, sağa doğru ok","kavramsal","Küçük değerler solda."),("3'te boş nokta, sağa doğru ok","kavramsal")],["≤ : dahil → dolu nokta","Küçükler solda.","",""],"Dolu nokta, sola ok."),
+   inp("N-x2","N3",["transfer"],3,"Bir spor salonunda A üyeliği 200 TL giriş ücreti ve aylık 30 TL, B üyeliği giriş ücretsiz ve aylık 50 TL'dir. En az kaç aylık kullanımda A üyeliği B'den <b>daha ucuz</b> olur?","11",["A: $200 + 30m$, B: $50m$","$200 + 30m < 50m$","$200 < 20m$ → $m > 10$",""],"$m > 10$ → en az 11 ay.",traps=[("10","okuma","10 ayda ikisi eşit (500 TL); daha ucuz olması için 10'dan fazla olmalı.")])]
+write(U,S,WH,L,I)

@@ -1,0 +1,41 @@
+[
+  { "id": "ST1", "theme": "paten", "skill": "K1", "title": "Deniz'in yeni pisti",
+    "panels": [
+      { "scene": "rink", "text": "Deniz, kulübün yeni küçük pistine ilk kez çıkıyor. Panoda tek bir bilgi var: 'Alan: 144 m²'." },
+      { "scene": "think", "text": "\"Koreografimdeki düz kayış bir kenar boyunca. Kaç metre kayacağımı bilmeliyim.\"", "math": "\\text{kenar} \\times \\text{kenar} = 144" },
+      { "scene": "aha", "text": "\"Hangi sayıyı kendisiyle çarpınca 144 eder?\" Deniz parmaklarıyla saymayı bırakıp tam kareleri hatırlıyor.", "math": "10^2 = 100,\\quad 11^2 = 121,\\quad 12^2 = ?" }
+    ],
+    "question": { "id": "ST1-q", "type": "input", "skill": "K1", "dims": ["transfer"], "difficulty": 1, "prompt": "Deniz bir kenar boyunca kaç metre kayar?", "answer": "12",
+      "hints": ["Karesi 144 olan sayı.", "$12^2$?", "$12 \\cdot 12$", "144"], "solution": "$\\sqrt{144} = 12$ m", "qc": [{ "expr": "√144", "equals": "12" }] } },
+  { "id": "ST2", "theme": "binicilik", "skill": "K2", "title": "Mira ve Poyraz: çit yeter mi?",
+    "panels": [
+      { "scene": "field", "text": "Mira, atı Poyraz için kare bir padok kuruyor. Ölçüm uygulaması alanı 300 m² gösteriyor." },
+      { "scene": "think", "text": "Ahırda 17 metrelik çit ruloları var. \"Bir kenar için bir rulo yeter mi?\"", "math": "\\text{kenar} = \\sqrt{300}" },
+      { "scene": "aha", "text": "Mira hesap makinesine uzanmadan önce tam kareleri yazıyor: 289 ve 324.", "math": "17^2 = 289,\\quad 18^2 = 324" }
+    ],
+    "question": { "id": "ST2-q", "type": "between", "skill": "K2", "dims": ["transfer"], "difficulty": 2, "radicand": 300, "prompt": "$\\sqrt{300}$ hangi iki ardışık doğal sayı arasında? (Buna göre 17 m'lik rulo yeter mi?)",
+      "hints": ["289 < 300 < 324", "", "", ""], "solution": "$17 < \\sqrt{300} < 18$; kenar 17 m'den uzun, tek rulo yetmez." } },
+  { "id": "ST3", "theme": "manga", "skill": "K3", "title": "Panel Kulübü: aynı panel mi?",
+    "panels": [
+      { "scene": "desk", "text": "Okulun manga kulübünde Ece ve Toprak aynı sayfa düzeni üzerinde çalışıyor. Paneller kare ve alanı 48 cm²." },
+      { "scene": "argue", "text": "Ece defterine '√48 cm' yazmış, Toprak '4√3 cm'. \"Biri yanlış olmalı!\"", "math": "\\sqrt{48} \\stackrel{?}{=} 4\\sqrt3" },
+      { "scene": "aha", "text": "Toprak 48'i parçalıyor: içinde bir tam kare saklanıyor.", "math": "48 = 16 \\cdot 3" }
+    ],
+    "question": { "id": "ST3-q", "type": "mc", "skill": "K3", "dims": ["transfer", "gerekce"], "difficulty": 2, "prompt": "Hangisi doğru?",
+      "options": [
+        { "id": "a", "text": "İkisi de doğru: $\\sqrt{48} = \\sqrt{16}\\cdot\\sqrt3 = 4\\sqrt3$", "correct": true },
+        { "id": "b", "text": "Yalnızca Ece doğru", "errorType": "kavramsal" },
+        { "id": "c", "text": "Yalnızca Toprak doğru", "errorType": "kavramsal", "feedback": "$4\\sqrt3$ daha sade, ama $\\sqrt{48}$ da aynı sayı." },
+        { "id": "d", "text": "İkisi de yanlış: $\\sqrt{48} = 24$", "errorType": "kavramsal" }
+      ],
+      "hints": ["$(4\\sqrt3)^2$'yi hesapla.", "", "", ""], "solution": "$(4\\sqrt3)^2 = 48$; ikisi aynı sayının farklı yazılışı." } },
+  { "id": "ST4", "theme": "arkadaslar", "skill": "K5", "title": "Kare dans pistleri",
+    "panels": [
+      { "scene": "party", "text": "Arkadaş grubu, okul şenliği için iki kare dans pisti kuruyor: biri 8 m², diğeri 18 m²." },
+      { "scene": "think", "text": "Pistler yan yana duracak ve önlerine düz bir ışık şeridi çekilecek. Şerit iki kenarın toplamı kadar.", "math": "\\sqrt8 + \\sqrt{18} = ?" },
+      { "scene": "argue", "text": "Biri \"√26!\" diyor. Diğeri \"Dur, önce sayılarla deneyelim: √9 + √16 = 7 ama √25 = 5…\"" }
+    ],
+    "question": { "id": "ST4-q", "type": "input", "skill": "K5", "dims": ["transfer"], "difficulty": 2, "requireSimplest": true, "prompt": "Işık şeridi kaç metre? (en sade biçim)", "answer": "5√2",
+      "traps": [{ "answer": "√26", "errorType": "kuralYanlis", "feedback": "Kökler toplamaya dağılmaz." }],
+      "hints": ["İkisini de $a\\sqrt b$ biçimine getir.", "$\\sqrt8 = 2\\sqrt2$", "$\\sqrt{18} = 3\\sqrt2$", "$2\\sqrt2 + 3\\sqrt2$"], "solution": "$2\\sqrt2 + 3\\sqrt2 = 5\\sqrt2$ m", "qc": [{ "expr": "√8+√18", "equals": "5√2" }] } }
+]

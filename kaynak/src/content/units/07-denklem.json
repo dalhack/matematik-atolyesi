@@ -1,0 +1,1465 @@
+{
+ "unit": {
+  "id": "denklem",
+  "title": "Doğrusal Denklemler",
+  "short": "Doğrusal denklemler",
+  "code": "M.8.2.2",
+  "order": 7
+ },
+ "skills": [
+  {
+   "id": "D1",
+   "unit": "denklem",
+   "title": "Birinci dereceden bir bilinmeyenli denklemler",
+   "short": "Denklem çözme",
+   "kazanim": "M.8.2.2.1",
+   "kazanimText": "Birinci dereceden bir bilinmeyenli denklemleri çözer.",
+   "requires": [],
+   "note": "Katsayıları rasyonel sayı olan denklemlere yer verilir.",
+   "whyCards": [
+    "denge"
+   ]
+  },
+  {
+   "id": "D2",
+   "unit": "denklem",
+   "title": "Koordinat sistemi ve sıralı ikililer",
+   "short": "Koordinat sistemi",
+   "kazanim": "M.8.2.2.2",
+   "kazanimText": "Koordinat sistemini özellikleriyle tanır ve sıralı ikilileri gösterir.",
+   "requires": []
+  },
+  {
+   "id": "D3",
+   "unit": "denklem",
+   "title": "Doğrusal ilişkiyi tablo ve denklemle ifade etme",
+   "short": "Doğrusal ilişki",
+   "kazanim": "M.8.2.2.3",
+   "kazanimText": "Aralarında doğrusal ilişki bulunan iki değişkenden birinin diğerine bağlı olarak nasıl değiştiğini tablo ve denklem ile ifade eder.",
+   "requires": [
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "id": "D4",
+   "unit": "denklem",
+   "title": "Doğrusal denklemlerin grafiği",
+   "short": "Doğru grafiği",
+   "kazanim": "M.8.2.2.4",
+   "kazanimText": "Doğrusal denklemlerin grafiğini çizer.",
+   "requires": [
+    "D3"
+   ]
+  },
+  {
+   "id": "D5",
+   "unit": "denklem",
+   "title": "Gerçek hayat grafikleri",
+   "short": "Grafik yorumlama",
+   "kazanim": "M.8.2.2.5",
+   "kazanimText": "Doğrusal ilişki içeren gerçek hayat durumlarına ait grafikleri inceler ve yorumlar.",
+   "requires": [
+    "D4"
+   ]
+  },
+  {
+   "id": "D6",
+   "unit": "denklem",
+   "title": "Eğim",
+   "short": "Eğim",
+   "kazanim": "M.8.2.2.6",
+   "kazanimText": "Doğrunun eğimini modellerle açıklar, doğrusal denklemleri ve grafiklerini eğimle ilişkilendirir.",
+   "requires": [
+    "D4"
+   ],
+   "note": "Eğimin işaretinin ve büyüklüğünün anlamı üzerinde durulur.",
+   "whyCards": [
+    "egim"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "denge",
+   "rule": "$a = b \\;\\Rightarrow\\; a + c = b + c, \\quad a\\cdot c = b\\cdot c$",
+   "title": "Denklem bir terazidir",
+   "need": "Bilinmeyen bir sayıyı (bir biletin fiyatı, bir yaş) verilen bilgilerden bulmak için.",
+   "logic": "Eşitlik iki tarafın aynı değere sahip olduğunu söyler. İki tarafa aynı şeyi eklersek, çıkarırsak, aynı sayıyla çarpar ya da bölersek (sıfır hariç) eşitlik bozulmaz. Amaç, bu güvenli adımlarla bilinmeyeni yalnız bırakmaktır. 'Karşıya geçince işaret değişir' kuralı da aslında iki taraftan aynı şeyi çıkarmaktır.",
+   "visual": "Dengedeki bir terazi düşün: iki kefeye aynı ağırlığı koyarsan ya da her iki kefedekini yarıya indirirsen denge korunur. Yalnızca bir kefeye dokunursan terazi bozulur.",
+   "check": "$2x + 7 = 19$: iki taraftan 7 çıkar → $2x = 12$; iki tarafı 2'ye böl → $x = 6$. Kontrol: $2\\cdot6 + 7 = 19$ ✓",
+   "when": "Her doğrusal denklemde; bölme ve çarpmada sayı sıfırdan farklı olmalı.",
+   "whenNot": "Yalnızca bir tarafa işlem yapılamaz. Kesirli denklemde paydaları eşitlerken <b>her</b> terimi (sabitler dahil) çarpmak gerekir: $\\frac x2 + 3 = 5$ → $x + 6 = 10$, $x + 3 = 10$ değil.",
+   "recognize": "Bilinmeyeni olan her eşitlik; sözel problemlerde 'bir sayının … katı … eder' kalıpları.",
+   "misconceptions": [
+    "Terimi karşıya geçirirken işaretini değiştirmemek.",
+    "Kesirli denklemde paydaları eşitlerken sabit terimi çarpmayı unutmak.",
+    "Eksi parantezi açarken yalnızca ilk terimin işaretini değiştirmek."
+   ]
+  },
+  {
+   "id": "egim",
+   "rule": "$\\text{eğim} = \\dfrac{\\text{dikey değişim}}{\\text{yatay değişim}} = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+   "title": "Eğim: bir adım sağa gidince ne kadar yükselirsin?",
+   "need": "Bir rampanın, yokuşun ya da bir değişimin ne kadar 'hızlı' olduğunu tek bir sayıyla söylemek ve doğruların denklemini yazmak için.",
+   "logic": "Doğru üzerindeki her yerde, yatayda 1 birim gidince dikeyde aynı miktar değişir; bu sabit oran eğimdir. $y = mx + n$ denkleminde x bir artınca y tam olarak m artar; bu yüzden m eğimdir. n ise x = 0'daki y değeri, yani doğrunun y eksenini kestiği yerdir.",
+   "visual": "Merdiven düşün: basamak yüksekliği ÷ basamak derinliği. Yüksek ve kısa basamaklar = dik merdiven = büyük eğim. Aşağı inen yol negatif eğimdir.",
+   "check": "(1, 2) ve (4, 8) noktaları: $\\frac{8-2}{4-1} = \\frac63 = 2$. Denklem $y = 2x$: x = 1 → 2, x = 4 → 8 ✓",
+   "when": "Dikey olmayan her doğru için.",
+   "whenNot": "Dikey doğrularda yatay değişim 0 olduğundan eğim tanımlı değildir; yatay doğruların eğimi 0'dır. Oranı ters kurmak (yatay ÷ dikey) en sık hatadır.",
+   "recognize": "'Ne kadar dik', 'saatte/dakikada ne kadar değişiyor', grafikteki doğrunun denklemi, iki nokta verilen doğrular.",
+   "misconceptions": [
+    "Eğimi yatay ÷ dikey diye hesaplamak.",
+    "Aşağı inen doğruya pozitif eğim vermek.",
+    "$y = mx + n$'de n'yi eğim sanmak."
+   ],
+   "tool": "linearGraph"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LD1",
+   "skill": "D1",
+   "title": "Denklem çözme: terazinin dengesi",
+   "minutes": "3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Bir sinema bileti ve 2 paket mısır toplam 190 TL. Bilet 70 TL olduğuna göre bir paket mısır kaç TL? Bunu nasıl bir denkleme dönüştürürüz?",
+    "arkadaslar": "Arkadaşlarla sinemaya gittiniz: 1 bilet ve 2 paket mısır 190 TL tuttu. Bilet 70 TL ise mısırın tanesi kaç TL?",
+    "paten": "Paten pistine giriş 70 TL; paten kiralama saatlik. 2 saat kiralayıp toplam 190 TL ödedin. Saatlik kira kaç TL?"
+   },
+   "recall": [
+    {
+     "id": "LD1-r1",
+     "skill": "D1",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "$3\\cdot(-4) + 10 = ?$",
+     "hints": [
+      "Önce çarpma.",
+      "$-12 + 10$",
+      "",
+      ""
+     ],
+     "solution": "$-2$",
+     "qc": [
+      {
+       "expr": "3*(-4)+10",
+       "equals": "-2"
+      }
+     ],
+     "type": "input",
+     "answer": "-2",
+     "traps": [
+      {
+       "answer": "22",
+       "errorType": "isaret",
+       "feedback": "$3\\cdot(-4) = -12$."
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "denge",
+    "summary": "Denklemin iki tarafına aynı işlem yapılırsa eşitlik korunur. Paydaları eşitlerken her terimi çarp; cevabı yerine koyarak kontrol et."
+   },
+   "worked": {
+    "problem": "$\\dfrac{x}{2} + 3 = \\dfrac{x}{3} + 5$ denklemini çözelim.",
+    "steps": [
+     {
+      "do": "İki tarafı 6 ile çarp: $3x + 18 = 2x + 30$",
+      "why": "6, paydaların EKOK'u; kesirler kaybolur. Sabitler de (3 ve 5) 6 ile çarpılır."
+     },
+     {
+      "do": "İki taraftan 2x çıkar: $x + 18 = 30$",
+      "why": "Bilinmeyenleri bir tarafta topluyoruz."
+     },
+     {
+      "do": "İki taraftan 18 çıkar: $x = 12$",
+      "why": "Bilinmeyen yalnız kaldı."
+     }
+    ],
+    "check": "Kontrol: $\\frac{12}{2} + 3 = 9$ ve $\\frac{12}{3} + 5 = 9$ ✓"
+   },
+   "firstStep": [
+    {
+     "id": "LD1-f1",
+     "skill": "D1",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "$\\dfrac{x+1}{4} - \\dfrac{x-2}{3} = 1$ denklemini çözmek için <b>ilk adım</b> ne olmalı?",
+     "hints": [
+      "Paydaların EKOK'u?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$3x + 3 - 4x + 8 = 12$ → $x = -1$",
+     "type": "firststep",
+     "given": [
+      "İki kesirli terim, sağda 1"
+     ],
+     "asked": "x",
+     "concept": "Paydaları eşitleme",
+     "options": [
+      {
+       "id": "a",
+       "text": "Her terimi 12 ile çarp",
+       "correct": true,
+       "feedback": "Evet: $3(x+1) - 4(x-2) = 12$. Sağdaki 1 de 12 olur."
+      },
+      {
+       "id": "b",
+       "text": "Sadece kesirleri 12 ile çarp, sağdaki 1'i bırak",
+       "errorType": "kuralYanlis",
+       "feedback": "Denge bozulur: her terim çarpılmalı."
+      },
+      {
+       "id": "c",
+       "text": "Payları topla: $(x+1) - (x-2)$",
+       "errorType": "kuralYanlis",
+       "feedback": "Paydalar farklıyken paylar doğrudan birleştirilemez."
+      },
+      {
+       "id": "d",
+       "text": "x'i tahmin et",
+       "errorType": "baslangic",
+       "feedback": "Kesirli denklemde tahmin zordur."
+      }
+     ]
+    },
+    {
+     "id": "LD1-f2",
+     "skill": "D1",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "'Bir sayının 3 katının 5 fazlası, aynı sayının 7 katının 11 eksiğine eşittir.' Bu sayı kaçtır? <b>İlk adım?</b>",
+     "hints": [
+      "Bilinmeyeni adlandır.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$3x + 5 = 7x - 11$ → $x = 4$",
+     "type": "firststep",
+     "given": [
+      "3 kat + 5",
+      "7 kat − 11"
+     ],
+     "asked": "Sayı",
+     "concept": "Sözel ifadeyi denkleme çevirme",
+     "options": [
+      {
+       "id": "a",
+       "text": "Sayıya x de ve $3x + 5 = 7x - 11$ yaz",
+       "correct": true,
+       "feedback": "Evet; sonra çöz: x = 4."
+      },
+      {
+       "id": "b",
+       "text": "3 + 5 ve 7 − 11'i hesapla",
+       "errorType": "kavramsal",
+       "feedback": "Katlar sayıya bağlı; önce bilinmeyeni adlandır."
+      },
+      {
+       "id": "c",
+       "text": "$3x + 5 = 7x + 11$ yaz",
+       "errorType": "isaret",
+       "feedback": "'Eksiği' çıkarma demek."
+      },
+      {
+       "id": "d",
+       "text": "$x + 3 + 5 = x + 7 - 11$ yaz",
+       "errorType": "kavramsal",
+       "feedback": "'3 katı' çarpmadır."
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LD1-i1",
+     "skill": "D1",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "$4x - 7 = 13$ ise x kaçtır?",
+     "hints": [
+      "İki tarafa 7 ekle.",
+      "$4x = 20$",
+      "",
+      ""
+     ],
+     "solution": "$x = 5$",
+     "type": "input",
+     "answer": "5",
+     "traps": [
+      {
+       "answer": "1,5",
+       "errorType": "isaret",
+       "feedback": "7'yi karşıya geçirirken işaretini değiştir: $4x = 13 + 7$."
+      }
+     ],
+     "answerKind": "alg"
+    },
+    {
+     "id": "LD1-i2",
+     "skill": "D1",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "$3(x - 2) = 2x + 5$ ise x kaçtır?",
+     "hints": [
+      "Parantezi aç: $3x - 6$",
+      "$3x - 6 = 2x + 5$",
+      "",
+      ""
+     ],
+     "solution": "$x = 11$",
+     "type": "input",
+     "answer": "11",
+     "traps": [
+      {
+       "answer": "7",
+       "errorType": "eksik",
+       "feedback": "Parantezi açarken 3 ile 2'yi de çarp: $3x - 6$."
+      }
+     ],
+     "answerKind": "alg"
+    },
+    {
+     "id": "LD1-i3",
+     "skill": "D1",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "$\\dfrac{x}{2} - 1 = \\dfrac{x}{5} + 2$ ise x kaçtır?",
+     "hints": [
+      "İki tarafı 10 ile çarp.",
+      "$5x - 10 = 2x + 20$",
+      "",
+      ""
+     ],
+     "solution": "$3x = 30$ → $x = 10$",
+     "type": "input",
+     "answer": "10",
+     "traps": [
+      {
+       "answer": "10/3",
+       "errorType": "eksik",
+       "feedback": "Sabitleri de 10 ile çarpmalısın."
+      }
+     ],
+     "answerKind": "alg"
+    },
+    {
+     "id": "LD1-i4",
+     "skill": "D1",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "$\\dfrac{2x - 1}{3} = \\dfrac{x + 4}{2}$ ise x kaçtır?",
+     "hints": [
+      "İçler-dışlar çarpımı ya da iki tarafı 6 ile çarp.",
+      "$2(2x - 1) = 3(x + 4)$",
+      "$4x - 2 = 3x + 12$",
+      ""
+     ],
+     "solution": "$x = 14$",
+     "type": "input",
+     "answer": "14",
+     "answerKind": "alg"
+    },
+    {
+     "id": "LD1-i5",
+     "skill": "D1",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir babanın yaşı kızının yaşının 3 katıdır. 12 yıl sonra babanın yaşı kızının yaşının 2 katı olacaktır. Kız şimdi kaç yaşındadır?",
+     "hints": [
+      "Kızın yaşı x, babanın 3x.",
+      "12 yıl sonra: x + 12 ve 3x + 12",
+      "$3x + 12 = 2(x + 12)$",
+      ""
+     ],
+     "solution": "$3x + 12 = 2x + 24$ → $x = 12$. Kontrol: 36 ve 12; 12 yıl sonra 48 = 2 · 24 ✓",
+     "type": "input",
+     "answer": "12",
+     "traps": [
+      {
+       "answer": "36",
+       "errorType": "okuma",
+       "feedback": "Bu babanın yaşı."
+      }
+     ]
+    },
+    {
+     "id": "LD1-i6",
+     "skill": "D1",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir kırtasiyede kalemin tanesi 15 TL, defterin tanesi 40 TL'dir. Ela toplam 9 ürün alıp 235 TL ödemiştir. Ela kaç defter almıştır?",
+     "hints": [
+      "Defter sayısı d ise kalem sayısı 9 − d.",
+      "$15(9 - d) + 40d = 235$",
+      "$135 + 25d = 235$",
+      ""
+     ],
+     "solution": "$d = 4$ defter, 5 kalem. Kontrol: $75 + 160 = 235$ ✓",
+     "type": "input",
+     "answer": "4",
+     "traps": [
+      {
+       "answer": "5",
+       "errorType": "okuma",
+       "feedback": "5 kalem; soru defter sayısını soruyor."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LD1-d1",
+    "skill": "D1",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 1,
+    "prompt": "$3x + 5 = 2x - 4$ denkleminin çözümü. Hata nerede?",
+    "hints": [
+     "Bulunan cevabı yerine koy.",
+     "",
+     "1. satır",
+     ""
+    ],
+    "solution": "1. satır: $x = -9$.",
+    "type": "detective",
+    "steps": [
+     "$3x - 2x = -4 + 5$",
+     "$x = 1$"
+    ],
+    "wrongStep": 0,
+    "errorType": "isaret",
+    "explanation": "+5 karşı tarafa −5 olarak geçmeli (iki taraftan 5 çıkarılıyor). Kontrol: x = 1 için $8 \\ne -2$.",
+    "fixed": "$x = -4 - 5 = -9$. Kontrol: $-27 + 5 = -22 = -18 - 4$ ✓"
+   },
+   "transfer": [
+    {
+     "id": "LD1-x1",
+     "skill": "D1",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir dikdörtgenin uzun kenarı, kısa kenarının 2 katından 3 cm fazladır. Dikdörtgenin çevresi 54 cm ise kısa kenarı kaç cm'dir?",
+     "hints": [
+      "Kısa kenar x, uzun kenar 2x + 3",
+      "Çevre: $2(x + 2x + 3) = 54$",
+      "$6x + 6 = 54$",
+      ""
+     ],
+     "solution": "$x = 8$ cm (uzun kenar 19 cm).",
+     "type": "input",
+     "answer": "8",
+     "traps": [
+      {
+       "answer": "19",
+       "errorType": "okuma",
+       "feedback": "Bu uzun kenar."
+      }
+     ]
+    },
+    {
+     "id": "LD1-x2",
+     "skill": "D1",
+     "dims": [
+      "transfer",
+      "kontrol"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdaki denklemlerden hangisinin çözümü $x = -2$'dir?",
+     "hints": [
+      "Her denklemde x yerine −2 koy.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$3(-2) + 6 = 0$ ✓",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$3x + 6 = 0$",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "$2x - 4 = 0$",
+       "errorType": "kontrolYok",
+       "feedback": "x = 2 için sağlanır."
+      },
+      {
+       "id": "c",
+       "text": "$\\frac x2 = 1$",
+       "errorType": "kontrolYok",
+       "feedback": "x = 2."
+      },
+      {
+       "id": "d",
+       "text": "$5 + x = 7$",
+       "errorType": "kontrolYok",
+       "feedback": "x = 2."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "analoji",
+     "title": "Terazi",
+     "body": "x'i kutuya konmuş bilinmeyen ağırlık gibi düşün. $2x + 7 = 19$: bir kefede 2 kutu ve 7 gram, diğerinde 19 gram. İki kefeden 7'şer gram al: 2 kutu = 12 gram. Bir kutu = 6 gram."
+    },
+    {
+     "mode": "basitSayi",
+     "title": "Tahmin et ve kontrol et",
+     "body": "$2x + 7 = 19$ için x = 5 dene: 17, az. x = 7: 21, fazla. x = 6: 19 ✓. Tahmin yöntemi yavaş ama denklemin 'sorusunu' anlamana yardım eder: hangi sayı eşitliği sağlar?"
+    },
+    {
+     "mode": "adimAdim",
+     "title": "4 adımlık rutin",
+     "body": "1) Paydalar varsa EKOK ile çarp. 2) Parantezleri aç. 3) Bilinmeyenleri bir tarafa, sayıları diğer tarafa topla. 4) Katsayıya böl ve yerine koyarak kontrol et."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Tek kefeye dokunursan",
+     "body": "$2x + 7 = 19$'da yalnızca sol taraftan 7 çıkarıp sağa dokunmazsak $2x = 19$ ve $x = 9{,}5$ buluruz. Kontrol: $2\\cdot9{,}5 + 7 = 26 \\ne 19$. Denge bozuldu."
+    }
+   ],
+   "together": {
+    "problem": "$2x + 7 = 19$ denklemini birlikte çözelim.",
+    "steps": [
+     {
+      "blank": {
+       "id": "LD1-t1",
+       "skill": "D1",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 1,
+       "prompt": "İki taraftan 7 çıkar: $2x$ = ?",
+       "hints": [
+        "$19 - 7$",
+        "",
+        "",
+        ""
+       ],
+       "solution": "12",
+       "qc": [
+        {
+         "expr": "19-7",
+         "equals": "12"
+        }
+       ],
+       "type": "input",
+       "answer": "12"
+      }
+     },
+     {
+      "blank": {
+       "id": "LD1-t2",
+       "skill": "D1",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 1,
+       "prompt": "İki tarafı 2'ye böl: x = ?",
+       "hints": [
+        "$12 \\div 2$",
+        "",
+        "",
+        ""
+       ],
+       "solution": "6",
+       "type": "input",
+       "answer": "6",
+       "answerKind": "alg"
+      }
+     },
+     {
+      "do": "Kontrol: $2\\cdot6 + 7 = 19$ ✓",
+      "why": "Bulduğun değeri her zaman yerine koy."
+     }
+    ]
+   }
+  },
+  {
+   "id": "LD6",
+   "skill": "D6",
+   "title": "Eğim: bir adım sağa, kaç adım yukarı?",
+   "minutes": "3 parça × 5–10 dk",
+   "hook": {
+    "notr": "İki rampa var: biri 4 m ilerlerken 1 m yükseliyor, diğeri 10 m ilerlerken 2 m yükseliyor. Kaykayla hangisi daha dik?",
+    "paten": "Buz pateni pistine giden iki rampa var: biri 4 m'de 1 m, diğeri 10 m'de 2 m yükseliyor. Hangisi daha dik?",
+    "binicilik": "Atla çıkılacak iki yokuş: biri 4 m yatayda 1 m, diğeri 10 m yatayda 2 m yükseliyor. Hangisi at için daha zorlayıcı?"
+   },
+   "recall": [
+    {
+     "id": "LD6-r1",
+     "skill": "D2",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "$A(-3, 2)$ noktası koordinat düzleminin hangi bölgesindedir?",
+     "hints": [
+      "x negatif, y pozitif.",
+      "Bölgeler saat yönünün tersine numaralanır.",
+      "",
+      ""
+     ],
+     "solution": "x < 0, y > 0 → 2. bölge.",
+     "figure": {
+      "kind": "coord",
+      "range": [
+       -5,
+       5,
+       -4,
+       4
+      ],
+      "points": [
+       {
+        "x": -3,
+        "y": 2,
+        "label": "A"
+       }
+      ]
+     },
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "2. bölge",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "1. bölge",
+       "errorType": "isaret",
+       "feedback": "x negatif."
+      },
+      {
+       "id": "c",
+       "text": "3. bölge",
+       "errorType": "isaret",
+       "feedback": "y pozitif."
+      },
+      {
+       "id": "d",
+       "text": "4. bölge",
+       "errorType": "isaret",
+       "feedback": "x negatif, y pozitif."
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "egim",
+    "summary": "Eğim = dikey değişim ÷ yatay değişim. $y = mx + n$ doğrusunda m eğim, n y eksenini kestiği yerdir. Pozitif eğim yükselir, negatif eğim alçalır, eğim büyüdükçe doğru dikleşir."
+   },
+   "worked": {
+    "problem": "(1, 2) ve (4, 8) noktalarından geçen doğrunun eğimini ve denklemini bulalım.",
+    "steps": [
+     {
+      "do": "Dikey değişim: 8 − 2 = 6; yatay değişim: 4 − 1 = 3",
+      "why": "Noktaların sırası önemli değil ama iki farkta aynı sırayı kullan."
+     },
+     {
+      "do": "Eğim = $\\frac63 = 2$",
+      "why": "x 1 artınca y 2 artıyor."
+     },
+     {
+      "do": "$y = 2x + n$; (1, 2) için $2 = 2 + n$ → $n = 0$. Denklem: $y = 2x$",
+      "why": "Bir noktayı yerine koyarak n'yi buluruz."
+     }
+    ],
+    "check": "Kontrol: x = 4 → y = 8 ✓"
+   },
+   "firstStep": [
+    {
+     "id": "LD6-f1",
+     "skill": "D4",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "Grafikteki doğrunun denklemini bulmak için <b>ilk adım</b> ne olmalı?",
+     "hints": [
+      "Bir doğruyu belirlemek için kaç nokta yeter?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "(0, −2) ve (3, 4): eğim 2, denklem $y = 2x - 2$.",
+     "figure": {
+      "kind": "coord",
+      "range": [
+       -2,
+       5,
+       -3,
+       5
+      ],
+      "lines": [
+       {
+        "m": 2,
+        "b": -2
+       }
+      ],
+      "points": [
+       {
+        "x": 0,
+        "y": -2
+       },
+       {
+        "x": 3,
+        "y": 4
+       }
+      ]
+     },
+     "type": "firststep",
+     "given": [
+      "Doğrunun grafiği"
+     ],
+     "asked": "Denklem",
+     "concept": "İki noktadan eğim",
+     "options": [
+      {
+       "id": "a",
+       "text": "Grafikten doğrunun geçtiği iki noktayı oku",
+       "correct": true,
+       "feedback": "Evet; sonra eğimi ve y eksenini kestiği yeri bul."
+      },
+      {
+       "id": "b",
+       "text": "Doğrunun uzunluğunu ölç",
+       "errorType": "kavramsal",
+       "feedback": "Doğrunun uzunluğu yok; sonsuza uzanır."
+      },
+      {
+       "id": "c",
+       "text": "x eksenini kestiği yeri eğim say",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Grafiği bir tabloyla değiştir",
+       "errorType": "baslangic",
+       "feedback": "Tablo için de önce noktaları okumalısın."
+      }
+     ]
+    },
+    {
+     "id": "LD6-f2",
+     "skill": "D4",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "$y = -2x + 6$ doğrusunun x eksenini kestiği noktayı bulmak için <b>ilk adım</b>?",
+     "hints": [
+      "x ekseni üzerindeki noktaların ortak özelliği?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "(3, 0)",
+     "type": "firststep",
+     "given": [
+      "$y = -2x + 6$"
+     ],
+     "asked": "x eksenini kestiği nokta",
+     "concept": "x ekseni üzerinde y = 0",
+     "options": [
+      {
+       "id": "a",
+       "text": "Denklemde y = 0 koy",
+       "correct": true,
+       "feedback": "Evet: $0 = -2x + 6$ → x = 3."
+      },
+      {
+       "id": "b",
+       "text": "Denklemde x = 0 koy",
+       "errorType": "kavramsal",
+       "feedback": "Bu, y eksenini kestiği yeri verir."
+      },
+      {
+       "id": "c",
+       "text": "Eğimi 6 al",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "−2 ile 6'yı çarp",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LD6-i1",
+     "skill": "D6",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "$y = -4x + 1$ doğrusunun eğimi kaçtır?",
+     "hints": [
+      "$y = mx + n$'de m eğim.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "Eğim −4.",
+     "qc": [
+      {
+       "expr": "-4",
+       "equals": "-4"
+      }
+     ],
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$-4$",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "$4$",
+       "errorType": "isaret",
+       "feedback": "Eğim işaretiyle birlikte alınır."
+      },
+      {
+       "id": "c",
+       "text": "$1$",
+       "errorType": "kavramsal",
+       "feedback": "1, y eksenini kestiği nokta."
+      },
+      {
+       "id": "d",
+       "text": "$-\\frac14$",
+       "errorType": "kavramsal",
+       "feedback": "Eğim x'in katsayısıdır."
+      }
+     ]
+    },
+    {
+     "id": "LD6-i2",
+     "skill": "D6",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdaki doğrulardan hangisinin eğimi <b>negatiftir</b>?",
+     "hints": [
+      "x'in katsayısına bak.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$y = -x + 3$: eğim −1.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$y = 2x$",
+       "errorType": "kavramsal",
+       "feedback": "Eğim 2, pozitif."
+      },
+      {
+       "id": "b",
+       "text": "$y = x + 5$",
+       "errorType": "kavramsal",
+       "feedback": "Eğim 1."
+      },
+      {
+       "id": "c",
+       "text": "$y = -x + 3$",
+       "correct": true
+      },
+      {
+       "id": "d",
+       "text": "$y = 7$",
+       "errorType": "kavramsal",
+       "feedback": "Yatay doğru; eğim 0."
+      }
+     ]
+    },
+    {
+     "id": "LD6-i3",
+     "skill": "D6",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "$(-1, 3)$ ve $(2, -3)$ noktalarından geçen doğrunun eğimi kaçtır?",
+     "hints": [
+      "$\\frac{y_2 - y_1}{x_2 - x_1}$",
+      "$\\frac{-3 - 3}{2 - (-1)}$",
+      "$\\frac{-6}{3}$",
+      ""
+     ],
+     "solution": "Eğim $= -2$",
+     "qc": [
+      {
+       "expr": "(-3-3)/(2+1)",
+       "equals": "-2"
+      }
+     ],
+     "type": "input",
+     "answer": "-2",
+     "traps": [
+      {
+       "answer": "2",
+       "errorType": "isaret",
+       "feedback": "Dikey değişim $-3 - 3 = -6$."
+      },
+      {
+       "answer": "-1/2",
+       "errorType": "kavramsal",
+       "feedback": "Oranı ters kurdun: dikey ÷ yatay."
+      }
+     ]
+    },
+    {
+     "id": "LD6-i4",
+     "skill": "D4",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "$y = 2x - 6$ doğrusu x eksenini hangi noktada keser? (Noktanın x değerini yaz)",
+     "hints": [
+      "x ekseni üzerinde y = 0.",
+      "$0 = 2x - 6$",
+      "",
+      ""
+     ],
+     "solution": "$x = 3$ → (3, 0)",
+     "type": "input",
+     "answer": "3",
+     "traps": [
+      {
+       "answer": "-6",
+       "errorType": "kavramsal",
+       "feedback": "−6, y eksenini kestiği yer."
+      }
+     ],
+     "answerKind": "alg"
+    },
+    {
+     "id": "LD6-i5",
+     "skill": "D6",
+     "dims": [
+      "kavram",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Grafikteki d doğrusu (0, 4) ve (2, 0) noktalarından geçmektedir. d doğrusunun denklemi hangisidir?",
+     "hints": [
+      "Eğim: $\\frac{0 - 4}{2 - 0}$",
+      "y eksenini kestiği yer: 4",
+      "",
+      ""
+     ],
+     "solution": "Eğim −2, n = 4 → $y = -2x + 4$.",
+     "figure": {
+      "kind": "coord",
+      "range": [
+       -2,
+       5,
+       -2,
+       6
+      ],
+      "lines": [
+       {
+        "m": -2,
+        "b": 4,
+        "label": "d"
+       }
+      ],
+      "points": [
+       {
+        "x": 0,
+        "y": 4
+       },
+       {
+        "x": 2,
+        "y": 0
+       }
+      ]
+     },
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$y = -2x + 4$",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "$y = 2x + 4$",
+       "errorType": "isaret",
+       "feedback": "Doğru soldan sağa alçalıyor: eğim negatif."
+      },
+      {
+       "id": "c",
+       "text": "$y = -\\frac12x + 4$",
+       "errorType": "kavramsal",
+       "feedback": "Eğimi ters kurdun: dikey (−4) ÷ yatay (2)."
+      },
+      {
+       "id": "d",
+       "text": "$y = -2x + 2$",
+       "errorType": "kavramsal",
+       "feedback": "y eksenini 4'te kesiyor."
+      }
+     ]
+    },
+    {
+     "id": "LD6-i6",
+     "skill": "D5",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir taksi açılış ücreti olarak 40 TL, her kilometre için 25 TL almaktadır. Taksiye 315 TL ödeyen bir yolcu kaç kilometre yol gitmiştir?",
+     "hints": [
+      "Ücret: $y = 25x + 40$",
+      "$315 = 25x + 40$",
+      "$25x = 275$",
+      ""
+     ],
+     "solution": "$x = 11$ km",
+     "type": "input",
+     "answer": "11",
+     "traps": [
+      {
+       "answer": "12,6",
+       "errorType": "kavramsal",
+       "feedback": "Açılış ücretini çıkarmayı unuttun."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LD6-d1",
+    "skill": "D6",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 1,
+    "prompt": "(2, 5) ve (6, 7) noktalarından geçen doğrunun eğimi şöyle hesaplanmış. Hata nerede?",
+    "hints": [
+     "Doğru, ilerlediğinden daha mı çok yükseliyor?",
+     "",
+     "1. satır",
+     ""
+    ],
+    "solution": "1. satır: oran ters.",
+    "type": "detective",
+    "steps": [
+     "Eğim = yatay değişim ÷ dikey değişim",
+     "$= \\frac{6 - 2}{7 - 5}$",
+     "$= 2$"
+    ],
+    "wrongStep": 0,
+    "errorType": "kavramsal",
+    "explanation": "Eğim dikey değişimin yatay değişime oranıdır. Bu doğru 4 birim ilerlerken yalnızca 2 birim yükseliyor; eğimi 1'den küçük olmalı.",
+    "fixed": "$\\frac{7-5}{6-2} = \\frac12$"
+   },
+   "transfer": [
+    {
+     "id": "LD6-x1",
+     "skill": "D5",
+     "dims": [
+      "transfer",
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Yanan bir mumun boyu (cm), yanma süresine (saat) bağlı olarak $y = 20 - 4x$ denklemiyle ifade ediliyor. Bu doğrunun eğiminin anlamı nedir?",
+     "hints": [
+      "Eğim, x bir artınca y'nin değişimi.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "Eğim −4: her saat 4 cm azalır.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Mum her saat 4 cm kısalır.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Mumun ilk boyu 4 cm'dir.",
+       "errorType": "kavramsal",
+       "feedback": "İlk boy x = 0'daki değer: 20 cm."
+      },
+      {
+       "id": "c",
+       "text": "Mum 4 saatte biter.",
+       "errorType": "kavramsal",
+       "feedback": "$20 - 4x = 0$ → 5 saat."
+      },
+      {
+       "id": "d",
+       "text": "Mum her saat 20 cm kısalır.",
+       "errorType": "kavramsal",
+       "feedback": "20, başlangıç boyu."
+      }
+     ]
+    },
+    {
+     "id": "LD6-x2",
+     "skill": "D6",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir merdivenin her basamağı 18 cm yüksekliğinde ve 30 cm derinliğindedir. Merdivenin eğimi kaçtır? (Kesir olarak, sadeleştirerek)",
+     "hints": [
+      "Dikey ÷ yatay",
+      "$\\frac{18}{30}$",
+      "",
+      ""
+     ],
+     "solution": "$\\frac{18}{30} = \\frac35$",
+     "qc": [
+      {
+       "expr": "18/30",
+       "equals": "3/5"
+      }
+     ],
+     "type": "input",
+     "answer": "3/5",
+     "traps": [
+      {
+       "answer": "5/3",
+       "errorType": "kavramsal",
+       "feedback": "Oranı ters kurdun."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "simulasyon",
+     "title": "Doğruyu oynat",
+     "body": "Eğimi ve kesişim noktasını kaydırıcılarla değiştir. Eğim üçgeninin dik kenarlarına bak: yatay 1 birim, dikey m birim.",
+     "tool": "linearGraph"
+    },
+    {
+     "mode": "analoji",
+     "title": "Yokuş tabelası",
+     "body": "Yol tabelalarındaki '%10 eğim', 100 m yatay yolda 10 m yükseliş demektir: eğim 0,1. Kaykay rampası, merdiven, çatı: hepsi dikey ÷ yatay."
+    },
+    {
+     "mode": "basitSayi",
+     "title": "Tablodan oku",
+     "body": "$y = 3x + 1$: x = 0 → 1, x = 1 → 4, x = 2 → 7. x her 1 arttığında y 3 artıyor. Bu sabit artış eğimdir; başlangıç değeri (1) ise y eksenini kestiği yerdir."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "İki noktadan denkleme",
+     "body": "1) Dikey farkı bul ($y_2 - y_1$). 2) Yatay farkı bul ($x_2 - x_1$), aynı sırayla. 3) Böl: eğim m. 4) $y = mx + n$'ye bir noktayı koyup n'yi bul. 5) Diğer noktayla kontrol et."
+    }
+   ],
+   "explore": {
+    "intro": "Eğimi ve doğrunun y eksenini kestiği yeri değiştir; doğrunun ve tablonun nasıl değiştiğini izle.",
+    "tool": "linearGraph",
+    "tasks": [
+     "Eğimi 1, 2, 3 yap. Doğru nasıl değişiyor?",
+     "Eğimi negatif yap. Doğru hangi yöne eğildi?",
+     "Eğimi 0 yap. Ne tür bir doğru oldu?"
+    ],
+    "check": {
+     "id": "LD6-e1",
+     "skill": "D6",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "$y = 3x - 2$ doğrusunun eğimi kaçtır?",
+     "hints": [
+      "x'in katsayısı.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "Eğim 3.",
+     "qc": [
+      {
+       "expr": "3",
+       "equals": "3"
+      }
+     ],
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$3$",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "$-2$",
+       "errorType": "kavramsal",
+       "feedback": "−2, y eksenini kestiği yer."
+      },
+      {
+       "id": "c",
+       "text": "$\\frac13$",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "$-3$",
+       "errorType": "isaret"
+      }
+     ]
+    }
+   },
+   "together": {
+    "problem": "(0, 1) ve (2, 7) noktalarından geçen doğruyu bulalım.",
+    "steps": [
+     {
+      "blank": {
+       "id": "LD6-t1",
+       "skill": "D6",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 1,
+       "prompt": "Eğim = $\\frac{7 - 1}{2 - 0}$ = ?",
+       "hints": [
+        "",
+        "$\\frac62$",
+        "",
+        ""
+       ],
+       "solution": "3",
+       "qc": [
+        {
+         "expr": "6/2",
+         "equals": "3"
+        }
+       ],
+       "type": "input",
+       "answer": "3"
+      }
+     },
+     {
+      "blank": {
+       "id": "LD6-t2",
+       "skill": "D4",
+       "dims": [
+        "kavram"
+       ],
+       "difficulty": 1,
+       "prompt": "Doğru y eksenini (0, 1)'de kesiyor. $y = 3x + n$ ise n = ?",
+       "hints": [
+        "x = 0'daki y değeri.",
+        "",
+        "",
+        ""
+       ],
+       "solution": "1",
+       "type": "input",
+       "answer": "1",
+       "answerKind": "alg"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "D-x1",
+   "skill": "D2",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Şekildeki noktalardan hangisinin koordinatları $(4, -2)$'dir?",
+   "hints": [
+    "Önce x (yatay), sonra y (dikey).",
+    "",
+    "",
+    ""
+   ],
+   "solution": "B(4, −2).",
+   "figure": {
+    "kind": "coord",
+    "range": [
+     -5,
+     5,
+     -5,
+     5
+    ],
+    "points": [
+     {
+      "x": -2,
+      "y": 4,
+      "label": "A"
+     },
+     {
+      "x": 4,
+      "y": -2,
+      "label": "B"
+     },
+     {
+      "x": -4,
+      "y": -2,
+      "label": "C"
+     },
+     {
+      "x": 2,
+      "y": -4,
+      "label": "D"
+     }
+    ]
+   },
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "A",
+     "errorType": "isaret",
+     "feedback": "A(−2, 4): koordinatlar yer değiştirmiş."
+    },
+    {
+     "id": "b",
+     "text": "B",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "text": "C",
+     "errorType": "isaret",
+     "feedback": "C(−4, −2)."
+    },
+    {
+     "id": "d",
+     "text": "D",
+     "errorType": "isaret",
+     "feedback": "D(2, −4)."
+    }
+   ]
+  },
+  {
+   "id": "D-x2",
+   "skill": "D3",
+   "dims": [
+    "kavram",
+    "transfer"
+   ],
+   "difficulty": 2,
+   "prompt": "Tablodaki x ve y değerleri arasındaki doğrusal ilişkiyi gösteren denklem hangisidir?<br><table class='mini'><tr><th>x</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th>y</th><td>5</td><td>8</td><td>11</td><td>14</td></tr></table>",
+   "hints": [
+    "x 1 artınca y kaç artıyor?",
+    "x = 0'da y kaç?",
+    "",
+    ""
+   ],
+   "solution": "Artış 3, başlangıç 5 → $y = 3x + 5$.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "$y = 3x + 5$",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "$y = 5x + 3$",
+     "errorType": "kavramsal",
+     "feedback": "x = 1 için 8 olmalı; 5·1 + 3 = 8 tutuyor ama x = 2'de 13 ≠ 11."
+    },
+    {
+     "id": "c",
+     "text": "$y = x + 5$",
+     "errorType": "kontrolYok",
+     "feedback": "x = 1'de 6 eder."
+    },
+    {
+     "id": "d",
+     "text": "$y = 3x$",
+     "errorType": "eksik",
+     "feedback": "x = 0'da y 5."
+    }
+   ]
+  },
+  {
+   "id": "D-x3",
+   "skill": "D5",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Bir telefon hattında A tarifesi aylık 50 TL sabit ücret ve dakikası 2 TL, B tarifesi aylık 20 TL sabit ücret ve dakikası 3 TL'dir. Kaç dakikalık konuşmada iki tarifenin aylık ücreti eşit olur?",
+   "hints": [
+    "A: $50 + 2x$, B: $20 + 3x$",
+    "$50 + 2x = 20 + 3x$",
+    "",
+    ""
+   ],
+   "solution": "$x = 30$ dakika (ikisi de 110 TL).",
+   "type": "input",
+   "answer": "30",
+   "traps": [
+    {
+     "answer": "110",
+     "errorType": "okuma",
+     "feedback": "Bu, eşit olan ücret."
+    }
+   ]
+  },
+  {
+   "id": "D-x4",
+   "skill": "D4",
+   "dims": [
+    "kavram",
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "$y = ax + 3$ doğrusu $(2, 11)$ noktasından geçiyorsa a kaçtır?",
+   "hints": [
+    "Noktayı denklemde yerine koy.",
+    "$11 = 2a + 3$",
+    "",
+    ""
+   ],
+   "solution": "$a = 4$",
+   "type": "input",
+   "answer": "4",
+   "answerKind": "alg"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+[
+  { "section": "S0", "item": { "id": "D-s0", "type": "mc", "skill": "S0", "dims": ["islem"], "difficulty": 1,
+    "prompt": "36'nın asal çarpanlarına ayrılmış hâli hangisidir?",
+    "options": [
+      { "id": "a", "text": "$2^2 \\cdot 3^2$", "correct": true },
+      { "id": "b", "text": "$4 \\cdot 9$", "errorType": "eksik", "feedback": "4 ve 9 asal değil." },
+      { "id": "c", "text": "$6 \\cdot 6$", "errorType": "eksik", "feedback": "6 asal değil." },
+      { "id": "d", "text": "$2 \\cdot 18$", "errorType": "eksik", "feedback": "18 asal değil." }
+    ],
+    "hints": ["Asal sayılar: 2, 3, 5, 7…", "36'yı 2'ye bölerek başla.", "36 → 18 → 9 → 3 → 1", "$2 \\cdot 2 \\cdot 3 \\cdot 3$"], "solution": "$36 = 2^2 \\cdot 3^2$" } },
+  { "section": "S1", "item": { "id": "D-s1", "type": "input", "skill": "S1", "dims": ["islem"], "difficulty": 1,
+    "prompt": "$13^2 = ?$", "answer": "169", "traps": [{ "answer": "26", "errorType": "kavramsal", "feedback": "$13^2$, $13 \\cdot 13$ demektir." }],
+    "hints": ["Kare: kendisiyle çarpım.", "$13 \\cdot 13$", "$13 \\cdot 10 + 13 \\cdot 3$", "$130 + 39$"], "solution": "$13 \\cdot 13 = 169$", "qc": [{ "expr": "13^2", "equals": "169" }] } },
+  { "section": "K1", "item": { "id": "D-k1a", "type": "input", "skill": "K1", "dims": ["kavram"], "difficulty": 1,
+    "prompt": "Alanı $144\\,\\text{m}^2$ olan kare bir pistin bir kenarı kaç metredir?", "answer": "12",
+    "traps": [{ "answer": "36", "errorType": "kavramsal", "feedback": "Bu, alanı 4'e bölmek. 4'e bölmek çevreden kenara geçişte kullanılır." }, { "answer": "72", "errorType": "kavramsal", "feedback": "Alanı 2'ye böldün." }],
+    "reason": { "prompt": "Bu cevaba nasıl karar verdin?", "options": [
+      { "id": "a", "text": "Kendisiyle çarpınca 144 eden sayıyı aradım", "correct": true },
+      { "id": "b", "text": "144'ü 12'ye böldüm", "errorType": "yanlisGerekce", "feedback": "12'yi zaten bildiğin için işe yaradı; ama aradığın sayıyı bilmeseydin bu yol nereden başlardı?" },
+      { "id": "c", "text": "Kenar = alan ÷ 4 kuralını kullandım", "errorType": "yanlisGerekce", "feedback": "Bu kural çevre için." },
+      { "id": "d", "text": "Tahmin ettim", "errorType": "yanlisGerekce" }
+    ] },
+    "hints": ["Alan = kenar × kenar", "Kenar = $\\sqrt{144}$", "$12 \\cdot 12$?", "$= 144$"], "solution": "$12 \\cdot 12 = 144 \\Rightarrow$ kenar 12 m", "qc": [{ "expr": "√144", "equals": "12" }] } },
+  { "section": "K1", "item": { "id": "D-k1b", "type": "mc", "skill": "K1", "dims": ["kavram", "gerekce"], "difficulty": 2,
+    "prompt": "$\\sqrt{(-4)^2}$ ifadesinin değeri kaçtır?",
+    "options": [
+      { "id": "a", "text": "$-4$", "errorType": "kavramsal" },
+      { "id": "b", "text": "$4$", "correct": true },
+      { "id": "c", "text": "$16$", "errorType": "eksik" },
+      { "id": "d", "text": "Tanımsız", "errorType": "kavramsal" }
+    ],
+    "hints": ["Önce kök içini hesapla.", "$(-4)^2 = 16$", "$\\sqrt{16}$", "Karekök negatif sonuç vermez."], "solution": "$(-4)^2 = 16$, $\\sqrt{16} = 4$", "qc": [{ "expr": "√((0-4)^2)", "equals": "4" }] } },
+  { "section": "K2", "gate": "K1", "item": { "id": "D-k2a", "type": "between", "skill": "K2", "dims": ["kavram"], "difficulty": 1, "radicand": 60,
+    "prompt": "$\\sqrt{60}$ hangi iki ardışık doğal sayı arasındadır?",
+    "hints": ["60'a komşu tam kareler?", "$49$ ve $64$", "$49 < 60 < 64$", "$7 < \\sqrt{60} < 8$"], "solution": "$7 < \\sqrt{60} < 8$" } },
+  { "section": "K2", "gate": "K1", "item": { "id": "D-k2b", "type": "mc", "skill": "K2", "dims": ["kavram", "gerekce"], "difficulty": 2,
+    "prompt": "$\\sqrt{40}$ hangi doğal sayıya daha yakındır?",
+    "options": [
+      { "id": "a", "text": "$6$", "correct": true },
+      { "id": "b", "text": "$7$", "errorType": "kontrolYok" },
+      { "id": "c", "text": "$20$", "errorType": "kavramsal" },
+      { "id": "d", "text": "$4$", "errorType": "okuma" }
+    ],
+    "reason": { "prompt": "Neden?", "options": [
+      { "id": "a", "text": "40, 36'ya 49'dan daha yakın", "correct": true },
+      { "id": "b", "text": "40'ın yarısını alıp sonra yuvarladım", "errorType": "yanlisGerekce" },
+      { "id": "c", "text": "$6 \\cdot 7 = 42$ ve 40'a yakın", "errorType": "yanlisGerekce" },
+      { "id": "d", "text": "Tahmin ettim", "errorType": "yanlisGerekce" }
+    ] },
+    "hints": ["Komşu tam kareler?", "$36 < 40 < 49$", "Uzaklıklar 4 ve 9.", "36'ya daha yakın."], "solution": "$36 < 40 < 49$; 40, 36'ya daha yakın, $\\sqrt{40} \\approx 6{,}32$." } },
+  { "section": "K3", "gate": "K1", "item": { "id": "D-k3a", "type": "input", "skill": "K3", "dims": ["islem"], "difficulty": 2, "requireSimplest": true,
+    "prompt": "$\\sqrt{32}$ ifadesini en sade $a\\sqrt b$ biçiminde yaz.", "answer": "4√2",
+    "traps": [{ "answer": "16√2", "errorType": "kavramsal", "feedback": "16 dışarıya kökü alınarak çıkar." }, { "answer": "2√8", "errorType": "eksik", "feedback": "Doğru değer ama sadeleşme bitmedi: 8'in içinde de tam kare var." }],
+    "hints": ["32'nin içinde tam kare çarpan?", "$32 = 16 \\cdot 2$", "$\\sqrt{16}\\cdot\\sqrt2$", "$4\\sqrt2$"], "solution": "$\\sqrt{32} = 4\\sqrt2$", "qc": [{ "expr": "√32", "equals": "4√2" }] } },
+  { "section": "K3", "gate": "K1", "item": { "id": "D-k3b", "type": "input", "skill": "K3", "dims": ["kavram"], "difficulty": 2,
+    "prompt": "$3\\sqrt2 = \\sqrt{x}$ ise $x$ kaçtır?", "answer": "18",
+    "traps": [{ "answer": "6", "errorType": "kuralYanlis", "feedback": "3 içeri karesiyle girer." }],
+    "hints": ["Dışarıdaki 3'ü içeri al.", "$3 = \\sqrt9$", "$\\sqrt{9 \\cdot 2}$", "18"], "solution": "$3\\sqrt2 = \\sqrt{18}$", "qc": [{ "expr": "3√2", "equals": "√18" }] } },
+  { "section": "K4", "gate": "K3", "item": { "id": "D-k4", "type": "input", "skill": "K4", "dims": ["islem"], "difficulty": 2,
+    "prompt": "$\\sqrt3 \\cdot \\sqrt{12} = ?$", "answer": "6",
+    "traps": [{ "answer": "√15", "errorType": "kuralYanlis", "feedback": "Çarpmada kök içleri çarpılır, toplanmaz." }, { "answer": "36", "errorType": "eksik", "feedback": "Kök içini buldun; şimdi $\\sqrt{36}$." }],
+    "hints": ["İki kökü tek kök altında çarp.", "$\\sqrt{3 \\cdot 12}$", "$\\sqrt{36}$", "6"], "solution": "$\\sqrt{3\\cdot12} = \\sqrt{36} = 6$", "qc": [{ "expr": "√3*√12", "equals": "6" }] } },
+  { "section": "K5", "gate": "K3", "item": { "id": "D-k5", "type": "input", "skill": "K5", "dims": ["islem"], "difficulty": 3, "requireSimplest": true,
+    "prompt": "$\\sqrt8 + \\sqrt{18} = ?$ (en sade biçimde)", "answer": "5√2",
+    "traps": [{ "answer": "√26", "errorType": "kuralYanlis", "feedback": "Kök içleri toplanmaz." }],
+    "hints": ["Kök içleri farklı; sadeleştir.", "$\\sqrt8 = 2\\sqrt2$", "$\\sqrt{18} = 3\\sqrt2$", "$2\\sqrt2 + 3\\sqrt2$"], "solution": "$2\\sqrt2 + 3\\sqrt2 = 5\\sqrt2$", "qc": [{ "expr": "√8+√18", "equals": "5√2" }] } },
+  { "section": "K7", "gate": "K1", "item": { "id": "D-k7", "type": "mc", "skill": "K7", "dims": ["transfer"], "difficulty": 2,
+    "prompt": "$\\sqrt{0{,}36} = ?$",
+    "options": [
+      { "id": "a", "text": "$0{,}6$", "correct": true },
+      { "id": "b", "text": "$0{,}06$", "errorType": "islem" },
+      { "id": "c", "text": "$0{,}18$", "errorType": "kavramsal" },
+      { "id": "d", "text": "$6$", "errorType": "islem" }
+    ],
+    "hints": ["Ondalığı kesre çevir.", "$0{,}36 = \\frac{36}{100}$", "$\\frac{\\sqrt{36}}{\\sqrt{100}}$", "$\\frac{6}{10}$"], "solution": "$\\sqrt{0{,}36} = \\frac{6}{10} = 0{,}6$ (kontrol: $0{,}6 \\cdot 0{,}6 = 0{,}36$)", "qc": [{ "expr": "√0,36", "equals": "0,6" }] } },
+  { "section": "meta", "gate": "K1", "item": { "id": "D-m1", "type": "firststep", "skill": "K9", "dims": ["ilkAdim"], "difficulty": 2,
+    "prompt": "Çevresi $8\\sqrt5$ cm olan karenin alanı kaç $\\text{cm}^2$'dir? <b>Çözme; sadece ilk adımı seç.</b>",
+    "given": ["Kare", "Çevre $= 8\\sqrt5$ cm"], "asked": "Alan", "concept": "Çevre → kenar → alan",
+    "options": [
+      { "id": "a", "text": "$8\\sqrt5$'i 4'e bölüp kenarı bul", "correct": true },
+      { "id": "b", "text": "$8\\sqrt5$'in karesini al", "errorType": "baslangic" },
+      { "id": "c", "text": "$\\sqrt5$'i hesapla", "errorType": "baslangic" },
+      { "id": "d", "text": "8 ile 5'i çarp", "errorType": "kavramsal" }
+    ],
+    "hints": ["Verilen: çevre.", "Çevre = 4 × kenar", "", ""], "solution": "Kenar $= 2\\sqrt5$, alan $= 20\\,\\text{cm}^2$." } },
+  { "section": "meta", "gate": "K1", "item": { "id": "D-m2", "type": "detective", "skill": "K5", "dims": ["hataFark"], "difficulty": 2,
+    "prompt": "Bu çözümde bir hata var. Hangi satırda?",
+    "steps": ["$\\sqrt2 + \\sqrt8$", "$= \\sqrt{2 + 8}$", "$= \\sqrt{10}$"],
+    "wrongStep": 1, "errorType": "kuralYanlis",
+    "explanation": "Karekök toplamaya dağılmaz: $\\sqrt{a} + \\sqrt{b} \\ne \\sqrt{a+b}$.",
+    "fixed": "$\\sqrt2 + 2\\sqrt2 = 3\\sqrt2$",
+    "hints": ["Her satırı sayılarla test et.", "$\\sqrt9 + \\sqrt{16}$ ile $\\sqrt{25}$ aynı mı?", "", ""], "solution": "2. satır hatalı." } },
+  { "section": "meta", "gate": "K1", "item": { "id": "D-m3", "type": "mc", "skill": "K3", "dims": ["kontrol"], "difficulty": 1,
+    "prompt": "Bir öğrenci $\\sqrt{50} = 5\\sqrt2$ buldu. Cevabını en güvenilir biçimde nasıl kontrol edebilir?",
+    "options": [
+      { "id": "a", "text": "$(5\\sqrt2)^2$'nin 50 olup olmadığına bakarak", "correct": true },
+      { "id": "b", "text": "$5 \\cdot 2 = 10$ hesaplayarak", "errorType": "kavramsal" },
+      { "id": "c", "text": "50'yi 5'e bölerek", "errorType": "kavramsal" },
+      { "id": "d", "text": "Kontrol edilemez", "errorType": "kontrolYok" }
+    ],
+    "hints": ["Karekökün tanımını hatırla.", "", "", ""], "solution": "$(5\\sqrt2)^2 = 25 \\cdot 2 = 50$ ✓" } }
+]

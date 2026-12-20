@@ -1,0 +1,957 @@
+{
+ "unit": {
+  "id": "veri",
+  "title": "Veri Analizi",
+  "short": "Veri analizi",
+  "code": "M.8.4.1",
+  "order": 4
+ },
+ "skills": [
+  {
+   "id": "V1",
+   "unit": "veri",
+   "title": "Çizgi ve sütun grafiklerini yorumlama",
+   "short": "Grafik yorumlama",
+   "kazanim": "M.8.4.1.1",
+   "kazanimText": "En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "requires": []
+  },
+  {
+   "id": "V2",
+   "unit": "veri",
+   "title": "Grafik türleri arasında dönüşüm",
+   "short": "Grafik dönüşümü",
+   "kazanim": "M.8.4.1.2",
+   "kazanimText": "Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun dönüşümleri yapar.",
+   "requires": [
+    "V1"
+   ],
+   "note": "Farklı gösterimlerin üstün ve zayıf yönleri üzerinde durulur.",
+   "whyCards": [
+    "daire-grafigi"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "daire-grafigi",
+   "rule": "$\\text{merkez açı} = \\dfrac{\\text{parça}}{\\text{bütün}} \\cdot 360^\\circ$",
+   "title": "Daire grafiğinde dilim = oran",
+   "need": "Bir bütünün parçalara nasıl paylaştığını (harçlığın, zamanın, oyların) bir bakışta görmek için daire grafiği kullanılır; sütun grafiğinden daireye geçerken açıyı hesaplamamız gerekir.",
+   "logic": "Tam daire 360°'dir ve bütünü temsil eder. Bir grup bütünün hangi kesriyse, dairenin de o kesrini alır. 40 kişiden 10'u → $\\frac{10}{40} = \\frac14$ → $\\frac14 \\cdot 360^\\circ = 90^\\circ$.",
+   "visual": "Bir pizzayı düşün: 8 dilime bölündüyse 1 dilim bütünün $\\frac18$'i ve 45°'dir. Saat kadranında da 15 dakika = çeyrek = 90°.",
+   "check": "Tüm dilimlerin açıları toplamı 360° olmalı; tüm grupların toplamı da bütünü vermeli. Örnek: 15, 10, 20, 15 (toplam 60) → 90°, 60°, 120°, 90° → toplam 360° ✓",
+   "when": "Veriler bir bütünün parçalarıysa (toplamları anlamlıysa).",
+   "whenNot": "Zaman içindeki değişimi göstermek için daire grafiği uygun değildir; çizgi grafiği kullanılır. Gruplar bir bütünün parçası değilse (ör. farklı şehirlerin sıcaklıkları) daire grafiği anlamsızdır.",
+   "recognize": "'Dilim', 'merkez açı', 'yüzde', 'oranı' kelimeleri ya da sütun → daire dönüşümü istenince.",
+   "misconceptions": [
+    "Açı hesaplarken 360 yerine 100 kullanmak.",
+    "Daire grafiğinden kişi sayısı bulurken toplamı bilmeden yalnızca açıya bakmak.",
+    "Her türlü veriyi daire grafiğiyle göstermeye çalışmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LV",
+   "skill": "V2",
+   "title": "Daire grafiği: dilimin içindeki oran",
+   "minutes": "3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Bir sınıftaki 30 öğrenci en sevdiği sporu seçti ve sonuçlar daire grafiğiyle gösterildi. Buz pateni dilimi 72°. Kaç kişi buz patenini seçti?",
+    "paten": "Kulüpteki 30 patencinin en sevdiği figürler daire grafiğinde gösterilmiş. 'Pirouette' dilimi 72°. Kaç patenci bu figürü seçti?",
+    "binicilik": "Bir binicilik okulundaki 30 atın renk dağılımı daire grafiğinde gösterilmiş: doru atlar dilimi 72°. Kaç at doru?",
+    "manga": "Manga kulübündeki 30 üyenin en sevdiği tür daire grafiğinde gösterilmiş: 'Spor' dilimi 72°. Kaç üye spor mangası seçti?"
+   },
+   "recall": [
+    {
+     "id": "LV-r1",
+     "skill": "V1",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "30 kişinin 6'sı, tüm grubun yüzde kaçıdır? (Sadece sayıyı yaz)",
+     "hints": [
+      "$\\frac{6}{30}$ kesrini sadeleştir.",
+      "$\\frac15$",
+      "$\\frac15 = \\frac{20}{100}$",
+      ""
+     ],
+     "solution": "$\\frac{6}{30} = \\frac15 = \\%20$",
+     "qc": [
+      {
+       "expr": "6/30*100",
+       "equals": "20"
+      }
+     ],
+     "type": "input",
+     "answer": "20"
+    }
+   ],
+   "rule": {
+    "whyCard": "daire-grafigi",
+    "summary": "Merkez açı = (parça ÷ bütün) × 360°. Tüm açıların toplamı 360°'dir. Daire grafiği bütünün parçalarını, çizgi grafiği zaman içindeki değişimi, sütun grafiği grupların karşılaştırmasını en iyi gösterir."
+   },
+   "worked": {
+    "problem": "Bir ankette 60 öğrenci en sevdiği etkinliği seçti: Paten 15, Binicilik 10, Manga 20, Diğer 15. Daire grafiğindeki açıları bulalım.",
+    "steps": [
+     {
+      "do": "Toplam: 15 + 10 + 20 + 15 = 60",
+      "why": "Bütünü bilmeden oran kuramayız."
+     },
+     {
+      "do": "Paten: $\\frac{15}{60} = \\frac14$ → $90^\\circ$; Binicilik: $\\frac{10}{60} = \\frac16$ → $60^\\circ$",
+      "why": "Her grup bütünün hangi kesriyse dairenin de o kesrini alır."
+     },
+     {
+      "do": "Manga: $\\frac{20}{60} = \\frac13$ → $120^\\circ$; Diğer: $90^\\circ$",
+      "why": "Kesirleri sadeleştirmek hesabı kolaylaştırır."
+     }
+    ],
+    "check": "Kontrol: 90 + 60 + 120 + 90 = 360° ✓"
+   },
+   "firstStep": [
+    {
+     "id": "LV-f1",
+     "skill": "V2",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "Bir daire grafiğinde 'Kitap' dilimi 120°'dir ve ankete toplam 240 öğrenci katılmıştır. Kitabı seçen kaç öğrenci vardır? <b>İlk adım?</b>",
+     "hints": [
+      "Açı neyi temsil ediyor?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$\\frac13 \\cdot 240 = 80$ öğrenci.",
+     "type": "firststep",
+     "given": [
+      "Kitap dilimi 120°",
+      "Toplam 240 öğrenci"
+     ],
+     "asked": "Kitabı seçenlerin sayısı",
+     "concept": "Açı → oran → kişi",
+     "options": [
+      {
+       "id": "a",
+       "text": "120°'nin 360°'nin kaçta kaçı olduğunu bul",
+       "correct": true,
+       "feedback": "Evet: $\\frac{120}{360} = \\frac13$, sonra $\\frac13 \\cdot 240$."
+      },
+      {
+       "id": "b",
+       "text": "240'ı 120'ye böl",
+       "errorType": "kavramsal",
+       "feedback": "Kişi sayısını açıya bölmek bir anlam taşımaz."
+      },
+      {
+       "id": "c",
+       "text": "360 − 120 hesapla",
+       "errorType": "baslangic",
+       "feedback": "Bu, diğer dilimlerin toplam açısı."
+      },
+      {
+       "id": "d",
+       "text": "240 − 120 hesapla",
+       "errorType": "kavramsal",
+       "feedback": "Kişi ile açı farklı büyüklükler."
+      }
+     ]
+    },
+    {
+     "id": "LV-f2",
+     "skill": "V1",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "Grafiğe göre iki sınıfın okuduğu kitap sayısı arasındaki fark hangi ayda en büyüktür? <b>İlk adım?</b>",
+     "hints": [
+      "Soru fark istiyor.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "Farklar: 4, 2, 7, 3 → Mart.",
+     "figure": {
+      "kind": "bar",
+      "labels": [
+       "Oca",
+       "Şub",
+       "Mar",
+       "Nis"
+      ],
+      "series": [
+       {
+        "name": "8A",
+        "values": [
+         12,
+         15,
+         9,
+         14
+        ]
+       },
+       {
+        "name": "8B",
+        "values": [
+         8,
+         13,
+         16,
+         11
+        ]
+       }
+      ],
+      "unit": "kitap"
+     },
+     "type": "firststep",
+     "given": [
+      "İki sınıfın 4 aylık verisi"
+     ],
+     "asked": "Farkın en büyük olduğu ay",
+     "concept": "Her ay iki değer arasındaki farkı okumak",
+     "options": [
+      {
+       "id": "a",
+       "text": "Her ay için iki sütun arasındaki farkı oku",
+       "correct": true,
+       "feedback": "Evet; sonra farkları karşılaştır."
+      },
+      {
+       "id": "b",
+       "text": "En uzun sütunu bul",
+       "errorType": "kavramsal",
+       "feedback": "En yüksek değer, en büyük fark demek değil."
+      },
+      {
+       "id": "c",
+       "text": "Her sınıfın toplamını bul",
+       "errorType": "baslangic",
+       "feedback": "Toplam, aylık farkı göstermez."
+      },
+      {
+       "id": "d",
+       "text": "En kısa sütunu bul",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LV-i1",
+     "skill": "V1",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Grafiğe göre Ela en çok sayfayı hangi gün okumuştur?",
+     "hints": [
+      "En uzun sütunu bul.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "Cuma: 21 sayfa.",
+     "figure": {
+      "kind": "bar",
+      "labels": [
+       "Pzt",
+       "Sal",
+       "Çar",
+       "Per",
+       "Cum"
+      ],
+      "series": [
+       {
+        "values": [
+         12,
+         18,
+         9,
+         15,
+         21
+        ]
+       }
+      ],
+      "unit": "sayfa",
+      "title": "Ela'nın günlük okuduğu sayfa sayısı"
+     },
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Pazartesi",
+       "errorType": "okuma"
+      },
+      {
+       "id": "b",
+       "text": "Salı",
+       "errorType": "okuma"
+      },
+      {
+       "id": "c",
+       "text": "Perşembe",
+       "errorType": "okuma"
+      },
+      {
+       "id": "d",
+       "text": "Cuma",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "LV-i2",
+     "skill": "V1",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Grafik, bir fidenin haftalara göre boyunu gösteriyor. Hangi iki hafta arasında fidenin boyu <b>değişmemiştir</b>?",
+     "hints": [
+      "Çizginin yatay olduğu yere bak.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "3. ve 4. haftada boy 7 cm'de kalmış.",
+     "figure": {
+      "kind": "line",
+      "labels": [
+       "1. hf",
+       "2. hf",
+       "3. hf",
+       "4. hf",
+       "5. hf"
+      ],
+      "series": [
+       {
+        "values": [
+         2,
+         5,
+         7,
+         7,
+         11
+        ]
+       }
+      ],
+      "unit": "cm",
+      "title": "Fidenin boyu"
+     },
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "1. ve 2. hafta",
+       "errorType": "okuma"
+      },
+      {
+       "id": "b",
+       "text": "2. ve 3. hafta",
+       "errorType": "okuma"
+      },
+      {
+       "id": "c",
+       "text": "3. ve 4. hafta",
+       "correct": true
+      },
+      {
+       "id": "d",
+       "text": "4. ve 5. hafta",
+       "errorType": "okuma"
+      }
+     ]
+    },
+    {
+     "id": "LV-i3",
+     "skill": "V2",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "40 öğrencinin en sevdiği etkinlik daire grafiğinde gösterilmiştir: Paten 90°, Binicilik 54°, Manga 144°, Diğer 72°. Manga'yı seçen kaç öğrenci vardır?",
+     "hints": [
+      "Manga dilimi dairenin kaçta kaçı?",
+      "$\\frac{144}{360} = \\frac25$",
+      "$\\frac25 \\cdot 40$",
+      ""
+     ],
+     "solution": "$\\frac{144}{360} \\cdot 40 = 16$",
+     "qc": [
+      {
+       "expr": "144/360*40",
+       "equals": "16"
+      }
+     ],
+     "figure": {
+      "kind": "pie",
+      "labels": [
+       "Paten (90°)",
+       "Binicilik (54°)",
+       "Manga (144°)",
+       "Diğer (72°)"
+      ],
+      "values": [
+       90,
+       54,
+       144,
+       72
+      ]
+     },
+     "type": "input",
+     "answer": "16",
+     "traps": [
+      {
+       "answer": "144",
+       "errorType": "kavramsal",
+       "feedback": "144 bir açı, kişi sayısı değil."
+      }
+     ]
+    },
+    {
+     "id": "LV-i4",
+     "skill": "V2",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "Sütun grafiğindeki veriler daire grafiğine dönüştürülecektir. B grubunu gösteren dilimin merkez açısı kaç derece olur?",
+     "hints": [
+      "Toplamı bul: 15 + 10 + 20 + 15",
+      "$\\frac{10}{60}$",
+      "$\\frac16 \\cdot 360$",
+      ""
+     ],
+     "solution": "$\\frac{10}{60} \\cdot 360^\\circ = 60^\\circ$",
+     "qc": [
+      {
+       "expr": "10/60*360",
+       "equals": "60"
+      }
+     ],
+     "figure": {
+      "kind": "bar",
+      "labels": [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "series": [
+       {
+        "values": [
+         15,
+         10,
+         20,
+         15
+        ]
+       }
+      ],
+      "unit": "kişi"
+     },
+     "type": "input",
+     "answer": "60",
+     "traps": [
+      {
+       "answer": "10",
+       "errorType": "kavramsal",
+       "feedback": "Kişi sayısını açıya çevirmen gerekiyor."
+      }
+     ]
+    },
+    {
+     "id": "LV-i5",
+     "skill": "V1",
+     "dims": [
+      "kavram",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Grafik iki mağazanın aylık satışlarını göstermektedir. <b>A mağazasının satışının B'yi geçtiği</b> aylardan hangisinde iki mağaza arasındaki fark en büyüktür?",
+     "hints": [
+      "Önce A'nın B'den yüksek olduğu ayları bul.",
+      "Mart: 35 − 30; Mayıs: 40 − 36",
+      "",
+      ""
+     ],
+     "solution": "A'nın önde olduğu aylar Mart (fark 5) ve Mayıs (fark 4); en büyük fark Mart.",
+     "figure": {
+      "kind": "line",
+      "labels": [
+       "Oca",
+       "Şub",
+       "Mar",
+       "Nis",
+       "May"
+      ],
+      "series": [
+       {
+        "name": "A",
+        "values": [
+         20,
+         25,
+         35,
+         30,
+         40
+        ]
+       },
+       {
+        "name": "B",
+        "values": [
+         30,
+         28,
+         30,
+         38,
+         36
+        ]
+       }
+      ],
+      "unit": "adet"
+     },
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Ocak",
+       "errorType": "okuma",
+       "feedback": "Ocak'ta B daha fazla satmış."
+      },
+      {
+       "id": "b",
+       "text": "Mart",
+       "correct": true
+      },
+      {
+       "id": "c",
+       "text": "Nisan",
+       "errorType": "okuma",
+       "feedback": "Nisan'da B önde."
+      },
+      {
+       "id": "d",
+       "text": "Mayıs",
+       "errorType": "kontrolYok",
+       "feedback": "Mayıs'ta A önde ama fark 4."
+      }
+     ]
+    },
+    {
+     "id": "LV-i6",
+     "skill": "V2",
+     "dims": [
+      "kavram",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Dört dilimli bir daire grafiğinde C dilimi 90°, D dilimi 30°'dir. A diliminin açısı B diliminin açısının 2 katıdır. A dilimi kaç derecedir?",
+     "hints": [
+      "Tüm açılar toplamı 360°",
+      "A + B = 360 − 90 − 30 = 240",
+      "A = 2B → 3B = 240",
+      ""
+     ],
+     "solution": "B = 80°, A = 160°.",
+     "qc": [
+      {
+       "expr": "(360-90-30)*2/3",
+       "equals": "160"
+      }
+     ],
+     "type": "input",
+     "answer": "160",
+     "traps": [
+      {
+       "answer": "80",
+       "errorType": "okuma",
+       "feedback": "Bu B'nin açısı."
+      },
+      {
+       "answer": "120",
+       "errorType": "kavramsal",
+       "feedback": "A ile B eşit değil; A, B'nin 2 katı."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LV-d1",
+    "skill": "V2",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 1,
+    "prompt": "50 öğrencinin 10'u kırmızıyı seçmiş. Daire grafiğinde kırmızı diliminin açısı şöyle hesaplanmış. Hata nerede?",
+    "hints": [
+     "Tüm dilimler toplamı kaç derece olmalı?",
+     "",
+     "2. satır",
+     ""
+    ],
+    "solution": "2. satır: 72°.",
+    "type": "detective",
+    "steps": [
+     "Oran = $\\frac{10}{50} = \\frac15$",
+     "Açı = $\\frac15 \\cdot 100 = 20^\\circ$",
+     "Kırmızı dilim 20°"
+    ],
+    "wrongStep": 1,
+    "errorType": "kavramsal",
+    "explanation": "Tam daire 360°'dir; yüzde ile açıyı karıştırmış. %20 doğru bir yüzde ama açı $\\frac15 \\cdot 360^\\circ$.",
+    "fixed": "$72^\\circ$"
+   },
+   "transfer": [
+    {
+     "id": "LV-x1",
+     "skill": "V2",
+     "dims": [
+      "transfer",
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir şehrin 12 ay boyunca ortalama sıcaklığındaki <b>değişimi</b> göstermek için en uygun grafik hangisidir?",
+     "hints": [
+      "Zaman içinde değişim…",
+      "",
+      "",
+      ""
+     ],
+     "solution": "Zaman içindeki değişim için çizgi grafiği.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Çizgi grafiği",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Daire grafiği",
+       "errorType": "kavramsal",
+       "feedback": "Daire grafiği parçaların bütüne oranını gösterir; sıcaklıklar bir bütünün parçası değildir."
+      },
+      {
+       "id": "c",
+       "text": "Sütun grafiği",
+       "errorType": "kavramsal",
+       "feedback": "Kullanılabilir ama zaman içindeki artış-azalışı en net çizgi grafiği gösterir."
+      },
+      {
+       "id": "d",
+       "text": "Hiçbiri",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LV-x2",
+     "skill": "V2",
+     "dims": [
+      "transfer",
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Ela aylık harçlığını nereye harcadığını (kitap, ulaşım, yiyecek, birikim) göstermek istiyor. Harçlığın <b>nasıl paylaştırıldığını</b> en iyi hangi grafik gösterir?",
+     "hints": [
+      "Bütün = harçlık; parçalar = harcama türleri",
+      "",
+      "",
+      ""
+     ],
+     "solution": "Bütünün parçaları → daire grafiği.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Daire grafiği",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Çizgi grafiği",
+       "errorType": "kavramsal",
+       "feedback": "Çizgi grafiği zamanla değişim içindir."
+      },
+      {
+       "id": "c",
+       "text": "Sütun grafiği",
+       "errorType": "kavramsal",
+       "feedback": "Karşılaştırma yapar ama bütünün payını daire grafiği kadar net göstermez."
+      },
+      {
+       "id": "d",
+       "text": "Hiçbiri",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Pizza dilimleri",
+     "body": "Bir pizzayı 360 eşit ince dilim gibi düşün. 40 kişiden 10'u bir şeyi seçtiyse, pizzanın dörtte biri (90 dilim) onlarındır."
+    },
+    {
+     "mode": "analoji",
+     "title": "Saat kadranı",
+     "body": "Saatte 60 dakika = 360°. 15 dakika çeyrek saat = 90°; 20 dakika üçte bir = 120°. Daire grafiğindeki açılar da aynı mantıkla 'bütünün kesri'dir."
+    },
+    {
+     "mode": "basitSayi",
+     "title": "4 kişilik örnek",
+     "body": "4 kişiden 1'i patenci → dairenin dörtte biri → 90°. 4 kişiden 2'si → yarım daire → 180°. Önce kesri bul, sonra 360 ile çarp."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Sütundan daireye 3 adım",
+     "body": "1) Bütünü (toplamı) bul. 2) Her grup için kesri yaz ve sadeleştir. 3) Kesri 360 ile çarp; sonunda açıları toplayıp 360 olduğunu kontrol et."
+    }
+   ],
+   "together": {
+    "problem": "36 kişilik bir sınıfta 9 kişi binicilik kursuna gidiyor. Daire grafiğinde bu dilimin açısını bulalım.",
+    "steps": [
+     {
+      "blank": {
+       "id": "LV-t1",
+       "skill": "V2",
+       "dims": [
+        "kavram"
+       ],
+       "difficulty": 1,
+       "prompt": "Oran: $\\frac{9}{36}$ = ? (sadeleştir)",
+       "hints": [
+        "9 ve 36'yı 9'a böl.",
+        "",
+        "",
+        ""
+       ],
+       "solution": "$\\frac14$",
+       "qc": [
+        {
+         "expr": "9/36",
+         "equals": "1/4"
+        }
+       ],
+       "type": "input",
+       "answer": "1/4"
+      }
+     },
+     {
+      "blank": {
+       "id": "LV-t2",
+       "skill": "V2",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 1,
+       "prompt": "Merkez açı = $\\frac14 \\cdot 360^\\circ$ = ? (derece)",
+       "hints": [
+        "Tam dairenin dörtte biri.",
+        "",
+        "",
+        ""
+       ],
+       "solution": "90°",
+       "qc": [
+        {
+         "expr": "360/4",
+         "equals": "90"
+        }
+       ],
+       "type": "input",
+       "answer": "90"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "V-x1",
+   "skill": "V1",
+   "dims": [
+    "kavram",
+    "transfer"
+   ],
+   "difficulty": 2,
+   "prompt": "Grafikte üç arkadaşın 3 ayda okuduğu kitap sayıları verilmiştir. Üç ayın toplamında en çok kitabı kim okumuştur?",
+   "hints": [
+    "Her kişinin üç sütununu topla.",
+    "",
+    "",
+    ""
+   ],
+   "solution": "Ela: 3 + 7 + 5 = 15 (Ada 13, Bora 14).",
+   "figure": {
+    "kind": "bar",
+    "labels": [
+     "Ekim",
+     "Kasım",
+     "Aralık"
+    ],
+    "series": [
+     {
+      "name": "Ada",
+      "values": [
+       4,
+       6,
+       3
+      ]
+     },
+     {
+      "name": "Bora",
+      "values": [
+       5,
+       3,
+       6
+      ]
+     },
+     {
+      "name": "Ela",
+      "values": [
+       3,
+       7,
+       5
+      ]
+     }
+    ],
+    "unit": "kitap"
+   },
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ada",
+     "errorType": "kontrolYok",
+     "feedback": "Ada: 4 + 6 + 3 = 13."
+    },
+    {
+     "id": "b",
+     "text": "Bora",
+     "errorType": "kontrolYok",
+     "feedback": "Bora: 5 + 3 + 6 = 14."
+    },
+    {
+     "id": "c",
+     "text": "Ela",
+     "correct": true
+    },
+    {
+     "id": "d",
+     "text": "Eşit",
+     "errorType": "kontrolYok"
+    }
+   ]
+  },
+  {
+   "id": "V-x2",
+   "skill": "V2",
+   "dims": [
+    "transfer",
+    "islem"
+   ],
+   "difficulty": 3,
+   "prompt": "Bir okuldaki 8. sınıf öğrencilerinin şubelere göre dağılımı daire grafiğinde gösterilmiştir: 8A 120°, 8B 90°, 8C 150°. 8B şubesinde 24 öğrenci olduğuna göre 8C şubesinde kaç öğrenci vardır?",
+   "hints": [
+    "90° bütünün dörtte biri → toplam?",
+    "Toplam $24 \\cdot 4 = 96$",
+    "8C: $\\frac{150}{360} \\cdot 96$",
+    ""
+   ],
+   "solution": "Toplam 96 öğrenci; 8C = $\\frac{150}{360}\\cdot96 = 40$.",
+   "qc": [
+    {
+     "expr": "150/90*24",
+     "equals": "40"
+    }
+   ],
+   "figure": {
+    "kind": "pie",
+    "labels": [
+     "8A (120°)",
+     "8B (90°)",
+     "8C (150°)"
+    ],
+    "values": [
+     120,
+     90,
+     150
+    ]
+   },
+   "type": "input",
+   "answer": "40",
+   "traps": [
+    {
+     "answer": "150",
+     "errorType": "kavramsal",
+     "feedback": "150 bir açı."
+    }
+   ]
+  },
+  {
+   "id": "V-x3",
+   "skill": "V1",
+   "dims": [
+    "transfer",
+    "kavram"
+   ],
+   "difficulty": 3,
+   "prompt": "Grafik iki bitkinin haftalara göre boyunu göstermektedir. B bitkisinin boyu, A bitkisinin boyunu <b>ilk kez</b> hangi haftada geçmiştir? (Hafta numarasını yaz)",
+   "hints": [
+    "Her haftada iki değeri karşılaştır.",
+    "4. haftada eşitler (19 = 19).",
+    "Geçmek = daha büyük olmak",
+    ""
+   ],
+   "solution": "4. haftada eşit, 5. haftada B (24) A'yı (20) geçiyor.",
+   "figure": {
+    "kind": "line",
+    "labels": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "series": [
+     {
+      "name": "A",
+      "values": [
+       10,
+       14,
+       17,
+       19,
+       20,
+       21
+      ]
+     },
+     {
+      "name": "B",
+      "values": [
+       4,
+       9,
+       14,
+       19,
+       24,
+       29
+      ]
+     }
+    ],
+    "unit": "cm"
+   },
+   "type": "input",
+   "answer": "5",
+   "traps": [
+    {
+     "answer": "4",
+     "errorType": "okuma",
+     "feedback": "4. haftada eşitler; 'geçmek' daha büyük olmak demek."
+    }
+   ]
+  }
+ ]
+}

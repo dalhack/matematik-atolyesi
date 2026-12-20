@@ -1,0 +1,743 @@
+{
+ "unit": {
+  "id": "benzerlik",
+  "title": "Eşlik ve Benzerlik",
+  "short": "Eşlik ve benzerlik",
+  "code": "M.8.3.2",
+  "order": 10
+ },
+ "skills": [
+  {
+   "id": "B1",
+   "unit": "benzerlik",
+   "title": "Eşlik ve benzerliği ayırt etme",
+   "short": "Eşlik ve benzerlik",
+   "kazanim": "M.8.3.2.1",
+   "kazanimText": "Eşlik ve benzerliği ilgili açıları ve kenarları kullanarak açıklar.",
+   "requires": []
+  },
+  {
+   "id": "B2",
+   "unit": "benzerlik",
+   "title": "Benzerlik oranı",
+   "short": "Benzerlik oranı",
+   "kazanim": "M.8.3.2.2",
+   "kazanimText": "Benzer çokgenlerin benzerlik oranını belirler; bir çokgene eş ve benzer çokgenler oluşturur.",
+   "requires": [
+    "B1"
+   ],
+   "whyCards": [
+    "benzerlik-orani"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "benzerlik-orani",
+   "rule": "$\\dfrac{A'B'}{AB} = \\dfrac{B'C'}{BC} = \\dfrac{\\text{Ç}'}{\\text{Ç}} = k$",
+   "title": "Benzer şekiller: açılar aynı, kenarlar orantılı",
+   "need": "Haritalar, maketler, fotoğraf büyütme, gölge ile yükseklik ölçme: hepsi bir şeklin 'aynı biçimde ama farklı büyüklükte' kopyasıyla çalışır.",
+   "logic": "İki çokgen benzerse karşılık gelen açıları eşit, karşılık gelen kenarları aynı oranda (k) büyümüş ya da küçülmüştür. Her kenar k katına çıktığı için kenarların toplamı olan çevre de k katına çıkar. k = 1 ise şekiller eştir: biçim de büyüklük de aynı.",
+   "visual": "Bir fotoğrafı orantılı büyüttüğünde yüzler bozulmaz; çünkü her uzunluk aynı oranda büyür. Yalnızca eni büyütürsen görüntü yayvanlaşır: artık benzer değildir.",
+   "check": "3-4-5 üçgeni ile 6-8-10 üçgeni: $\\frac63 = \\frac84 = \\frac{10}5 = 2$ ✓. Çevreler 12 ve 24: oran yine 2 ✓",
+   "when": "Karşılık gelen tüm açılar eşit ve tüm kenar oranları aynı olduğunda.",
+   "whenNot": "Kenarlar arasındaki <b>fark</b> sabit olması benzerlik değildir: 4×6 ve 6×8 dikdörtgenlerinde kenarlar 2'şer artmış ama $\\frac64 \\ne \\frac86$. İki dikdörtgenin açıları hep 90° olduğu hâlde benzer olmayabilirler; kenar oranları da eşit olmalı.",
+   "recognize": "'Ölçek', 'büyütme/küçültme', 'gölge', 'maket', benzer üçgenler, 'karşılık gelen kenar'.",
+   "misconceptions": [
+    "Oran yerine fark kullanmak.",
+    "Karşılık gelmeyen kenarları eşleştirmek (kısa kenarı uzun kenarla).",
+    "Tüm dikdörtgenlerin ya da tüm üçgenlerin benzer olduğunu sanmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LB",
+   "skill": "B2",
+   "title": "Benzerlik oranı: büyüt ama bozma",
+   "minutes": "3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Bir fotoğraf 10 cm × 15 cm. Fotoğrafçı kısa kenarı 20 cm olacak şekilde büyütüyor. Uzun kenar kaç cm olmalı ki görüntü bozulmasın?",
+    "manga": "6 cm × 9 cm'lik bir manga paneli, kısa kenarı 10 cm olacak şekilde büyütülecek. Karakterler bozulmasın diye uzun kenar kaç cm olmalı?",
+    "binicilik": "Bir binicilik parkurunun maketi 20 cm × 30 cm. Gerçek parkurun kısa kenarı 40 m ise uzun kenarı kaç metre?",
+    "paten": "Bir paten pistinin planı 8 cm × 12 cm çizilmiş. Gerçek pistin kısa kenarı 20 m ise uzun kenarı kaç metre?"
+   },
+   "recall": [
+    {
+     "id": "LB-r1",
+     "skill": "B1",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "$\\frac69$ oranının sadeleşmiş hâli nedir?",
+     "hints": [
+      "Pay ve paydayı 3'e böl.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$\\frac23$",
+     "qc": [
+      {
+       "expr": "6/9",
+       "equals": "2/3"
+      }
+     ],
+     "type": "input",
+     "answer": "2/3"
+    }
+   ],
+   "rule": {
+    "whyCard": "benzerlik-orani",
+    "summary": "Benzer çokgenlerde karşılık gelen açılar eşit, karşılık gelen kenarlar orantılıdır. Benzerlik oranı k ise çevreler oranı da k'dir. k = 1 ise şekiller eştir."
+   },
+   "worked": {
+    "problem": "Kenarları 3, 4, 5 cm olan ABC üçgeni ile benzer DEF üçgeninde en kısa kenar 6 cm. DEF'nin diğer kenarlarını ve çevresini bulalım.",
+    "steps": [
+     {
+      "do": "Karşılık gelen kenarlar: en kısa ↔ en kısa → $k = \\frac63 = 2$",
+      "why": "Benzerlik oranını karşılık gelen bir kenar çiftinden buluruz."
+     },
+     {
+      "do": "Diğer kenarlar: $4\\cdot2 = 8$, $5\\cdot2 = 10$",
+      "why": "Tüm kenarlar aynı oranda büyür."
+     },
+     {
+      "do": "Çevre: $6 + 8 + 10 = 24 = 12 \\cdot 2$",
+      "why": "Çevre de aynı oranla büyür."
+     }
+    ],
+    "check": "Kontrol: $\\frac63 = \\frac84 = \\frac{10}5$ ✓"
+   },
+   "firstStep": [
+    {
+     "id": "LB-f1",
+     "skill": "B2",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "Benzer iki dikdörtgenden birinin kenarları 4 cm ve 6 cm, diğerinin kenarları 10 cm ve x cm'dir. x kaçtır? <b>İlk adım?</b>",
+     "hints": [
+      "Hangi kenar hangisine karşılık geliyor?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$x = 6 \\cdot 2{,}5 = 15$",
+     "type": "firststep",
+     "given": [
+      "4 × 6",
+      "10 × x"
+     ],
+     "asked": "x",
+     "concept": "Karşılık gelen kenarları eşleştirmek",
+     "options": [
+      {
+       "id": "a",
+       "text": "Karşılık gelen kenarları eşleştir: 4 ↔ 10",
+       "correct": true,
+       "feedback": "Evet; oran 2,5 → x = 15."
+      },
+      {
+       "id": "b",
+       "text": "6'ya 6 ekle",
+       "errorType": "kavramsal",
+       "feedback": "Benzerlikte kenarlar eklenmez."
+      },
+      {
+       "id": "c",
+       "text": "4 ile 6'yı topla",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "6 ↔ 10 eşleştir",
+       "errorType": "kavramsal",
+       "feedback": "10, kısa kenarlardan birine mi uzunlara mı karşılık geliyor? Kısa ile kısa eşleşmeli (x > 10 olmalı)."
+      }
+     ]
+    },
+    {
+     "id": "LB-f2",
+     "skill": "B2",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir ağacın gölgesi 12 m, aynı anda 1,5 m boyundaki bir çocuğun gölgesi 2 m'dir. Ağacın boyu? <b>İlk adım?</b>",
+     "hints": [
+      "Güneş ışınları neden önemli?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$h = 9$ m",
+     "type": "firststep",
+     "given": [
+      "Ağaç gölgesi 12 m",
+      "Çocuk 1,5 m, gölgesi 2 m"
+     ],
+     "asked": "Ağacın boyu",
+     "concept": "Benzer üçgenler: boy/gölge oranı eşit",
+     "options": [
+      {
+       "id": "a",
+       "text": "Boy ile gölgeden iki benzer üçgen kur",
+       "correct": true,
+       "feedback": "Evet: $\\frac{1{,}5}{2} = \\frac{h}{12}$."
+      },
+      {
+       "id": "b",
+       "text": "12 + 1,5 hesapla",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "12'yi 2'ye böl",
+       "errorType": "eksik",
+       "feedback": "Çocuğun boyunu da hesaba kat."
+      },
+      {
+       "id": "d",
+       "text": "12 − 2 hesapla",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LB-i1",
+     "skill": "B1",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdakilerden hangisi <b>her zaman</b> birbirine benzerdir?",
+     "hints": [
+      "Açılar hep aynı mı? Kenar oranı hep aynı mı?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "Karelerin açıları hep 90°, kenar oranı hep 1:1 → her zaman benzer.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "İki kare",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "İki dikdörtgen",
+       "errorType": "kavramsal",
+       "feedback": "Kenar oranları farklı olabilir: 1×2 ve 1×5."
+      },
+      {
+       "id": "c",
+       "text": "İki üçgen",
+       "errorType": "kavramsal",
+       "feedback": "Açıları farklı olabilir."
+      },
+      {
+       "id": "d",
+       "text": "İki eşkenar dörtgen",
+       "errorType": "kavramsal",
+       "feedback": "Açıları farklı olabilir."
+      }
+     ]
+    },
+    {
+     "id": "LB-i2",
+     "skill": "B2",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "İki benzer üçgenin benzerlik oranı 3'tür. Küçük üçgenin bir kenarı 4 cm ise büyük üçgende bu kenara karşılık gelen kenar kaç cm'dir?",
+     "hints": [
+      "Büyük kenar = küçük kenar × oran",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$4 \\cdot 3 = 12$ cm",
+     "qc": [
+      {
+       "expr": "4*3",
+       "equals": "12"
+      }
+     ],
+     "type": "input",
+     "answer": "12",
+     "traps": [
+      {
+       "answer": "7",
+       "errorType": "kavramsal",
+       "feedback": "Benzerlikte kenarlar toplanmaz, oranla çarpılır."
+      }
+     ]
+    },
+    {
+     "id": "LB-i3",
+     "skill": "B2",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "Benzer iki dikdörtgenden birinin kenarları 6 cm ve 9 cm, diğerinin kısa kenarı 10 cm'dir. Diğer dikdörtgenin uzun kenarı kaç cm'dir?",
+     "hints": [
+      "Kısa ↔ kısa: oran $\\frac{10}{6}$",
+      "Uzun kenar: $9 \\cdot \\frac{10}{6}$",
+      "",
+      ""
+     ],
+     "solution": "$9 \\cdot \\frac53 = 15$ cm",
+     "qc": [
+      {
+       "expr": "9*10/6",
+       "equals": "15"
+      }
+     ],
+     "type": "input",
+     "answer": "15",
+     "traps": [
+      {
+       "answer": "13",
+       "errorType": "kavramsal",
+       "feedback": "4 eklemek benzerliği bozar; oranla çarp."
+      }
+     ]
+    },
+    {
+     "id": "LB-i4",
+     "skill": "B2",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir ağacın gölgesi 16 m iken aynı anda 1,5 m boyundaki Ela'nın gölgesi 2 m'dir. Ağacın boyu kaç metredir?",
+     "hints": [
+      "Güneş ışınları aynı açıyla geldiği için üçgenler benzer.",
+      "$\\frac{\\text{boy}}{\\text{gölge}}$ eşit: $\\frac{1{,}5}{2} = \\frac{h}{16}$",
+      "",
+      ""
+     ],
+     "solution": "$h = 16 \\cdot \\frac{1{,}5}{2} = 12$ m",
+     "qc": [
+      {
+       "expr": "16*1,5/2",
+       "equals": "12"
+      }
+     ],
+     "type": "input",
+     "answer": "12",
+     "traps": [
+      {
+       "answer": "21,3",
+       "errorType": "kavramsal",
+       "feedback": "Oranı ters kurdun: boy/gölge = boy/gölge."
+      }
+     ]
+    },
+    {
+     "id": "LB-i5",
+     "skill": "B2",
+     "dims": [
+      "transfer",
+      "kavram"
+     ],
+     "difficulty": 3,
+     "prompt": "Benzer iki üçgenin çevreleri 24 cm ve 36 cm'dir. Küçük üçgenin en uzun kenarı 10 cm ise büyük üçgenin en uzun kenarı kaç cm'dir?",
+     "hints": [
+      "Çevreler oranı = benzerlik oranı",
+      "$k = \\frac{36}{24} = \\frac32$",
+      "",
+      ""
+     ],
+     "solution": "$10 \\cdot \\frac32 = 15$ cm",
+     "qc": [
+      {
+       "expr": "10*36/24",
+       "equals": "15"
+      }
+     ],
+     "type": "input",
+     "answer": "15",
+     "traps": [
+      {
+       "answer": "22",
+       "errorType": "kavramsal",
+       "feedback": "12 cm fark çevrelerin farkı; kenarlar oranla büyür."
+      }
+     ]
+    },
+    {
+     "id": "LB-i6",
+     "skill": "B2",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "10 cm × 15 cm boyutlarındaki bir fotoğraf, kenarları orantılı olarak büyütülerek kısa kenarı 24 cm yapılıyor. Büyütülmüş fotoğrafın çevresi kaç cm'dir?",
+     "hints": [
+      "Oran: $\\frac{24}{10} = 2{,}4$",
+      "Uzun kenar: $15 \\cdot 2{,}4 = 36$",
+      "",
+      ""
+     ],
+     "solution": "$2(24 + 36) = 120$ cm (ya da $50 \\cdot 2{,}4$).",
+     "qc": [
+      {
+       "expr": "2*(24+15*24/10)",
+       "equals": "120"
+      }
+     ],
+     "type": "input",
+     "answer": "120",
+     "traps": [
+      {
+       "answer": "36",
+       "errorType": "okuma",
+       "feedback": "Bu uzun kenar; soru çevreyi soruyor."
+      },
+      {
+       "answer": "78",
+       "errorType": "kavramsal",
+       "feedback": "14 eklemek oranı bozar."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LB-d1",
+    "skill": "B1",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 1,
+    "prompt": "'4 cm × 6 cm ve 6 cm × 8 cm boyutlarındaki dikdörtgenler benzer midir?' sorusunun çözümü. Hata nerede?",
+    "hints": [
+     "Benzerlik oranla mı, farkla mı ilgili?",
+     "",
+     "1. satır",
+     ""
+    ],
+    "solution": "1. satır: oranlar karşılaştırılmalı.",
+    "type": "detective",
+    "steps": [
+     "Kısa kenarların farkı 2, uzun kenarların farkı 2",
+     "Farklar eşit",
+     "Dikdörtgenler benzerdir"
+    ],
+    "wrongStep": 0,
+    "errorType": "kavramsal",
+    "explanation": "Benzerlikte fark değil oran sabit olmalı: $\\frac64 = 1{,}5$, ama $\\frac86 \\approx 1{,}33$. Oranlar farklı olduğu için benzer değiller.",
+    "fixed": "Benzer değiller."
+   },
+   "transfer": [
+    {
+     "id": "LB-x1",
+     "skill": "B2",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir haritanın ölçeği 1 : 500 000'dir (haritada 1 cm, gerçekte 5 km). Haritada 7,4 cm olan bir yol gerçekte kaç km'dir?",
+     "hints": [
+      "1 cm → 5 km",
+      "7,4 · 5",
+      "",
+      ""
+     ],
+     "solution": "$7{,}4 \\cdot 5 = 37$ km",
+     "qc": [
+      {
+       "expr": "7,4*5",
+       "equals": "37"
+      }
+     ],
+     "type": "input",
+     "answer": "37"
+    },
+    {
+     "id": "LB-x2",
+     "skill": "B2",
+     "dims": [
+      "transfer",
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir üçgenin tüm kenarları 2 katına çıkarılırsa açıları ne olur?",
+     "hints": [
+      "Benzer şekillerde ne korunur?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "Açılar değişmez.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Değişmez",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "2 katına çıkar",
+       "errorType": "kavramsal",
+       "feedback": "Benzer şekillerde açılar korunur; yalnızca uzunluklar ölçeklenir."
+      },
+      {
+       "id": "c",
+       "text": "Yarıya iner",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "d",
+       "text": "Toplamları 360° olur",
+       "errorType": "kavramsal",
+       "feedback": "Üçgenin açıları toplamı her zaman 180°."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Fotokopi makinesi",
+     "body": "Fotokopide %200 büyütme her uzunluğu 2 katına çıkarır; açılar ve şekil aynı kalır. Bir şekli ızgaralı kâğıtta her kenarı 2 katı olacak şekilde yeniden çiz ve açılarını karşılaştır."
+    },
+    {
+     "mode": "analoji",
+     "title": "Telefonda yakınlaştırma",
+     "body": "İki parmakla bir fotoğrafı yakınlaştırınca görüntü bozulmadan büyür: benzerlik. Fotoğrafı yalnızca yana doğru sündürürsen yüzler genişler: benzer değil."
+    },
+    {
+     "mode": "basitSayi",
+     "title": "Önce oranı bul",
+     "body": "Karşılık gelen bir kenar çiftinden oranı bul (6 ↔ 3 → 2). Sonra diğer her kenarı bu oranla çarp. Oran tüm kenarlarda aynı çıkmıyorsa şekiller benzer değildir."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Fark tuzağı",
+     "body": "1×2 ve 11×12 dikdörtgenlerinin kenar farkları aynı (1), ama biri uzun ince, diğeri neredeyse kare. Fark sabitse biçim korunmaz; oran sabitse korunur."
+    }
+   ],
+   "together": {
+    "problem": "ABC ~ DEF, AB = 4 cm, DE = 10 cm, BC = 6 cm.",
+    "steps": [
+     {
+      "blank": {
+       "id": "LB-t1",
+       "skill": "B2",
+       "dims": [
+        "kavram"
+       ],
+       "difficulty": 1,
+       "prompt": "DEF'nin ABC'ye benzerlik oranı $\\frac{DE}{AB}$ = ? (kesir)",
+       "hints": [
+        "$\\frac{10}{4}$",
+        "",
+        "",
+        ""
+       ],
+       "solution": "$\\frac52$",
+       "qc": [
+        {
+         "expr": "10/4",
+         "equals": "5/2"
+        }
+       ],
+       "type": "input",
+       "answer": "5/2"
+      }
+     },
+     {
+      "blank": {
+       "id": "LB-t2",
+       "skill": "B2",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 1,
+       "prompt": "EF = BC · $\\frac52$ = ? (cm)",
+       "hints": [
+        "$6 \\cdot 2{,}5$",
+        "",
+        "",
+        ""
+       ],
+       "solution": "15",
+       "qc": [
+        {
+         "expr": "6*5/2",
+         "equals": "15"
+        }
+       ],
+       "type": "input",
+       "answer": "15"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "B-x1",
+   "skill": "B1",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Şekildeki A ve B üçgenleri için hangisi doğrudur?",
+   "hints": [
+    "Karşılık gelen kenarları karşılaştır.",
+    "",
+    "",
+    ""
+   ],
+   "solution": "Dik kenarlar 2-3 ve 4-6 → oran 2, açılar aynı.",
+   "figure": {
+    "kind": "coord",
+    "range": [
+     0,
+     12,
+     0,
+     7
+    ],
+    "axes": false,
+    "polygons": [
+     {
+      "pts": [
+       [
+        1,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        1,
+        4
+       ]
+      ],
+      "label": "A"
+     },
+     {
+      "pts": [
+       [
+        5,
+        1
+       ],
+       [
+        9,
+        1
+       ],
+       [
+        5,
+        7
+       ]
+      ],
+      "label": "B",
+      "tone": "b"
+     }
+    ]
+   },
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Benzerdirler, benzerlik oranı 2'dir.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Eştirler.",
+     "errorType": "kavramsal",
+     "feedback": "Boyutları farklı."
+    },
+    {
+     "id": "c",
+     "text": "Benzer değildirler.",
+     "errorType": "kavramsal",
+     "feedback": "Kenarları aynı oranda büyümüş."
+    },
+    {
+     "id": "d",
+     "text": "Benzerdirler, benzerlik oranı 3'tür.",
+     "errorType": "islem",
+     "feedback": "Dik kenarlar 2 ve 3 → 4 ve 6."
+    }
+   ]
+  },
+  {
+   "id": "B-x2",
+   "skill": "B2",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "6 m boyundaki bir direğin gölgesi 4 m iken, aynı anda bir binanın gölgesi 18 m'dir. Binanın yüksekliği kaç metredir?",
+   "hints": [
+    "$\\frac{6}{4} = \\frac{h}{18}$",
+    "",
+    "",
+    ""
+   ],
+   "solution": "$h = 18 \\cdot 1{,}5 = 27$ m",
+   "qc": [
+    {
+     "expr": "18*6/4",
+     "equals": "27"
+    }
+   ],
+   "type": "input",
+   "answer": "27",
+   "traps": [
+    {
+     "answer": "12",
+     "errorType": "kavramsal",
+     "feedback": "Oranı ters kurdun."
+    }
+   ]
+  },
+  {
+   "id": "B-x3",
+   "skill": "B2",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Benzer iki çokgenin benzerlik oranı $\\frac25$'tir (küçüğün büyüğe oranı). Küçük çokgenin çevresi 30 cm ise büyüğünün çevresi kaç cm'dir?",
+   "hints": [
+    "Çevreler oranı = benzerlik oranı",
+    "$\\frac{30}{Ç} = \\frac25$",
+    "",
+    ""
+   ],
+   "solution": "$Ç = 75$ cm",
+   "qc": [
+    {
+     "expr": "30*5/2",
+     "equals": "75"
+    }
+   ],
+   "type": "input",
+   "answer": "75",
+   "traps": [
+    {
+     "answer": "12",
+     "errorType": "kavramsal",
+     "feedback": "Büyük çokgenin çevresi küçüğünkinden büyük olmalı."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,890 @@
+{
+ "unit": {
+  "id": "ucgen",
+  "title": "Üçgenler",
+  "short": "Üçgenler",
+  "code": "M.8.3.1",
+  "order": 9
+ },
+ "skills": [
+  {
+   "id": "T1",
+   "unit": "ucgen",
+   "title": "Kenarortay, açıortay ve yükseklik",
+   "short": "Yardımcı elemanlar",
+   "kazanim": "M.8.3.1.1",
+   "kazanimText": "Üçgende kenarortay, açıortay ve yüksekliği inşa eder.",
+   "requires": []
+  },
+  {
+   "id": "T2",
+   "unit": "ucgen",
+   "title": "Üçgen eşitsizliği",
+   "short": "Üçgen eşitsizliği",
+   "kazanim": "M.8.3.1.2",
+   "kazanimText": "Üçgenin iki kenar uzunluğunun toplamı veya farkı ile üçüncü kenarının uzunluğunu ilişkilendirir.",
+   "requires": [],
+   "whyCards": [
+    "ucgen-esitsizligi"
+   ]
+  },
+  {
+   "id": "T3",
+   "unit": "ucgen",
+   "title": "Yeterli elemanı verilen üçgeni çizme",
+   "short": "Üçgen çizme",
+   "kazanim": "M.8.3.1.3",
+   "kazanimText": "Yeterli sayıda elemanının ölçüleri verilen bir üçgeni çizer.",
+   "requires": [
+    "T2"
+   ]
+  },
+  {
+   "id": "T4",
+   "unit": "ucgen",
+   "title": "Pisagor bağıntısı",
+   "short": "Pisagor",
+   "kazanim": "M.8.3.1.4",
+   "kazanimText": "Pisagor bağıntısını oluşturur, ilgili problemleri çözer.",
+   "requires": [
+    "K1",
+    "K3"
+   ],
+   "whyCards": [
+    "pisagor"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "pisagor",
+   "rule": "$a^2 + b^2 = c^2 \\quad (c\\text{: hipotenüs})$",
+   "title": "Dik üçgende kareler toplanır",
+   "need": "Doğrudan ölçemediğimiz uzunlukları (bir ekranın köşegeni, merdivenin ulaştığı yükseklik, iki nokta arası mesafe) bulmak için.",
+   "logic": "Dik üçgenin dik kenarları üzerine kurulan iki karenin alanları toplamı, hipotenüs üzerine kurulan karenin alanına eşittir. Bunun bir kanıtı: kenarı $(a+b)$ olan büyük bir karenin içine 4 eş dik üçgeni yerleştir; ortada kenarı c olan bir kare kalır. Büyük karenin alanı iki yoldan yazılır: $(a+b)^2 = 4\\cdot\\frac{ab}{2} + c^2$, buradan $a^2 + b^2 = c^2$.",
+   "visual": "Dik kenarları 3 ve 4 olan üçgenin kenarlarına kareler çiz: 9 ve 16 birim kare. Hipotenüsteki kare 25 birim kare, yani hipotenüs 5.",
+   "check": "3-4-5: $9 + 16 = 25$ ✓. 5-12-13: $25 + 144 = 169$ ✓. 6-8-10: $36 + 64 = 100$ ✓",
+   "when": "Yalnızca dik üçgenlerde; c her zaman dik açının karşısındaki en uzun kenardır.",
+   "whenNot": "Dik olmayan üçgende geçmez: kenarları 4, 5, 6 olan üçgende $16 + 25 \\ne 36$. Hipotenüs yerine bir dik kenarı c alırsan yanlış sonuç bulursun: dik kenar ararken $b^2 = c^2 - a^2$ kullanılır.",
+   "recognize": "Dik açı işareti, köşegen, merdiven-duvar, 'kuş uçuşu mesafe', koordinat düzleminde iki nokta arası uzaklık.",
+   "misconceptions": [
+    "Kenarları toplamak: c = a + b.",
+    "Hipotenüsü değil dik kenarı ararken de toplamak.",
+    "Dik olmayan üçgende Pisagor'u kullanmak."
+   ],
+   "tool": "pythagoras"
+  },
+  {
+   "id": "ucgen-esitsizligi",
+   "rule": "$|b - c| < a < b + c$",
+   "title": "İki kenarın toplamı üçüncüden büyük olmalı",
+   "need": "Üç çubukla üçgen kurulup kurulamayacağını ve bilinmeyen bir kenarın hangi aralıkta olabileceğini bilmek için.",
+   "logic": "İki nokta arasındaki en kısa yol doğrudur. A'dan C'ye doğrudan gitmek (b), B'ye uğrayarak gitmekten (a + c) kısadır. Eşit olsaydı üç nokta aynı doğru üzerinde olur, üçgen 'basık' kalırdı. Farkla ilgili kısım da aynı eşitsizliğin başka bir düzenlemesidir.",
+   "visual": "5 ve 9 cm'lik iki çubuğu bir uçtan birleştir; açıyı kapatınca uçlar arası 4 cm'ye iner, açınca 14 cm'ye çıkar. Üçüncü çubuk bu ikisinin arasında olmalı (uçlar hariç).",
+   "check": "3, 4, 8: $3 + 4 = 7 < 8$ → üçgen olmaz. 3, 4, 6: $3 + 4 > 6$ ✓, $4 - 3 < 6$ ✓ → olur.",
+   "when": "Her üçgende; uzunluklar pozitif.",
+   "whenNot": "Eşitlik durumunda (ör. 3, 4, 7) üçgen oluşmaz. Yalnızca en uzun kenarı kontrol etmek yeter: diğer iki kenarın toplamı en uzun kenardan büyükse üçgen kurulur.",
+   "recognize": "'Üçüncü kenar kaç farklı değer alabilir', 'hangi uzunluklarla üçgen oluşturulabilir' soruları.",
+   "misconceptions": [
+    "Uç değerleri (fark ve toplam) de dahil etmek.",
+    "Yalnızca toplamı kontrol edip farkı unutmak (ya da tersi).",
+    "En uzun kenarı değil en kısa kenarı kontrol etmek."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LT",
+   "skill": "T4",
+   "title": "Pisagor bağıntısı: dik kenarların kareleri",
+   "minutes": "3 parça × 5–10 dk",
+   "hook": {
+    "notr": "10 m uzunluğundaki bir merdiven, alt ucu duvardan 6 m uzakta olacak şekilde duvara dayanıyor. Merdivenin üst ucu duvarda kaç metre yükseğe ulaşır?",
+    "paten": "Kare biçimli bir buz pistinin kenarı 30 m. Bir köşeden karşı köşeye çapraz kayan bir patenci kaç metre yol alır?",
+    "binicilik": "Dikdörtgen bir manejin kenarları 40 m ve 30 m. Köşeden köşeye çapraz giden bir binici kaç metre yol alır?",
+    "manga": "Dikdörtgen bir manga sayfası 18 cm × 24 cm. Sayfanın köşegeni boyunca çapraz bir panel çizgisi kaç cm olur?"
+   },
+   "recall": [
+    {
+     "id": "LT-r1",
+     "skill": "K1",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "$\\sqrt{144} = ?$",
+     "hints": [
+      "Karesi 144 olan sayı.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "12",
+     "qc": [
+      {
+       "expr": "√144",
+       "equals": "12"
+      }
+     ],
+     "type": "input",
+     "answer": "12"
+    }
+   ],
+   "rule": {
+    "whyCard": "pisagor",
+    "summary": "Dik üçgende dik kenarların kareleri toplamı hipotenüsün karesine eşittir: $a^2 + b^2 = c^2$. Dik kenar aranıyorsa $b^2 = c^2 - a^2$. Sonuç tam kare değilse kareköklü bırakılır."
+   },
+   "worked": {
+    "problem": "Merdiven 10 m, duvara uzaklık 6 m. Duvardaki yükseklik?",
+    "steps": [
+     {
+      "do": "Merdiven, duvar ve yer bir dik üçgen oluşturur; merdiven hipotenüstür.",
+      "why": "Dik açı duvar ile yer arasında; merdiven dik açının karşısında."
+     },
+     {
+      "do": "$6^2 + h^2 = 10^2$ → $h^2 = 100 - 36 = 64$",
+      "why": "Dik kenar arandığı için hipotenüsün karesinden çıkarıyoruz."
+     },
+     {
+      "do": "$h = \\sqrt{64} = 8$ m",
+      "why": "Uzunluk pozitif olduğundan yalnızca 8."
+     }
+    ],
+    "check": "Kontrol: $36 + 64 = 100$ ✓. Akıl kontrolü: dik kenar (8) hipotenüsten (10) kısa ✓"
+   },
+   "firstStep": [
+    {
+     "id": "LT-f1",
+     "skill": "T4",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "Dikdörtgen biçimli bir tabletin ekranı 30 cm × 40 cm'dir. Ekranın köşegeni kaç cm'dir? <b>İlk adım?</b>",
+     "hints": [
+      "Köşegen ile iki kenar nasıl bir şekil oluşturur?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$\\sqrt{2500} = 50$ cm",
+     "type": "firststep",
+     "given": [
+      "30 cm",
+      "40 cm",
+      "dikdörtgen"
+     ],
+     "asked": "Köşegen",
+     "concept": "Köşegen dik üçgenin hipotenüsüdür",
+     "options": [
+      {
+       "id": "a",
+       "text": "Köşegenin, kenarlarla bir dik üçgen oluşturduğunu gör",
+       "correct": true,
+       "feedback": "Evet: $30^2 + 40^2 = c^2$."
+      },
+      {
+       "id": "b",
+       "text": "30 ile 40'ı topla",
+       "errorType": "kavramsal",
+       "feedback": "Köşegen kenarların toplamı değildir; kısa yoldur."
+      },
+      {
+       "id": "c",
+       "text": "Alanı hesapla",
+       "errorType": "baslangic",
+       "feedback": "Alan köşegeni vermez."
+      },
+      {
+       "id": "d",
+       "text": "Çevreyi hesapla",
+       "errorType": "baslangic"
+      }
+     ]
+    },
+    {
+     "id": "LT-f2",
+     "skill": "T4",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "$A(1, 2)$ ve $B(4, 6)$ noktaları arasındaki uzaklık nedir? <b>İlk adım?</b>",
+     "hints": [
+      "İki noktayı bir dik üçgenin köşeleri gibi düşün.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "5 birim",
+     "type": "firststep",
+     "given": [
+      "A(1, 2)",
+      "B(4, 6)"
+     ],
+     "asked": "AB uzaklığı",
+     "concept": "Yatay ve dikey farklarla dik üçgen",
+     "options": [
+      {
+       "id": "a",
+       "text": "Yatay (3) ve dikey (4) farkları bulup dik üçgen kur",
+       "correct": true,
+       "feedback": "Evet: $\\sqrt{9 + 16} = 5$."
+      },
+      {
+       "id": "b",
+       "text": "Koordinatları topla",
+       "errorType": "kavramsal"
+      },
+      {
+       "id": "c",
+       "text": "x farkı ile y farkını topla",
+       "errorType": "kavramsal",
+       "feedback": "Kuş uçuşu mesafe, yürüyerek köşeden dönmek değildir."
+      },
+      {
+       "id": "d",
+       "text": "Orta noktayı bul",
+       "errorType": "baslangic"
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LT-i1",
+     "skill": "T4",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "Dik kenarları 9 cm ve 12 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+     "hints": [
+      "$c^2 = 81 + 144$",
+      "$c^2 = 225$",
+      "",
+      ""
+     ],
+     "solution": "$c = 15$ cm",
+     "qc": [
+      {
+       "expr": "√(81+144)",
+       "equals": "15"
+      }
+     ],
+     "type": "input",
+     "answer": "15",
+     "traps": [
+      {
+       "answer": "21",
+       "errorType": "kavramsal",
+       "feedback": "Kenarlar toplanmaz; kareleri toplanır."
+      }
+     ]
+    },
+    {
+     "id": "LT-i2",
+     "skill": "T4",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "Hipotenüsü 17 cm, bir dik kenarı 8 cm olan dik üçgenin diğer dik kenarı kaç cm'dir?",
+     "hints": [
+      "Dik kenar aranıyor: çıkar.",
+      "$b^2 = 289 - 64$",
+      "",
+      ""
+     ],
+     "solution": "$b = \\sqrt{225} = 15$ cm",
+     "qc": [
+      {
+       "expr": "√(289-64)",
+       "equals": "15"
+      }
+     ],
+     "type": "input",
+     "answer": "15",
+     "traps": [
+      {
+       "answer": "√353",
+       "errorType": "kuralYanlis",
+       "feedback": "Dik kenar ararken kareleri çıkarmalısın."
+      }
+     ]
+    },
+    {
+     "id": "LT-i3",
+     "skill": "T4",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "Dik kenarları 4 cm ve 6 cm olan dik üçgenin hipotenüsü kaç cm'dir? (En sade biçimde)",
+     "hints": [
+      "$c^2 = 16 + 36 = 52$",
+      "$\\sqrt{52} = \\sqrt{4\\cdot13}$",
+      "",
+      ""
+     ],
+     "solution": "$c = 2\\sqrt{13}$ cm",
+     "qc": [
+      {
+       "expr": "√52",
+       "equals": "2√13"
+      }
+     ],
+     "type": "input",
+     "answer": "2√13",
+     "traps": [
+      {
+       "answer": "10",
+       "errorType": "kavramsal",
+       "feedback": "Kenarlar toplanmaz."
+      },
+      {
+       "answer": "√20",
+       "errorType": "islem",
+       "feedback": "$6^2 = 36$."
+      }
+     ],
+     "requireSimplest": true
+    },
+    {
+     "id": "LT-i4",
+     "skill": "T4",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Kenar uzunlukları verilen üçgenlerden hangisi <b>dik üçgendir</b>?",
+     "hints": [
+      "En uzun kenarın karesi, diğer ikisinin kareleri toplamına eşit mi?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$49 + 576 = 625 = 25^2$ ✓",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "7, 24, 25",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "5, 6, 7",
+       "errorType": "kontrolYok",
+       "feedback": "$25 + 36 = 61 \\ne 49$."
+      },
+      {
+       "id": "c",
+       "text": "6, 8, 11",
+       "errorType": "kontrolYok",
+       "feedback": "$36 + 64 = 100 \\ne 121$."
+      },
+      {
+       "id": "d",
+       "text": "4, 5, 6",
+       "errorType": "kontrolYok",
+       "feedback": "$16 + 25 = 41 \\ne 36$."
+      }
+     ]
+    },
+    {
+     "id": "LT-i5",
+     "skill": "T4",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Koordinat düzlemindeki $A(-2, 1)$ ve $B(4, 9)$ noktaları arasındaki uzaklık kaç birimdir?",
+     "hints": [
+      "Yatay fark: 4 − (−2) = 6",
+      "Dikey fark: 9 − 1 = 8",
+      "Dik üçgen kur.",
+      ""
+     ],
+     "solution": "$\\sqrt{36 + 64} = 10$ birim",
+     "qc": [
+      {
+       "expr": "√(36+64)",
+       "equals": "10"
+      }
+     ],
+     "figure": {
+      "kind": "coord",
+      "range": [
+       -3,
+       5,
+       -1,
+       10
+      ],
+      "points": [
+       {
+        "x": -2,
+        "y": 1,
+        "label": "A"
+       },
+       {
+        "x": 4,
+        "y": 9,
+        "label": "B"
+       }
+      ],
+      "segments": [
+       {
+        "a": [
+         -2,
+         1
+        ],
+        "b": [
+         4,
+         9
+        ]
+       },
+       {
+        "a": [
+         -2,
+         1
+        ],
+        "b": [
+         4,
+         1
+        ],
+        "dashed": true
+       },
+       {
+        "a": [
+         4,
+         1
+        ],
+        "b": [
+         4,
+         9
+        ],
+        "dashed": true
+       }
+      ]
+     },
+     "type": "input",
+     "answer": "10",
+     "traps": [
+      {
+       "answer": "14",
+       "errorType": "kavramsal",
+       "feedback": "Farkları toplama; kareleri topla ve kök al."
+      }
+     ]
+    },
+    {
+     "id": "LT-i6",
+     "skill": "T4",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "13 m'lik bir merdiven, alt ucu duvardan 5 m uzakta iken duvarda 12 m yüksekliğe ulaşıyor. Alt ucu 1 m daha uzaklaştırılırsa (duvardan 6 m) merdivenin üst ucu duvarda $\\sqrt{133}$ m yüksekliğe iner.<br><br>Bu yükseklik hangi iki ardışık doğal sayı arasındadır?",
+     "hints": [
+      "Yeni yükseklik: $\\sqrt{169 - 36} = \\sqrt{133}$",
+      "133'e komşu tam kareler?",
+      "$121 < 133 < 144$",
+      ""
+     ],
+     "solution": "$11 < \\sqrt{133} < 12$ m",
+     "type": "between",
+     "radicand": 133
+    }
+   ],
+   "detective": {
+    "id": "LT-d1",
+    "skill": "T4",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 1,
+    "prompt": "Dik kenarları 3 ve 4 olan dik üçgenin hipotenüsü şöyle hesaplanmış. Hata nerede?",
+    "hints": [
+     "$3^2$ kaç?",
+     "",
+     "2. satır",
+     ""
+    ],
+    "solution": "2. satır: 9 + 16 = 25.",
+    "type": "detective",
+    "steps": [
+     "$c^2 = 3^2 + 4^2$",
+     "$c^2 = 6 + 8 = 14$",
+     "$c = \\sqrt{14}$"
+    ],
+    "wrongStep": 1,
+    "errorType": "islem",
+    "explanation": "Kare almayı 2 ile çarpmakla karıştırmış: $3^2 = 9$, $4^2 = 16$. Akıl kontrolü: 3-4-5 en bilinen dik üçgendir.",
+    "fixed": "$c^2 = 25$, $c = 5$"
+   },
+   "transfer": [
+    {
+     "id": "LT-x1",
+     "skill": "T4",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir televizyon ekranının kenarları 48 cm ve 36 cm'dir. Ekranın köşegeni kaç cm'dir?",
+     "hints": [
+      "Köşegen, dik üçgenin hipotenüsü.",
+      "$48^2 + 36^2 = 2304 + 1296$",
+      "",
+      ""
+     ],
+     "solution": "$\\sqrt{3600} = 60$ cm (12 · 3-4-5 üçlüsü).",
+     "qc": [
+      {
+       "expr": "√(48^2+36^2)",
+       "equals": "60"
+      }
+     ],
+     "type": "input",
+     "answer": "60"
+    },
+    {
+     "id": "LT-x2",
+     "skill": "T2",
+     "dims": [
+      "transfer",
+      "kavram"
+     ],
+     "difficulty": 3,
+     "prompt": "Kenar uzunlukları 5 cm ve 9 cm olan bir üçgenin üçüncü kenarının uzunluğu bir doğal sayıdır. Üçüncü kenar kaç farklı değer alabilir?",
+     "hints": [
+      "$9 - 5 < x < 9 + 5$",
+      "$4 < x < 14$",
+      "5, 6, …, 13",
+      ""
+     ],
+     "solution": "5'ten 13'e: 9 değer.",
+     "type": "input",
+     "answer": "9",
+     "traps": [
+      {
+       "answer": "11",
+       "errorType": "okuma",
+       "feedback": "4 ve 14 dahil değil."
+      },
+      {
+       "answer": "10",
+       "errorType": "okuma",
+       "feedback": "Uç değerlerden birini dahil ettin."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "simulasyon",
+     "title": "Kareleri gör",
+     "body": "Dik kenarları değiştir; iki karenin alanları toplamının hipotenüsün karesine eşit kaldığını izle.",
+     "tool": "pythagoras"
+    },
+    {
+     "mode": "basitSayi",
+     "title": "Ünlü üçlüler",
+     "body": "3-4-5, 5-12-13, 8-15-17, 7-24-25. Bunların katları da çalışır: 6-8-10, 9-12-15. Soruda bu sayıları görürsen hesap yapmadan tanıyabilirsin; ama her zaman $a^2 + b^2 = c^2$ ile kontrol et."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "4 adım",
+     "body": "1) Dik açıyı bul; karşısındaki kenar hipotenüs. 2) Hipotenüs mü, dik kenar mı aranıyor? 3) Hipotenüs: kareleri topla. Dik kenar: büyük kareden küçüğü çıkar. 4) Karekök al; tam kare değilse sadeleştir."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Kenarlar toplanmaz",
+     "body": "3 ve 4 dik kenarlı üçgende 'c = 7' olsaydı, üçgen eşitsizliğine göre $3 + 4 > 7$ olmalıydı; eşitlik üçgeni yok eder. Gerçekte c = 5."
+    }
+   ],
+   "explore": {
+    "intro": "Dik kenarları değiştir; kenarların üzerine kurulan karelerin alanlarını karşılaştır.",
+    "tool": "pythagoras",
+    "tasks": [
+     "3 ve 4'ü dene. Hipotenüs kaç oldu?",
+     "5 ve 12'yi dene. Başka bir 'tam sayılı' üçlü bulabilir misin?",
+     "1 ve 1'i dene. Hipotenüs neden kareköklü çıktı?"
+    ],
+    "check": {
+     "id": "LT-e1",
+     "skill": "T4",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "Dik kenarları 6 ve 8 olan dik üçgenin hipotenüsü kaçtır?",
+     "hints": [
+      "$36 + 64$",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$\\sqrt{100} = 10$",
+     "qc": [
+      {
+       "expr": "√(36+64)",
+       "equals": "10"
+      }
+     ],
+     "type": "input",
+     "answer": "10"
+    }
+   },
+   "together": {
+    "problem": "Dik kenarları 2 ve 4 olan dik üçgenin hipotenüsünü bulalım.",
+    "steps": [
+     {
+      "blank": {
+       "id": "LT-t1",
+       "skill": "T4",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 1,
+       "prompt": "$c^2 = 2^2 + 4^2$ = ?",
+       "hints": [
+        "$4 + 16$",
+        "",
+        "",
+        ""
+       ],
+       "solution": "20",
+       "qc": [
+        {
+         "expr": "2^2+4^2",
+         "equals": "20"
+        }
+       ],
+       "type": "input",
+       "answer": "20"
+      }
+     },
+     {
+      "blank": {
+       "id": "LT-t2",
+       "skill": "T4",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 2,
+       "prompt": "$c = \\sqrt{20}$ = ? (en sade biçimde)",
+       "hints": [
+        "$20 = 4 \\cdot 5$",
+        "",
+        "",
+        ""
+       ],
+       "solution": "$2\\sqrt5$",
+       "qc": [
+        {
+         "expr": "√20",
+         "equals": "2√5"
+        }
+       ],
+       "type": "input",
+       "answer": "2√5",
+       "requireSimplest": true
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "T-x1",
+   "skill": "T1",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "Bir üçgende bir köşeyi karşı kenarın <b>orta noktasına</b> birleştiren doğru parçasına ne ad verilir?",
+   "hints": [
+    "'Orta nokta' kelimesine dikkat.",
+    "",
+    "",
+    ""
+   ],
+   "solution": "Kenarortay.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kenarortay",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Açıortay",
+     "errorType": "kavramsal",
+     "feedback": "Açıortay, açıyı iki eş parçaya böler."
+    },
+    {
+     "id": "c",
+     "text": "Yükseklik",
+     "errorType": "kavramsal",
+     "feedback": "Yükseklik, karşı kenara diktir."
+    },
+    {
+     "id": "d",
+     "text": "Köşegen",
+     "errorType": "kavramsal",
+     "feedback": "Üçgenin köşegeni yoktur."
+    }
+   ]
+  },
+  {
+   "id": "T-x2",
+   "skill": "T2",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki uzunluklardan hangisiyle bir üçgen <b>oluşturulamaz</b>?",
+   "hints": [
+    "En uzun kenarı diğer ikisinin toplamıyla karşılaştır.",
+    "",
+    "",
+    ""
+   ],
+   "solution": "$3 + 4 = 7 < 8$",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "3 cm, 4 cm, 8 cm",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "3 cm, 4 cm, 6 cm",
+     "errorType": "kontrolYok",
+     "feedback": "$3 + 4 > 6$ ✓"
+    },
+    {
+     "id": "c",
+     "text": "5 cm, 5 cm, 9 cm",
+     "errorType": "kontrolYok",
+     "feedback": "$5 + 5 > 9$ ✓"
+    },
+    {
+     "id": "d",
+     "text": "6 cm, 8 cm, 10 cm",
+     "errorType": "kontrolYok",
+     "feedback": "$6 + 8 > 10$ ✓"
+    }
+   ]
+  },
+  {
+   "id": "T-x3",
+   "skill": "T3",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Aşağıdaki bilgilerden hangisi verildiğinde <b>tek bir üçgen</b> çizilemez (aynı bilgiyle farklı büyüklükte üçgenler çizilebilir)?",
+   "hints": [
+    "Açılar aynı ama büyüklük farklı olabilir mi?",
+    "",
+    "",
+    ""
+   ],
+   "solution": "Açıları aynı olan üçgenler benzer olur ama farklı büyüklükte olabilir.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Üç açısının ölçüsü",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Üç kenarının uzunluğu",
+     "errorType": "kavramsal",
+     "feedback": "Üç kenar üçgeni tek belirler."
+    },
+    {
+     "id": "c",
+     "text": "İki kenarı ve aralarındaki açı",
+     "errorType": "kavramsal",
+     "feedback": "Tek belirler."
+    },
+    {
+     "id": "d",
+     "text": "Bir kenarı ve bu kenara komşu iki açısı",
+     "errorType": "kavramsal",
+     "feedback": "Tek belirler."
+    }
+   ]
+  },
+  {
+   "id": "T-x4",
+   "skill": "T4",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Kare biçimli bir buz pistinin bir köşesinden karşı köşesine çapraz kayan bir patenci $20\\sqrt2$ m yol almıştır. Pistin çevresi kaç metredir?",
+   "hints": [
+    "Karenin kenarı a ise köşegen $a\\sqrt2$.",
+    "$a\\sqrt2 = 20\\sqrt2$",
+    "",
+    ""
+   ],
+   "solution": "a = 20 m, çevre 80 m.",
+   "qc": [
+    {
+     "expr": "√(20^2+20^2)",
+     "equals": "20√2"
+    }
+   ],
+   "type": "input",
+   "answer": "80",
+   "traps": [
+    {
+     "answer": "20",
+     "errorType": "okuma",
+     "feedback": "Bu kenar uzunluğu."
+    },
+    {
+     "answer": "80√2",
+     "errorType": "islem",
+     "feedback": "Kenar 20 m."
+    }
+   ]
+  },
+  {
+   "id": "T-x5",
+   "skill": "T2",
+   "dims": [
+    "transfer",
+    "gerekce"
+   ],
+   "difficulty": 3,
+   "prompt": "Bir üçgenin kenar uzunlukları $2x + 1$, 7 ve 10 birimdir. x bir doğal sayı olduğuna göre x kaç farklı değer alabilir?",
+   "hints": [
+    "$10 - 7 < 2x + 1 < 10 + 7$",
+    "$3 < 2x + 1 < 17$",
+    "$1 < x < 8$",
+    ""
+   ],
+   "solution": "x = 2, 3, 4, 5, 6, 7 → 6 değer.",
+   "type": "input",
+   "answer": "6",
+   "traps": [
+    {
+     "answer": "7",
+     "errorType": "okuma",
+     "feedback": "Uç değerler dahil değil."
+    }
+   ]
+  }
+ ]
+}

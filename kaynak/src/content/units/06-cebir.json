@@ -1,0 +1,763 @@
+{
+ "unit": {
+  "id": "cebir",
+  "title": "Cebirsel İfadeler ve Özdeşlikler",
+  "short": "Cebirsel ifadeler",
+  "code": "M.8.2.1",
+  "order": 6
+ },
+ "skills": [
+  {
+   "id": "A1",
+   "unit": "cebir",
+   "title": "Cebirsel ifade: terim, katsayı, değişken",
+   "short": "Terim ve katsayı",
+   "kazanim": "M.8.2.1.1",
+   "kazanimText": "Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar.",
+   "requires": []
+  },
+  {
+   "id": "A2",
+   "unit": "cebir",
+   "title": "Cebirsel ifadelerin çarpımı",
+   "short": "İfadelerin çarpımı",
+   "kazanim": "M.8.2.1.2",
+   "kazanimText": "Cebirsel ifadelerin çarpımını yapar.",
+   "requires": [
+    "A1"
+   ]
+  },
+  {
+   "id": "A3",
+   "unit": "cebir",
+   "title": "Özdeşlikler: (a ± b)² ve a² − b²",
+   "short": "Özdeşlikler",
+   "kazanim": "M.8.2.1.3",
+   "kazanimText": "Özdeşlikleri modellerle açıklar.",
+   "requires": [
+    "A2"
+   ],
+   "note": "Yalnızca (a ± b)² = a² ± 2ab + b² ve a² − b² = (a − b)(a + b); tam sayı katsayılı.",
+   "whyCards": [
+    "tam-kare",
+    "iki-kare-farki"
+   ]
+  },
+  {
+   "id": "A4",
+   "unit": "cebir",
+   "title": "Çarpanlarına ayırma",
+   "short": "Çarpanlara ayırma",
+   "kazanim": "M.8.2.1.4",
+   "kazanimText": "Cebirsel ifadeleri çarpanlara ayırır.",
+   "requires": [
+    "A3"
+   ],
+   "note": "Ortak çarpan, iki kare farkı ve tam kare ifadeler; gruplandırmaya girilmez."
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "tam-kare",
+   "rule": "$(a+b)^2 = a^2 + 2ab + b^2, \\quad (a-b)^2 = a^2 - 2ab + b^2$",
+   "title": "İki terimin karesi: ortadaki 2ab unutulmaz",
+   "need": "Kare biçimli alanları hesaplamak, büyük sayıların karesini kafadan almak ($99^2$) ve ifadeleri çarpanlarına ayırmak için.",
+   "logic": "$(a+b)^2 = (a+b)(a+b)$. Her terimi her terimle çarparsak: $a\\cdot a + a\\cdot b + b\\cdot a + b\\cdot b = a^2 + 2ab + b^2$. Ortadaki iki tane $ab$ çarpımı, a ile b'nin 'karşılıklı' çarpımlarından gelir.",
+   "visual": "Kenarı $(a+b)$ olan kareyi a ve b'den bölerek dört parçaya ayır: bir $a^2$ karesi, bir $b^2$ karesi ve <b>iki tane</b> $a\\times b$ dikdörtgeni.",
+   "check": "a = 3, b = 2: $(3+2)^2 = 25$ ve $9 + 12 + 4 = 25$ ✓. Ama $3^2 + 2^2 = 13 \\ne 25$.",
+   "when": "Her a ve b için (sayı, değişken ya da ifade) geçerlidir; bu yüzden 'özdeşlik' denir.",
+   "whenNot": "$(a+b)^2 \\ne a^2 + b^2$. Ayrıca $(a-b)^2$'de son terim $+b^2$'dir, $-b^2$ değil: $(-b)\\cdot(-b) = +b^2$.",
+   "recognize": "Bir toplamın/farkın karesi, 'kenarı x + 3 olan kare', 3 terimli ve baş/son terimi tam kare ifadeler ($x^2 + 6x + 9$).",
+   "misconceptions": [
+    "$(x+3)^2 = x^2 + 9$ yazmak.",
+    "$(x-3)^2 = x^2 - 6x - 9$ yazmak.",
+    "Ortadaki terimi $ab$ (2 çarpansız) yazmak."
+   ],
+   "tool": "identityArea"
+  },
+  {
+   "id": "iki-kare-farki",
+   "rule": "$a^2 - b^2 = (a-b)(a+b)$",
+   "title": "İki kare farkı: toplam ile farkın çarpımı",
+   "need": "Büyük sayılarla işlemleri kısaltmak ($101^2 - 99^2$) ve ifadeleri çarpanlarına ayırmak için.",
+   "logic": "Sağ tarafı açalım: $(a-b)(a+b) = a^2 + ab - ab - b^2 = a^2 - b^2$. Ortadaki $+ab$ ve $-ab$ birbirini götürür; geriye yalnızca karelerin farkı kalır.",
+   "visual": "Kenarı a olan kareden köşedeki kenarı b olan kareyi kes. Kalan L şeklini ikiye bölüp yan yana koyunca kenarları $(a-b)$ ve $(a+b)$ olan bir dikdörtgen elde edersin.",
+   "check": "$7^2 - 3^2 = 49 - 9 = 40$ ve $(7-3)(7+3) = 4 \\cdot 10 = 40$ ✓",
+   "when": "İki tam karenin farkı olduğunda.",
+   "whenNot": "Toplamda çalışmaz: $a^2 + b^2$ tam sayı katsayılarla çarpanlarına ayrılmaz. $x^2 - 7$ gibi tam kare olmayan terimlerde bu sınıf düzeyinde ayırma yapılmaz.",
+   "recognize": "İki terimli, ikisi de tam kare ve arada eksi işareti olan ifadeler ($9x^2 - 49$), '…² − …²' biçimli sayısal işlemler.",
+   "misconceptions": [
+    "$a^2 - b^2 = (a-b)^2$ sanmak.",
+    "$x^2 + 9 = (x+3)(x-3)$ yazmak.",
+    "$4x^2 - 9$'da $4x^2$'nin karekökünü $4x$ almak (doğrusu $2x$)."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LA",
+   "skill": "A3",
+   "title": "Özdeşlikler: (a + b)² neden a² + b² değil?",
+   "minutes": "3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Bir arkadaşın, kenarı (x + 3) cm olan karenin alanının $x^2 + 9$ olduğunu söylüyor. Haklı mı? Bir sayıyla dene: x = 2 olsun.",
+    "manga": "Kenarı (x + 3) cm olan kare bir manga paneli çizmek istiyorsun. Arkadaşın 'Alanı $x^2 + 9$' diyor. Paneli karelere bölerek kontrol edelim.",
+    "paten": "Kare pist her kenarından 3 m genişletilecek: yeni kenar (x + 3) m. Yeni alan $x^2 + 9$ mu?",
+    "binicilik": "Kenarı x m olan kare manej, her iki yönde 3 m büyütülüyor. Yeni alan $x^2 + 9$ olur mu?"
+   },
+   "recall": [
+    {
+     "id": "LA-r1",
+     "skill": "A2",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "$3x \\cdot 2x = ?$",
+     "hints": [
+      "Katsayıları çarp, değişkenleri çarp.",
+      "$3\\cdot2 = 6$, $x\\cdot x = x^2$",
+      "",
+      ""
+     ],
+     "solution": "$6x^2$",
+     "type": "input",
+     "answer": "6x^2",
+     "traps": [
+      {
+       "answer": "5x",
+       "errorType": "kuralYanlis",
+       "feedback": "Çarpma, toplama değil."
+      },
+      {
+       "answer": "6x",
+       "errorType": "eksik",
+       "feedback": "$x \\cdot x = x^2$."
+      }
+     ],
+     "answerKind": "alg"
+    }
+   ],
+   "rule": {
+    "whyCard": "tam-kare",
+    "summary": "$(a+b)^2 = a^2 + 2ab + b^2$, $(a-b)^2 = a^2 - 2ab + b^2$, $a^2 - b^2 = (a-b)(a+b)$. Her biri, parantezlerin her terimi her terimle çarpılarak elde edilir."
+   },
+   "worked": {
+    "problem": "$(2a - 3)^2$ ifadesini açalım.",
+    "steps": [
+     {
+      "do": "$(2a-3)^2 = (2a)^2 - 2\\cdot(2a)\\cdot3 + 3^2$",
+      "why": "Kalıpta 'birinci' = 2a, 'ikinci' = 3."
+     },
+     {
+      "do": "$= 4a^2 - 12a + 9$",
+      "why": "$(2a)^2 = 4a^2$ (katsayının da karesi alınır); son terim artıdır çünkü $(-3)^2 = 9$."
+     }
+    ],
+    "check": "Kontrol (a = 1): $(2 - 3)^2 = 1$ ve $4 - 12 + 9 = 1$ ✓"
+   },
+   "firstStep": [
+    {
+     "id": "LA-f1",
+     "skill": "A4",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 2,
+     "prompt": "$x^2 - 10x + 25$ ifadesini çarpanlarına ayır. <b>İlk adım?</b>",
+     "hints": [
+      "Kaç terim var? Baş ve son terimler?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$(x-5)^2$",
+     "type": "firststep",
+     "given": [
+      "$x^2 - 10x + 25$"
+     ],
+     "asked": "Çarpanlar",
+     "concept": "Tam kare kalıbı",
+     "options": [
+      {
+       "id": "a",
+       "text": "Baş ve son terim tam kare mi, ortadaki $2\\cdot x\\cdot5$ mi diye kontrol et",
+       "correct": true,
+       "feedback": "Evet: $x^2$, $5^2$ ve $10x = 2\\cdot x\\cdot5$ → $(x-5)^2$."
+      },
+      {
+       "id": "b",
+       "text": "Ortak çarpan x'i paranteze al",
+       "errorType": "baslangic",
+       "feedback": "25'te x yok; ortak çarpan yok."
+      },
+      {
+       "id": "c",
+       "text": "İki kare farkı kalıbını kullan",
+       "errorType": "kavramsal",
+       "feedback": "Üç terim var ve ortada bir x terimi var."
+      },
+      {
+       "id": "d",
+       "text": "Denklem gibi x'i bul",
+       "errorType": "kavramsal",
+       "feedback": "Burada eşitlik yok; ifadeyi yeniden yazıyoruz."
+      }
+     ]
+    },
+    {
+     "id": "LA-f2",
+     "skill": "A3",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "$101^2 - 99^2$ işleminin sonucu nedir? <b>İlk adım?</b>",
+     "hints": [
+      "Hangi kalıba benziyor?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$2 \\cdot 200 = 400$",
+     "type": "firststep",
+     "given": [
+      "$101^2$, $99^2$"
+     ],
+     "asked": "Sonuç",
+     "concept": "İki kare farkı",
+     "options": [
+      {
+       "id": "a",
+       "text": "İki kare farkını kullan: $(101-99)(101+99)$",
+       "correct": true,
+       "feedback": "Evet: $2 \\cdot 200 = 400$."
+      },
+      {
+       "id": "b",
+       "text": "Her kareyi ayrı ayrı hesapla",
+       "errorType": "baslangic",
+       "feedback": "Doğru sonuca gider ama uzun; özdeşlik işi kısaltır."
+      },
+      {
+       "id": "c",
+       "text": "$(101-99)^2$ yaz",
+       "errorType": "kuralYanlis",
+       "feedback": "$a^2 - b^2 \\ne (a-b)^2$."
+      },
+      {
+       "id": "d",
+       "text": "$101 - 99 = 2$, sonucu 2 de",
+       "errorType": "kavramsal",
+       "feedback": "Kareler unutuldu."
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LA-i1",
+     "skill": "A1",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "$2(3x - 4) - (x - 5)$ ifadesini sadeleştir.",
+     "hints": [
+      "Önce parantezleri aç.",
+      "$6x - 8 - x + 5$",
+      "Benzer terimleri topla.",
+      ""
+     ],
+     "solution": "$6x - 8 - x + 5 = 5x - 3$",
+     "type": "input",
+     "answer": "5x-3",
+     "traps": [
+      {
+       "answer": "5x-13",
+       "errorType": "isaret",
+       "feedback": "$-(x-5) = -x + 5$: eksi parantezin içindeki her terimin işaretini değiştirir."
+      }
+     ],
+     "answerKind": "alg",
+     "form": "expanded"
+    },
+    {
+     "id": "LA-i2",
+     "skill": "A1",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "$4x^2 - 3x + 7$ ifadesiyle ilgili hangisi <b>yanlıştır</b>?",
+     "hints": [
+      "Katsayı işaretiyle birlikte alınır.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "x'in katsayısı −3'tür.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "3 terimi vardır.",
+       "errorType": "kavramsal",
+       "feedback": "$4x^2$, $-3x$, $7$: üç terim."
+      },
+      {
+       "id": "b",
+       "text": "$x$'in katsayısı 3'tür.",
+       "correct": true
+      },
+      {
+       "id": "c",
+       "text": "Sabit terimi 7'dir.",
+       "errorType": "kavramsal",
+       "feedback": "Doğru."
+      },
+      {
+       "id": "d",
+       "text": "$x^2$'nin katsayısı 4'tür.",
+       "errorType": "kavramsal",
+       "feedback": "Doğru."
+      }
+     ]
+    },
+    {
+     "id": "LA-i3",
+     "skill": "A3",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "$(x - 3)^2$ ifadesini aç.",
+     "hints": [
+      "Kalıp: $a^2 - 2ab + b^2$",
+      "a = x, b = 3",
+      "",
+      ""
+     ],
+     "solution": "$x^2 - 6x + 9$",
+     "type": "input",
+     "answer": "x^2-6x+9",
+     "traps": [
+      {
+       "answer": "x^2-9",
+       "errorType": "kuralYanlis",
+       "feedback": "Ortadaki $-2\\cdot x\\cdot3$ terimini unuttun."
+      },
+      {
+       "answer": "x^2+9",
+       "errorType": "kuralYanlis",
+       "feedback": "Ortadaki terim eksik."
+      },
+      {
+       "answer": "x^2-6x-9",
+       "errorType": "isaret",
+       "feedback": "$(-3)^2 = +9$."
+      }
+     ],
+     "answerKind": "alg",
+     "form": "expanded"
+    },
+    {
+     "id": "LA-i4",
+     "skill": "A2",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 2,
+     "prompt": "$(2x + 1)(x - 3)$ çarpımını yap.",
+     "hints": [
+      "Her terimi her terimle çarp.",
+      "$2x\\cdot x + 2x\\cdot(-3) + 1\\cdot x + 1\\cdot(-3)$",
+      "",
+      ""
+     ],
+     "solution": "$2x^2 - 6x + x - 3 = 2x^2 - 5x - 3$",
+     "type": "input",
+     "answer": "2x^2-5x-3",
+     "traps": [
+      {
+       "answer": "2x^2-3",
+       "errorType": "eksik",
+       "feedback": "Ortadaki iki çarpımı ($-6x$ ve $+x$) unuttun."
+      }
+     ],
+     "answerKind": "alg",
+     "form": "expanded"
+    },
+    {
+     "id": "LA-i5",
+     "skill": "A4",
+     "dims": [
+      "islem",
+      "kavram"
+     ],
+     "difficulty": 3,
+     "prompt": "$9x^2 - 49$ ifadesini çarpanlarına ayır.",
+     "hints": [
+      "İki kare farkı mı?",
+      "$9x^2 = (3x)^2$, $49 = 7^2$",
+      "",
+      ""
+     ],
+     "solution": "$(3x)^2 - 7^2 = (3x - 7)(3x + 7)$",
+     "type": "input",
+     "answer": "(3x-7)(3x+7)",
+     "traps": [
+      {
+       "answer": "(9x-49)(9x+49)",
+       "errorType": "kuralYanlis",
+       "feedback": "Karelerin kökü alınmalı: $\\sqrt{9x^2} = 3x$."
+      }
+     ],
+     "answerKind": "alg",
+     "form": "factored"
+    },
+    {
+     "id": "LA-i6",
+     "skill": "A3",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "$a + b = 7$ ve $a \\cdot b = 10$ ise $a^2 + b^2$ kaçtır?",
+     "hints": [
+      "$(a+b)^2 = a^2 + 2ab + b^2$",
+      "$49 = a^2 + b^2 + 20$",
+      "",
+      ""
+     ],
+     "solution": "$a^2 + b^2 = (a+b)^2 - 2ab = 49 - 20 = 29$",
+     "qc": [
+      {
+       "expr": "49-20",
+       "equals": "29"
+      }
+     ],
+     "type": "input",
+     "answer": "29",
+     "traps": [
+      {
+       "answer": "49",
+       "errorType": "kuralYanlis",
+       "feedback": "$(a+b)^2 \\ne a^2 + b^2$; 2ab'yi çıkar."
+      },
+      {
+       "answer": "39",
+       "errorType": "islem",
+       "feedback": "2ab = 20."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LA-d1",
+    "skill": "A3",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 1,
+    "prompt": "$(x + 4)^2$ ifadesinin açılımı. Hata nerede?",
+    "hints": [
+     "x = 1 koyup iki tarafı karşılaştır.",
+     "",
+     "2. satır",
+     ""
+    ],
+    "solution": "2. satır: ortadaki $8x$ eksik.",
+    "type": "detective",
+    "steps": [
+     "$(x+4)^2$",
+     "$= x^2 + 4^2$",
+     "$= x^2 + 16$"
+    ],
+    "wrongStep": 1,
+    "errorType": "kuralYanlis",
+    "explanation": "Kare, toplama dağılmaz. $(x+4)(x+4)$ çarpımında iki tane $4x$ terimi de oluşur. x = 1 ile kontrol: $25 \\ne 17$.",
+    "fixed": "$x^2 + 8x + 16$"
+   },
+   "transfer": [
+    {
+     "id": "LA-x1",
+     "skill": "A3",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Kenar uzunluğu $(a + 2)$ cm olan karenin alanı, kenar uzunluğu $a$ cm olan karenin alanından kaç $\\text{cm}^2$ fazladır? (a cinsinden)",
+     "hints": [
+      "$(a+2)^2 - a^2$",
+      "$a^2 + 4a + 4 - a^2$",
+      "",
+      ""
+     ],
+     "solution": "$4a + 4$",
+     "type": "input",
+     "answer": "4a+4",
+     "traps": [
+      {
+       "answer": "4",
+       "errorType": "kuralYanlis",
+       "feedback": "$(a+2)^2 = a^2 + 4a + 4$; 4a'yı unuttun."
+      }
+     ],
+     "answerKind": "alg"
+    },
+    {
+     "id": "LA-x2",
+     "skill": "A3",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Kare biçimli bir bahçenin kenarı 3 m uzatılınca alanı 51 $\\text{m}^2$ artıyor. Bahçenin ilk kenar uzunluğu kaç metredir?",
+     "hints": [
+      "İlk kenar x olsun: $(x+3)^2 - x^2 = 51$",
+      "$6x + 9 = 51$",
+      "",
+      ""
+     ],
+     "solution": "$6x + 9 = 51$ → $x = 7$ m. Kontrol: $100 - 49 = 51$ ✓",
+     "type": "input",
+     "answer": "7",
+     "traps": [
+      {
+       "answer": "17",
+       "errorType": "kuralYanlis",
+       "feedback": "Artış $(x+3)^2 - x^2 = 6x + 9$; 3x değil."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "gorsel",
+     "title": "Kareyi parçala",
+     "body": "Kenarı (a + b) olan kareyi a ve b uzunluklarında bölünce 4 parça görürsün: $a^2$, $b^2$ ve iki tane $ab$. Aracı kaydırarak dene.",
+     "tool": "identityArea"
+    },
+    {
+     "mode": "basitSayi",
+     "title": "Sayılarla test",
+     "body": "$(3+2)^2 = 5^2 = 25$. $3^2 + 2^2 = 13$. Fark: 12 = $2\\cdot3\\cdot2$. Bu fark her zaman $2ab$'dir: kaybolan iki dikdörtgen."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Her terim her terimle",
+     "body": "$(a+b)(a+b)$: ilk parantezdeki a, ikinci parantezdeki a ve b ile; sonra b, a ve b ile çarpılır → 4 çarpım. Benzer olanları (ab + ba) birleştir. Hiç unutmamak için çarpımları ok çizerek eşleştir."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "'Kare dağılır' tuzağı",
+     "body": "$(x+3)^2 = x^2 + 9$ doğru olsaydı x = 1 için $16 = 10$ olurdu. Tek bir sayı bile eşitliği bozuyorsa, o eşitlik özdeşlik değildir."
+    }
+   ],
+   "explore": {
+    "intro": "Kaydırıcılarla a ve b'yi değiştir; (a + b)² karesinin hangi parçalardan oluştuğunu izle. Sonra a² − b² moduna geç.",
+    "tool": "identityArea",
+    "tasks": [
+     "a = 5, b = 2 yap. Kaç tane ab dikdörtgeni var?",
+     "a² + b² ile (a + b)² arasındaki farkı hesapla. Fark neye eşit?",
+     "'a² − b²' modunda kesilen parçanın nereye taşındığını açıkla."
+    ],
+    "check": {
+     "id": "LA-e1",
+     "skill": "A3",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "$(x + 5)^2$ ifadesini aç.",
+     "hints": [
+      "Kalıp: $a^2 + 2ab + b^2$",
+      "$2\\cdot x\\cdot5$",
+      "",
+      ""
+     ],
+     "solution": "$x^2 + 10x + 25$",
+     "type": "input",
+     "answer": "x^2+10x+25",
+     "traps": [
+      {
+       "answer": "x^2+25",
+       "errorType": "kuralYanlis",
+       "feedback": "İki tane $5x$ dikdörtgenini unuttun."
+      }
+     ],
+     "answerKind": "alg",
+     "form": "expanded"
+    }
+   },
+   "together": {
+    "problem": "İki kare farkını ve tam kare özdeşliğini birlikte kullanalım.",
+    "steps": [
+     {
+      "blank": {
+       "id": "LA-t1",
+       "skill": "A3",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 1,
+       "prompt": "$(x+4)(x-4)$ = ? (aç)",
+       "hints": [
+        "$a^2 - b^2$",
+        "",
+        "",
+        ""
+       ],
+       "solution": "$x^2 - 16$",
+       "type": "input",
+       "answer": "x^2-16",
+       "answerKind": "alg",
+       "form": "expanded"
+      }
+     },
+     {
+      "do": "$99^2 = (100 - 1)^2$",
+      "why": "Büyük sayıyı kolay hesaplanan bir farka çeviriyoruz."
+     },
+     {
+      "blank": {
+       "id": "LA-t2",
+       "skill": "A3",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 2,
+       "prompt": "$(100 - 1)^2 = 10000 - 200 + 1$ = ?",
+       "hints": [
+        "",
+        "",
+        "Topla-çıkar",
+        ""
+       ],
+       "solution": "9801",
+       "qc": [
+        {
+         "expr": "99^2",
+         "equals": "9801"
+        }
+       ],
+       "type": "input",
+       "answer": "9801"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "A-x1",
+   "skill": "A4",
+   "dims": [
+    "islem"
+   ],
+   "difficulty": 2,
+   "prompt": "$6x^2 + 9x$ ifadesini ortak çarpan parantezine alarak çarpanlarına ayır.",
+   "hints": [
+    "Her iki terimde ortak olan sayı ve değişken?",
+    "EBOB(6, 9) = 3, ortak x",
+    "",
+    ""
+   ],
+   "solution": "$3x(2x + 3)$",
+   "type": "input",
+   "answer": "3x(2x+3)",
+   "traps": [
+    {
+     "answer": "3(2x^2+3x)",
+     "errorType": "eksik",
+     "feedback": "x de ortak; onu da dışarı al."
+    }
+   ],
+   "answerKind": "alg",
+   "form": "factored"
+  },
+  {
+   "id": "A-x2",
+   "skill": "A4",
+   "dims": [
+    "islem"
+   ],
+   "difficulty": 3,
+   "prompt": "$x^2 + 12x + 36$ ifadesini çarpanlarına ayır.",
+   "hints": [
+    "Baş ve son terim tam kare mi?",
+    "$36 = 6^2$, $12x = 2\\cdot x\\cdot6$",
+    "",
+    ""
+   ],
+   "solution": "$(x+6)^2$",
+   "type": "input",
+   "answer": "(x+6)^2",
+   "traps": [
+    {
+     "answer": "(x+6)(x-6)",
+     "errorType": "kuralYanlis",
+     "feedback": "$(x+6)(x-6) = x^2 - 36$; ortada 12x yok."
+    }
+   ],
+   "answerKind": "alg",
+   "form": "factored"
+  },
+  {
+   "id": "A-x3",
+   "skill": "A3",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Kenarları $(x + 5)$ cm ve $(x - 5)$ cm olan bir dikdörtgenin alanı, kenarı $x$ cm olan karenin alanından kaç $\\text{cm}^2$ azdır?",
+   "hints": [
+    "Dikdörtgen alanı: $(x+5)(x-5)$",
+    "$= x^2 - 25$",
+    "",
+    ""
+   ],
+   "solution": "$x^2 - (x^2 - 25) = 25$",
+   "qc": [
+    {
+     "expr": "25",
+     "equals": "25"
+    }
+   ],
+   "type": "input",
+   "answer": "25",
+   "traps": [
+    {
+     "answer": "10",
+     "errorType": "kavramsal",
+     "feedback": "Alanı hesapla: $(x+5)(x-5) = x^2 - 25$."
+    }
+   ]
+  },
+  {
+   "id": "A-x4",
+   "skill": "A2",
+   "dims": [
+    "transfer",
+    "islem"
+   ],
+   "difficulty": 3,
+   "prompt": "Kenarları $(2x + 3)$ cm ve $(x + 4)$ cm olan dikdörtgen bir manga sayfasının içinde, kenarı $x$ cm olan kare bir panel vardır. Panelin dışında kalan alan kaç $\\text{cm}^2$'dir? (x cinsinden, açık biçimde)",
+   "hints": [
+    "Sayfa alanı: $(2x+3)(x+4)$",
+    "$= 2x^2 + 11x + 12$",
+    "Panel: $x^2$",
+    ""
+   ],
+   "solution": "$2x^2 + 11x + 12 - x^2 = x^2 + 11x + 12$",
+   "type": "input",
+   "answer": "x^2+11x+12",
+   "answerKind": "alg",
+   "form": "expanded"
+  }
+ ]
+}

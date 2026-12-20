@@ -1,0 +1,163 @@
+[
+ {
+  "id": "S0",
+  "title": "Çarpanlar, asal çarpanlar ve tam kare sayılar",
+  "short": "Çarpanlar ve tam kareler",
+  "kazanim": "M.8.1.1.1 (ön koşul)",
+  "kazanimText": "Pozitif tam sayıların çarpanlarını bulur, asal çarpanlarına ayırır.",
+  "requires": [],
+  "prerequisite": true,
+  "note": "Kök dışına çarpan çıkarmanın temeli: sayının içindeki 'eş çiftleri' görebilmek.",
+  "unit": "carpanlar"
+ },
+ {
+  "id": "S1",
+  "title": "Kare alma ve karekök: birbirini geri alan işlemler",
+  "short": "Üslü ifade ↔ karekök",
+  "kazanim": "M.8.1.2 (ön koşul)",
+  "kazanimText": "Bir sayının karesini (ikinci kuvvetini) hesaplar; kare almayı geri alan işlemi tanır.",
+  "requires": [],
+  "prerequisite": true,
+  "note": "Kesirli üs ($a^{1/2}$) 8. sınıf programında yoktur; burada yalnızca $a^2$ ile $\\sqrt{a}$ ilişkisi ele alınır.",
+  "unit": "uslu"
+ },
+ {
+  "id": "K1",
+  "title": "Kare alanı, tam kare sayılar ve karekökün anlamı",
+  "short": "Karekökün anlamı",
+  "kazanim": "M.8.1.3.1",
+  "kazanimText": "Tam kare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
+  "requires": [
+   "S0",
+   "S1"
+  ],
+  "lessonId": "L1",
+  "whyCards": [
+   "kok-kare"
+  ],
+  "unit": "karekok"
+ },
+ {
+  "id": "K2",
+  "title": "Tam kare olmayan sayıların karekökü, sayı doğrusu ve yaklaşık değer",
+  "short": "Hangi iki sayı arasında?",
+  "kazanim": "M.8.1.3.2",
+  "kazanimText": "Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
+  "requires": [
+   "K1"
+  ],
+  "lessonId": "L2",
+  "whyCards": [
+   "arasinda"
+  ],
+  "unit": "karekok"
+ },
+ {
+  "id": "K3",
+  "title": "a√b biçimi: kök dışına çarpan çıkarma ve katsayıyı köke alma",
+  "short": "a√b biçimi",
+  "kazanim": "M.8.1.3.3",
+  "kazanimText": "Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır.",
+  "requires": [
+   "K1",
+   "S0"
+  ],
+  "lessonId": "L3",
+  "whyCards": [
+   "carpim",
+   "katsayi"
+  ],
+  "unit": "karekok"
+ },
+ {
+  "id": "K4",
+  "title": "Kareköklü ifadelerde çarpma ve bölme",
+  "short": "Çarpma ve bölme",
+  "kazanim": "M.8.1.3.4",
+  "kazanimText": "Kareköklü ifadelerle çarpma ve bölme işlemlerini yapar.",
+  "requires": [
+   "K3"
+  ],
+  "whyCards": [
+   "carpim",
+   "bolme"
+  ],
+  "note": "Programa göre paydasında birden fazla terim bulunan ifadelerle işlem yapılmaz.",
+  "unit": "karekok"
+ },
+ {
+  "id": "K5",
+  "title": "Kareköklü ifadelerde toplama ve çıkarma",
+  "short": "Toplama ve çıkarma",
+  "kazanim": "M.8.1.3.5",
+  "kazanimText": "Kareköklü ifadelerle toplama ve çıkarma işlemlerini yapar.",
+  "requires": [
+   "K3"
+  ],
+  "whyCards": [
+   "toplama"
+  ],
+  "unit": "karekok"
+ },
+ {
+  "id": "K6",
+  "title": "Kareköklü ifadeyi doğal sayı yapan çarpanlar",
+  "short": "Doğal sayı yapan çarpan",
+  "kazanim": "M.8.1.3.6",
+  "kazanimText": "Kareköklü bir ifade ile çarpıldığında sonucu bir doğal sayı yapan çarpanlara örnek verir.",
+  "requires": [
+   "K4"
+  ],
+  "unit": "karekok"
+ },
+ {
+  "id": "K7",
+  "title": "Ondalık ifadelerin karekökleri",
+  "short": "Ondalık karekök",
+  "kazanim": "M.8.1.3.7",
+  "kazanimText": "Ondalık ifadelerin kareköklerini belirler.",
+  "requires": [
+   "K1"
+  ],
+  "note": "Program, kesir biçiminde payı ve paydası tam kare olan ondalık ifadelerle sınırlar (ör. 0,49 = 49/100).",
+  "unit": "karekok"
+ },
+ {
+  "id": "K8",
+  "title": "Gerçek, rasyonel ve irrasyonel sayılar",
+  "short": "Gerçek sayılar",
+  "kazanim": "M.8.1.3.8",
+  "kazanimText": "Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir.",
+  "requires": [
+   "K2",
+   "K7"
+  ],
+  "note": "π irrasyonel olarak tanıtılır; hesaplamalarda 3, 3,14 veya 22/7 kullanılabilir.",
+  "unit": "karekok"
+ },
+ {
+  "id": "K9",
+  "title": "Geometrik uygulamalar",
+  "short": "Geometri",
+  "kazanim": "M.8.1.3.1–5 (uygulama)",
+  "kazanimText": "Kare alanı, çevre ve kenar ilişkilerinde kareköklü ifadeleri kullanır.",
+  "requires": [
+   "K4",
+   "K5"
+  ],
+  "unit": "karekok"
+ },
+ {
+  "id": "K10",
+  "title": "Çok adımlı problemler ve LGS tarzı yeni nesil sorular",
+  "short": "Yeni nesil sorular",
+  "kazanim": "M.8.1.3 (bütünleştirici)",
+  "kazanimText": "Kareköklü ifadeleri okuma-anlama, akıl yürütme ve modelleme gerektiren problemlerde kullanır.",
+  "requires": [
+   "K9",
+   "K6",
+   "K8"
+  ],
+  "unit": "karekok"
+ }
+]

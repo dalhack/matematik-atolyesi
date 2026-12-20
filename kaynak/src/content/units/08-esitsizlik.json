@@ -1,0 +1,697 @@
+{
+ "unit": {
+  "id": "esitsizlik",
+  "title": "Eşitsizlikler",
+  "short": "Eşitsizlikler",
+  "code": "M.8.2.3",
+  "order": 8
+ },
+ "skills": [
+  {
+   "id": "N1",
+   "unit": "esitsizlik",
+   "title": "Günlük durumları eşitsizlikle yazma",
+   "short": "Eşitsizlik yazma",
+   "kazanim": "M.8.2.3.1",
+   "kazanimText": "Birinci dereceden bir bilinmeyenli eşitsizlik içeren günlük hayat durumlarına uygun matematik cümleleri yazar.",
+   "requires": []
+  },
+  {
+   "id": "N2",
+   "unit": "esitsizlik",
+   "title": "Eşitsizlikleri sayı doğrusunda gösterme",
+   "short": "Sayı doğrusu",
+   "kazanim": "M.8.2.3.2",
+   "kazanimText": "Birinci dereceden bir bilinmeyenli eşitsizlikleri sayı doğrusunda gösterir.",
+   "requires": [
+    "N1"
+   ]
+  },
+  {
+   "id": "N3",
+   "unit": "esitsizlik",
+   "title": "Eşitsizlik çözme",
+   "short": "Eşitsizlik çözme",
+   "kazanim": "M.8.2.3.3",
+   "kazanimText": "Birinci dereceden bir bilinmeyenli eşitsizlikleri çözer.",
+   "requires": [
+    "N2",
+    "D1"
+   ],
+   "note": "En fazla iki işlem gerektiren eşitsizlikler; negatif sayıyla çarpma/bölmede yön değişir.",
+   "whyCards": [
+    "esitsizlik-yon"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "esitsizlik-yon",
+   "rule": "$a < b \\;\\Rightarrow\\; -a > -b$",
+   "title": "Negatifle çarpınca eşitsizlik döner",
+   "need": "'En az', 'en fazla', 'aşmamalı' gibi sınırları olan durumlarda (bütçe, kapasite, yaş sınırı) hangi değerlerin uygun olduğunu bulmak için.",
+   "logic": "Eşitsizliğin iki tarafına aynı sayıyı eklemek/çıkarmak ya da pozitif bir sayıyla çarpmak/bölmek sıralamayı korur. Ama negatif bir sayıyla çarpmak sayıları sayı doğrusunda sıfıra göre yansıtır: büyük olan küçük olur. Bu yüzden yön döner: $2 < 5$ ama $-2 > -5$.",
+   "visual": "Sayı doğrusunda 2 ve 5'i işaretle; −1 ile çarpınca −2 ve −5'e gidiyorlar ve yer değiştiriyorlar: artık −2 sağda, yani daha büyük.",
+   "check": "$-2x > 6$: −2'ye böl, yön değişir → $x < -3$. Test: x = −4 → $8 > 6$ ✓; x = 0 → $0 > 6$ ✗. Çözüm kümesi doğru.",
+   "when": "Birinci dereceden eşitsizliklerde; yön değişikliği yalnızca negatif sayıyla çarpma veya bölmede.",
+   "whenNot": "Pozitif sayıyla bölerken yön değişmez. Bir terimi karşıya geçirmek (ekleme/çıkarma) yönü değiştirmez. Sayı doğrusunda < ve > için boş nokta, ≤ ve ≥ için dolu nokta kullanılır.",
+   "recognize": "'En az' (≥), 'en fazla' (≤), 'den fazla' (>), 'den az' (<) ifadeleri; çözüm kümesi, en büyük/en küçük tam sayı soruları.",
+   "misconceptions": [
+    "Negatif sayıya bölerken yönü değiştirmemek.",
+    "Terim karşıya geçince de yönü değiştirmek.",
+    "'En az' ile 'en fazla'yı karıştırmak; ≤ ile < arasındaki uç nokta farkını gözden kaçırmak."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LN",
+   "skill": "N3",
+   "title": "Eşitsizlik çözme: yön ne zaman döner?",
+   "minutes": "3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Bir lunaparkta bir oyuncağa binmek için boyun en az 140 cm olması gerekiyor. 'En az' ifadesini matematik diliyle nasıl yazarız? Boyu 140 cm olan biri binebilir mi?",
+    "paten": "Buz pateni yarışmasında finale kalmak için puanın en az 85 olmalı. Puanın p ise bunu nasıl yazarsın? 85 alan finale kalır mı?",
+    "binicilik": "Binicilik okulunda bir parkura girmek için atın yaşının en az 5 olması gerekiyor. Bunu bir eşitsizlikle yaz.",
+    "arkadaslar": "Arkadaşlarla gidilecek bir konsere en fazla 600 TL harcayabilirsin. Harcamanı h ile gösterirsek ne yazarız?"
+   },
+   "recall": [
+    {
+     "id": "LN-r1",
+     "skill": "N1",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "'x en az 4'tür' ifadesi hangisiyle gösterilir?",
+     "hints": [
+      "'En az' = bu değer ya da daha büyüğü.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$x \\ge 4$",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$x \\ge 4$",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "$x > 4$",
+       "errorType": "okuma",
+       "feedback": "'En az 4' → 4 de olabilir."
+      },
+      {
+       "id": "c",
+       "text": "$x \\le 4$",
+       "errorType": "kavramsal",
+       "feedback": "Bu 'en fazla 4'."
+      },
+      {
+       "id": "d",
+       "text": "$x < 4$",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "esitsizlik-yon",
+    "summary": "Eşitsizlik denklem gibi çözülür; tek fark: iki taraf negatif bir sayıyla çarpılır ya da bölünürse eşitsizliğin yönü değişir. Çözümü bir sayıyla test et."
+   },
+   "worked": {
+    "problem": "$-2x + 5 > 11$ eşitsizliğini çözelim.",
+    "steps": [
+     {
+      "do": "İki taraftan 5 çıkar: $-2x > 6$",
+      "why": "Ekleme/çıkarma yönü değiştirmez."
+     },
+     {
+      "do": "İki tarafı −2'ye böl ve yönü çevir: $x < -3$",
+      "why": "Negatif sayıyla bölünce sıralama tersine döner."
+     }
+    ],
+    "check": "Test: x = −4 → $8 + 5 = 13 > 11$ ✓; x = 0 → $5 > 11$ ✗"
+   },
+   "firstStep": [
+    {
+     "id": "LN-f1",
+     "skill": "N3",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "$-3x + 2 \\ge 14$ eşitsizliğini çözmek için <b>ilk adım</b> ne olmalı?",
+     "hints": [
+      "Önce bilinmeyenli terimi yalnız bırak.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$-3x \\ge 12$ → $x \\le -4$",
+     "type": "firststep",
+     "given": [
+      "$-3x + 2 \\ge 14$"
+     ],
+     "asked": "x'in alabileceği değerler",
+     "concept": "Denklem gibi; negatife bölmede yön döner",
+     "options": [
+      {
+       "id": "a",
+       "text": "İki taraftan 2 çıkar: $-3x \\ge 12$",
+       "correct": true,
+       "feedback": "Evet; sonra −3'e bölerken yönü çevireceksin: $x \\le -4$."
+      },
+      {
+       "id": "b",
+       "text": "Her iki tarafı −3'e böl, yönü koru",
+       "errorType": "kuralYanlis",
+       "feedback": "Negatif sayıya bölmede yön değişir; ayrıca önce sabit terimi taşımak daha kolay."
+      },
+      {
+       "id": "c",
+       "text": "2'yi karşıya geçirirken yönü çevir",
+       "errorType": "kuralYanlis",
+       "feedback": "Çıkarma yönü değiştirmez."
+      },
+      {
+       "id": "d",
+       "text": "x = 0 dene",
+       "errorType": "baslangic",
+       "feedback": "Test sonunda yararlı, başlangıçta değil."
+      }
+     ]
+    },
+    {
+     "id": "LN-f2",
+     "skill": "N1",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "Ela'nın 450 TL'si var. 60 TL'lik bir bilet ve tanesi 45 TL olan kitaplardan alacak. En çok kaç kitap alabileceğini bulmak için <b>ilk adım</b>?",
+     "hints": [
+      "Harcama ile bütçe arasındaki ilişki?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$k \\le 8{,}67$ → 8 kitap",
+     "type": "firststep",
+     "given": [
+      "450 TL",
+      "60 TL bilet",
+      "kitap 45 TL"
+     ],
+     "asked": "En çok kitap sayısı",
+     "concept": "Harcama ≤ bütçe",
+     "options": [
+      {
+       "id": "a",
+       "text": "$60 + 45k \\le 450$ yaz",
+       "correct": true,
+       "feedback": "Evet; 'en çok' bir üst sınırdır."
+      },
+      {
+       "id": "b",
+       "text": "$60 + 45k \\ge 450$ yaz",
+       "errorType": "kavramsal",
+       "feedback": "Harcama bütçeyi aşamaz."
+      },
+      {
+       "id": "c",
+       "text": "$450 \\div 45$ hesapla",
+       "errorType": "eksik",
+       "feedback": "Bilet parasını unuttun."
+      },
+      {
+       "id": "d",
+       "text": "$450 - 60 - 45$ hesapla",
+       "errorType": "kavramsal",
+       "feedback": "Kitap sayısı bilinmiyor."
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LN-i1",
+     "skill": "N3",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "$x - 3 > 4$ eşitsizliğinin çözümü hangisidir?",
+     "hints": [
+      "İki tarafa 3 ekle.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$x > 7$",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$x > 7$",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "$x > 1$",
+       "errorType": "isaret",
+       "feedback": "3'ü karşıya ekleyerek geçir."
+      },
+      {
+       "id": "c",
+       "text": "$x < 7$",
+       "errorType": "kuralYanlis",
+       "feedback": "Ekleme yönü değiştirmez."
+      },
+      {
+       "id": "d",
+       "text": "$x \\ge 7$",
+       "errorType": "okuma",
+       "feedback": "> işareti uç noktayı dahil etmez."
+      }
+     ]
+    },
+    {
+     "id": "LN-i2",
+     "skill": "N1",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "'Bir otoparka en fazla 80 araç sığar.' Araç sayısını a ile gösterirsek hangisi doğrudur?",
+     "hints": [
+      "'En fazla 80' → 80 ya da daha az.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$a \\le 80$",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$a \\le 80$",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "$a < 80$",
+       "errorType": "okuma",
+       "feedback": "80 araç da sığar."
+      },
+      {
+       "id": "c",
+       "text": "$a \\ge 80$",
+       "errorType": "kavramsal",
+       "feedback": "Bu 'en az 80'."
+      },
+      {
+       "id": "d",
+       "text": "$a > 80$",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LN-i3",
+     "skill": "N3",
+     "dims": [
+      "islem",
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "$-2x \\le 10$ eşitsizliğinin çözümü hangisidir?",
+     "hints": [
+      "Negatif sayıya bölüyoruz.",
+      "Yön değişir.",
+      "",
+      ""
+     ],
+     "solution": "$x \\ge -5$",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$x \\ge -5$",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "$x \\le -5$",
+       "errorType": "kuralYanlis",
+       "feedback": "−2'ye bölünce yön değişir."
+      },
+      {
+       "id": "c",
+       "text": "$x \\ge 5$",
+       "errorType": "isaret",
+       "feedback": "$10 \\div (-2) = -5$."
+      },
+      {
+       "id": "d",
+       "text": "$x \\le 5$",
+       "errorType": "isaret",
+       "feedback": "İki hata birden: işaret ve yön."
+      }
+     ]
+    },
+    {
+     "id": "LN-i4",
+     "skill": "N3",
+     "dims": [
+      "islem",
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "$3x - 7 < 11$ eşitsizliğini sağlayan en büyük tam sayı kaçtır?",
+     "hints": [
+      "$3x < 18$",
+      "$x < 6$",
+      "< işareti 6'yı dahil etmez.",
+      ""
+     ],
+     "solution": "$x < 6$ → en büyük tam sayı 5.",
+     "type": "input",
+     "answer": "5",
+     "traps": [
+      {
+       "answer": "6",
+       "errorType": "okuma",
+       "feedback": "x 6'dan küçük olmalı; 6 dahil değil."
+      }
+     ]
+    },
+    {
+     "id": "LN-i5",
+     "skill": "N3",
+     "dims": [
+      "islem",
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "$-5 < 2x + 1 \\le 9$ eşitsizliğini sağlayan kaç tane x tam sayısı vardır?",
+     "hints": [
+      "Her taraftan 1 çıkar: $-6 < 2x \\le 8$",
+      "2'ye böl: $-3 < x \\le 4$",
+      "−2, −1, 0, 1, 2, 3, 4",
+      ""
+     ],
+     "solution": "$-3 < x \\le 4$ → 7 tam sayı.",
+     "type": "input",
+     "answer": "7",
+     "traps": [
+      {
+       "answer": "8",
+       "errorType": "okuma",
+       "feedback": "−3 dahil değil."
+      },
+      {
+       "answer": "6",
+       "errorType": "okuma",
+       "feedback": "4 dahil (≤)."
+      }
+     ]
+    },
+    {
+     "id": "LN-i6",
+     "skill": "N1",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 3,
+     "prompt": "Ela'nın 500 TL'si var. 80 TL'lik bir müze bileti ve tanesi 35 TL olan kartpostallardan alacak. En çok kaç kartpostal alabilir?",
+     "hints": [
+      "$80 + 35k \\le 500$",
+      "$35k \\le 420$",
+      "",
+      ""
+     ],
+     "solution": "$k \\le 12$ → en çok 12 kartpostal.",
+     "type": "input",
+     "answer": "12",
+     "traps": [
+      {
+       "answer": "14",
+       "errorType": "eksik",
+       "feedback": "Bileti unutma: önce 80 TL'yi çıkar."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LN-d1",
+    "skill": "N3",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 1,
+    "prompt": "$-4x > 12$ eşitsizliğinin çözümü. Hata nerede?",
+    "hints": [
+     "Bir sayıyla test et: x = 0 çözüm mü?",
+     "",
+     "2. satır",
+     ""
+    ],
+    "solution": "2. satır: yön değişmeli.",
+    "type": "detective",
+    "steps": [
+     "$-4x > 12$",
+     "$x > \\frac{12}{-4}$",
+     "$x > -3$"
+    ],
+    "wrongStep": 1,
+    "errorType": "kuralYanlis",
+    "explanation": "Negatif sayıya bölerken yön değişmeliydi. Test: x = 0 için $0 > 12$ yanlış; ama '$x > -3$' 0'ı çözüm sayıyor.",
+    "fixed": "$x < -3$"
+   },
+   "transfer": [
+    {
+     "id": "LN-x1",
+     "skill": "N2",
+     "dims": [
+      "transfer",
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Sayı doğrusunda −2'de <b>boş</b> bir nokta ve bu noktadan <b>sağa</b> doğru bir ok çizilmiştir. Bu gösterim hangi eşitsizliğe aittir?",
+     "hints": [
+      "Boş nokta: dahil değil.",
+      "Sağa doğru: daha büyük.",
+      "",
+      ""
+     ],
+     "solution": "$x > -2$",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$x > -2$",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "$x \\ge -2$",
+       "errorType": "okuma",
+       "feedback": "Boş nokta, −2'nin dahil olmadığını gösterir."
+      },
+      {
+       "id": "c",
+       "text": "$x < -2$",
+       "errorType": "kavramsal",
+       "feedback": "Sağa ok: büyük değerler."
+      },
+      {
+       "id": "d",
+       "text": "$x \\le -2$",
+       "errorType": "kavramsal"
+      }
+     ]
+    },
+    {
+     "id": "LN-x2",
+     "skill": "N1",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir asansör en fazla 600 kg taşıyabilmektedir. 75 kg'lık bir görevli asansördeyken, tanesi 25 kg olan kolilerden en çok kaç tane yüklenebilir?",
+     "hints": [
+      "$75 + 25k \\le 600$",
+      "$25k \\le 525$",
+      "",
+      ""
+     ],
+     "solution": "$k \\le 21$",
+     "type": "input",
+     "answer": "21",
+     "traps": [
+      {
+       "answer": "24",
+       "errorType": "eksik",
+       "feedback": "Görevlinin ağırlığını çıkar."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "analoji",
+     "title": "Terazinin ağır tarafı",
+     "body": "Eşitsizlik, dengede olmayan bir terazidir: bir taraf ağır basıyor. Her iki kefeye aynı ağırlığı eklemek hangi tarafın ağır bastığını değiştirmez. Ama terazinin kefelerini 'ters çevirmek' (negatifle çarpmak) ağır olanı yukarı taşır."
+    },
+    {
+     "mode": "basitSayi",
+     "title": "Sayılarla dene",
+     "body": "$3 < 5$. İkisine 2 ekle: $5 < 7$ ✓. İkisini 2 ile çarp: $6 < 10$ ✓. İkisini −1 ile çarp: $-3$ ve $-5$… hangisi büyük? −3. Yani $-3 > -5$: yön döndü."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Yön dönmeseydi?",
+     "body": "$-x > 2$ için yönü değiştirmeden $x > -2$ yazsaydık, x = 0 çözüm olurdu. Ama $-0 > 2$ yanlış. Bu karşı örnek, yönün dönmesi gerektiğini gösterir: $x < -2$."
+    },
+    {
+     "mode": "adimAdim",
+     "title": "Çöz ve test et",
+     "body": "1) Denklem gibi çöz. 2) Negatif sayıyla çarptıysan ya da böldüysen yönü çevir. 3) Çözüm kümesinden bir sayı ve dışından bir sayı seçip yerine koy. Biri sağlamalı, diğeri sağlamamalı."
+    }
+   ],
+   "together": {
+    "problem": "$3x - 4 \\le 11$ eşitsizliğini birlikte çözelim.",
+    "steps": [
+     {
+      "blank": {
+       "id": "LN-t1",
+       "skill": "N3",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 1,
+       "prompt": "İki tarafa 4 ekle: $3x \\le$ ?",
+       "hints": [
+        "$11 + 4$",
+        "",
+        "",
+        ""
+       ],
+       "solution": "15",
+       "qc": [
+        {
+         "expr": "11+4",
+         "equals": "15"
+        }
+       ],
+       "type": "input",
+       "answer": "15"
+      }
+     },
+     {
+      "blank": {
+       "id": "LN-t2",
+       "skill": "N3",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 1,
+       "prompt": "3'e böl (pozitif, yön değişmez): $x \\le$ ?",
+       "hints": [
+        "",
+        "$15 \\div 3$",
+        "",
+        ""
+       ],
+       "solution": "5",
+       "qc": [
+        {
+         "expr": "15/3",
+         "equals": "5"
+        }
+       ],
+       "type": "input",
+       "answer": "5"
+      }
+     },
+     {
+      "do": "Test: x = 5 → $11 \\le 11$ ✓; x = 6 → $14 \\le 11$ ✗",
+      "why": "Sınır değeri dahil (≤)."
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "N-x1",
+   "skill": "N2",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 1,
+   "prompt": "$x \\le 3$ eşitsizliği sayı doğrusunda nasıl gösterilir?",
+   "hints": [
+    "≤ : dahil → dolu nokta",
+    "Küçükler solda.",
+    "",
+    ""
+   ],
+   "solution": "Dolu nokta, sola ok.",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "3'te dolu nokta, sola doğru ok",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "3'te boş nokta, sola doğru ok",
+     "errorType": "okuma",
+     "feedback": "≤ işaretinde 3 dahildir: dolu nokta."
+    },
+    {
+     "id": "c",
+     "text": "3'te dolu nokta, sağa doğru ok",
+     "errorType": "kavramsal",
+     "feedback": "Küçük değerler solda."
+    },
+    {
+     "id": "d",
+     "text": "3'te boş nokta, sağa doğru ok",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "N-x2",
+   "skill": "N3",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "Bir spor salonunda A üyeliği 200 TL giriş ücreti ve aylık 30 TL, B üyeliği giriş ücretsiz ve aylık 50 TL'dir. En az kaç aylık kullanımda A üyeliği B'den <b>daha ucuz</b> olur?",
+   "hints": [
+    "A: $200 + 30m$, B: $50m$",
+    "$200 + 30m < 50m$",
+    "$200 < 20m$ → $m > 10$",
+    ""
+   ],
+   "solution": "$m > 10$ → en az 11 ay.",
+   "type": "input",
+   "answer": "11",
+   "traps": [
+    {
+     "answer": "10",
+     "errorType": "okuma",
+     "feedback": "10 ayda ikisi eşit (500 TL); daha ucuz olması için 10'dan fazla olmalı."
+    }
+   ]
+  }
+ ]
+}

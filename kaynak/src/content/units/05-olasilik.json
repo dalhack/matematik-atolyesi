@@ -1,0 +1,855 @@
+{
+ "unit": {
+  "id": "olasilik",
+  "title": "Basit Olayların Olma Olasılığı",
+  "short": "Olasılık",
+  "code": "M.8.5.1",
+  "order": 5
+ },
+ "skills": [
+  {
+   "id": "O1",
+   "unit": "olasilik",
+   "title": "Bir olaya ait olası durumlar",
+   "short": "Olası durumlar",
+   "kazanim": "M.8.5.1.1",
+   "kazanimText": "Bir olaya ait olası durumları belirler.",
+   "requires": []
+  },
+  {
+   "id": "O2",
+   "unit": "olasilik",
+   "title": "Daha fazla, eşit, daha az olasılıklı olaylar",
+   "short": "Olasılık karşılaştırma",
+   "kazanim": "M.8.5.1.2",
+   "kazanimText": "'Daha fazla', 'eşit', 'daha az' olasılıklı olayları ayırt eder, örnek verir.",
+   "requires": [
+    "O1"
+   ]
+  },
+  {
+   "id": "O3",
+   "unit": "olasilik",
+   "title": "Eşit şanslı olaylar ve 1/n",
+   "short": "Eşit olasılık",
+   "kazanim": "M.8.5.1.3",
+   "kazanimText": "Eşit şansa sahip olaylarda her bir çıktının olasılığının 1/n olduğunu açıklar.",
+   "requires": [
+    "O1"
+   ]
+  },
+  {
+   "id": "O4",
+   "unit": "olasilik",
+   "title": "Olasılık 0 ile 1 arasındadır",
+   "short": "0 ≤ P ≤ 1",
+   "kazanim": "M.8.5.1.4",
+   "kazanimText": "Olasılık değerinin 0-1 arasında olduğunu anlar; kesin ve imkânsız olayları ayırt eder.",
+   "requires": [
+    "O3"
+   ]
+  },
+  {
+   "id": "O5",
+   "unit": "olasilik",
+   "title": "Basit bir olayın olasılığını hesaplama",
+   "short": "Olasılık hesabı",
+   "kazanim": "M.8.5.1.5",
+   "kazanimText": "Basit bir olayın olma olasılığını hesaplar.",
+   "requires": [
+    "O3",
+    "O4"
+   ],
+   "note": "Bağımlı, bağımsız, ayrık olaylara ve birden fazla olayın olasılığına girilmez.",
+   "whyCards": [
+    "olasilik"
+   ]
+  }
+ ],
+ "whyCards": [
+  {
+   "id": "olasilik",
+   "rule": "$P(\\text{olay}) = \\dfrac{\\text{istenen durum sayısı}}{\\text{tüm olası durum sayısı}}$",
+   "title": "Olasılık: istenenin tüme oranı",
+   "need": "Bir şeyin ne kadar mümkün olduğunu 'çok, az' gibi sözcükler yerine bir sayıyla söylemek ve karşılaştırmak için.",
+   "logic": "Tüm çıktıların eşit şansı varsa (adil zar, eşit dilimli çark, aynı büyüklükte toplar) her çıktının payı $\\frac1n$'dir. İstediğimiz olayı k tane çıktı sağlıyorsa payı $\\frac kn$ olur. Hiç çıktı sağlamıyorsa 0 (imkânsız), hepsi sağlıyorsa 1 (kesin). Bu yüzden olasılık her zaman 0 ile 1 arasındadır.",
+   "visual": "Torbadaki her topu bir bilet gibi düşün: 3 kırmızı, 5 mavi top varsa 8 biletten 3'ü kırmızının. Kırmızının şansı $\\frac38$.",
+   "check": "Zar: 6 eşit çıktı. 'Çift gelmesi': 2, 4, 6 → $\\frac36 = \\frac12$. 'Çift gelmemesi' (tek): $\\frac12$. Toplam $\\frac12 + \\frac12 = 1$ ✓",
+   "when": "Tüm çıktıların eşit şansa sahip olduğu durumlarda (adil zar, eş dilimler, aynı özellikte toplar).",
+   "whenNot": "Dilimleri eşit olmayan bir çarkta dilim sayısıyla hesap yapılamaz; açılar ya da alanlar dikkate alınmalı. Ayrıca payda istenen durumların değil <b>tüm</b> durumların sayısıdır.",
+   "recognize": "'Rastgele seçiliyor', 'çekilen topun… olma olasılığı', 'zar atılıyor' ifadeleri.",
+   "misconceptions": [
+    "Paydaya istenmeyen durum sayısını yazmak (3 kırmızı 5 mavi için $\\frac35$).",
+    "Olasılığın 1'den büyük olabileceğini sanmak.",
+    "'Olmama' olasılığını hesaplarken 1'den çıkarmayı unutmak."
+   ],
+   "tool": "spinner"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "LO",
+   "skill": "O5",
+   "title": "Olasılık: istenenin tüm durumlara oranı",
+   "minutes": "3 parça × 5–10 dk",
+   "hook": {
+    "notr": "Bir torbada 3 kırmızı ve 5 mavi top var. Bakmadan bir top çekiliyor. Kırmızı gelme şansı $\\frac38$ mi, $\\frac35$ mi?",
+    "arkadaslar": "Arkadaş grubunda kimin bulaşık yıkayacağı çekilişle belirlenecek. 3 kâğıtta senin adın, 5 kâğıtta diğerlerinin adı var. Senin adının çıkma şansı nedir?",
+    "binicilik": "Ahırda 3 doru ve 5 kır at var. Antrenör bakmadan bir at seçecek. Doru atın seçilme olasılığı nedir?"
+   },
+   "recall": [
+    {
+     "id": "LO-r1",
+     "skill": "O1",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Bir zar atıldığında kaç farklı olası durum vardır?",
+     "hints": [
+      "Zarın kaç yüzü var?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "1, 2, 3, 4, 5, 6 → 6 olası durum.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "6",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "1",
+       "errorType": "kavramsal",
+       "feedback": "Zarın 6 yüzü var; her biri bir olası durum."
+      },
+      {
+       "id": "c",
+       "text": "2",
+       "errorType": "kavramsal",
+       "feedback": "Yazı-tura gibi düşünme."
+      },
+      {
+       "id": "d",
+       "text": "12",
+       "errorType": "kavramsal"
+      }
+     ]
+    }
+   ],
+   "rule": {
+    "whyCard": "olasilik",
+    "summary": "Eşit şanslı durumlarda olasılık = istenen durum sayısı ÷ tüm durum sayısı. Olasılık 0 (imkânsız) ile 1 (kesin) arasındadır. Bir olayın olma ve olmama olasılıklarının toplamı 1'dir."
+   },
+   "worked": {
+    "problem": "Torbada 3 kırmızı, 5 mavi top var. Kırmızı çekme ve kırmızı çekmeme olasılıklarını bulalım.",
+    "steps": [
+     {
+      "do": "Tüm durumlar: 3 + 5 = 8 top",
+      "why": "Payda her zaman tüm olası durumlardır; her top eşit şansa sahip."
+     },
+     {
+      "do": "Kırmızı: 3 istenen durum → $P = \\frac38$",
+      "why": "İstenen durumların tüm durumlara oranı."
+     },
+     {
+      "do": "Kırmızı olmama: $1 - \\frac38 = \\frac58$",
+      "why": "Olma ve olmama birlikte kesin olayı (1) oluşturur; 5 mavi topu sayarak da kontrol edebiliriz."
+     }
+    ],
+    "check": "Kontrol: $\\frac38 + \\frac58 = 1$ ✓, ve ikisi de 0 ile 1 arasında."
+   },
+   "firstStep": [
+    {
+     "id": "LO-f1",
+     "skill": "O5",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "Bir kutuda 4 sarı, 6 yeşil ve x kırmızı bilye vardır. Kırmızı çekme olasılığı $\\frac13$ ise x kaçtır? <b>İlk adım?</b>",
+     "hints": [
+      "Payda neyi göstermeli?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$\\frac{x}{10 + x} = \\frac13$ → $x = 5$",
+     "type": "firststep",
+     "given": [
+      "4 sarı, 6 yeşil, x kırmızı",
+      "P(kırmızı) = 1/3"
+     ],
+     "asked": "x",
+     "concept": "Olasılık oranını denklem olarak yazmak",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tüm bilye sayısını 10 + x olarak yazıp oranı kur",
+       "correct": true,
+       "feedback": "Evet: $\\frac{x}{10 + x} = \\frac13$."
+      },
+      {
+       "id": "b",
+       "text": "x = 1 deyip geç",
+       "errorType": "kavramsal",
+       "feedback": "Olasılığın payı, bilye sayısı değildir; kesir sadeleşmiş olabilir."
+      },
+      {
+       "id": "c",
+       "text": "4 ile 6'yı çarp",
+       "errorType": "baslangic",
+       "feedback": "Bilyeler çarpılmaz, toplanır."
+      },
+      {
+       "id": "d",
+       "text": "$\\frac{x}{10} = \\frac13$ yaz",
+       "errorType": "kavramsal",
+       "feedback": "Payda tüm bilyeler: kırmızılar da dahil."
+      }
+     ]
+    },
+    {
+     "id": "LO-f2",
+     "skill": "O5",
+     "dims": [
+      "ilkAdim"
+     ],
+     "difficulty": 1,
+     "prompt": "1'den 20'ye kadar numaralı kartlardan rastgele çekilen kartın 3'ün katı olma olasılığı nedir? <b>İlk adım?</b>",
+     "hints": [
+      "Önce tüm durumları, sonra istenenleri say.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$\\frac{6}{20} = \\frac{3}{10}$",
+     "type": "firststep",
+     "given": [
+      "1–20 arası kartlar"
+     ],
+     "asked": "P(3'ün katı)",
+     "concept": "İstenen ve tüm durumları saymak",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tüm durumları (20) ve istenen durumları (3, 6, …, 18) say",
+       "correct": true,
+       "feedback": "Evet: 6 istenen durum, 20 tüm durum."
+      },
+      {
+       "id": "b",
+       "text": "$\\frac13$ de, çünkü 3'ün katı",
+       "errorType": "kavramsal",
+       "feedback": "20, 3'e tam bölünmediği için oran tam $\\frac13$ değil."
+      },
+      {
+       "id": "c",
+       "text": "3 ile 20'yi çarp",
+       "errorType": "baslangic"
+      },
+      {
+       "id": "d",
+       "text": "$\\frac{3}{20}$ yaz",
+       "errorType": "kavramsal",
+       "feedback": "3 tane değil; 3'ün katlarını say."
+      }
+     ]
+    }
+   ],
+   "independent": [
+    {
+     "id": "LO-i1",
+     "skill": "O5",
+     "dims": [
+      "islem"
+     ],
+     "difficulty": 1,
+     "prompt": "Bir zar atıldığında 5'ten büyük bir sayı gelme olasılığı kaçtır?",
+     "hints": [
+      "5'ten büyük: hangileri?",
+      "Yalnızca 6",
+      "",
+      ""
+     ],
+     "solution": "$\\frac16$",
+     "qc": [
+      {
+       "expr": "1/6",
+       "equals": "1/6"
+      }
+     ],
+     "type": "input",
+     "answer": "1/6",
+     "traps": [
+      {
+       "answer": "2/6",
+       "errorType": "okuma",
+       "feedback": "5 dahil değil: 'büyük' yalnızca 6."
+      },
+      {
+       "answer": "1/5",
+       "errorType": "kavramsal",
+       "feedback": "Payda tüm durumlar: 6."
+      }
+     ]
+    },
+    {
+     "id": "LO-i2",
+     "skill": "O4",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Aşağıdakilerden hangisi <b>imkânsız</b> bir olaydır?",
+     "hints": [
+      "İmkânsız: olasılığı 0.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "Zarda 7 yok; olasılık 0.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bir zar atıldığında 7 gelmesi",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "Bir para atıldığında yazı gelmesi",
+       "errorType": "kavramsal",
+       "feedback": "Olasılığı $\\frac12$."
+      },
+      {
+       "id": "c",
+       "text": "Bir zar atıldığında çift sayı gelmesi",
+       "errorType": "kavramsal",
+       "feedback": "Olasılığı $\\frac12$."
+      },
+      {
+       "id": "d",
+       "text": "Tüm topları kırmızı olan torbadan kırmızı top çekilmesi",
+       "errorType": "kavramsal",
+       "feedback": "Bu kesin olay: olasılığı 1."
+      }
+     ]
+    },
+    {
+     "id": "LO-i3",
+     "skill": "O5",
+     "dims": [
+      "islem",
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir torbada 5 mavi, 7 kırmızı ve 8 yeşil top vardır. Rastgele çekilen topun mavi <b>olmama</b> olasılığı kaçtır?",
+     "hints": [
+      "Tüm toplar: 20",
+      "Mavi olmayan: 7 + 8 = 15",
+      "",
+      ""
+     ],
+     "solution": "$\\frac{15}{20} = \\frac34$ (ya da $1 - \\frac{5}{20}$)",
+     "qc": [
+      {
+       "expr": "15/20",
+       "equals": "3/4"
+      }
+     ],
+     "type": "input",
+     "answer": "3/4",
+     "traps": [
+      {
+       "answer": "1/4",
+       "errorType": "okuma",
+       "feedback": "Bu mavi olma olasılığı."
+      },
+      {
+       "answer": "15/5",
+       "errorType": "kavramsal",
+       "feedback": "Payda tüm toplar olmalı; olasılık 1'den büyük olamaz."
+      }
+     ]
+    },
+    {
+     "id": "LO-i4",
+     "skill": "O2",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir zar atılıyor. Hangi seçenekteki iki olayın olasılığı <b>eşittir</b>?",
+     "hints": [
+      "Her olay için istenen durumları say.",
+      "",
+      "",
+      ""
+     ],
+     "solution": "Tek: 1, 3, 5; çift: 2, 4, 6 → ikisi de $\\frac36$.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tek sayı gelmesi – çift sayı gelmesi",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "1 gelmesi – 6'dan küçük gelmesi",
+       "errorType": "kavramsal",
+       "feedback": "$\\frac16$ ile $\\frac56$."
+      },
+      {
+       "id": "c",
+       "text": "Asal sayı gelmesi – 4 gelmesi",
+       "errorType": "kavramsal",
+       "feedback": "$\\frac36$ ile $\\frac16$."
+      },
+      {
+       "id": "d",
+       "text": "3'ün katı gelmesi – tek sayı gelmesi",
+       "errorType": "kavramsal",
+       "feedback": "$\\frac26$ ile $\\frac36$."
+      }
+     ]
+    },
+    {
+     "id": "LO-i5",
+     "skill": "O5",
+     "dims": [
+      "kavram",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir kutuda 3 sarı, 9 yeşil ve bir miktar kırmızı bilye vardır. Kutudan rastgele çekilen bir bilyenin kırmızı olma olasılığı $\\frac25$ ise kutuda kaç kırmızı bilye vardır?",
+     "hints": [
+      "Kırmızı sayısı x olsun; toplam 12 + x.",
+      "$\\frac{x}{12 + x} = \\frac25$",
+      "$5x = 24 + 2x$",
+      ""
+     ],
+     "solution": "$5x = 2(12 + x)$ → $3x = 24$ → $x = 8$. Kontrol: $\\frac{8}{20} = \\frac25$ ✓",
+     "type": "input",
+     "answer": "8",
+     "traps": [
+      {
+       "answer": "2",
+       "errorType": "kavramsal",
+       "feedback": "Olasılığın payı bilye sayısı değil; toplamı da hesaba kat."
+      }
+     ]
+    },
+    {
+     "id": "LO-i6",
+     "skill": "O5",
+     "dims": [
+      "transfer",
+      "gerekce"
+     ],
+     "difficulty": 3,
+     "prompt": "Bir torbada yalnızca kırmızı ve beyaz toplar vardır. Kırmızı top çekme olasılığı $\\frac37$'dir. Torbaya 4 kırmızı top eklenince kırmızı çekme olasılığı $\\frac12$ oluyor.<br><br>Başlangıçta torbada kaç top vardı?",
+     "hints": [
+      "Kırmızı 3k, toplam 7k olsun.",
+      "$\\frac{3k + 4}{7k + 4} = \\frac12$",
+      "$6k + 8 = 7k + 4$",
+      ""
+     ],
+     "solution": "k = 4 → başlangıçta 12 kırmızı, toplam 28 top. Kontrol: $\\frac{16}{32} = \\frac12$ ✓",
+     "type": "input",
+     "answer": "28",
+     "traps": [
+      {
+       "answer": "7",
+       "errorType": "kavramsal",
+       "feedback": "$\\frac37$ kesri sadeleşmiş olabilir; gerçek sayılar 3k ve 7k."
+      },
+      {
+       "answer": "32",
+       "errorType": "okuma",
+       "feedback": "Bu, ekleme sonrası toplam."
+      }
+     ]
+    }
+   ],
+   "detective": {
+    "id": "LO-d1",
+    "skill": "O5",
+    "dims": [
+     "hataFark"
+    ],
+    "difficulty": 1,
+    "prompt": "'Torbada 3 kırmızı, 5 mavi top var; kırmızı çekme olasılığı?' sorusunun çözümü. Hata nerede?",
+    "hints": [
+     "Payda neyi göstermeli?",
+     "",
+     "2. satır",
+     ""
+    ],
+    "solution": "2. satır: tüm durumlar 8.",
+    "type": "detective",
+    "steps": [
+     "İstenen durum: 3 kırmızı top",
+     "Tüm durumlar: 5 mavi top",
+     "$P = \\frac35$"
+    ],
+    "wrongStep": 1,
+    "errorType": "kavramsal",
+    "explanation": "Payda <b>tüm</b> olası durumlar olmalı: 3 + 5 = 8 top. Paydaya yalnızca istenmeyenler yazılmış.",
+    "fixed": "$P = \\frac38$"
+   },
+   "transfer": [
+    {
+     "id": "LO-x1",
+     "skill": "O4",
+     "dims": [
+      "transfer",
+      "kavram"
+     ],
+     "difficulty": 2,
+     "prompt": "Aşağıdakilerden hangisi bir olayın olasılığı <b>olamaz</b>?",
+     "hints": [
+      "Olasılık hangi aralıkta?",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$\\frac54 > 1$; olasılık 1'den büyük olamaz.",
+     "type": "mc",
+     "options": [
+      {
+       "id": "a",
+       "text": "$\\frac54$",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "text": "$0$",
+       "errorType": "kavramsal",
+       "feedback": "İmkânsız olayın olasılığı."
+      },
+      {
+       "id": "c",
+       "text": "$1$",
+       "errorType": "kavramsal",
+       "feedback": "Kesin olayın olasılığı."
+      },
+      {
+       "id": "d",
+       "text": "$0{,}75$",
+       "errorType": "kavramsal",
+       "feedback": "0 ile 1 arasında."
+      }
+     ]
+    },
+    {
+     "id": "LO-x2",
+     "skill": "O5",
+     "dims": [
+      "transfer"
+     ],
+     "difficulty": 2,
+     "prompt": "Bir sınıfta 12 kız ve 18 erkek öğrenci vardır. Sınıftan rastgele seçilen bir öğrencinin kız olma olasılığı kaçtır?",
+     "hints": [
+      "Tüm öğrenciler: 30",
+      "",
+      "",
+      ""
+     ],
+     "solution": "$\\frac{12}{30} = \\frac25$",
+     "qc": [
+      {
+       "expr": "12/30",
+       "equals": "2/5"
+      }
+     ],
+     "type": "input",
+     "answer": "2/5",
+     "traps": [
+      {
+       "answer": "12/18",
+       "errorType": "kavramsal",
+       "feedback": "Payda tüm öğrenciler (30) olmalı."
+      }
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "mode": "simulasyon",
+     "title": "Çarkı çevir",
+     "body": "Çarktaki eş dilimlerin renklerini değiştir ve yüzlerce kez çevir. Gelme oranları olasılığa yaklaşıyor mu?",
+     "tool": "spinner"
+    },
+    {
+     "mode": "analoji",
+     "title": "Çekiliş biletleri",
+     "body": "Her eşit şanslı durum bir çekiliş biletidir. Olasılık, senin biletlerinin tüm biletlere oranıdır. Daha çok bilet = daha yüksek olasılık; ama tüm biletler senin olsa bile olasılık 1'i geçmez."
+    },
+    {
+     "mode": "basitSayi",
+     "title": "Yazı-tura ile başla",
+     "body": "Bir parada 2 eşit durum var: yazı, tura. Yazının olasılığı $\\frac12$. Zarda 6 durum; '6 gelmesi' $\\frac16$, '6 gelmemesi' $\\frac56$; toplamları 1."
+    },
+    {
+     "mode": "karsiOrnek",
+     "title": "Paydada yalnızca maviler olsaydı?",
+     "body": "3 kırmızı, 5 mavi topta 'kırmızı olasılığı $\\frac35$' deseydik, mavi olasılığı $\\frac53$ olurdu: 1'den büyük, imkânsız! Bu, paydanın tüm topların sayısı (8) olması gerektiğini gösterir."
+    }
+   ],
+   "explore": {
+    "intro": "Çarktaki eş dilimlerin renklerini ayarla, sonra çok sayıda çevir. Gelme oranları olasılıkla nasıl ilişkili?",
+    "tool": "spinner",
+    "tasks": [
+     "3 mavi, 2 sarı, 1 pembe dilim yap. Mavinin olasılığı kaç?",
+     "10 kez, sonra 1000 kez çevir. Oranlar olasılığa yaklaştı mı?",
+     "Tüm dilimleri mavi yap. Mavi gelme olasılığı kaç oldu? Bu olaya ne denir?"
+    ],
+    "check": {
+     "id": "LO-e1",
+     "skill": "O3",
+     "dims": [
+      "kavram"
+     ],
+     "difficulty": 1,
+     "prompt": "Bir çarkta 3 mavi, 2 sarı ve 1 pembe eş dilim vardır. Çarkın sarıda durma olasılığı kaçtır?",
+     "hints": [
+      "Tüm dilimler: 6",
+      "Sarı: 2",
+      "",
+      ""
+     ],
+     "solution": "$\\frac26 = \\frac13$",
+     "qc": [
+      {
+       "expr": "2/6",
+       "equals": "1/3"
+      }
+     ],
+     "type": "input",
+     "answer": "1/3",
+     "traps": [
+      {
+       "answer": "2/4",
+       "errorType": "kavramsal",
+       "feedback": "Payda tüm dilimler (6)."
+      }
+     ]
+    }
+   },
+   "together": {
+    "problem": "Bir zar atıldığında asal sayı gelme olasılığını bulalım.",
+    "steps": [
+     {
+      "blank": {
+       "id": "LO-t1",
+       "skill": "O1",
+       "dims": [
+        "kavram"
+       ],
+       "difficulty": 1,
+       "prompt": "1–6 arasında kaç asal sayı var?",
+       "hints": [
+        "Asal: yalnızca 1'e ve kendisine bölünen, 1'den büyük sayı.",
+        "2, 3, 5",
+        "",
+        ""
+       ],
+       "solution": "3 (2, 3, 5)",
+       "type": "input",
+       "answer": "3",
+       "traps": [
+        {
+         "answer": "4",
+         "errorType": "kavramsal",
+         "feedback": "1 asal sayı değildir."
+        }
+       ]
+      }
+     },
+     {
+      "blank": {
+       "id": "LO-t2",
+       "skill": "O5",
+       "dims": [
+        "islem"
+       ],
+       "difficulty": 1,
+       "prompt": "Olasılık = ?",
+       "hints": [
+        "$\\frac36$",
+        "",
+        "",
+        ""
+       ],
+       "solution": "$\\frac36 = \\frac12$",
+       "qc": [
+        {
+         "expr": "3/6",
+         "equals": "1/2"
+        }
+       ],
+       "type": "input",
+       "answer": "1/2"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "O-x1",
+   "skill": "O2",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Torbada 6 mavi, 4 kırmızı ve 6 yeşil top vardır. Aşağıdakilerden hangisi doğrudur?",
+   "hints": [
+    "Sayıları karşılaştır: daha çok top → daha olası.",
+    "",
+    "",
+    ""
+   ],
+   "solution": "Mavi ve yeşil 6'şar → olasılıkları eşit ($\\frac{6}{16}$).",
+   "type": "mc",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mavi ve yeşil çekme olasılıkları eşittir.",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "text": "Kırmızı çekme olasılığı mavi çekme olasılığından fazladır.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "c",
+     "text": "Yeşil çekme olasılığı en azdır.",
+     "errorType": "kavramsal"
+    },
+    {
+     "id": "d",
+     "text": "Tüm renklerin olasılığı eşittir.",
+     "errorType": "kavramsal"
+    }
+   ]
+  },
+  {
+   "id": "O-x2",
+   "skill": "O5",
+   "dims": [
+    "transfer"
+   ],
+   "difficulty": 3,
+   "prompt": "1'den 30'a kadar numaralanmış kartlardan rastgele bir kart çekiliyor. Kartın numarasının hem 2'nin hem de 3'ün katı olma olasılığı kaçtır?",
+   "hints": [
+    "Hem 2'nin hem 3'ün katı = 6'nın katı",
+    "6, 12, 18, 24, 30",
+    "",
+    ""
+   ],
+   "solution": "5 kart → $\\frac{5}{30} = \\frac16$",
+   "qc": [
+    {
+     "expr": "5/30",
+     "equals": "1/6"
+    }
+   ],
+   "type": "input",
+   "answer": "1/6",
+   "traps": [
+    {
+     "answer": "2/3",
+     "errorType": "kavramsal",
+     "feedback": "'Hem … hem' iki koşulun birlikte sağlanması; 2'nin ya da 3'ün katlarını değil, 6'nın katlarını say."
+    }
+   ]
+  },
+  {
+   "id": "O-x3",
+   "skill": "O5",
+   "dims": [
+    "transfer",
+    "islem"
+   ],
+   "difficulty": 3,
+   "prompt": "Şekildeki çark 8 eş dilime ayrılmış ve dilimler 1'den 8'e kadar numaralanmıştır. Çark çevrildiğinde <b>asal</b> bir sayıda durma olasılığı kaçtır?",
+   "hints": [
+    "1–8 arası asal sayılar",
+    "2, 3, 5, 7",
+    "",
+    ""
+   ],
+   "solution": "4 asal → $\\frac48 = \\frac12$",
+   "qc": [
+    {
+     "expr": "4/8",
+     "equals": "1/2"
+    }
+   ],
+   "figure": {
+    "kind": "pie",
+    "labels": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "values": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "type": "input",
+   "answer": "1/2",
+   "traps": [
+    {
+     "answer": "5/8",
+     "errorType": "kavramsal",
+     "feedback": "1 asal değildir."
+    }
+   ]
+  },
+  {
+   "id": "O-x4",
+   "skill": "O4",
+   "dims": [
+    "kavram"
+   ],
+   "difficulty": 2,
+   "prompt": "Yarın yağmur yağma olasılığı 0,35 ise yağmur yağmama olasılığı kaçtır?",
+   "hints": [
+    "Olma + olmama = 1",
+    "",
+    "",
+    ""
+   ],
+   "solution": "$1 - 0{,}35 = 0{,}65$",
+   "qc": [
+    {
+     "expr": "1-0,35",
+     "equals": "0,65"
+    }
+   ],
+   "type": "input",
+   "answer": "0,65"
+  }
+ ]
+}

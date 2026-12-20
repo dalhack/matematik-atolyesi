@@ -1,0 +1,430 @@
+[
+  {
+    "id": "L1", "skill": "K1", "title": "Karekökün anlamı: alandan kenara", "minutes": "3 parça × 5–10 dk",
+    "hook": {
+      "notr": "Kare biçimli bir zemin, 49 tane $1\\,\\text{m} \\times 1\\,\\text{m}$ karoyla tamamen kaplanmış. Karoları saymadan, yalnızca alanı bilerek zeminin bir kenarını bulabilir miyiz?",
+      "paten": "Kulübün yeni kare antrenman pistinin alanı $144\\,\\text{m}^2$. Antrenör 'Bir kenar boyunca tek nefeste kay' diyor. Kaç metre kayacaksın?",
+      "binicilik": "Kare biçimli ısınma alanının (padok) alanı $400\\,\\text{m}^2$. Bir kenarına çit çekilecek. Bir kenar kaç metre?",
+      "manga": "Bir manga sayfasında kare paneller var; bir panelin alanı $36\\,\\text{cm}^2$. Cetveli nereye kadar çekmen gerekir?",
+      "arkadaslar": "Arkadaşlarla piknik için kare bir örtü alacaksınız; etikette sadece 'Alan: $4\\,\\text{m}^2$' yazıyor. Örtünün kenarı kaç metre?"
+    },
+    "recall": [
+      { "id": "L1-r1", "type": "mc", "skill": "S1", "dims": ["islem"], "difficulty": 1,
+        "prompt": "$7^2$ kaçtır?",
+        "options": [
+          { "id": "a", "text": "$14$", "errorType": "kavramsal", "feedback": "$7^2$, 7'nin 2 ile çarpımı değil; 7'nin kendisiyle çarpımıdır." },
+          { "id": "b", "text": "$49$", "correct": true },
+          { "id": "c", "text": "$72$", "errorType": "okuma", "feedback": "Üs, sayının yanına yazılmış bir rakam değildir." },
+          { "id": "d", "text": "$9$", "errorType": "islem", "feedback": "Toplama mı yaptın? Üs, tekrarlı çarpmadır." }
+        ],
+        "hints": ["Üs, tabanın kaç kez çarpılacağını söyler.", "$a^2 = a \\cdot a$", "$7 \\cdot 7$ işlemini yap.", "$7 \\cdot 7 = 49$ — gerisi sende."],
+        "solution": "$7^2 = 7 \\cdot 7 = 49$.", "qc": [{ "expr": "7^2", "equals": "49" }] },
+      { "id": "L1-r2", "type": "input", "skill": "S1", "dims": ["kavram"], "difficulty": 1,
+        "prompt": "Karesi $64$ olan pozitif sayı kaçtır?", "answer": "8",
+        "traps": [{ "answer": "32", "errorType": "kavramsal", "feedback": "64'ü 2'ye böldün. Kontrol et: $32 \\cdot 32$ kaç eder?" }],
+        "hints": ["'Karesi 64' → hangi sayıyı kendisiyle çarpınca 64 olur?", "Kare almanın tersini arıyoruz.", "Küçük sayılardan dene: $6^2, 7^2, 8^2$…", "$8 \\cdot 8 = 64$."],
+        "solution": "$8 \\cdot 8 = 64$ olduğundan aradığımız sayı $8$'dir.", "qc": [{ "expr": "√64", "equals": "8" }] }
+    ],
+    "explore": {
+      "intro": "Kaydırıcıyla karenin alanını değiştir. Hangi alanlarda kenar 'tam' bir sayı çıkıyor?",
+      "tool": "squareArea",
+      "tasks": [
+        "Alanı 1'den 25'e kadar değiştir. Kenar uzunluğu hangi alanlarda doğal sayı oluyor?",
+        "Alanı 9, sonra 16 yap. Kenar ne kadar değişti?",
+        "Alanı 10 yap. Kenar 3'ten büyük mü, küçük mü? Neden?"
+      ],
+      "check": { "id": "L1-e1", "type": "mc", "skill": "K1", "dims": ["kavram"], "difficulty": 1,
+        "prompt": "Alanı $81\\,\\text{cm}^2$ olan bir karenin bir kenarı kaç cm'dir?",
+        "options": [
+          { "id": "a", "text": "$9$", "correct": true },
+          { "id": "b", "text": "$40{,}5$", "errorType": "kavramsal", "feedback": "Alanı 2'ye böldün. $40{,}5 \\cdot 40{,}5$ alanı çok büyütür." },
+          { "id": "c", "text": "$20{,}25$", "errorType": "kavramsal", "feedback": "Alanı 4'e böldün: bu, çevresi 81 olan karenin kenarıdır." },
+          { "id": "d", "text": "$27$", "errorType": "islem", "feedback": "$27 \\cdot 27$ kaç eder? Kontrol et." }
+        ],
+        "hints": ["Kare alanı = kenar × kenar.", "Kenarı bulmak için 'karesi 81 olan sayı'yı arıyoruz.", "$\\sqrt{81}$ = ?", "$9 \\cdot 9 = 81$."],
+        "solution": "Kenar $\\sqrt{81} = 9$ cm, çünkü $9 \\cdot 9 = 81$.", "qc": [{ "expr": "√81", "equals": "9" }] }
+    },
+    "rule": { "whyCard": "kok-kare", "summary": "$\\sqrt{n}$, karesi $n$ olan negatif olmayan sayıdır. Alanı $n$ olan karenin kenarı $\\sqrt{n}$'dir. Kare almak ve karekök almak birbirini geri alır." },
+    "worked": {
+      "problem": "Alanı $225\\,\\text{m}^2$ olan kare bir pistin bir kenarı ve çevresi kaç metredir?",
+      "steps": [
+        { "do": "İstenenler: kenar ve çevre.", "why": "Önce ne arandığını yazmak, hangi formüle gideceğini seçmeni kolaylaştırır." },
+        { "do": "Alan = kenar × kenar, yani kenar $= \\sqrt{225}$.", "why": "Alan biliniyor, kenar bilinmiyor: kare almanın tersini yapıyoruz." },
+        { "do": "$225 = 3 \\cdot 3 \\cdot 5 \\cdot 5 = (3 \\cdot 5)\\cdot(3 \\cdot 5) = 15 \\cdot 15$", "why": "Asal çarpanları iki eş gruba ayırınca karesi alınan sayı ortaya çıkar." },
+        { "do": "Kenar $= 15$ m. Çevre $= 4 \\cdot 15 = 60$ m.", "why": "Karenin 4 eş kenarı vardır." }
+      ],
+      "check": "Kontrol: $15 \\cdot 15 = 225$ ✓. Çevre alandan küçük bir sayı çıktı; birimleri farklı (m ve m²), bu normal."
+    },
+    "together": {
+      "problem": "Alanı $196\\,\\text{cm}^2$ olan kare bir manga panelinin çevresini bulalım.",
+      "steps": [
+        { "do": "Kenar $= \\sqrt{196}$", "why": "Alan verildi, kenar isteniyor." },
+        { "blank": { "id": "L1-t1", "type": "input", "skill": "K1", "dims": ["islem"], "difficulty": 1,
+          "prompt": "$196 = 14 \\cdot 14$ olduğuna göre $\\sqrt{196} = ?$", "answer": "14",
+          "hints": ["Karesi 196 olan sayı.", "Eşitlikte cevap zaten saklı.", "$14 \\cdot 14 = 196$", "$\\sqrt{196} = 14$"],
+          "solution": "$\\sqrt{196} = 14$", "qc": [{ "expr": "√196", "equals": "14" }] } },
+        { "blank": { "id": "L1-t2", "type": "input", "skill": "K1", "dims": ["islem"], "difficulty": 1,
+          "prompt": "Çevre $= 4 \\times$ kenar $= ?$ (cm)", "answer": "56",
+          "traps": [{ "answer": "28", "errorType": "kavramsal", "feedback": "Karenin 4 kenarı var; 2 kenar değil." }],
+          "hints": ["Karenin kaç kenarı var?", "Hepsi eşit uzunlukta.", "$4 \\cdot 14$", "$4 \\cdot 14 = 56$"],
+          "solution": "$4 \\cdot 14 = 56$ cm", "qc": [{ "expr": "4*14", "equals": "56" }] } }
+      ]
+    },
+    "firstStep": [
+      { "id": "L1-f1", "type": "firststep", "skill": "K1", "dims": ["ilkAdim"], "difficulty": 2,
+        "prompt": "Çevresi 36 cm olan kare biçimli bir far paletinin alanı kaç $\\text{cm}^2$'dir? <b>Çözme, sadece ilk adımı seç.</b>",
+        "given": ["Şekil kare", "Çevre = 36 cm"], "asked": "Alan (cm²)", "concept": "Karenin 4 eş kenarı; alan = kenar × kenar",
+        "options": [
+          { "id": "a", "text": "$\\sqrt{36}$'yı hesapla", "errorType": "baslangic", "feedback": "Karekök, alandan kenara giderken kullanılır. Burada elimizde alan değil, çevre var." },
+          { "id": "b", "text": "36'yı 4'e bölüp bir kenarı bul", "correct": true, "feedback": "Evet: çevreden kenara geçiş bölmeyle olur; sonra kenarın karesini alırsın." },
+          { "id": "c", "text": "36'nın karesini al", "errorType": "baslangic", "feedback": "$36^2$ çevrenin karesi olur, alan değil." },
+          { "id": "d", "text": "36'yı 2'ye böl", "errorType": "kavramsal", "feedback": "Karenin kaç kenarı var? 2'ye bölmek dikdörtgende 'en + boy'u verir." }
+        ],
+        "hints": ["Verilen çevre mi, alan mı?", "Çevre = 4 × kenar.", "Kenarı bulmadan alana geçemeyiz.", "İlk adım: $36 \\div 4 = 9$ (kenar)."],
+        "solution": "Kenar $= 36 \\div 4 = 9$ cm; alan $= 9 \\cdot 9 = 81\\,\\text{cm}^2$." },
+      { "id": "L1-f2", "type": "firststep", "skill": "K1", "dims": ["ilkAdim"], "difficulty": 2,
+        "prompt": "Bir kenarı 12 m olan kare pist ile alanı $169\\,\\text{m}^2$ olan kare pistin kenar uzunlukları farkı kaç metredir? <b>İlk adım?</b>",
+        "given": ["1. pist kenarı 12 m", "2. pist alanı 169 m²"], "asked": "Kenarlar farkı", "concept": "Alandan kenar: karekök",
+        "options": [
+          { "id": "a", "text": "$169 - 12$ işlemini yap", "errorType": "kavramsal", "feedback": "169 bir alan, 12 bir uzunluk. Farklı türden büyüklükler çıkarılamaz." },
+          { "id": "b", "text": "2. pistin kenarını bul: $\\sqrt{169}$", "correct": true, "feedback": "Doğru: iki uzunluğu karşılaştırabilmek için önce ikisini de uzunluk yapmalısın." },
+          { "id": "c", "text": "1. pistin alanını bul: $12^2$", "correct": true, "feedback": "Bu da bir başlangıç: alanları karşılaştırabilirsin, ama soru kenar farkını istediği için sonunda yine kenara dönmen gerekecek. Daha kısa yol $\\sqrt{169}$." },
+          { "id": "d", "text": "$12 \\cdot 4$ ile çevreyi bul", "errorType": "okuma", "feedback": "Soru çevre sormuyor." }
+        ],
+        "hints": ["İki bilgi aynı türden mi? (uzunluk / alan)", "Kenarları karşılaştırmak istiyoruz.", "Alanı verilen pistin kenarını bul.", "$\\sqrt{169} = 13$; fark $13 - 12$."],
+        "solution": "$\\sqrt{169} = 13$ m; fark $= 13 - 12 = 1$ m." }
+    ],
+    "independent": [
+      { "id": "L1-i1", "type": "input", "skill": "K1", "dims": ["islem"], "difficulty": 1, "prompt": "$\\sqrt{64} = ?$", "answer": "8",
+        "traps": [{ "answer": "32", "errorType": "kavramsal", "feedback": "Karekök 2'ye bölmek değildir: $32 \\cdot 32 \\ne 64$." }],
+        "hints": ["Karesi 64 olan sayı.", "$\\sqrt{n}$: kendisiyle çarpınca $n$ veren sayı.", "$8^2$'yi dene.", "$8 \\cdot 8 = 64$"], "solution": "$\\sqrt{64} = 8$", "qc": [{ "expr": "√64", "equals": "8" }] },
+      { "id": "L1-i2", "type": "input", "skill": "K1", "dims": ["islem"], "difficulty": 1, "prompt": "$\\sqrt{121} = ?$", "answer": "11",
+        "hints": ["Karesi 121 olan sayı.", "$10^2 = 100$; biraz daha büyük.", "$11 \\cdot 11$?", "$11 \\cdot 11 = 121$"], "solution": "$\\sqrt{121} = 11$", "qc": [{ "expr": "√121", "equals": "11" }] },
+      { "id": "L1-i3", "type": "input", "skill": "K1", "dims": ["islem", "kavram"], "difficulty": 2, "prompt": "Alanı $289\\,\\text{m}^2$ olan kare bir binicilik alanının bir kenarı kaç metredir?", "answer": "17", "unit": "m",
+        "hints": ["Alan biliniyor, kenar isteniyor.", "Kenar $= \\sqrt{289}$", "289'un birler basamağı 9: kenarın birler basamağı 3 ya da 7 olabilir.", "$17 \\cdot 17 = 289$"], "solution": "$\\sqrt{289} = 17$ m", "qc": [{ "expr": "√289", "equals": "17" }] },
+      { "id": "L1-i4", "type": "mc", "skill": "K1", "dims": ["kavram"], "difficulty": 2, "prompt": "Aşağıdakilerden hangisi bir tam kare sayı <b>değildir</b>?",
+        "options": [
+          { "id": "a", "text": "$144$", "errorType": "kontrolYok", "feedback": "$12 \\cdot 12 = 144$, yani tam kare." },
+          { "id": "b", "text": "$169$", "errorType": "kontrolYok", "feedback": "$13 \\cdot 13 = 169$." },
+          { "id": "c", "text": "$200$", "correct": true },
+          { "id": "d", "text": "$225$", "errorType": "kontrolYok", "feedback": "$15 \\cdot 15 = 225$." }
+        ],
+        "hints": ["Her birinin bir doğal sayının karesi olup olmadığını kontrol et.", "$12^2, 13^2, 14^2, 15^2$ listesini yaz.", "$14^2 = 196$, $15^2 = 225$.", "200, 196 ile 225 arasında kalıyor."],
+        "solution": "$14^2 = 196 < 200 < 225 = 15^2$; 200 iki ardışık tam kare arasında olduğundan tam kare değildir." },
+      { "id": "L1-i5", "type": "input", "skill": "K1", "dims": ["islem", "transfer"], "difficulty": 3, "prompt": "Çevresi 52 cm olan karenin alanı kaç $\\text{cm}^2$'dir?", "answer": "169",
+        "traps": [{ "answer": "13", "errorType": "eksik", "feedback": "Bu kenar uzunluğu. Soru alanı soruyor." }, { "answer": "2704", "errorType": "baslangic", "feedback": "Çevrenin karesini aldın. Önce kenarı bul." }],
+        "hints": ["Çevre verildi.", "Çevre = 4 × kenar.", "Kenar $= 52 \\div 4$", "Kenar 13; alan $= 13^2$."], "solution": "Kenar $= 13$ cm; alan $= 169\\,\\text{cm}^2$.", "qc": [{ "expr": "(52/4)^2", "equals": "169" }] },
+      { "id": "L1-i6", "type": "mc", "skill": "K1", "dims": ["kavram", "gerekce"], "difficulty": 3, "prompt": "$\\sqrt{(-5)^2}$ ifadesinin değeri kaçtır?",
+        "options": [
+          { "id": "a", "text": "$-5$", "errorType": "kavramsal", "feedback": "Önce içeriyi hesapla: $(-5)^2$ pozitif bir sayıdır. Karekök sembolü negatif sonuç vermez." },
+          { "id": "b", "text": "$5$", "correct": true },
+          { "id": "c", "text": "$25$", "errorType": "eksik", "feedback": "Kök içini hesapladın ama karekökü almayı unuttun." },
+          { "id": "d", "text": "Tanımsız", "errorType": "kavramsal", "feedback": "Kök içindeki sayı $(-5)^2 = 25$, negatif değil." }
+        ],
+        "hints": ["İşlem sırası: önce kök içi.", "$(-5)^2 = (-5)\\cdot(-5)$", "Kök içi 25 oldu.", "$\\sqrt{25} = 5$"], "solution": "$(-5)^2 = 25$ ve $\\sqrt{25} = 5$.", "qc": [{ "expr": "√((0-5)^2)", "equals": "5" }] }
+    ],
+    "detective": { "id": "L1-d1", "type": "detective", "skill": "K1", "dims": ["hataFark"], "difficulty": 2,
+      "prompt": "Bir öğrenci 'Alanı $100\\,\\text{m}^2$ olan kare bir alanın çevresi kaç m?' sorusunu böyle çözmüş. Hata nerede?",
+      "steps": ["Kenar $= \\sqrt{100}$", "$\\sqrt{100} = 50$", "Çevre $= 4 \\cdot 50 = 200$ m"],
+      "wrongStep": 1, "errorType": "kavramsal",
+      "explanation": "Karekök almayı 2'ye bölmekle karıştırmış. Kontrol: $50 \\cdot 50 = 2500$, 100 değil. 3. satırdaki işlem doğru ama yanlış sayı üzerinden devam etmiş.",
+      "fixed": "$\\sqrt{100} = 10$ (çünkü $10 \\cdot 10 = 100$); çevre $= 40$ m.",
+      "hints": ["Her satırı tersinden kontrol et.", "Karekökün sonucunu kendisiyle çarp.", "2. satırı kontrol et.", "$50 \\cdot 50 = 2500$"], "solution": "Hata 2. satırda: $\\sqrt{100} = 10$." },
+    "transfer": [
+      { "id": "L1-x1", "type": "mc", "skill": "K1", "dims": ["transfer"], "difficulty": 2,
+        "prompt": "36 tane eş kare fotoğraf, duvarda kare biçiminde bir pano oluşturacak şekilde dizilecek. Her sırada kaç fotoğraf olur?",
+        "options": [
+          { "id": "a", "text": "$6$", "correct": true },
+          { "id": "b", "text": "$18$", "errorType": "kavramsal", "feedback": "36'yı 2'ye böldün. 18 sıra × 18 fotoğraf kaç eder?" },
+          { "id": "c", "text": "$9$", "errorType": "kavramsal", "feedback": "36'yı 4'e böldün: bu, çevre fikri. Burada alan fikri var: sıra × sütun." },
+          { "id": "d", "text": "$12$", "errorType": "islem", "feedback": "$12 \\cdot 12 = 144$." }
+        ],
+        "hints": ["Kare biçiminde dizmek: sıra sayısı = sütun sayısı.", "Sıra × sütun = 36.", "Kendisiyle çarpınca 36 eden sayı.", "$\\sqrt{36}$"], "solution": "$6 \\times 6 = 36$; her sırada 6 fotoğraf.", "qc": [{ "expr": "√36", "equals": "6" }] },
+      { "id": "L1-x2", "type": "input", "skill": "K1", "dims": ["transfer", "gerekce"], "difficulty": 3,
+        "prompt": "Kenar uzunlukları sıfırdan büyük birer doğal sayı olan iki karenin alanları toplamı $25\\,\\text{cm}^2$'dir. Bu iki karenin kenar uzunlukları toplamı kaç cm'dir?", "answer": "7",
+        "traps": [{ "answer": "5", "errorType": "kavramsal", "feedback": "$\\sqrt{25}$ aldın. Ama 25, tek bir karenin değil iki karenin alanları toplamı. $\\sqrt{a+b}$ ile $\\sqrt a + \\sqrt b$ aynı değil!" }],
+        "hints": ["Alanlar tam kare sayılar olmalı (kenarlar doğal sayı).", "Toplamı 25 olan iki pozitif tam kare ara: 1, 4, 9, 16…", "$9 + 16 = 25$", "Kenarlar 3 ve 4."], "solution": "Alanlar 9 ve 16; kenarlar 3 ve 4; toplam 7 cm. Dikkat: $\\sqrt{25} = 5 \\ne 7$.", "qc": [{ "expr": "√9+√16", "equals": "7" }] }
+    ],
+    "alternatives": [
+      { "mode": "gorsel", "title": "Kareyi gör", "body": "Bir kareyi birim karelere böl. Kenar boyunca kaç kare varsa, alanın karekökü odur. Aracı kullanarak alanı değiştir ve kenarın nasıl değiştiğini izle.", "tool": "squareArea" },
+      { "mode": "analoji", "title": "Geri sarma düğmesi", "body": "Kare almak 'ileri sar', karekök almak 'geri sar' gibidir. $7 \\xrightarrow{\\text{kare}} 49 \\xrightarrow{\\sqrt{\\;}} 7$. Bir sayıyı ileri sarıp geri sarınca başladığın yere dönersin. Bu yüzden $\\sqrt{49}$'u bulmak için 'hangi sayıyı ileri sarınca 49 olur?' diye sorarsın." },
+      { "mode": "basitSayi", "title": "Küçük sayılarla tablo", "body": "$1^2=1,\\ 2^2=4,\\ 3^2=9,\\ 4^2=16,\\ 5^2=25$. Tabloyu tersten oku: $\\sqrt1=1,\\ \\sqrt4=2,\\ \\sqrt9=3,\\ \\sqrt{16}=4,\\ \\sqrt{25}=5$. Dikkat: sayılar 1, 4, 9, 16, 25 diye büyürken kökleri 1, 2, 3, 4, 5 diye yavaş büyür." },
+      { "mode": "adimAdim", "title": "Eş çiftleri bul", "body": "1) Sayıyı asal çarpanlarına ayır: $144 = 2\\cdot2\\cdot2\\cdot2\\cdot3\\cdot3$. 2) Çarpanları iki eş gruba böl: $(2\\cdot2\\cdot3)\\cdot(2\\cdot2\\cdot3)$. 3) Bir grubun çarpımı kökü verir: $2\\cdot2\\cdot3 = 12$. Her çarpan eşiyle birlikte olmalı; eşsiz kalan varsa sayı tam kare değildir.", "tool": "factorPairs" },
+      { "mode": "karsiOrnek", "title": "Yanlışı test et", "body": "'$\\sqrt{16} = 8$' doğru olsaydı $8 \\cdot 8$ sonucu 16 olmalıydı. Oysa $8 \\cdot 8 = 64$. Bu yüzden karekök 'yarısı' olamaz. Her karekök cevabını kendisiyle çarparak test edebilirsin: bu senin kontrol düğmen." }
+    ]
+  },
+  {
+    "id": "L2", "skill": "K2", "title": "Tam kare olmayanların karekökü: sayı doğrusunda yer bulma", "minutes": "3 parça × 5–10 dk",
+    "hook": {
+      "notr": "Alanı $40\\,\\text{m}^2$ olan kare bir oda için kenar uzunluğu soruluyor. 40 tam kare değil. Kenar 6 m mi, 7 m mi, yoksa arada bir yerde mi?",
+      "paten": "Kare buz sahnesinin alanı $50\\,\\text{m}^2$. Bir kenar boyunca yapılacak gösteri için 7 m'lik bant yeter mi?",
+      "binicilik": "Kare padokun alanı $300\\,\\text{m}^2$. Her kenara 17 m'lik çit rulosu alındı. Yeter mi?",
+      "manga": "Alanı $20\\,\\text{cm}^2$ olan kare bir panel çizmek istiyorsun. Cetvelde 4 cm mi çizeceksin, 5 cm mi, yoksa arada mı?",
+      "arkadaslar": "Arkadaşlarla kurduğunuz dans pisti kare ve alanı $30\\,\\text{m}^2$. Bir kenar boyunca kaç adım atabilirsiniz, kabaca?"
+    },
+    "recall": [
+      { "id": "L2-r1", "type": "mc", "skill": "K1", "dims": ["kavram"], "difficulty": 1, "prompt": "40'tan küçük en büyük tam kare sayı hangisidir?",
+        "options": [
+          { "id": "a", "text": "$36$", "correct": true },
+          { "id": "b", "text": "$39$", "errorType": "kavramsal", "feedback": "39 bir doğal sayının karesi mi? $6^2 = 36$, $7^2 = 49$." },
+          { "id": "c", "text": "$25$", "errorType": "okuma", "feedback": "25 tam kare ve 40'tan küçük, ama en büyüğü mü?" },
+          { "id": "d", "text": "$49$", "errorType": "okuma", "feedback": "49, 40'tan büyük." }
+        ],
+        "hints": ["Tam kareleri sırala: 1, 4, 9, 16, 25, 36, 49…", "40'ı bu listede yerleştir.", "40'tan hemen önce gelen tam kare.", "$36 < 40 < 49$"], "solution": "$36 = 6^2$; bir sonraki tam kare 49, 40'ı geçiyor." },
+      { "id": "L2-r2", "type": "input", "skill": "K1", "dims": ["islem"], "difficulty": 1, "prompt": "$\\sqrt{49} = ?$", "answer": "7",
+        "hints": ["Karesi 49 olan sayı.", "$7^2$?", "$7 \\cdot 7$", "$= 49$"], "solution": "$\\sqrt{49} = 7$", "qc": [{ "expr": "√49", "equals": "7" }] }
+    ],
+    "explore": {
+      "intro": "Sayı doğrusunda karekökün yerini bul. Önce iki tam kare arasına sıkıştır, sonra yakınlaştır.",
+      "tool": "numberLine",
+      "tasks": [
+        "$\\sqrt{20}$'yi yerleştir: 20, hangi iki tam karenin arasında?",
+        "Yakınlaştır: $\\sqrt{20}$ 4,4'e mi yakın, 4,5'e mi? Ondalıkların karesini kontrol et.",
+        "$\\sqrt{30}$ ve $\\sqrt{35}$'i karşılaştır: hangisi 6'ya daha yakın?"
+      ],
+      "check": { "id": "L2-e1", "type": "between", "skill": "K2", "dims": ["kavram"], "difficulty": 1, "radicand": 70,
+        "prompt": "$\\sqrt{70}$ hangi iki ardışık doğal sayı arasındadır?",
+        "hints": ["70'e yakın tam kareler hangileri?", "$8^2 = 64$, $9^2 = 81$", "$64 < 70 < 81$", "$8 < \\sqrt{70} < 9$"], "solution": "$64 < 70 < 81 \\Rightarrow 8 < \\sqrt{70} < 9$." }
+    },
+    "rule": { "whyCard": "arasinda", "summary": "$m^2 < n < (m+1)^2$ ise $m < \\sqrt n < m+1$. Büyük kare, büyük kenar demektir. $n$, hangi tam kareye daha yakınsa $\\sqrt n$ o kökün tarafındadır." },
+    "worked": {
+      "problem": "$\\sqrt{53}$ hangi iki ardışık doğal sayı arasındadır ve hangisine daha yakındır?",
+      "steps": [
+        { "do": "53'ün hemen altındaki ve üstündeki tam kareleri bul: $49$ ve $64$.", "why": "Bunların kökleri doğal sayıdır; $\\sqrt{53}$'ü bunların arasına sıkıştıracağız." },
+        { "do": "$49 < 53 < 64 \\Rightarrow \\sqrt{49} < \\sqrt{53} < \\sqrt{64} \\Rightarrow 7 < \\sqrt{53} < 8$", "why": "Alan büyüdükçe kenar da büyür; sıra korunur." },
+        { "do": "53, 49'a 4 birim; 64'e 11 birim uzakta. $\\sqrt{53}$, 7'ye daha yakındır.", "why": "Tam karelerin ortası $(49+64)/2 = 56{,}5$; 53 ortadan küçük." }
+      ],
+      "check": "Kontrol: $7{,}5^2 = 56{,}25 > 53$, yani $\\sqrt{53} < 7{,}5$ ✓. Daha yakından: $7{,}3^2 = 53{,}29$, yani $\\sqrt{53} \\approx 7{,}28$."
+    },
+    "together": {
+      "problem": "$\\sqrt{110}$'un yerini birlikte bulalım.",
+      "steps": [
+        { "blank": { "id": "L2-t1", "type": "input", "skill": "K2", "dims": ["kavram"], "difficulty": 1, "prompt": "110'dan küçük en büyük tam kare sayı?", "answer": "100",
+          "hints": ["$10^2$?", "$11^2 = 121$ fazla.", "$10^2 = 100$", "100"], "solution": "$100 = 10^2$" } },
+        { "blank": { "id": "L2-t2", "type": "input", "skill": "K2", "dims": ["kavram"], "difficulty": 1, "prompt": "110'dan büyük en küçük tam kare sayı?", "answer": "121",
+          "hints": ["Bir sonraki kare.", "$11^2$", "$11 \\cdot 11$", "121"], "solution": "$121 = 11^2$" } },
+        { "do": "$100 < 110 < 121 \\Rightarrow 10 < \\sqrt{110} < 11$", "why": "Kareler sıralanınca kökler de aynı sırada kalır." },
+        { "blank": { "id": "L2-t3", "type": "input", "skill": "K2", "dims": ["gerekce"], "difficulty": 2, "prompt": "$\\sqrt{110}$ hangi doğal sayıya daha yakın?", "answer": "10",
+          "hints": ["110'un 100'e ve 121'e uzaklığını karşılaştır.", "$110 - 100 = 10$, $121 - 110 = 11$", "100'e daha yakın.", "10"], "solution": "110, 100'e daha yakın (10 < 11); kontrol: $10{,}5^2 = 110{,}25 > 110$." } }
+      ]
+    },
+    "firstStep": [
+      { "id": "L2-f1", "type": "firststep", "skill": "K2", "dims": ["ilkAdim"], "difficulty": 1,
+        "prompt": "$\\sqrt{75}$ sayısı sayı doğrusunda hangi iki ardışık doğal sayı arasındadır? <b>İlk adım?</b>",
+        "given": ["$\\sqrt{75}$"], "asked": "İki ardışık doğal sayı", "concept": "Komşu tam kareler",
+        "options": [
+          { "id": "a", "text": "75'i 2'ye böl", "errorType": "kavramsal", "feedback": "Karekök yarıya bölmek değildir." },
+          { "id": "b", "text": "75'in altındaki ve üstündeki tam kareleri bul", "correct": true, "feedback": "Evet: $64 < 75 < 81$." },
+          { "id": "c", "text": "75'i asal çarpanlarına ayır", "errorType": "baslangic", "feedback": "Yanlış değil ($\\sqrt{75} = 5\\sqrt3$), ama bu soru yalnızca bir aralık istiyor; komşu tam kareler çok daha kısa yol." },
+          { "id": "d", "text": "Rastgele 7 ve 8'i seç", "errorType": "kontrolYok", "feedback": "Tahmin edebilirsin ama kontrol etmeden seçme: $8^2 = 64 < 75$, yani 8'den büyük." }
+        ],
+        "hints": ["Kök içindeki sayıya bak.", "Tam kareler listesini hatırla.", "75'i iki tam kare arasına koy.", "$64 < 75 < 81$"], "solution": "$64 < 75 < 81 \\Rightarrow 8 < \\sqrt{75} < 9$." },
+      { "id": "L2-f2", "type": "firststep", "skill": "K2", "dims": ["ilkAdim"], "difficulty": 2,
+        "prompt": "Kare padokun alanı $300\\,\\text{m}^2$. Her kenara 17 m çit yeter mi? <b>Hangi başlangıçlar işe yarar?</b> (Birden fazla doğru olabilir; birini seç.)",
+        "given": ["Kare padok", "Alan = 300 m²", "Bir kenar için 17 m çit"], "noise": [], "asked": "17 m yeterli mi?", "concept": "Kenar = √alan; karşılaştırma",
+        "options": [
+          { "id": "a", "text": "$17^2$'yi hesaplayıp 300 ile karşılaştır", "correct": true, "feedback": "Evet: $17^2 = 289 < 300$ ise kenar 17'den uzun, çit yetmez." },
+          { "id": "b", "text": "$\\sqrt{300}$ hangi iki doğal sayı arasında, bul", "correct": true, "feedback": "Bu da doğru yol: $289 < 300 < 324$, yani $17 < \\sqrt{300} < 18$." },
+          { "id": "c", "text": "300'ü 4'e böl", "errorType": "kavramsal", "feedback": "300 bir alan, çevre değil. 4'e bölmek çevreden kenara geçişte kullanılır." },
+          { "id": "d", "text": "$17 \\cdot 4$'ü hesapla", "errorType": "okuma", "feedback": "Soru bir kenarı soruyor; toplam çit sorulmuyor." }
+        ],
+        "hints": ["Kenarı ve 17'yi karşılaştırmamız gerek.", "Kenar $= \\sqrt{300}$.", "Ya 17'nin karesini alanla, ya da $\\sqrt{300}$'ü 17 ile karşılaştır.", "$17^2 = 289$"], "solution": "$17^2 = 289 < 300$ olduğundan kenar 17 m'den uzundur; çit yetmez." }
+    ],
+    "independent": [
+      { "id": "L2-i1", "type": "between", "skill": "K2", "dims": ["islem"], "difficulty": 1, "radicand": 30, "prompt": "$\\sqrt{30}$ hangi iki ardışık doğal sayı arasındadır?",
+        "hints": ["30'a komşu tam kareler?", "$5^2 = 25$, $6^2 = 36$", "$25 < 30 < 36$", "$5 < \\sqrt{30} < 6$"], "solution": "$5 < \\sqrt{30} < 6$" },
+      { "id": "L2-i2", "type": "between", "skill": "K2", "dims": ["islem"], "difficulty": 1, "radicand": 90, "prompt": "$\\sqrt{90}$ hangi iki ardışık doğal sayı arasındadır?",
+        "hints": ["90'a komşu tam kareler?", "$9^2 = 81$, $10^2 = 100$", "$81 < 90 < 100$", "$9 < \\sqrt{90} < 10$"], "solution": "$9 < \\sqrt{90} < 10$" },
+      { "id": "L2-i3", "type": "mc", "skill": "K2", "dims": ["kavram", "gerekce"], "difficulty": 2, "prompt": "$\\sqrt{58}$ hangi doğal sayıya daha yakındır?",
+        "options": [
+          { "id": "a", "text": "$7$", "errorType": "kontrolYok", "feedback": "58'in 49'a ve 64'e uzaklıklarını karşılaştırdın mı? $58-49 = 9$, $64-58 = 6$." },
+          { "id": "b", "text": "$8$", "correct": true },
+          { "id": "c", "text": "$29$", "errorType": "kavramsal", "feedback": "Karekök yarıya bölmek değildir." },
+          { "id": "d", "text": "$6$", "errorType": "kavramsal", "feedback": "$6^2 = 36$, 58'den çok uzak." }
+        ],
+        "hints": ["Önce iki komşu tam kareyi bul.", "$49 < 58 < 64$", "Uzaklıklar: $58 - 49$ ve $64 - 58$.", "64'e daha yakın."], "solution": "$49 < 58 < 64$; 58, 64'e daha yakın (6 < 9). Kontrol: $7{,}5^2 = 56{,}25 < 58$." },
+      { "id": "L2-i4", "type": "order", "skill": "K2", "dims": ["kavram", "transfer"], "difficulty": 2, "prompt": "Sayıları <b>küçükten büyüğe</b> sırala.",
+        "values": ["√20", "5", "√27", "√37", "6,5"],
+        "hints": ["Hepsini karşılaştırılabilir yap.", "Doğal sayıları da kök gibi düşün: $5 = \\sqrt{25}$, $6{,}5 = \\sqrt{42{,}25}$.", "Kök içlerini karşılaştır.", "20 < 25 < 27 < 37 < 42,25"], "solution": "$\\sqrt{20} < 5 < \\sqrt{27} < \\sqrt{37} < 6{,}5$" },
+      { "id": "L2-i5", "type": "input", "skill": "K2", "dims": ["kavram", "transfer"], "difficulty": 3, "prompt": "$6 < \\sqrt{n} < 7$ eşitsizliğini sağlayan kaç tane $n$ doğal sayısı vardır?", "answer": "12",
+        "traps": [
+          { "answer": "13", "errorType": "okuma", "feedback": "Uçlardan birini saymış olabilir misin? $\\sqrt{36} = 6$; '<' işareti 6'ya eşit olmayı kabul etmiyor." },
+          { "answer": "14", "errorType": "okuma", "feedback": "36 ve 49'u da saydın; ikisi de dahil değil." },
+          { "answer": "1", "errorType": "kavramsal", "feedback": "6 ile 7 arasında tek doğal sayı yok, ama soru $n$'yi (kök içini) soruyor." }
+        ],
+        "hints": ["Eşitsizliğin her tarafının karesini al.", "$36 < n < 49$", "37'den 48'e kadar.", "$48 - 37 + 1$"], "solution": "$36 < n < 49 \\Rightarrow n = 37, 38, \\dots, 48$; toplam $12$ sayı." },
+      { "id": "L2-i6", "type": "input", "skill": "K2", "dims": ["islem", "kontrol"], "difficulty": 3, "prompt": "Alanı $50\\,\\text{m}^2$ olan kare sahnenin bir kenarı yaklaşık kaç metredir? (Onda birler basamağına yuvarla, ör. 6,3)", "answer": "7,1",
+        "traps": [{ "answer": "7", "errorType": "eksik", "feedback": "Doğal sayı arasını buldun ($7 < \\sqrt{50} < 8$); şimdi onda birlere in: $7{,}0^2$ ile $7{,}1^2$'yi karşılaştır." }, { "answer": "25", "errorType": "kavramsal", "feedback": "Karekök yarıya bölmek değil." }, { "answer": "7,07", "errorType": "okuma", "feedback": "Çok iyi bir yaklaşım! Soru onda birlere yuvarlamanı istiyor." }],
+        "hints": ["Önce iki doğal sayı arasına yerleştir.", "$49 < 50 < 64$, yani 7 ile 8 arası, 7'ye çok yakın.", "$7{,}1^2 = 50{,}41$", "$7{,}0^2 = 49$ ve $7{,}1^2 = 50{,}41$: 50, 50,41'e daha yakın."], "solution": "$7{,}07^2 \\approx 49{,}98$; $\\sqrt{50} \\approx 7{,}07 \\approx 7{,}1$ m." }
+    ],
+    "detective": { "id": "L2-d1", "type": "detective", "skill": "K2", "dims": ["hataFark"], "difficulty": 1,
+      "prompt": "'$\\sqrt{45}$ hangi iki ardışık doğal sayı arasındadır?' sorusunun çözümü. Hata nerede?",
+      "steps": ["45'e yakın sayılar: 40 ve 50", "$\\sqrt{40} < \\sqrt{45} < \\sqrt{50}$", "Cevap: 40 ile 50 arasında"],
+      "wrongStep": 0, "errorType": "kavramsal",
+      "explanation": "40 ve 50 tam kare sayı değil; kökleri de doğal sayı değil. Aralığı tam karelerle kurmak gerekir. Üstelik son satırda kök içleri (40 ve 50) cevap diye yazılmış; soru köklerin değerini soruyor.",
+      "fixed": "$36 < 45 < 49 \\Rightarrow 6 < \\sqrt{45} < 7$.",
+      "hints": ["Hangi sayıların karekökü doğal sayıdır?", "40 bir tam kare mi?", "İlk satırı kontrol et.", "36 ve 49 kullanılmalıydı."], "solution": "Hata 1. satırda: tam kareler 36 ve 49 seçilmeliydi." },
+    "transfer": [
+      { "id": "L2-x1", "type": "mc", "skill": "K2", "dims": ["transfer"], "difficulty": 2,
+        "prompt": "Bir kostüm tasarımcısı kare bir pelerin için alanı $2\\,\\text{m}^2$ kumaş kullanacak. Pelerinin bir kenarı hangi aralıktadır?",
+        "options": [
+          { "id": "a", "text": "1 m ile 2 m arasında", "correct": true },
+          { "id": "b", "text": "2 m ile 3 m arasında", "errorType": "kavramsal", "feedback": "Kenar 2 m olsaydı alan 4 m² olurdu." },
+          { "id": "c", "text": "Tam 1 m", "errorType": "kavramsal", "feedback": "Kenar 1 m ise alan 1 m²." },
+          { "id": "d", "text": "0,5 m ile 1 m arasında", "errorType": "kavramsal", "feedback": "1'den küçük kenarın karesi 1'den küçük olur; alan 2." }
+        ],
+        "hints": ["Kenar $= \\sqrt{2}$", "2'ye komşu tam kareler: 1 ve 4.", "$1 < 2 < 4$", "$1 < \\sqrt2 < 2$"], "solution": "$1 < 2 < 4 \\Rightarrow 1 < \\sqrt2 < 2$ (yaklaşık 1,41 m)." },
+      { "id": "L2-x2", "type": "mc", "skill": "K2", "dims": ["transfer", "gerekce"], "difficulty": 3,
+        "prompt": "$a = \\sqrt{26}$, $b = \\sqrt{50}$ ve $c = 6$ için doğru sıralama hangisidir?",
+        "options": [
+          { "id": "a", "text": "$a < c < b$", "correct": true },
+          { "id": "b", "text": "$c < a < b$", "errorType": "kavramsal", "feedback": "6'yı da kök olarak yaz: $6 = \\sqrt{36}$. 26 mı büyük 36 mı?" },
+          { "id": "c", "text": "$a < b < c$", "errorType": "kavramsal", "feedback": "$\\sqrt{50}$, 7'den büyük: $7^2 = 49$." },
+          { "id": "d", "text": "$b < a < c$", "errorType": "kavramsal", "feedback": "Kök içi büyüdükçe karekök büyür." }
+        ],
+        "hints": ["Hepsini aynı biçime getir.", "$c = 6 = \\sqrt{36}$", "Kök içlerini karşılaştır: 26, 36, 50.", "$\\sqrt{26} < \\sqrt{36} < \\sqrt{50}$"], "solution": "$\\sqrt{26} < \\sqrt{36} = 6 < \\sqrt{50}$, yani $a < c < b$." }
+    ],
+    "alternatives": [
+      { "mode": "gorsel", "title": "Sayı doğrusunda yakınlaştır", "body": "Tam karelerin kökleri sayı doğrusunda 'durak'lardır: 1, 2, 3, … Bir kök iki durak arasındaki yolculuktadır. Aracı kullan, iki durağı bul, sonra onda birlere yakınlaş.", "tool": "numberLine" },
+      { "mode": "analoji", "title": "Apartman katları", "body": "Tam kareleri bir apartmanın katları gibi düşün: 1. kat 1, 2. kat 4, 3. kat 9, 4. kat 16… 20 numaralı daire 16 ile 25 arasında, yani 4. ve 5. kat arasında bir yerde. $\\sqrt{20}$ = 'kaçıncı kattasın?' sorusunun cevabı: 4 ile 5 arası." },
+      { "mode": "basitSayi", "title": "En küçük örnek: √2", "body": "$1^2 = 1$ ve $2^2 = 4$. 2 bu ikisinin arasında, o hâlde $1 < \\sqrt2 < 2$. Daha yakından: $1{,}4^2 = 1{,}96$ ve $1{,}5^2 = 2{,}25$, yani $\\sqrt2 \\approx 1{,}4$." },
+      { "mode": "simulasyon", "title": "Kareyi büyüt", "body": "Kare aracında alanı 36'dan 49'a doğru birer birer artır. Kenar 6'dan 7'ye sürekli büyür; 40'ta ne kadar yol aldığına bak.", "tool": "squareArea" },
+      { "mode": "karsiOrnek", "title": "Yuvarlak sayı tuzağı", "body": "'$\\sqrt{45}$, 40 ile 50 arasındadır' cümlesi neden işe yaramaz? Çünkü $\\sqrt{40}$ ve $\\sqrt{50}$'nin kendileri de doğal sayı değil; sorunu sadece kaydırdık. Aralığı her zaman tam karelerle kur." }
+    ]
+  },
+  {
+    "id": "L3", "skill": "K3", "title": "a√b biçimi: kökten çıkan, köke giren sayılar", "minutes": "3 parça × 5–10 dk",
+    "hook": {
+      "notr": "İki arkadaş aynı soruyu çözmüş: biri $\\sqrt{48}$, diğeri $4\\sqrt3$ yazmış. Öğretmen ikisine de doğru demiş. Nasıl olabilir?",
+      "paten": "Kare pistin alanı $72\\,\\text{m}^2$. Uygulama kenarı '$\\sqrt{72}$ m' gösteriyor, antrenörün tablosunda ise '$6\\sqrt2$ m' yazıyor. Hangisi doğru?",
+      "binicilik": "Kare bir manejin alanı $98\\,\\text{m}^2$. Planda kenar '$7\\sqrt2$ m' yazıyor. Bu sayı $\\sqrt{98}$ ile aynı mı?",
+      "manga": "Panel genişliği hesabında $\\sqrt{48}$ cm çıktı. Sanatçı defterine $4\\sqrt3$ cm yazmış. Aynı panel mi?",
+      "arkadaslar": "Arkadaş grubunda tartışma: '$3\\sqrt5$ mi büyük, $2\\sqrt{11}$ mi?' Herkes farklı söylüyor. Hesap makinesi yokken nasıl karar verirsiniz?"
+    },
+    "recall": [
+      { "id": "L3-r1", "type": "mc", "skill": "S0", "dims": ["islem"], "difficulty": 1, "prompt": "48 sayısının asal çarpanlarına ayrılmış hâli hangisidir?",
+        "options": [
+          { "id": "a", "text": "$2^4 \\cdot 3$", "correct": true },
+          { "id": "b", "text": "$2^3 \\cdot 6$", "errorType": "eksik", "feedback": "6 asal değil; ayırmaya devam etmek gerekiyor." },
+          { "id": "c", "text": "$4 \\cdot 12$", "errorType": "eksik", "feedback": "Bu bir çarpanlara ayırma ama asal çarpanlara değil." },
+          { "id": "d", "text": "$2^4 \\cdot 3^2$", "errorType": "islem", "feedback": "$16 \\cdot 9 = 144$; kontrol et." }
+        ],
+        "hints": ["Asal sayılarla bölmeye başla: 2, 3, 5…", "48 → 24 → 12 → 6 → 3", "Kaç kez 2'ye böldün?", "$48 = 2\\cdot2\\cdot2\\cdot2\\cdot3$"], "solution": "$48 = 2^4 \\cdot 3$" },
+      { "id": "L3-r2", "type": "input", "skill": "S0", "dims": ["islem"], "difficulty": 1, "prompt": "$72 = 36 \\cdot ?$", "answer": "2",
+        "hints": ["$72 \\div 36$", "36'nın iki katı?", "$36 \\cdot 2$", "72"], "solution": "$72 = 36 \\cdot 2$" }
+    ],
+    "explore": {
+      "intro": "Kök içindeki sayıyı asal çarpanlarına ayır. Eş çiftleri eşleştir: her eş çift, kökün dışına tek bir sayı olarak çıkar.",
+      "tool": "factorPairs",
+      "tasks": [
+        "$\\sqrt{72}$'yi seç. Asal çarpanları eşleştir: kaç eş çift var?",
+        "Dışarı çıkan sayıları çarp. İçeride ne kaldı?",
+        "Ters yönde dene: 'Bana farklı şekilde anlat' → 'İçeri al, dışarı çıkar' aracında $3\\sqrt5$'teki 3'ü içeri gönder."
+      ],
+      "check": { "id": "L3-e1", "type": "input", "skill": "K3", "dims": ["islem"], "difficulty": 1, "requireSimplest": true,
+        "prompt": "$\\sqrt{72}$ ifadesini $a\\sqrt b$ biçiminde, en sade hâliyle yaz.", "answer": "6√2",
+        "traps": [{ "answer": "36√2", "errorType": "kavramsal", "feedback": "36 kökün dışına çıkarken kökü alınarak çıkar: $\\sqrt{36} = 6$." }, { "answer": "18√2", "errorType": "kavramsal", "feedback": "$\\sqrt{36}$ 18 değil; $18 \\cdot 18 = 324$." }],
+        "hints": ["72'nin içinde saklı en büyük tam kare çarpan?", "$72 = 36 \\cdot 2$", "$\\sqrt{72} = \\sqrt{36}\\cdot\\sqrt2$", "$\\sqrt{36} = 6$"], "solution": "$\\sqrt{72} = \\sqrt{36 \\cdot 2} = 6\\sqrt2$", "qc": [{ "expr": "√72", "equals": "6√2" }] }
+    },
+    "rule": { "whyCard": "carpim", "summary": "$\\sqrt{a\\cdot b} = \\sqrt a \\cdot \\sqrt b$ olduğu için kök içindeki tam kare çarpan dışarı kökü alınarak çıkar: $\\sqrt{16\\cdot3} = 4\\sqrt3$. Ters yönde dışarıdaki sayı içeri karesiyle girer: $4\\sqrt3 = \\sqrt{16\\cdot3} = \\sqrt{48}$. Toplamada bu kural YOKTUR." },
+    "worked": {
+      "problem": "$\\sqrt{48}$'i $a\\sqrt b$ biçiminde yazalım.",
+      "steps": [
+        { "do": "48'in içindeki en büyük tam kare çarpanı ara: $48 = 16 \\cdot 3$.", "why": "Tam kare çarpanın karekökü doğal sayıdır; dışarı tamamen çıkabilir. (4·12 de olur ama 12'nin içinde yine 4 kalır; en büyüğünü seçmek bir adım kazandırır.)" },
+        { "do": "$\\sqrt{48} = \\sqrt{16} \\cdot \\sqrt3$", "why": "Çarpımın karekökü, kareköklerin çarpımıdır (Neden kartı)." },
+        { "do": "$= 4\\sqrt3$", "why": "$\\sqrt{16} = 4$. İçeride kalan 3'ün içinde tam kare çarpan yok; ifade en sade hâlde." }
+      ],
+      "check": "Kontrol (geri al): $4\\sqrt3 = \\sqrt{16 \\cdot 3} = \\sqrt{48}$ ✓. Yaklaşık: $4 \\cdot 1{,}732 \\approx 6{,}93$ ve $6{,}9^2 \\approx 47{,}6$ ✓."
+    },
+    "together": {
+      "problem": "$2\\sqrt7$'yi kök içine alıp $\\sqrt{30}$ ile karşılaştıralım.",
+      "steps": [
+        { "blank": { "id": "L3-t1", "type": "input", "skill": "K3", "dims": ["kavram"], "difficulty": 1, "prompt": "Dışarıdaki 2, kök içine hangi sayı olarak girer?", "answer": "4",
+          "traps": [{ "answer": "2", "errorType": "kuralYanlis", "feedback": "Dışarıdaki sayı içeri eşiyle (karesiyle) girer: $2 = \\sqrt{?}$" }],
+          "hints": ["$2 = \\sqrt{?}$", "Hangi sayının karekökü 2'dir?", "$2^2$", "4"], "solution": "$2 = \\sqrt4$, yani içeri 4 olarak girer." } },
+        { "do": "$2\\sqrt7 = \\sqrt{4} \\cdot \\sqrt7 = \\sqrt{4 \\cdot 7}$", "why": "Çarpım kuralını ters yönde kullanıyoruz." },
+        { "blank": { "id": "L3-t2", "type": "input", "skill": "K3", "dims": ["islem"], "difficulty": 1, "prompt": "$2\\sqrt7 = \\sqrt{?}$ — kök içindeki sayıyı yaz.", "answer": "28",
+          "traps": [{ "answer": "14", "errorType": "kuralYanlis", "feedback": "2'yi karesini almadan çarptın: $\\sqrt{14} \\ne 2\\sqrt7$." }],
+          "hints": ["İçeri 4 girdi, içeride zaten 7 vardı.", "İkisi kök içinde çarpılır.", "$4 \\cdot 7$", "$28$"], "solution": "$2\\sqrt7 = \\sqrt{28}$", "qc": [{ "expr": "2√7", "equals": "√28" }] } },
+        { "blank": { "id": "L3-t3", "type": "input", "skill": "K3", "dims": ["gerekce"], "difficulty": 2, "prompt": "$2\\sqrt7$ ile $\\sqrt{30}$'dan hangisi büyüktür? Büyük olanı yaz.", "answer": "√30",
+          "hints": ["İkisi de tek kök içinde: $\\sqrt{28}$ ve $\\sqrt{30}$.", "Kök içi büyükse kök de büyük.", "30 > 28", "$\\sqrt{30}$"], "solution": "$\\sqrt{30} > \\sqrt{28} = 2\\sqrt7$" } }
+      ]
+    },
+    "firstStep": [
+      { "id": "L3-f1", "type": "firststep", "skill": "K3", "dims": ["ilkAdim"], "difficulty": 2,
+        "prompt": "$\\sqrt{12} + \\sqrt{27}$ işleminin sonucu kaçtır? <b>İlk adımı seç.</b>",
+        "given": ["$\\sqrt{12}$", "$\\sqrt{27}$"], "asked": "Toplamın en sade hâli", "concept": "Aynı köklere çevirip toplama",
+        "options": [
+          { "id": "a", "text": "Kök içlerini topla: $\\sqrt{39}$", "errorType": "kuralYanlis", "feedback": "Toplamada içler toplanmaz: $\\sqrt9 + \\sqrt{16} = 7$ ama $\\sqrt{25} = 5$. Neden kartına bak." },
+          { "id": "b", "text": "Her kökü $a\\sqrt b$ biçimine çevir", "correct": true, "feedback": "Evet: $\\sqrt{12} = 2\\sqrt3$, $\\sqrt{27} = 3\\sqrt3$; artık aynı 'birim' ile toplanabilir." },
+          { "id": "c", "text": "Her kökün yaklaşık değerini hesapla", "errorType": "baslangic", "feedback": "Bu sana yaklaşık bir sonuç verir; soru kesin sonuç istiyor. Ama cevabını kontrol etmek için iyi bir yöntem!" },
+          { "id": "d", "text": "12 ve 27'nin karesini al", "errorType": "kavramsal", "feedback": "Kare almak kökü yok etmez, sayıları büyütür." }
+        ],
+        "hints": ["Kök içleri aynı mı?", "Farklı kökler doğrudan toplanmaz.", "İçlerinde tam kare çarpan var mı?", "$12 = 4 \\cdot 3$, $27 = 9 \\cdot 3$"], "solution": "$2\\sqrt3 + 3\\sqrt3 = 5\\sqrt3$" },
+      { "id": "L3-f2", "type": "firststep", "skill": "K3", "dims": ["ilkAdim"], "difficulty": 2,
+        "prompt": "$3\\sqrt5$, $2\\sqrt{11}$ ve $7$ sayılarını büyükten küçüğe sırala. <b>İlk adım?</b>",
+        "given": ["$3\\sqrt5$", "$2\\sqrt{11}$", "$7$"], "asked": "Büyükten küçüğe sıralama", "concept": "Katsayıyı kök içine alma",
+        "options": [
+          { "id": "a", "text": "Hepsini tek kök içine al: $\\sqrt{45}, \\sqrt{44}, \\sqrt{49}$", "correct": true, "feedback": "Evet; artık sadece kök içlerini karşılaştırmak yeterli." },
+          { "id": "b", "text": "Dışarıdaki sayılara göre sırala: 7, 3, 2", "errorType": "kavramsal", "feedback": "Kök içleri farklıyken dışarıdaki sayı tek başına karar vermez: $2\\sqrt{100} = 20 > 3\\sqrt5$." },
+          { "id": "c", "text": "Kök içlerine göre sırala: 11 > 5", "errorType": "kavramsal", "feedback": "Dışarıdaki sayıları yok saydın." },
+          { "id": "d", "text": "Hepsini birbiriyle çarp", "errorType": "baslangic", "feedback": "Çarpım bir sıralama bilgisi vermez." }
+        ],
+        "hints": ["Karşılaştırmak için hepsi aynı biçimde olmalı.", "Dışarıdaki sayı içeri karesiyle girer.", "$7 = \\sqrt{49}$", "$3\\sqrt5 = \\sqrt{45}$, $2\\sqrt{11} = \\sqrt{44}$"], "solution": "$7 > 3\\sqrt5 > 2\\sqrt{11}$ (yani $\\sqrt{49} > \\sqrt{45} > \\sqrt{44}$)." }
+    ],
+    "independent": [
+      { "id": "L3-i1", "type": "input", "skill": "K3", "dims": ["islem"], "difficulty": 1, "requireSimplest": true, "prompt": "$\\sqrt{50}$ ifadesini en sade $a\\sqrt b$ biçiminde yaz.", "answer": "5√2",
+        "traps": [{ "answer": "25√2", "errorType": "kavramsal", "feedback": "25 dışarıya kökü alınarak çıkar." }, { "answer": "2√5", "errorType": "kuralYanlis", "feedback": "Hangi çarpan tam kareydi? 25 mi, 2 mi? Dışarı tam kare olanın kökü çıkar." }],
+        "hints": ["50'nin içinde tam kare çarpan?", "$50 = 25 \\cdot 2$", "$\\sqrt{25}\\cdot\\sqrt2$", "$5\\sqrt2$"], "solution": "$\\sqrt{50} = \\sqrt{25\\cdot2} = 5\\sqrt2$", "qc": [{ "expr": "√50", "equals": "5√2" }] },
+      { "id": "L3-i2", "type": "input", "skill": "K3", "dims": ["islem"], "difficulty": 1, "requireSimplest": true, "prompt": "$\\sqrt{27}$ ifadesini en sade $a\\sqrt b$ biçiminde yaz.", "answer": "3√3",
+        "traps": [{ "answer": "9√3", "errorType": "kavramsal", "feedback": "9 dışarıya kökü alınarak çıkar: $\\sqrt9 = 3$." }],
+        "hints": ["27'nin içinde tam kare çarpan?", "$27 = 9 \\cdot 3$", "$\\sqrt9 \\cdot \\sqrt3$", "$3\\sqrt3$"], "solution": "$\\sqrt{27} = 3\\sqrt3$", "qc": [{ "expr": "√27", "equals": "3√3" }] },
+      { "id": "L3-i3", "type": "input", "skill": "K3", "dims": ["islem"], "difficulty": 2, "requireSimplest": true, "prompt": "$\\sqrt{180}$ ifadesini en sade $a\\sqrt b$ biçiminde yaz.", "answer": "6√5",
+        "traps": [{ "answer": "36√5", "errorType": "kavramsal", "feedback": "36 dışarıya $\\sqrt{36} = 6$ olarak çıkar." }],
+        "hints": ["180'i asal çarpanlarına ayır.", "$180 = 2^2 \\cdot 3^2 \\cdot 5$", "Eş çiftler: (2,2) ve (3,3). Eşsiz: 5.", "$2 \\cdot 3 \\sqrt5$"], "solution": "$180 = 36 \\cdot 5$; $\\sqrt{180} = 6\\sqrt5$.", "qc": [{ "expr": "√180", "equals": "6√5" }] },
+      { "id": "L3-i4", "type": "input", "skill": "K3", "dims": ["islem", "kavram"], "difficulty": 2, "prompt": "$4\\sqrt2 = \\sqrt{x}$ ise $x$ kaçtır?", "answer": "32",
+        "traps": [{ "answer": "8", "errorType": "kuralYanlis", "feedback": "4'ü karesini almadan içeri soktun: $\\sqrt8 = 2\\sqrt2$, $4\\sqrt2$ değil." }, { "answer": "16", "errorType": "eksik", "feedback": "4'ün karesini aldın; içerideki 2'yi de çarpmayı unutma." }],
+        "hints": ["Dışarıdaki 4 içeri nasıl girer?", "$4 = \\sqrt{16}$", "$\\sqrt{16}\\cdot\\sqrt2 = \\sqrt{16 \\cdot 2}$", "$x = 32$"], "solution": "$4\\sqrt2 = \\sqrt{16\\cdot2} = \\sqrt{32}$", "qc": [{ "expr": "4√2", "equals": "√32" }] },
+      { "id": "L3-i5", "type": "mc", "skill": "K3", "dims": ["kavram", "transfer"], "difficulty": 3, "prompt": "Aşağıdakilerden hangisi <b>en büyüktür</b>?",
+        "options": [
+          { "id": "a", "text": "$3\\sqrt6$", "correct": true },
+          { "id": "b", "text": "$4\\sqrt3$", "errorType": "kavramsal", "feedback": "İçeri al: $4\\sqrt3 = \\sqrt{48}$. Diğerleriyle karşılaştır." },
+          { "id": "c", "text": "$5\\sqrt2$", "errorType": "kavramsal", "feedback": "Dışarıdaki sayı en büyük ama: $5\\sqrt2 = \\sqrt{50}$." },
+          { "id": "d", "text": "$2\\sqrt{13}$", "errorType": "kavramsal", "feedback": "Kök içi en büyük ama: $2\\sqrt{13} = \\sqrt{52}$." }
+        ],
+        "hints": ["Hepsini tek kök içine al.", "Dışarıdaki sayının karesi içeri girer.", "$\\sqrt{54}, \\sqrt{48}, \\sqrt{50}, \\sqrt{52}$", "En büyük kök içi 54."], "solution": "$3\\sqrt6 = \\sqrt{54}$ en büyüktür.", "qc": [{ "expr": "3√6", "equals": "√54" }, { "expr": "2√13", "equals": "√52" }] },
+      { "id": "L3-i6", "type": "input", "skill": "K3", "dims": ["kavram", "gerekce"], "difficulty": 3, "prompt": "$\\sqrt{a} = 5\\sqrt3$ ise $a$ kaçtır?", "answer": "75",
+        "traps": [{ "answer": "15", "errorType": "kuralYanlis", "feedback": "5 içeri karesiyle girer." }],
+        "hints": ["Sağ tarafı tek kök içine al.", "$5 = \\sqrt{25}$", "$\\sqrt{25 \\cdot 3}$", "75"], "solution": "$5\\sqrt3 = \\sqrt{75}$, yani $a = 75$.", "qc": [{ "expr": "5√3", "equals": "√75" }] }
+    ],
+    "detective": { "id": "L3-d1", "type": "detective", "skill": "K3", "dims": ["hataFark"], "difficulty": 2,
+      "prompt": "Bir öğrenci $2\\sqrt5$ ile $\\sqrt{15}$'i karşılaştırmak için şöyle yapmış. Hata nerede?",
+      "steps": ["$2\\sqrt5$'i kök içine alalım.", "$2\\sqrt5 = \\sqrt{2 \\cdot 5} = \\sqrt{10}$", "$\\sqrt{10} < \\sqrt{15}$, o hâlde $2\\sqrt5 < \\sqrt{15}$"],
+      "wrongStep": 1, "errorType": "kuralYanlis",
+      "explanation": "Dışarıdaki 2 kök içine karesi alınarak girmeliydi: $2 = \\sqrt4$. Kuralın 'neden'i: $\\sqrt{2\\cdot5}$'in karesi 10, ama $2\\sqrt5$'in karesi $4 \\cdot 5 = 20$. Yanlış ara sonuç yüzünden karşılaştırma da ters çıktı.",
+      "fixed": "$2\\sqrt5 = \\sqrt{20} > \\sqrt{15}$",
+      "hints": ["Her satırın karesini alarak test edebilirsin.", "$(2\\sqrt5)^2$ kaç?", "2. satırı kontrol et.", "$2 = \\sqrt4$"], "solution": "Hata 2. satırda: $2\\sqrt5 = \\sqrt{20}$." },
+    "transfer": [
+      { "id": "L3-x1", "type": "input", "skill": "K3", "dims": ["transfer"], "difficulty": 2, "requireSimplest": true,
+        "prompt": "Kare biçimli bir manga panelinin alanı $98\\,\\text{cm}^2$'dir. Bir kenar uzunluğunu en sade $a\\sqrt b$ biçiminde yaz (cm).", "answer": "7√2",
+        "traps": [{ "answer": "49√2", "errorType": "kavramsal", "feedback": "49 dışarıya kökü alınarak çıkar." }, { "answer": "24,5", "errorType": "kavramsal", "feedback": "98'i 4'e böldün; o çevreden kenara geçişti. Burada alan var." }],
+        "hints": ["Kenar $= \\sqrt{98}$", "98'in içinde tam kare çarpan?", "$98 = 49 \\cdot 2$", "$7\\sqrt2$"], "solution": "$\\sqrt{98} = \\sqrt{49\\cdot2} = 7\\sqrt2$ cm", "qc": [{ "expr": "√98", "equals": "7√2" }] },
+      { "id": "L3-x2", "type": "mc", "skill": "K3", "dims": ["transfer", "kavram"], "difficulty": 3,
+        "prompt": "Bir kenar uzunluğu $3\\sqrt2$ cm olan karenin alanı kaç $\\text{cm}^2$'dir?",
+        "options": [
+          { "id": "a", "text": "$18$", "correct": true },
+          { "id": "b", "text": "$6$", "errorType": "kuralYanlis", "feedback": "Alan = kenar × kenar. $3\\sqrt2 \\cdot 3\\sqrt2$ işleminde dışarılar ve içeriler ayrı ayrı çarpılır." },
+          { "id": "c", "text": "$12$", "errorType": "islem", "feedback": "$(3\\sqrt2)^2 = 3^2 \\cdot (\\sqrt2)^2$." },
+          { "id": "d", "text": "$9\\sqrt2$", "errorType": "eksik", "feedback": "$\\sqrt2 \\cdot \\sqrt2$ işlemini unuttun: $= 2$." }
+        ],
+        "hints": ["Alan = kenar²", "$(3\\sqrt2)^2$", "Kök içine al: $3\\sqrt2 = \\sqrt{18}$", "$(\\sqrt{18})^2 = 18$"], "solution": "$(3\\sqrt2)^2 = 9 \\cdot 2 = 18\\,\\text{cm}^2$", "qc": [{ "expr": "(3√2)^2", "equals": "18" }] }
+    ],
+    "alternatives": [
+      { "mode": "gorsel", "title": "Eş çiftleri eşleştir", "body": "Kök içindeki sayıyı asal çarpanlarına ayır ve çarpanları eşleştir. Her eş çift kapıdan dışarı tek sayı olarak çıkar; eşsizler içeride kalır.", "tool": "factorPairs" },
+      { "mode": "analoji", "title": "Kapı ve çift bilet", "body": "Kök, bir konser salonu gibi. Dışarı çıkmak için iki eş bilet gerekiyor: iki tane 3 → dışarıya bir tane 3. Tek bileti olan içeride kalır. İçeri girmek isteyen dışarıdaki 3 ise eşini de yanına almalı: 3 → 3·3 = 9." },
+      { "mode": "basitSayi", "title": "Önce bildiğin sayılarla dene", "body": "$\\sqrt{4 \\cdot 9}$: önce çarp, sonra kök: $\\sqrt{36} = 6$. Önce kök, sonra çarp: $2 \\cdot 3 = 6$. Aynı! Aynı şeyi $\\sqrt{4 \\cdot 3}$ için yapınca: $\\sqrt4 \\cdot \\sqrt3 = 2\\sqrt3$. Bu kadar." },
+      { "mode": "karsiOrnek", "title": "Toplamada neden çalışmaz?", "body": "Kural çarpma için. Toplamada dene: $\\sqrt{9 + 16} = \\sqrt{25} = 5$, ama $\\sqrt9 + \\sqrt{16} = 3 + 4 = 7$. Geometrik olarak: kenarları 3 ve 4 olan iki kareyi yan yana koyunca 7 birimlik bir uzunluk elde edersin, ama alanları toplamı 25 olan tek karenin kenarı 5'tir.", "tool": "counterexample" },
+      { "mode": "simulasyon", "title": "İçeri al, dışarı çıkar", "body": "Katsayı aracında dışarıdaki sayıyı değiştir ve içerinin nasıl karesiyle büyüdüğünü izle.", "tool": "coefInside" }
+    ]
+  }
+]
